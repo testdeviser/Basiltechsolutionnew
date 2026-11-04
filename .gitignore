@@ -1,0 +1,37 @@
+
+# Private credentials
+.env
+.env.*
+!.env.example
+
+# Mac and development files
+.DS_Store
+node_modules/
+
+# FTP and server metadata
+.ftpquota
+.user.ini
+php.ini
+
+# Old configuration backups
+.htaccess@*
+*.bak
+*.old
+*.backup
+
+# Temporary and log files
+*.log
+
+# Secret keys and passwords (keep on the server and your Mac only)
+handlers/db-config.php
+handlers/google-sheet-key.php
+
+# Editor / FTP settings
+.vscode/
+.claude/
+
+# Dated backup copies (e.g. index.html@15Oct, main.js@12Oct)
+*@[0-9]*
+
+# Old git history backup
+.git-old/

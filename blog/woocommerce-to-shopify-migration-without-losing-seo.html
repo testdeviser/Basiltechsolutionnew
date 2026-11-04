@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>WooCommerce to Shopify Migration Without Losing SEO</title>
+  <meta
+    content="Move from WooCommerce to Shopify without losing SEO. Follow our guide to 301 redirects, product migration, content, indexing, and organic traffic protection."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/woocommerce-to-shopify-migration-without-losing-seo" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="WooCommerce to Shopify Migration: How to Move Without Losing SEO" property="og:title" />
+  <meta
+    content="Move from WooCommerce to Shopify without losing SEO. Follow our guide to 301 redirects, product migration, content, indexing, and organic traffic protection."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/woocommerce-to-shopify-migration-without-losing-seo" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/WooCommercetoShopifyMigration_HowtoMoveWithoutLosingSEO.png" property="og:image" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=8.3" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=30"></script>
+  <script defer="" src="../assets/js/custom.js?v=6"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "WooCommerce to Shopify Migration: How to Move Without Losing SEO", "description": "Move from WooCommerce to Shopify without losing SEO. Follow our guide to 301 redirects, product migration, content, indexing, and organic traffic protection.", "image": "https://basiltechsolutions.com/uploads/WooCommercetoShopifyMigration_HowtoMoveWithoutLosingSEO.png", "datePublished": "2026-11-03", "dateModified": "2026-11-03", "mainEntityOfPage": "https://basiltechsolutions.com/blog/woocommerce-to-shopify-migration-without-losing-seo", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "WooCommerce to Shopify Migration: How to Move Without Losing SEO", "item": "https://basiltechsolutions.com/blog/woocommerce-to-shopify-migration-without-losing-seo"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will I Lose My Google Rankings When Migrating from WooCommerce to Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. A properly managed migration can preserve much of your SEO value through relevant 301 redirects, consistent content, correct canonical tags, and updated internal links. However, temporary fluctuations may occur while Google processes the new URLs, and identical rankings cannot be guaranteed."}}, {"@type": "Question", "name": "How Do I Migrate WooCommerce to Shopify Without Losing SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Begin with a complete SEO audit, export important data, create an old-to-new URL map, implement 301 redirects, preserve valuable content and metadata, and verify technical SEO before launch. After migration, monitor Google Search Console and analytics to identify indexing or traffic problems."}}, {"@type": "Question", "name": "Does Shopify Have Better SEO Than WooCommerce?", "acceptedAnswer": {"@type": "Answer", "text": "Neither platform automatically guarantees better rankings. Both support important SEO capabilities. WooCommerce offers extensive technical flexibility, while Shopify provides integrated hosting and several built-in SEO functions. Results depend primarily on site quality, content, technical configuration, user experience, and ongoing optimization."}}, {"@type": "Question", "name": "Are 301 Redirects Necessary When Moving from WooCommerce to Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, when URLs change. Permanent redirects help search engines associate old pages with their new destinations and allow customers to access bookmarked links. Redirects should point to equivalent or closely relevant pages and should be tested after launch."}}, {"@type": "Question", "name": "Can I Transfer WooCommerce Products, Customers, and Orders to Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but different data types may require different migration methods. Shopify supports product and customer imports, while historical orders, reviews, blog content, and more complex information may need additional tools. Customer passwords cannot be transferred directly."}}, {"@type": "Question", "name": "How Long Does SEO Recovery Take After Shopify Migration?", "acceptedAnswer": {"@type": "Answer", "text": "There is no fixed recovery period. Some stores stabilize within weeks, while larger or more complex migrations may require several months. The number of changed URLs, technical implementation, crawl frequency, and content consistency all influence the process."}}, {"@type": "Question", "name": "Can I Keep My Existing Domain When Switching to Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can connect your existing domain to Shopify. However, keeping the same domain does not prevent product, collection, and blog URL changes. Those changed paths still require an SEO migration plan and appropriate redirects."}}, {"@type": "Question", "name": "Should I Redesign My Website During WooCommerce to Shopify Migration?", "acceptedAnswer": {"@type": "Answer", "text": "A redesign is possible, but combining major design, content, and platform changes increases the number of variables affecting performance. Where practical, preserve effective page structures during migration and introduce larger design improvements after the new website has stabilized."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <header class="site-header" data-header="">
+      <div class="site-header__inner">
+        <a class="site-header__logo" href="../#top">
+          <img alt="Basil Tech" src="../uploads/basil-logo.svg?v=1" />
+        </a>
+        <nav aria-label="Primary" class="site-nav">
+          <a href="../case-studies">Case Studies</a>
+          <!-- Services mega menu (desktop only; the nav is hidden below 992px) -->
+          <div class="nav-item nav-item--mega" data-mega="">
+            <a aria-controls="mega-services" aria-haspopup="true" class="nav-link" href="../services">Services <svg
+                aria-hidden="true" class="nav-link__chevron" fill="none" height="12" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="12">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg></a>
+            <div class="mega" id="mega-services">
+              <div class="mega__inner">
+                <div class="mega__group">
+                  <a class="mega-item" href="../shopify-design">
+                    <svg aria-hidden="true" class="mega-item__icon" fill="none" height="20" stroke="currentColor"
+                      stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                      <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                      <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                      <path d="M2 2l7.586 7.586"></path>
+                      <circle cx="11" cy="11" r="2"></circle>
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">Shopify Design</span>
+                      <span class="mega-item__desc">Conversion-led storefronts your team can merchandise without a
+                        developer.</span>
+                    </span>
+                  </a>
+                  <a class="mega-item" href="../shopify-dev">
+                    <svg aria-hidden="true" class="mega-item__icon" fill="none" height="20" stroke="currentColor"
+                      stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                      <path d="m16 18 6-6-6-6"></path>
+                      <path d="m8 6-6 6 6 6"></path>
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">Shopify Development</span>
+                      <span class="mega-item__desc">Custom themes engineered for speed, built on clean, maintainable
+                        Liquid.</span>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega__group">
+                  <a class="mega-item" href="../shopify-plus">
+                    <svg aria-hidden="true" class="mega-item__icon" fill="none" height="20" stroke="currentColor"
+                      stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                      <path d="m12 2 9 5-9 5-9-5 9-5z"></path>
+                      <path d="m3 12 9 5 9-5"></path>
+                      <path d="m3 17 9 5 9-5"></path>
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">Shopify Plus</span>
+                      <span class="mega-item__desc">Multi-store, B2B and automation for high-growth and enterprise
+                        brands.</span>
+                    </span>
+                  </a>
+                  <a class="mega-item" href="../shopify-cro-growth">
+                    <svg aria-hidden="true" class="mega-item__icon" fill="none" height="20" stroke="currentColor"
+                      stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                      <path d="m22 7-8.5 8.5-5-5L2 17"></path>
+                      <path d="M16 7h6v6"></path>
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">CRO &amp; Ongoing Growth</span>
+                      <span class="mega-item__desc">Research, A/B testing and continuous optimization after
+                        launch.</span>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega__group">
+                  <a class="mega-item" href="../shopify-migration">
+                    <svg aria-hidden="true" class="mega-item__icon" fill="none" height="20" stroke="currentColor"
+                      stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                      <path d="M16 3h5v5"></path>
+                      <path d="M21 3l-7 7"></path>
+                      <path d="M8 21H3v-5"></path>
+                      <path d="M3 21l7-7"></path>
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">Shopify Migration</span>
+                      <span class="mega-item__desc">Move from any platform with your data, SEO and rankings
+                        intact.</span>
+                    </span>
+                  </a>
+                  <a class="mega-item" href="../shopify-apps-integrations">
+                    <svg aria-hidden="true" class="mega-item__icon" fill="none" height="20" stroke="currentColor"
+                      stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                      <path d="M12 22v-5"></path>
+                      <path d="M9 8V2"></path>
+                      <path d="M15 8V2"></path>
+                      <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"></path>
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">Apps &amp; Integrations</span>
+                      <span class="mega-item__desc">Custom apps and reliable connections to your ERP, CRM and
+                        tools.</span>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega__aside">
+                  <p class="mega__heading">Get started</p>
+                  <ul class="mega__links">
+                    <li><a href="../services">All Services <svg aria-hidden="true" fill="none" height="14"
+                          stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          viewbox="0 0 24 24" width="14">
+                          <path d="m9 18 6-6-6-6"></path>
+                        </svg></a></li>
+                    <li><a href="../case-studies">Case Studies <svg aria-hidden="true" fill="none" height="14"
+                          stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          viewbox="0 0 24 24" width="14">
+                          <path d="m9 18 6-6-6-6"></path>
+                        </svg></a></li>
+                    <li><a href="../#process">Our Process <svg aria-hidden="true" fill="none" height="14"
+                          stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          viewbox="0 0 24 24" width="14">
+                          <path d="m9 18 6-6-6-6"></path>
+                        </svg></a></li>
+                    <li><a href="../industries">Industries <svg aria-hidden="true" fill="none" height="14"
+                          stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          viewbox="0 0 24 24" width="14">
+                          <path d="m9 18 6-6-6-6"></path>
+                        </svg></a></li>
+                  </ul>
+                  <a aria-controls="project-modal" aria-haspopup="dialog" class="btn btn--accent btn--bold mega__cta"
+                    data-popup-open="" href="#contact">Start your project <span aria-hidden="true"
+                      class="btn__arrow">→</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="../about">About Us</a>
+          <!-- Industries dropdown (desktop only) -->
+          <div class="nav-item nav-item--mega nav-item--drop" data-mega="">
+            <a aria-controls="mega-industries" aria-haspopup="true" class="nav-link" href="../industries">Industries
+              <svg aria-hidden="true" class="nav-link__chevron" fill="none" height="12" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="12">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg></a>
+            <div class="mega drop" id="mega-industries">
+              <a class="drop-item" href="../industry-fashion-apparel">
+                <svg aria-hidden="true" class="drop-item__icon" fill="none" height="20" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                  <path
+                    d="M20.4 6.6 16 4a4 4 0 0 1-8 0L3.6 6.6a1 1 0 0 0-.5 1.2l1.2 3.5a1 1 0 0 0 1.3.6L7 11.5V20a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-8.5l1.4.4a1 1 0 0 0 1.3-.6l1.2-3.5a1 1 0 0 0-.5-1.2z">
+                  </path>
+                </svg>
+                <span class="drop-item__title">Fashion &amp; Apparel</span>
+              </a>
+              <a class="drop-item" href="../industry-beauty-cosmetics">
+                <svg aria-hidden="true" class="drop-item__icon" fill="none" height="20" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                  <path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"></path>
+                  <path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path>
+                </svg>
+                <span class="drop-item__title">Beauty &amp; Cosmetics</span>
+              </a>
+              <a class="drop-item" href="../industry-food-beverage">
+                <svg aria-hidden="true" class="drop-item__icon" fill="none" height="20" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                  <path d="M17 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"></path>
+                  <path d="M6 2v2M10 2v2M14 2v2"></path>
+                </svg>
+                <span class="drop-item__title">Food &amp; Beverage</span>
+              </a>
+              <a class="drop-item" href="../industry-health-wellness">
+                <svg aria-hidden="true" class="drop-item__icon" fill="none" height="20" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                  <path
+                    d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z">
+                  </path>
+                  <path d="M3.2 12h4.3l1.5-3 3 6 1.5-3h7.3"></path>
+                </svg>
+                <span class="drop-item__title">Health &amp; Wellness</span>
+              </a>
+              <a class="drop-item" href="../industry-home-lifestyle">
+                <svg aria-hidden="true" class="drop-item__icon" fill="none" height="20" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                  <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path>
+                  <path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0z"></path>
+                  <path d="M4 18v2M20 18v2"></path>
+                </svg>
+                <span class="drop-item__title">Home &amp; Lifestyle</span>
+              </a>
+              <a class="drop-item" href="../industry-electronics">
+                <svg aria-hidden="true" class="drop-item__icon" fill="none" height="20" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="20">
+                  <rect height="13" rx="2" width="20" x="2" y="4"></rect>
+                  <path d="M8 21h8M12 17v4"></path>
+                </svg>
+                <span class="drop-item__title">Electronics</span>
+              </a>
+              <a class="drop__all" href="../industries">All Industries <svg aria-hidden="true" fill="none" height="14"
+                  stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  viewbox="0 0 24 24" width="14">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg></a>
+            </div>
+          </div>
+          <a aria-current="page" href="../blog/">Blog</a>
+        </nav>
+        <span class="site-header__actions">
+          <a aria-label="Chat on WhatsApp: +91 7087079777" class="wa-mini" href="https://wa.me/917087079777"
+            title="Chat on WhatsApp" target="_blank" rel="noopener">
+            <span aria-hidden="true" class="wa-mini__icon"><svg aria-hidden="true" fill="#FFFFFF" height="19"
+                viewbox="0 0 24 24" width="19">
+                <path
+                  d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.21-8.24 8.21zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z">
+                </path>
+              </svg></span><span class="wa-mini__label"><small>Chat on WhatsApp</small><b>+91 7087079777</b></span>
+          </a>
+          <a class="hdr-contact" href="../contact">Contact Us</a>
+          <button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" class="menu-toggle"
+            data-menu-toggle="" type="button">
+            <span aria-hidden="true" class="menu-toggle__bar"></span>
+            <span aria-hidden="true" class="menu-toggle__bar"></span>
+          </button>
+        </span>
+      </div>
+    </header>
+    <!-- Mobile menu (shown at ≤991px via the header toggle) -->
+    <div class="mobile-menu" data-mobile-menu="" id="mobile-menu">
+      <nav aria-label="Mobile" class="mobile-menu__nav">
+        <a href="../case-studies">Case Studies <span aria-hidden="true">→</span></a>
+        <div class="mm-group" data-mm-group="">
+          <button aria-controls="mm-services" aria-expanded="false" class="mm-group__toggle" type="button">Services <svg
+              aria-hidden="true" class="mm-group__chevron" fill="none" height="18" stroke="currentColor"
+              stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg></button>
+          <div class="mm-group__panel" id="mm-services">
+            <div class="mm-group__inner">
+              <a class="mm-sub" href="../services">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <rect height="7" rx="1.5" width="7" x="3" y="3"></rect>
+                  <rect height="7" rx="1.5" width="7" x="14" y="3"></rect>
+                  <rect height="7" rx="1.5" width="7" x="3" y="14"></rect>
+                  <rect height="7" rx="1.5" width="7" x="14" y="14"></rect>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">All Services</span><span class="mm-sub__desc">See
+                    everything we offer in one place.</span></span>
+              </a>
+              <a class="mm-sub" href="../shopify-design">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Shopify Design</span><span
+                    class="mm-sub__desc">Conversion-led storefronts your team can merchandise without a
+                    developer.</span></span>
+              </a>
+              <a class="mm-sub" href="../shopify-dev">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path d="m16 18 6-6-6-6"></path>
+                  <path d="m8 6-6 6 6 6"></path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Shopify Development</span><span
+                    class="mm-sub__desc">Custom themes engineered for speed, built on clean, maintainable
+                    Liquid.</span></span>
+              </a>
+              <a class="mm-sub" href="../shopify-plus">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path d="m12 2 9 5-9 5-9-5 9-5z"></path>
+                  <path d="m3 12 9 5 9-5"></path>
+                  <path d="m3 17 9 5 9-5"></path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Shopify Plus</span><span
+                    class="mm-sub__desc">Multi-store, B2B and automation for high-growth and enterprise
+                    brands.</span></span>
+              </a>
+              <a class="mm-sub" href="../shopify-migration">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path d="M16 3h5v5"></path>
+                  <path d="M21 3l-7 7"></path>
+                  <path d="M8 21H3v-5"></path>
+                  <path d="M3 21l7-7"></path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Shopify Migration</span><span
+                    class="mm-sub__desc">Move from any platform with your data, SEO and rankings intact.</span></span>
+              </a>
+              <a class="mm-sub" href="../shopify-apps-integrations">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path d="M12 22v-5"></path>
+                  <path d="M9 8V2"></path>
+                  <path d="M15 8V2"></path>
+                  <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"></path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Apps &amp; Integrations</span><span
+                    class="mm-sub__desc">Custom apps and reliable connections to your ERP, CRM and tools.</span></span>
+              </a>
+              <a class="mm-sub" href="../shopify-cro-growth">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path d="m22 7-8.5 8.5-5-5L2 17"></path>
+                  <path d="M16 7h6v6"></path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">CRO &amp; Ongoing Growth</span><span
+                    class="mm-sub__desc">Research, A/B testing and continuous optimization after launch.</span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="../about">About Us <span aria-hidden="true">→</span></a>
+        <div class="mm-group" data-mm-group="">
+          <button aria-controls="mm-industries" aria-expanded="false" class="mm-group__toggle" type="button">Industries
+            <svg aria-hidden="true" class="mm-group__chevron" fill="none" height="18" stroke="currentColor"
+              stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg></button>
+          <div class="mm-group__panel" id="mm-industries">
+            <div class="mm-group__inner">
+              <a class="mm-sub" href="../industries">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <rect height="7" rx="1.5" width="7" x="3" y="3"></rect>
+                  <rect height="7" rx="1.5" width="7" x="14" y="3"></rect>
+                  <rect height="7" rx="1.5" width="7" x="3" y="14"></rect>
+                  <rect height="7" rx="1.5" width="7" x="14" y="14"></rect>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">All Industries</span></span>
+              </a>
+              <a class="mm-sub" href="../industry-fashion-apparel">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path
+                    d="M20.4 6.6 16 4a4 4 0 0 1-8 0L3.6 6.6a1 1 0 0 0-.5 1.2l1.2 3.5a1 1 0 0 0 1.3.6L7 11.5V20a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-8.5l1.4.4a1 1 0 0 0 1.3-.6l1.2-3.5a1 1 0 0 0-.5-1.2z">
+                  </path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Fashion &amp; Apparel</span></span>
+              </a>
+              <a class="mm-sub" href="../industry-beauty-cosmetics">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"></path>
+                  <path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Beauty &amp; Cosmetics</span></span>
+              </a>
+              <a class="mm-sub" href="../industry-food-beverage">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path d="M17 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"></path>
+                  <path d="M6 2v2M10 2v2M14 2v2"></path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Food &amp; Beverage</span></span>
+              </a>
+              <a class="mm-sub" href="../industry-health-wellness">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path
+                    d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z">
+                  </path>
+                  <path d="M3.2 12h4.3l1.5-3 3 6 1.5-3h7.3"></path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Health &amp; Wellness</span></span>
+              </a>
+              <a class="mm-sub" href="../industry-home-lifestyle">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path>
+                  <path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0z"></path>
+                  <path d="M4 18v2M20 18v2"></path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Home &amp; Lifestyle</span></span>
+              </a>
+              <a class="mm-sub" href="../industry-electronics">
+                <svg aria-hidden="true" class="mm-sub__icon" fill="none" height="18" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+                  <rect height="13" rx="2" width="20" x="2" y="4"></rect>
+                  <path d="M8 21h8M12 17v4"></path>
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Electronics</span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="../blog/">Blog <span aria-hidden="true">→</span></a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a class="btn btn--accent mobile-menu__cta" href="../contact">Contact us</a>
+        <a class="mobile-menu__meta" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+        <a class="mobile-menu__meta" href="tel:+917087079777">+91 7087079777</a>
+      </div>
+    </div>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">Shopify Migration</span></nav>
+          <span class="ar-hero__cat">Shopify Migration</span>
+          <h1 class="ar-hero__title" id="ar-title">WooCommerce to Shopify Migration: How to Move Without Losing SEO</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time
+              datetime="2026-11-03">3 Nov 2026</time><span aria-hidden="true">·</span><span data-read-time>16 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#quick-answer-can-you-move-from-woocommerce-to-shopify-without-losing-seo">Quick Answer: Can You Move from WooCommerce to Shopify Without Losing SEO?</a></li>
+                <li><a data-toc-link="" href="#why-are-businesses-moving-from-woocommerce-to-shopify">Why Are Businesses Moving from WooCommerce to Shopify?</a></li>
+                <li><a data-toc-link="" href="#how-can-woocommerce-to-shopify-migration-affect-seo">How Can WooCommerce to Shopify Migration Affect SEO?</a></li>
+                <li><a data-toc-link="" href="#woocommerce-vs-shopify-seo-migration-differences">WooCommerce vs Shopify: SEO Migration Differences</a></li>
+                <li><a data-toc-link="" href="#how-to-migrate-woocommerce-to-shopify-without-losing-seo-step-by-step-guide">How to Migrate WooCommerce to Shopify Without Losing SEO: Step-by-Step Guide</a></li>
+                <li><a data-toc-link="" href="#technical-seo-checklist-before-launching-shopify">Technical SEO Checklist Before Launching Shopify</a></li>
+                <li><a data-toc-link="" href="#common-woocommerce-to-shopify-migration-mistakes">Common WooCommerce to Shopify Migration Mistakes</a></li>
+                <li><a data-toc-link="" href="#how-to-monitor-seo-performance-after-migration">How to Monitor SEO Performance After Migration</a></li>
+                <li><a data-toc-link="" href="#practical-example-migrating-a-growing-ecommerce-store">Practical Example: Migrating a Growing Ecommerce Store</a></li>
+                <li><a data-toc-link="" href="#how-basil-tech-solutions-can-help-with-woocommerce-to-shopify-migration">How Basil Tech Solutions Can Help With WooCommerce to Shopify Migration</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18"
+                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    viewbox="0 0 24 24" width="18">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg></span></summary>
+              <ol>
+                <li><a data-toc-link="" href="#quick-answer-can-you-move-from-woocommerce-to-shopify-without-losing-seo">Quick Answer: Can You Move from WooCommerce to Shopify Without Losing SEO?</a></li>
+                <li><a data-toc-link="" href="#why-are-businesses-moving-from-woocommerce-to-shopify">Why Are Businesses Moving from WooCommerce to Shopify?</a></li>
+                <li><a data-toc-link="" href="#how-can-woocommerce-to-shopify-migration-affect-seo">How Can WooCommerce to Shopify Migration Affect SEO?</a></li>
+                <li><a data-toc-link="" href="#woocommerce-vs-shopify-seo-migration-differences">WooCommerce vs Shopify: SEO Migration Differences</a></li>
+                <li><a data-toc-link="" href="#how-to-migrate-woocommerce-to-shopify-without-losing-seo-step-by-step-guide">How to Migrate WooCommerce to Shopify Without Losing SEO: Step-by-Step Guide</a></li>
+                <li><a data-toc-link="" href="#technical-seo-checklist-before-launching-shopify">Technical SEO Checklist Before Launching Shopify</a></li>
+                <li><a data-toc-link="" href="#common-woocommerce-to-shopify-migration-mistakes">Common WooCommerce to Shopify Migration Mistakes</a></li>
+                <li><a data-toc-link="" href="#how-to-monitor-seo-performance-after-migration">How to Monitor SEO Performance After Migration</a></li>
+                <li><a data-toc-link="" href="#practical-example-migrating-a-growing-ecommerce-store">Practical Example: Migrating a Growing Ecommerce Store</a></li>
+                <li><a data-toc-link="" href="#how-basil-tech-solutions-can-help-with-woocommerce-to-shopify-migration">How Basil Tech Solutions Can Help With WooCommerce to Shopify Migration</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </details>
+            <img alt="woocommerce-to-shopify-migration-without-losing-seo" class="blog-inner-img" src="../uploads/WooCommercetoShopifyMigration_HowtoMoveWithoutLosingSEO.png" />
+            <p>Moving from WooCommerce to Shopify can be a major step toward simplifying ecommerce management, improving store operations, and preparing your business for growth. However, there is one concern that often holds established store owners back: what happens to the SEO rankings, organic traffic, and search visibility they have already built?</p>
+            <p>Your WooCommerce website may have hundreds of indexed product pages, category rankings, valuable backlinks, and blog articles that attract customers every day. An improperly managed migration can disrupt those assets, leading to broken URLs, indexing problems, and lost organic traffic.</p>
+            <p>Fortunately, a well-planned WooCommerce to Shopify migration can protect much of your existing SEO value while establishing a stronger foundation for future optimization.</p>
+            <p>The key is understanding that migrating an ecommerce store involves more than transferring products. You must also preserve important content, implement permanent redirects, maintain technical SEO signals, and monitor performance after launch.</p>
+            <p>This guide explains how to migrate WooCommerce to Shopify without unnecessary SEO losses, including the preparation, migration process, technical checks, common mistakes, and post-launch monitoring required for a successful transition.</p>
+            <h2 id="quick-answer-can-you-move-from-woocommerce-to-shopify-without-losing-seo">Quick Answer: Can You Move from WooCommerce to Shopify Without Losing SEO?</h2>
+            <p>Yes. You can migrate from WooCommerce to Shopify while preserving much of your existing SEO value by mapping old URLs to relevant new pages, implementing 301 redirects, retaining important content and metadata, maintaining internal links, and monitoring indexing after launch.</p>
+            <p>However, no migration can guarantee completely unchanged rankings. Google may temporarily reassess pages as it discovers their new URLs and structure.</p>
+            <p>The objective is to minimize preventable SEO losses and help search engines understand the move correctly.</p>
+            <h2 id="why-are-businesses-moving-from-woocommerce-to-shopify">Why Are Businesses Moving from WooCommerce to Shopify?</h2>
+            <p>WooCommerce and Shopify are both established ecommerce platforms, but they approach store management differently.</p>
+            <p>WooCommerce operates as a WordPress plugin, giving businesses extensive flexibility over hosting, website architecture, and customization. However, managing that flexibility may require ongoing attention to hosting, plugin compatibility, updates, and security.</p>
+            <p>Shopify offers a hosted ecommerce platform with integrated storefront management, checkout functionality, and infrastructure.</p>
+            <p>For businesses evaluating the move, the decision should depend on operational requirements rather than the assumption that one platform automatically ranks better in Google.</p>
+            <h3>Simplified Ecommerce Management</h3>
+            <p>Shopify brings product management, inventory, orders, and storefront operations into a centralized environment.</p>
+            <p>Consequently, businesses may spend less time coordinating separate hosting, security, and plugin-management responsibilities.</p>
+            <h3>Reduced Infrastructure Complexity</h3>
+            <p>WooCommerce stores often depend on hosting configurations and several plugins to manage essential functionality.</p>
+            <p>Shopify manages the underlying hosting infrastructure, although merchants still need to maintain themes, applications, integrations, and their own configurations.</p>
+            <h3>Built-In Ecommerce Capabilities</h3>
+            <p>Shopify provides native ecommerce features, including checkout, product catalogs, discount management, and sales channel integrations.</p>
+            <p>However, stores with advanced pricing rules, unusual product structures, or extensive customization should assess compatibility before migrating.</p>
+            <h3>Opportunities for Conversion Optimization</h3>
+            <p>Migration also creates an opportunity to improve mobile navigation, product discovery, and checkout experiences.</p>
+            <p>Nevertheless, significant redesigns should not automatically accompany the SEO migration. Separating the platform transition from major design changes can make problems easier to diagnose.</p>
+            <p>For a broader view of ecommerce projects and storefront improvements, explore the <a href="https://basiltechsolutions.com/case-studies">Basil Tech Solutions ecommerce case studies</a>.</p>
+            <h2 id="how-can-woocommerce-to-shopify-migration-affect-seo">How Can WooCommerce to Shopify Migration Affect SEO?</h2>
+            <p>SEO rankings depend on multiple signals, including page relevance, content quality, internal linking, backlinks, and search engine accessibility.</p>
+            <p>Moving between platforms can change several of these signals simultaneously.</p>
+            <h3>Changes to URL Structure</h3>
+            <p>WooCommerce URLs commonly follow structures such as:</p>
+            <blockquote class="ar-quote">
+              <p><code>example.com/product/blue-running-shoes/</code></p>
+            </blockquote>
+            <p>Shopify typically uses:</p>
+            <blockquote class="ar-quote">
+              <p><code>example.com/products/blue-running-shoes</code></p>
+            </blockquote>
+            <p>Although these addresses refer to the same product, Google initially recognizes them as different URLs.</p>
+            <p>Without a permanent redirect, visitors and search engines attempting to access the original page may encounter an error.</p>
+            <h3>Lost or Modified Page Content</h3>
+            <p>Product descriptions, category copy, headings, and blog articles contribute to a website's relevance for specific searches.</p>
+            <p>If migration replaces detailed product descriptions with shorter generic copy, the new pages may no longer satisfy the same search intent.</p>
+            <h3>Broken Internal Links</h3>
+            <p>Existing WooCommerce blog articles may link to products using the old URL structure.</p>
+            <p>Even when redirects exist, leaving these links unchanged introduces unnecessary redirect requests and makes the site's internal architecture less efficient.</p>
+            <h3>Missing Technical SEO Elements</h3>
+            <p>Migration can also affect canonical tags, structured data, image references, sitemaps, and crawl directives.</p>
+            <p>For example, an accidentally retained <code>noindex</code> instruction can prevent an important product page from appearing in search results.</p>
+            <h3>Temporary Search Ranking Fluctuations</h3>
+            <p>Google's <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" target="_blank" rel="noopener">official site migration documentation</a> explains that search visibility can fluctuate temporarily while Google recrawls and processes changed URLs.</p>
+            <p>Kyle Risley, Senior Lead of SEO at Shopify, also notes in <a href="https://www.shopify.com/migrate" target="_blank" rel="noopener">Shopify's SEO migration guide</a>:</p>
+            <blockquote class="ar-quote">
+              <p>“Any time you change URLs, there will be some impact on SEO traffic.”</p>
+            </blockquote>
+            <p>Therefore, the goal is not to promise zero fluctuations. Instead, it is to preserve the signals that allow Google to associate old content with its new location.</p>
+            <h2 id="woocommerce-vs-shopify-seo-migration-differences">WooCommerce vs Shopify: SEO Migration Differences</h2>
+            <p>Understanding the technical differences between the platforms helps prevent common migration errors.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">SEO Element</th>
+                    <th scope="col">WooCommerce</th>
+                    <th scope="col">Shopify</th>
+                  </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                      <td>Product URLs</td>
+                      <td>Configurable permalink structures</td>
+                      <td>Typically <code>/products/product-name</code></td>
+                    </tr>
+                    <tr>
+                      <td>Category URLs</td>
+                      <td>Often <code>/product-category/category-name</code></td>
+                      <td><code>/collections/collection-name</code></td>
+                    </tr>
+                    <tr>
+                      <td>Blog URLs</td>
+                      <td>WordPress permalink structures</td>
+                      <td><code>/blogs/blog-name/article-name</code></td>
+                    </tr>
+                    <tr>
+                      <td>Metadata</td>
+                      <td>Usually managed through WordPress SEO tools</td>
+                      <td>Editable in Shopify's search engine listing fields</td>
+                    </tr>
+                    <tr>
+                      <td>XML Sitemap</td>
+                      <td>WordPress core or SEO plugin</td>
+                      <td>Automatically generated</td>
+                    </tr>
+                    <tr>
+                      <td>Redirect Management</td>
+                      <td>Hosting rules or WordPress plugins</td>
+                      <td>Shopify URL redirects</td>
+                    </tr>
+                    <tr>
+                      <td>Canonical Tags</td>
+                      <td>Controlled by themes or SEO plugins</td>
+                      <td>Automatically supported, with theme-level considerations</td>
+                    </tr>
+                    <tr>
+                      <td>Structured Data</td>
+                      <td>Plugin or custom implementation</td>
+                      <td>Theme and application dependent</td>
+                    </tr>
+                    <tr>
+                      <td>Hosting</td>
+                      <td>Merchant-managed or third-party</td>
+                      <td>Shopify-hosted</td>
+                    </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The most important difference during migration is URL structure.</p>
+            <p>Even when your domain name remains unchanged, product, collection, and blog URLs may change.</p>
+            <p>That means a same-domain migration still requires a carefully prepared URL mapping and redirect strategy.</p>
+            <h2 id="how-to-migrate-woocommerce-to-shopify-without-losing-seo-step-by-step-guide">How to Migrate WooCommerce to Shopify Without Losing SEO: Step-by-Step Guide</h2>
+            <img alt="How to Migrate WooCommerce to Shopify Without Losing SEO: Step-by-Step Guide" class="blog-inner-img" src="../uploads/HowtoMigrateWooCommercetoShopifyWithoutLosingSEO_StepbyStepGuide.png" />
+            <p>A successful WooCommerce to Shopify SEO migration follows a structured process.</p>
+            <h3>Step 1: Conduct a Complete WooCommerce SEO Audit</h3>
+            <p>Before moving any data, evaluate the existing website.</p>
+            <p>This audit establishes a performance baseline and identifies the pages that require special attention.</p>
+            <p><strong>Identify Your Most Valuable Pages</strong></p>
+            <p>Use Google Search Console and your analytics platform to identify:</p>
+            <ul>
+              <li>Product pages generating organic traffic.</li>
+              <li>Categories ranking for commercial keywords.</li>
+              <li>Blog articles attracting search visitors.</li>
+              <li>Pages receiving valuable backlinks.</li>
+              <li>URLs contributing to organic revenue.</li>
+              <li>High-impression pages with strong search visibility.</li>
+            </ul>
+            <p>Additionally, export the current website's XML sitemap and crawl the site using an SEO crawler.</p>
+            <p>Your inventory should include page URLs, title tags, meta descriptions, headings, canonical URLs, image references, and indexability status.</p>
+            <p>This information becomes your reference during migration.</p>
+            <p><strong>Record SEO Performance Before Migration</strong></p>
+            <p>Capture at least the previous three months of available data, accounting for seasonal changes.</p>
+            <p>Important benchmarks include organic clicks, impressions, average search position, organic landing pages, ecommerce conversions, and organic revenue.</p>
+            <p>For businesses with seasonal demand, comparing year-over-year periods also provides useful context.</p>
+            <p>Without this baseline, determining whether a post-migration traffic change reflects technical problems or normal demand fluctuations becomes difficult.</p>
+            <h3>Step 2: Back Up Your WooCommerce Store</h3>
+            <p>Create a complete backup of the existing WordPress website before changing anything.</p>
+            <p>Include the database, product records, customer information, media files, blog content, theme settings, and available SEO configuration.</p>
+            <p>Keep the original WooCommerce store accessible during the preparation and data-import stages.</p>
+            <p>Shopify's <a href="https://help.shopify.com/en/manual/migrating-to-shopify/store-migration-app" target="_blank" rel="noopener">official WooCommerce migration instructions</a> specifically advise keeping the existing store online while product images are imported from their source URLs.</p>
+            <p>A backup also provides a reference if product information or content needs to be checked after migration.</p>
+            <h3>Step 3: Create Your Shopify Store and Plan the New Structure</h3>
+            <p>Build the Shopify storefront before switching your live domain.</p>
+            <p>At this stage, confirm the intended product organization, collections, navigation, theme, payment methods, and essential applications.</p>
+            <p>Next, determine how your WooCommerce categories will translate into Shopify collections.</p>
+            <p>For example, a store selling sports equipment may currently organize products under several nested WordPress categories.</p>
+            <p>In Shopify, those products may appear within collections such as running shoes, fitness accessories, or outdoor equipment.</p>
+            <p>However, avoid reorganizing every category simply because Shopify provides a different navigation system.</p>
+            <p>Preserving important categories and their search intent reduces unnecessary changes.</p>
+            <p>Also, keep the development storefront password-protected until launch so unfinished pages do not become publicly accessible.</p>
+            <h3>Step 4: Migrate Products, Customers, and Essential Data</h3>
+            <p>After establishing the structure, transfer the relevant ecommerce information.</p>
+            <p>Typical migration data includes:</p>
+            <ul>
+              <li>Products, descriptions, prices, and SKUs.</li>
+              <li>Product images and available variations.</li>
+              <li>Customer contact records.</li>
+              <li>Inventory and stock information.</li>
+              <li>Collections and relevant categorization.</li>
+              <li>Historical orders and product reviews.</li>
+              <li>Blog posts and informational pages.</li>
+            </ul>
+            <p>Shopify provides a Store Migration app for importing WooCommerce product and customer CSV files.</p>
+            <p>However, not every type of information moves through the same import process.</p>
+            <p>For example, historical orders, reviews, and WordPress blog content may require separate tools or migration methods.</p>
+            <p>Customer passwords also cannot be transferred directly. Depending on the Shopify account configuration, customers may sign in using one-time email verification codes or need to establish new credentials.</p>
+            <p><strong>Check Complex Product Variations</strong></p>
+            <p>Stores selling configurable products should pay particular attention to WooCommerce variations.</p>
+            <p>Shopify's Store Migration app documentation identifies a limit of three product options through that particular import workflow.</p>
+            <p>Products with more complex attributes may require additional configuration, metafields, or specialized migration tools.</p>
+            <p>Therefore, validate sample products before importing the complete catalog.</p>
+            <h3>Step 5: Map Every Important WooCommerce URL to Shopify</h3>
+            <p>URL mapping is one of the most important stages of a migration.</p>
+            <p>Create a spreadsheet with two essential columns:</p>
+            <ul>
+              <li>Old WooCommerce URL.</li>
+              <li>Corresponding Shopify URL.</li>
+            </ul>
+            <p>Each important old URL should point to the most relevant new destination.</p>
+            <p>Consider the following example:</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Old WooCommerce URL</th>
+                    <th scope="col">New Shopify URL</th>
+                  </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                      <td><code>/product/running-shoes/</code></td>
+                      <td><code>/products/running-shoes</code></td>
+                    </tr>
+                    <tr>
+                      <td><code>/product-category/footwear/</code></td>
+                      <td><code>/collections/footwear</code></td>
+                    </tr>
+                    <tr>
+                      <td><code>/blog/shoe-size-guide/</code></td>
+                      <td><code>/blogs/guides/shoe-size-guide</code></td>
+                    </tr>
+                    <tr>
+                      <td><code>/about-us/</code></td>
+                      <td><code>/pages/about-us</code></td>
+                    </tr>
+                    <tr>
+                      <td><code>/contact/</code></td>
+                      <td><code>/pages/contact</code></td>
+                    </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These are illustrative paths; actual mappings depend on your existing permalink structure and Shopify setup.</p>
+            <p>The objective is to preserve relevance.</p>
+            <p>A product page should redirect to its equivalent product page wherever possible. Similarly, a category should redirect to the corresponding collection rather than an unrelated page.</p>
+            <p>If several pages are genuinely consolidated into one comprehensive replacement, multiple old URLs may appropriately point to that new resource.</p>
+            <p>However, Google advises against redirecting unrelated deleted pages to the homepage, because those redirects may be treated as soft 404 errors.</p>
+            <h3>Step 6: Implement 301 Redirects in Shopify</h3>
+            <p>A 301 redirect tells browsers and search engines that a page has permanently moved.</p>
+            <p>For example, the old URL <code>https://example.com/product/black-hoodie/</code> would redirect to the new URL <code>https://example.com/products/black-hoodie</code>.</p>
+            <p>A correctly configured redirect automatically takes visitors from the old product URL to the new one.</p>
+            <p><strong>How to Add Redirects in Shopify</strong></p>
+            <p>Within Shopify admin:</p>
+            <ol>
+              <li>Open Content.</li>
+              <li>Select Menus.</li>
+              <li>Open URL redirects.</li>
+              <li>Select Create URL redirect.</li>
+              <li>Enter the old URL path under Redirect from.</li>
+              <li>Enter the new Shopify path under Redirect to.</li>
+              <li>Save the redirect.</li>
+            </ol>
+            <p>For larger migrations, Shopify also supports importing redirect mappings through CSV files.</p>
+            <p>You can review the current process in <a href="https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect" target="_blank" rel="noopener">Shopify's URL redirect documentation</a>.</p>
+            <p><strong>Important Shopify Redirect Limitations</strong></p>
+            <p>Shopify's standard redirect functionality has certain restrictions.</p>
+            <p>For example, redirects generally work from broken URLs and cannot override an existing valid storefront page. Some reserved paths and special URL formats also have restrictions.</p>
+            <p>Additionally, Shopify documents a maximum of 100,000 redirects for standard plans and 20 million for Shopify Plus.</p>
+            <p>Stores with complex legacy URLs, filtering parameters, or large catalogs should review these limitations before launch.</p>
+            <p>For SEO, also avoid redirect chains.</p>
+            <p>Instead of sending visitors through several intermediate addresses, redirect each old URL directly to its intended final destination.</p>
+            <h3>Step 7: Preserve SEO Titles, Descriptions, and Page Content</h3>
+            <p>Moving products successfully does not automatically mean their SEO signals have been preserved.</p>
+            <p>Important on-page elements should remain consistent wherever they are still relevant and effective.</p>
+            <p><strong>SEO Title Tags and Meta Descriptions</strong></p>
+            <p>Export your existing title tags and meta descriptions before migration.</p>
+            <p>Then, reproduce them in Shopify's search engine listing fields.</p>
+            <p>For example:</p>
+            <ul>
+              <li><strong>SEO Title:</strong> Men's Lightweight Running Shoes | Example Store</li>
+              <li><strong>Meta Description:</strong> Explore lightweight running shoes designed for everyday comfort, flexible movement, and dependable performance.</li>
+            </ul>
+            <p>Avoid replacing well-performing titles with generic alternatives during the transition.</p>
+            <p><strong>Product and Collection Content</strong></p>
+            <p>Maintain important product descriptions, specifications, FAQs, category introductions, and supporting information.</p>
+            <p>Ensure the primary headings and page content continue addressing the same customer questions and search intent.</p>
+            <p>You can improve content later, but performing major rewrites during migration introduces additional variables.</p>
+            <p><strong>Image Optimization</strong></p>
+            <p>Preserve descriptive image alt text where appropriate, and confirm all product images load correctly.</p>
+            <p>Check important existing image URLs, especially images that receive search traffic or external links.</p>
+            <p>Since Shopify typically serves uploaded images through its CDN, old WordPress media URLs may require separate handling.</p>
+            <p>Do not assume every legacy image URL will automatically redirect to the new file.</p>
+            <h3>Step 8: Migrate Blog Content Without Losing Organic Traffic</h3>
+            <p>Blog content is frequently overlooked during ecommerce migration.</p>
+            <p>However, informational articles may contribute significantly to search visibility by attracting visitors before they are ready to purchase.</p>
+            <p>For example, an article answering “How to choose the right running shoes” could introduce customers to products long before they search for a particular model.</p>
+            <p>When migrating WordPress content, preserve:</p>
+            <ul>
+              <li>Article titles and relevant headings.</li>
+              <li>Original publication information where appropriate.</li>
+              <li>Helpful explanations and supporting details.</li>
+              <li>Internal links to products and categories.</li>
+              <li>Important images and image descriptions.</li>
+              <li>Relevant metadata and canonical signals.</li>
+            </ul>
+            <p>Next, map each WordPress article URL to its Shopify blog equivalent.</p>
+            <p>Finally, update every internal link in migrated posts to point directly to the correct Shopify page.</p>
+            <p>For more ideas on building useful ecommerce content alongside your storefront, visit the <a href="https://basiltechsolutions.com/blog/">Basil Tech Solutions blog</a>.</p>
+            <h3>Step 9: Review Canonical Tags and Structured Data</h3>
+            <p>Canonical tags help search engines identify a preferred URL when similar or duplicate pages exist.</p>
+            <p>After migration, verify that your Shopify theme outputs appropriate canonical URLs for products, collections, and articles.</p>
+            <p>The canonical should generally reference the intended indexable URL, not an outdated WooCommerce address.</p>
+            <p>Also review product structured data.</p>
+            <p>Google's <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="noopener">merchant listing structured data guidelines</a> describe how product information such as price, availability, shipping, and returns can support eligibility for enhanced shopping displays.</p>
+            <p>Test representative Shopify product pages and check that the rendered structured data matches the visible product information.</p>
+            <p>If the store operates internationally, review localized URLs and hreflang configurations as well.</p>
+            <h3>Step 10: Submit Your Shopify Sitemap to Google</h3>
+            <p>Shopify automatically generates an XML sitemap.</p>
+            <p>It is generally available at <code>https://example.com/sitemap.xml</code>.</p>
+            <p>The sitemap references products, collections, pages, and blog content.</p>
+            <p>After launch:</p>
+            <ol>
+              <li>Open Google Search Console.</li>
+              <li>Select the relevant website property.</li>
+              <li>Navigate to Sitemaps.</li>
+              <li>Submit the Shopify sitemap URL.</li>
+              <li>Monitor processing and indexing reports.</li>
+            </ol>
+            <p>The sitemap helps Google discover the new website structure. However, submitting it does not guarantee immediate indexing or specific rankings.</p>
+            <p>If your domain remains unchanged, you generally do not need Google's Change of Address tool.</p>
+            <p>That tool is intended for qualifying moves between domains or subdomains, not ordinary URL-path changes within the same domain.</p>
+            <h2 id="technical-seo-checklist-before-launching-shopify">Technical SEO Checklist Before Launching Shopify</h2>
+            <p>Before switching the live website to Shopify, complete a full technical review.</p>
+            <h3>Website Accessibility and Indexing</h3>
+            <p>Confirm that important storefront pages return successful HTTP responses.</p>
+            <p>Also, ensure the public website has no accidental password protection, <code>noindex</code> directives, or robots.txt restrictions that prevent intended crawling.</p>
+            <h3>Internal Linking and Navigation</h3>
+            <p>Check the main navigation, footer, product recommendations, collection links, and blog content.</p>
+            <p>Every internal link should ideally point directly to the final Shopify URL.</p>
+            <h3>Mobile Experience and Core Web Vitals</h3>
+            <p>Evaluate the Shopify storefront on actual mobile devices as well as desktop browsers.</p>
+            <p>According to <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener">Google's Core Web Vitals guidance</a>, the recommended good-performance thresholds are:</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Metric</th>
+                    <th scope="col">Recommended Threshold</th>
+                  </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                      <td>Largest Contentful Paint (LCP)</td>
+                      <td>2.5 seconds or less</td>
+                    </tr>
+                    <tr>
+                      <td>Interaction to Next Paint (INP)</td>
+                      <td>200 milliseconds or less</td>
+                    </tr>
+                    <tr>
+                      <td>Cumulative Layout Shift (CLS)</td>
+                      <td>0.1 or less</td>
+                    </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These metrics measure loading experience, responsiveness, and visual stability.</p>
+            <p>A migration should ideally avoid worsening the existing site's performance while supporting a smooth shopping experience.</p>
+            <h3>Ecommerce Tracking and Conversion Events</h3>
+            <p>Verify that Google Analytics 4 and any advertising integrations are configured correctly.</p>
+            <p>Test essential ecommerce events, such as product views, add-to-cart actions, checkout progress, and completed purchases.</p>
+            <p>Also, check for duplicate event tracking caused by multiple overlapping integrations.</p>
+            <h3>Checkout and Customer Experience</h3>
+            <p>Test actual shopping journeys before launch.</p>
+            <p>Check product variations, inventory, discount codes, shipping costs, tax calculations, payment methods, and order confirmation.</p>
+            <p>Even a technically successful SEO migration can harm revenue if customers encounter checkout errors.</p>
+            <h2 id="common-woocommerce-to-shopify-migration-mistakes">Common WooCommerce to Shopify Migration Mistakes</h2>
+            <p>Several preventable mistakes can make an otherwise straightforward migration more difficult.</p>
+            <h3>Mistake 1: Redirecting Every Old Page to the Homepage</h3>
+            <p>This approach does not preserve the individual relevance of old product and category pages.</p>
+            <p>Instead, map old URLs to equivalent or closely related destinations.</p>
+            <h3>Mistake 2: Removing High-Performing Blog Content</h3>
+            <p>Deleting informational articles may remove pages that attract backlinks and organic traffic.</p>
+            <p>Audit their value before deciding to remove, consolidate, or migrate them.</p>
+            <h3>Mistake 3: Changing Everything During Migration</h3>
+            <p>A platform migration combined with a new domain, complete redesign, content rewrite, and category restructure can create unnecessary complexity.</p>
+            <p>Where practical, introduce major changes separately.</p>
+            <h3>Mistake 4: Ignoring Product Variations</h3>
+            <p>Missing product variants, broken selectors, or incorrectly imported attributes can harm both shopping functionality and the relevance of product pages.</p>
+            <p>Test complex products before launch.</p>
+            <h3>Mistake 5: Forgetting Canonical and Indexing Checks</h3>
+            <p>Incorrect canonical tags or accidental <code>noindex</code> directives can prevent search engines from identifying the intended pages.</p>
+            <p>Review them before and after launch.</p>
+            <h3>Mistake 6: Assuming Redirects Guarantee Rankings</h3>
+            <p>Permanent redirects are important, but they cannot compensate for missing content, poor navigation, irrelevant replacement pages, or broken technical elements.</p>
+            <p>Effective migration requires preserving the complete search experience.</p>
+            <h3>Mistake 7: Stopping Monitoring Immediately After Launch</h3>
+            <p>Migration does not end when the new store becomes publicly available.</p>
+            <p>Google needs time to discover the changes, so ongoing monitoring is necessary to identify issues early.</p>
+            <h2 id="how-to-monitor-seo-performance-after-migration">How to Monitor SEO Performance After Migration</h2>
+            <img alt="How to Monitor SEO Performance After Migration" class="blog-inner-img" src="../uploads/HowtoMonitorSEOPerformanceAfterMigration.png" />
+            <p>After launching Shopify, establish a monitoring process for the first 90 days, extending it where necessary.</p>
+            <h3>First 24–72 Hours: Verify Critical Functionality</h3>
+            <p>Immediately check that important old URLs redirect successfully.</p>
+            <p>Also, verify the sitemap, robots.txt, canonical tags, analytics implementation, checkout, and high-priority product pages.</p>
+            <p>Investigate unexpected 404 errors and inaccessible pages first.</p>
+            <h3>First 7–14 Days: Monitor Indexing and Search Visibility</h3>
+            <p>Review Google Search Console regularly for:</p>
+            <ul>
+              <li>Changes in indexed URLs.</li>
+              <li>Pages returning 404 errors.</li>
+              <li>Unexpected exclusions or crawl restrictions.</li>
+              <li>Redirect errors and inconsistent canonicals.</li>
+              <li>Significant changes in organic clicks and impressions.</li>
+            </ul>
+            <p>Compare important landing pages against their pre-migration baseline rather than relying on total website traffic alone.</p>
+            <h3>Days 15–30: Review Rankings and Revenue</h3>
+            <p>Analyze organic search performance for major product categories and high-value queries.</p>
+            <p>Also, compare organic revenue, conversion rate, and landing page performance.</p>
+            <p>If traffic declines, determine whether the change is widespread or concentrated on specific URL groups.</p>
+            <p>For example, a drop affecting only collection pages may suggest a taxonomy, internal linking, or collection-content problem.</p>
+            <h3>Days 31–90: Stabilize and Improve</h3>
+            <p>Continue checking indexing and traffic trends as Google processes the migration.</p>
+            <p>Once the new site stabilizes, review opportunities for content improvements, internal linking, page performance, and conversion optimization.</p>
+            <p>Google recommends retaining migration redirects for at least one year and, where practical, indefinitely.</p>
+            <p>That helps preserve access for users and websites that continue linking to old URLs.</p>
+            <h2 id="practical-example-migrating-a-growing-ecommerce-store">Practical Example: Migrating a Growing Ecommerce Store</h2>
+            <p>Consider a hypothetical apparel business planning to move its WooCommerce website to Shopify.</p>
+            <p>The existing store contains:</p>
+            <ul>
+              <li>500 products.</li>
+              <li>35 product categories.</li>
+              <li>80 blog articles.</li>
+              <li>Several established ranking pages.</li>
+              <li>Backlinks to older product and editorial URLs.</li>
+            </ul>
+            <p>The business wants to improve storefront operations without unnecessarily sacrificing organic visibility.</p>
+            <h3>The Migration Risk</h3>
+            <p>The current WooCommerce website uses <code>/product/</code> and <code>/product-category/</code> URL structures.</p>
+            <p>Shopify will introduce <code>/products/</code> and <code>/collections/</code> paths.</p>
+            <p>If those URLs change without proper redirects, search engines and customers may struggle to reach previously established pages.</p>
+            <h3>The Recommended Approach</h3>
+            <p>The migration team first exports an inventory of URLs, metadata, organic landing pages, and backlink information.</p>
+            <p>Next, the team builds the Shopify store, imports products, recreates useful collection content, and transfers blog articles.</p>
+            <p>Every valuable old URL receives a relevant new destination.</p>
+            <p>Permanent redirects are then configured and tested alongside canonical tags, structured data, and internal links.</p>
+            <p>Finally, the team launches the new store and monitors Google Search Console and organic revenue.</p>
+            <h3>The Expected Outcome</h3>
+            <p>This process reduces avoidable technical risks and gives Google clearer signals about where the original content has moved.</p>
+            <p>It does not guarantee unchanged rankings, but it provides a controlled foundation for preserving search visibility and diagnosing any issues.</p>
+            <p>This example illustrates a recommended migration workflow, not a claimed client result.</p>
+            <p>For a look at our wider ecommerce design and development work, see the <a href="https://basiltechsolutions.com/industry-fashion-apparel">Basil Tech Solutions fashion and apparel project</a>.</p>
+            <h2 id="how-basil-tech-solutions-can-help-with-woocommerce-to-shopify-migration">How Basil Tech Solutions Can Help With WooCommerce to Shopify Migration</h2>
+            <p>Migrating an established ecommerce business requires more than transferring a product catalog.</p>
+            <p>The storefront must remain functional, important content must remain accessible, and the new website should provide a reliable experience for both customers and search engines.</p>
+            <p>At <a href="https://basiltechsolutions.com/">Basil Tech Solutions</a>, we bring Shopify development and digital marketing considerations together to help businesses plan ecommerce improvements with growth in mind.</p>
+            <p>A structured migration engagement can include reviewing existing storefront requirements, planning product and content transfer, building the Shopify experience, preparing SEO redirects, and evaluating important technical elements.</p>
+            <p>We also consider the relationship between website usability, organic search visibility, and conversion performance.</p>
+            <p>Instead of treating SEO as an afterthought, the objective is to account for it throughout migration planning and launch.</p>
+            <h3>Planning a Move from WooCommerce to Shopify?</h3>
+            <p>Whether you operate a growing product catalog or an established ecommerce brand, migration decisions should reflect your existing SEO assets, customer experience, and long-term business needs.</p>
+            <p>Connect with Basil Tech Solutions to discuss your current WooCommerce store and develop a practical <a href="https://basiltechsolutions.com/shopify-migration">Shopify migration</a> plan.</p>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>Will I Lose My Google Rankings When Migrating from WooCommerce to Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Not necessarily. A properly managed migration can preserve much of your SEO value through relevant 301 redirects, consistent content, correct canonical tags, and updated internal links. However, temporary fluctuations may occur while Google processes the new URLs, and identical rankings cannot be guaranteed.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How Do I Migrate WooCommerce to Shopify Without Losing SEO?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Begin with a complete SEO audit, export important data, create an old-to-new URL map, implement 301 redirects, preserve valuable content and metadata, and verify technical SEO before launch. After migration, monitor Google Search Console and analytics to identify indexing or traffic problems.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Does Shopify Have Better SEO Than WooCommerce?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Neither platform automatically guarantees better rankings. Both support important SEO capabilities. WooCommerce offers extensive technical flexibility, while Shopify provides integrated hosting and several built-in SEO functions. Results depend primarily on site quality, content, technical configuration, user experience, and ongoing optimization.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Are 301 Redirects Necessary When Moving from WooCommerce to Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes, when URLs change. Permanent redirects help search engines associate old pages with their new destinations and allow customers to access bookmarked links. Redirects should point to equivalent or closely relevant pages and should be tested after launch.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can I Transfer WooCommerce Products, Customers, and Orders to Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes, but different data types may require different migration methods. Shopify supports product and customer imports, while historical orders, reviews, blog content, and more complex information may need additional tools. Customer passwords cannot be transferred directly.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How Long Does SEO Recovery Take After Shopify Migration?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>There is no fixed recovery period. Some stores stabilize within weeks, while larger or more complex migrations may require several months. The number of changed URLs, technical implementation, crawl frequency, and content consistency all influence the process.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can I Keep My Existing Domain When Switching to Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. You can connect your existing domain to Shopify. However, keeping the same domain does not prevent product, collection, and blog URL changes. Those changed paths still require an SEO migration plan and appropriate redirects.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Should I Redesign My Website During WooCommerce to Shopify Migration?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>A redesign is possible, but combining major design, content, and platform changes increases the number of variables affecting performance. Where practical, preserve effective page structures during migration and introduce larger design improvements after the new website has stabilized.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-vs-woocommerce">
+                <span class="post-title">Shopify vs WooCommerce: which is better for your business?</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/shopify-vs-woocommerce-outer-new.png" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-google-ai-search">
+                <span class="post-title">How to optimize your Shopify store for Google and AI search</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/google-ai-search-outer-new.png" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <form action="../handlers/mail.php" class="contact-form" id="contactForm" method="POST" novalidate="">
+            <div class="contact-form__head">
+              <span aria-hidden="true" class="contact-form__icon"><svg fill="none" height="19" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="19">
+                  <path d="M4 13v-1a8 8 0 0 1 16 0v1"></path>
+                  <rect height="6.5" rx="2" width="4.5" x="2.5" y="13"></rect>
+                  <rect height="6.5" rx="2" width="4.5" x="17" y="13"></rect>
+                </svg></span>
+              <h3 class="contact-form__title">Start Your Shopify Growth Journey</h3>
+            </div>
+            <label class="visually-hidden" for="cf-name">Name</label>
+            <input autocomplete="name" class="field" id="cf-name" name="name" placeholder="Enter your name"
+              type="text" />
+            <div class="field-error"></div>
+            <label class="visually-hidden" for="cf-email">Email</label>
+            <input autocomplete="email" class="field" id="cf-email" name="email" placeholder="Enter your email"
+              type="email" />
+            <div class="field-error"></div>
+            <label class="visually-hidden" for="cf-industry">Industry</label>
+            <select class="field" id="cf-industry" name="industry">
+              <option value="">Select your industry</option>
+              <option>Fashion &amp; Apparel</option>
+              <option>Beauty &amp; Cosmetics</option>
+              <option>Food &amp; Beverage</option>
+              <option>Health &amp; Wellness</option>
+              <option>Home &amp; Lifestyle</option>
+              <option>Electronics</option>
+              <option>Other</option>
+            </select>
+            <div class="field-error"></div>
+            <label class="visually-hidden" for="cf-phone">Phone number</label>
+            <input autocomplete="tel" class="field" id="cf-phone" name="phone" placeholder="Enter your phone number"
+              type="tel" />
+            <div class="field-error"></div>
+            <label class="visually-hidden" for="cf-message">Message</label>
+            <textarea class="field" id="cf-message" name="message" placeholder="Enter your message…"
+              rows="4"></textarea>
+            <button class="contact-form__submit" data-submit-label="" type="submit">Send Your Message</button>
+            <div id="formMessage" style="display:none;"></div>
+          </form>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <footer class="site-footer">
+      <span aria-hidden="true" class="site-footer__bar"></span>
+      <!-- Link columns become accordions below 768px (see initFooterAccordion in main.js) -->
+      <div class="footer-cols">
+        <div class="footer-col footer-col--acc">
+          <h2 class="footer-heading"><button aria-controls="footer-shopify" class="footer-acc__trigger"
+              type="button">Shopify<svg aria-hidden="true" class="footer-acc__icon" fill="none" height="14"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                viewbox="0 0 24 24" width="14">
+                <path d="M6 9l6 6 6-6"></path>
+              </svg></button></h2>
+          <div class="footer-acc__panel" id="footer-shopify">
+            <div class="footer-acc__inner">
+              <ul class="footer-links">
+                <li><a href="../shopify-plus">Shopify Plus Dev</a></li>
+                <li><a href="../shopify-plus">Shopify B2B</a></li>
+                <li><a href="../shopify-cro-growth">Shopify Maintenance</a></li>
+                <li><a href="../#services">Shopify POS</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col footer-col--acc">
+          <h2 class="footer-heading"><button aria-controls="footer-services" class="footer-acc__trigger"
+              type="button">Services<svg aria-hidden="true" class="footer-acc__icon" fill="none" height="14"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                viewbox="0 0 24 24" width="14">
+                <path d="M6 9l6 6 6-6"></path>
+              </svg></button></h2>
+          <div class="footer-acc__panel" id="footer-services">
+            <div class="footer-acc__inner">
+              <ul class="footer-links">
+                <li><a href="../shopify-design">Shopify Design</a></li>
+                <li><a href="../shopify-plus">Shopify Plus</a></li>
+                <li><a href="../shopify-migration">Shopify Migration</a></li>
+                <li><a href="../shopify-dev">Shopify Development</a></li>
+                <li><a href="../shopify-cro-growth">CRO & Ongoing Growth</a></li>
+                <li><a href="../shopify-apps-integrations">Apps & Integrations</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col footer-col--acc">
+          <h2 class="footer-heading"><button aria-controls="footer-industries" class="footer-acc__trigger"
+              type="button">Industries<svg aria-hidden="true" class="footer-acc__icon" fill="none" height="14"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                viewbox="0 0 24 24" width="14">
+                <path d="M6 9l6 6 6-6"></path>
+              </svg></button></h2>
+          <div class="footer-acc__panel" id="footer-industries">
+            <div class="footer-acc__inner">
+              <ul class="footer-links">
+                <li><a href="../industry-fashion-apparel">Fashion &amp; Apparel</a></li>
+                <li><a href="../industry-beauty-cosmetics">Beauty &amp; Cosmetics</a></li>
+                <li><a href="../industry-food-beverage">Food &amp; Beverage</a></li>
+                <li><a href="../industry-health-wellness">Health &amp; Wellness</a></li>
+                <li><a href="../industry-home-lifestyle">Home &amp; Lifestyle</a></li>
+                <li><a href="../industry-electronics">Electronics</a></li>
+                <li><a href="../industries">All Industries</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col footer-col--acc">
+          <h2 class="footer-heading"><button aria-controls="footer-office" class="footer-acc__trigger" type="button">Our
+              office<svg aria-hidden="true" class="footer-acc__icon" fill="none" height="14" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14">
+                <path d="M6 9l6 6 6-6"></path>
+              </svg></button></h2>
+          <div class="footer-acc__panel" id="footer-office">
+            <div class="footer-acc__inner">
+              <address>E-287, 4th Floor, Sector 75,<br />Industrial Area Phase 8-A,<br />Sahibzada Ajit Singh
+                Nagar,<br />Punjab 160055, India</address>
+              <h3 class="footer-heading footer-heading--spaced">Need assistance?</h3>
+              <a class="footer-link" href="../contact">Submit a support request</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col footer-col--social">
+          <h2 class="footer-heading">Follow us</h2>
+          <div class="socials">
+            <a href="https://www.facebook.com/basiltechsolutions" class="social" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.54-1.5h1.66V3.63c-.29-.04-1.28-.13-2.43-.13-2.4 0-4.04 1.47-4.04 4.16V9.9H7.5V13h2.73v8z" /></svg></a>
+            <a href="https://www.instagram.com/basiltechsolutions" class="social" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85C2.42 3.92 3.93 2.42 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2zm0 3.1a6.7 6.7 0 1 0 0 13.4 6.7 6.7 0 0 0 0-13.4zm0 11.05a4.35 4.35 0 1 1 0-8.7 4.35 4.35 0 0 1 0 8.7zm6.96-11.32a1.56 1.56 0 1 0 0 3.13 1.56 1.56 0 0 0 0-3.13z" /></svg></a>
+            <a href="https://x.com/basiltechindia" class="social" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z" /></svg></a>
+            <a href="https://www.pinterest.com/basiltechsolutions" class="social" aria-label="Pinterest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12.02 0C5.4 0 .03 5.37.03 11.99c0 5.08 3.16 9.42 7.62 11.16-.11-.95-.2-2.4.04-3.44.22-.94 1.41-5.96 1.41-5.96s-.36-.72-.36-1.78c0-1.66.97-2.91 2.17-2.91 1.02 0 1.52.77 1.52 1.69 0 1.03-.65 2.57-.99 3.99-.29 1.19.6 2.17 1.78 2.17 2.13 0 3.77-2.25 3.77-5.49 0-2.86-2.06-4.87-5.01-4.87-3.41 0-5.41 2.56-5.41 5.2 0 1.03.39 2.14.89 2.74.1.12.11.23.08.35-.09.38-.29 1.2-.33 1.36-.05.23-.17.27-.4.17-1.5-.69-2.43-2.88-2.43-4.65 0-3.78 2.75-7.25 7.92-7.25 4.16 0 7.39 2.97 7.39 6.92 0 4.14-2.61 7.46-6.23 7.46-1.21 0-2.35-.63-2.76-1.38l-.75 2.85c-.27 1.05-1 2.35-1.5 3.15 1.12.35 2.31.54 3.55.54 6.61 0 11.99-5.37 11.99-11.99C24 5.39 18.62.03 12.02 0z" /></svg></a>
+            <a href="https://www.youtube.com/@basiltechsolutions" class="social" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z" /></svg></a>
+          </div>
+          <h2 class="footer-heading footer-heading--spaced">Call us today</h2>
+          <a class="footer-phone" href="tel:+917087079777"><span aria-hidden="true" class="footer-phone__icon"><svg
+                fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="1.8" viewbox="0 0 24 24" width="15">
+                <path
+                  d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                </path>
+              </svg></span>+91 7087079777</a>
+        </div>
+      </div>
+      <div class="footer-mid">
+        <img alt="Basil Tech" class="footer-mid__logo" loading="lazy" src="../uploads/basil-logo.svg?v=1" />
+        <div class="newsletter">
+          <div class="newsletter__label" id="newsletter-label">Sign up for our newsletter</div>
+          <form aria-labelledby="newsletter-label" class="newsletter__form" data-newsletter-form="" novalidate="">
+            <input aria-label="Email address" autocomplete="email" name="email" placeholder="Enter your email"
+              type="email" />
+            <button type="submit">Subscribe</button>
+            <div class="newsletter__error"></div>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year="">2026</span> Basil Tech — a Shopify development agency specializing in Shopify Plus
+          ecommerce, custom app development, migrations, API integrations and conversion optimization.</p>
+        <div class="footer-legal">
+          <a href="../privacy-policy">Privacy Policy</a>
+          <a href="../terms-and-conditions">Terms & Conditions</a>
+        </div>
+      </div>
+    </footer>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <div class="fab-stack fab-dial" data-fab-dial="">
+      <div class="fab-dial__options" id="fab-options">
+        <a aria-label="Chat on WhatsApp" class="fab-dial__option" href="https://wa.me/917087079777"
+          title="Chat on WhatsApp" target="_blank" rel="noopener">
+          <span aria-hidden="true" class="fab-dial__label">Chat on WhatsApp</span>
+          <span class="fab fab--wa"><span aria-hidden="true" class="fab__stripes"></span><svg aria-hidden="true"
+              fill="currentColor" height="24" viewbox="0 0 24 24" width="24">
+              <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.21-8.24 8.21zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z">
+              </path>
+            </svg></span>
+        </a>
+        <a aria-label="Call us" class="fab-dial__option" href="tel:+917087079777" title="Call us">
+          <span aria-hidden="true" class="fab-dial__label">Call +91 7087079777</span>
+          <span class="fab fab--call"><span aria-hidden="true" class="fab__stripes"></span><svg aria-hidden="true"
+              fill="currentColor" height="22" viewbox="0 0 24 24" width="22">
+              <path
+                d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z">
+              </path>
+            </svg></span>
+        </a>
+        <a aria-label="Email us" class="fab-dial__option" href="mailto:hello@basiltechsolutions.com" title="Email us">
+          <span aria-hidden="true" class="fab-dial__label">Email our team</span>
+          <span class="fab fab--mail"><svg aria-hidden="true" fill="currentColor" height="22" viewbox="0 0 24 24"
+              width="22">
+              <path
+                d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 4.8-8-4.8V6l8 4.8L20 6v2.2z">
+              </path>
+            </svg></span>
+        </a>
+      </div>
+      <div class="fab-dial__main">
+        <!-- Cursive title that appears above the button every few seconds (edit the text freely) -->
+        <span aria-hidden="true" class="fab-dial__title">
+          <span class="fab-dial__title-text">Let's talk Shopify!</span>
+          <svg class="fab-dial__title-arrow" fill="none" height="26" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewbox="0 0 34 26" width="34">
+            <path d="M3 3c9 1 18 6 23 17"></path>
+            <path d="M19 17.5 26.5 21l1.5-8"></path>
+          </svg>
+        </span>
+        <button aria-controls="fab-options" aria-expanded="false" aria-label="Contact us" class="fab-dial__toggle"
+          data-fab-toggle="" type="button">
+          <span aria-hidden="true" class="fab__stripes"></span>
+          <span aria-hidden="true" class="fab-dial__badge"></span>
+          <svg aria-hidden="true" class="fab-dial__icon fab-dial__icon--chat" fill="none" height="24"
+            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24"
+            width="24">
+            <path d="M21 12a8.5 8.5 0 0 1-12.4 7.55L3 21l1.5-5.1A8.5 8.5 0 1 1 21 12Z"></path>
+            <path d="M8.5 12h.01M12 12h.01M15.5 12h.01"></path>
+          </svg>
+          <svg aria-hidden="true" class="fab-dial__icon fab-dial__icon--close" fill="none" height="22"
+            stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="22">
+            <path d="M6 6l12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <div aria-labelledby="pm-title" aria-modal="true" class="project-modal" data-project-modal="" hidden=""
+    id="project-modal" role="dialog">
+    <div class="project-modal__backdrop" data-modal-close=""></div>
+    <div class="project-modal__dialog">
+      <button aria-label="Close" class="project-modal__close" data-modal-close="" type="button"><svg aria-hidden="true"
+          fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"
+          width="18">
+          <path d="M6 6l12 12M18 6 6 18"></path>
+        </svg></button>
+      <aside class="project-modal__side">
+        <span class="project-modal__eyebrow"><span class="dot"></span>Let’s build together</span>
+        <h2 class="project-modal__title" id="pm-title">Start your <em>Shopify project.</em></h2>
+        <p class="project-modal__lead">Share your goals, current store URL and what you want to build or improve.
+          We’ll review the details and discuss the next steps.</p>
+        <ul class="project-modal__points">
+          <li>200+ Shopify stores delivered</li>
+          <li>Strategy, design &amp; development in one team</li>
+          <li>Migrations that keep your SEO</li>
+        </ul>
+        <div class="project-modal__contact">
+          <a href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          <a href="tel:+917087079777">+91 7087079777</a>
+        </div>
+      </aside>
+      <form action="../handlers/mail.php" class="contact-form project-modal__form" id="popupForm" method="POST"
+        novalidate="">
+        <div class="contact-form__head">
+          <span aria-hidden="true" class="contact-form__icon"><svg fill="none" height="19" stroke="currentColor"
+              stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="19">
+              <path d="M4 13v-1a8 8 0 0 1 16 0v1"></path>
+              <rect height="6.5" rx="2" width="4.5" x="2.5" y="13"></rect>
+              <rect height="6.5" rx="2" width="4.5" x="17" y="13"></rect>
+            </svg></span>
+          <h3 class="contact-form__title">Tell us about your project</h3>
+        </div>
+        <label class="visually-hidden" for="pf-name">Name</label>
+        <input autocomplete="name" class="field" id="pf-name" name="name" placeholder="Enter your name" type="text" />
+        <div class="field-error"></div>
+        <label class="visually-hidden" for="pf-email">Email</label>
+        <input autocomplete="email" class="field" id="pf-email" name="email" placeholder="Enter your email"
+          type="email" />
+        <div class="field-error"></div>
+        <label class="visually-hidden" for="pf-industry">Industry</label>
+        <select class="field" id="pf-industry" name="industry">
+          <option value="">Select your industry</option>
+          <option>Fashion &amp; Apparel</option>
+          <option>Beauty &amp; Cosmetics</option>
+          <option>Food &amp; Beverage</option>
+          <option>Health &amp; Wellness</option>
+          <option>Home &amp; Lifestyle</option>
+          <option>Electronics</option>
+          <option>Other</option>
+        </select>
+        <div class="field-error"></div>
+        <label class="visually-hidden" for="pf-phone">Phone number</label>
+        <input autocomplete="tel" class="field" id="pf-phone" name="phone" placeholder="Enter your phone number"
+          type="tel" />
+        <div class="field-error"></div>
+        <label class="visually-hidden" for="pf-message">Message</label>
+        <textarea class="field" id="pf-message" name="message" placeholder="Enter your message…" rows="3"></textarea>
+        <button class="contact-form__submit" type="submit">Send Your Message</button>
+        <div id="popupFormMessage" style="display:none;"></div>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>

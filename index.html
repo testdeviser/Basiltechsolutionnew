@@ -1,0 +1,2261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basil Tech — Shopify Development Agency</title>
+  <meta name="description"
+    content="We build high-converting Shopify stores that scale your brand. Custom Shopify and Shopify Plus design, development, migrations, integrations and CRO.">
+  <meta name="theme-color" content="#08090B">
+  <link rel="icon" href="uploads/favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="uploads/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="icon" href="uploads/favicon-192.png?v=2" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="uploads/apple-touch-icon.png?v=2">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://framerusercontent.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Geist+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=8.3" />
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script src="assets/js/main.js?v=30" defer></script>
+  <script src="assets/js/custom.js?v=6" defer></script>
+</head>
+
+<body>
+
+  <!-- ============================== Intro loader ============================== -->
+  <div class="loader" data-loader aria-hidden="true">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark viewBox="0 0 287 267" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece" style="--p:0"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" />
+      <path class="loader__piece" style="--p:3"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" />
+      <path class="loader__piece" style="--p:2"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" />
+      <path class="loader__piece" style="--p:1"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" />
+      <path class="loader__piece" style="--p:4"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" />
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF" />
+      <defs>
+        <linearGradient id="bm-g0" x1="99.9" y1="76.6306" x2="180.04" y2="-14.1894" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#3C59E4" />
+          <stop offset="0.46" stop-color="#4A77FD" />
+        </linearGradient>
+        <linearGradient id="bm-g1" x1="0" y1="203.971" x2="106.61" y2="203.971" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#3C59E4" />
+          <stop offset="0.46" stop-color="#4A77FD" />
+        </linearGradient>
+        <linearGradient id="bm-g2" x1="101.59" y1="197.481" x2="251.76" y2="197.481" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#3C59E4" />
+          <stop offset="0.46" stop-color="#4A77FD" />
+        </linearGradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split>We</span>
+        <span class="loader__media"><img src="uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" alt=""></span>
+        <span class="loader__word" data-split>Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split>Shopify</span>
+        <span class="loader__word" data-split>Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+
+  <div class="page">
+
+    <!-- ============================== Header ============================== -->
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a href="#top" class="site-header__logo">
+          <img src="uploads/basil-logo.svg?v=1" alt="Basil Tech">
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="case-studies">Case Studies</a>
+          <!-- Services mega menu (desktop only; the nav is hidden below 992px) -->
+          <div class="nav-item nav-item--mega" data-mega>
+            <a href="services" class="nav-link" aria-haspopup="true" aria-controls="mega-services">Services <svg
+                class="nav-link__chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg></a>
+            <div class="mega" id="mega-services">
+              <div class="mega__inner">
+                <div class="mega__group">
+                  <a class="mega-item" href="shopify-design">
+                    <svg class="mega-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                      <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                      <path d="M2 2l7.586 7.586" />
+                      <circle cx="11" cy="11" r="2" />
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">Shopify Design</span>
+                      <span class="mega-item__desc">Conversion-led storefronts your team can merchandise without a
+                        developer.</span>
+                    </span>
+                  </a>
+                  <a class="mega-item" href="shopify-dev">
+                    <svg class="mega-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="m16 18 6-6-6-6" />
+                      <path d="m8 6-6 6 6 6" />
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">Shopify Development</span>
+                      <span class="mega-item__desc">Custom themes engineered for speed, built on clean, maintainable
+                        Liquid.</span>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega__group">
+                  <a class="mega-item" href="shopify-plus">
+                    <svg class="mega-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="m12 2 9 5-9 5-9-5 9-5z" />
+                      <path d="m3 12 9 5 9-5" />
+                      <path d="m3 17 9 5 9-5" />
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">Shopify Plus</span>
+                      <span class="mega-item__desc">Multi-store, B2B and automation for high-growth and enterprise
+                        brands.</span>
+                    </span>
+                  </a>
+                  <a class="mega-item" href="shopify-cro-growth">
+                    <svg class="mega-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="m22 7-8.5 8.5-5-5L2 17" />
+                      <path d="M16 7h6v6" />
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">CRO &amp; Ongoing Growth</span>
+                      <span class="mega-item__desc">Research, A/B testing and continuous optimization after
+                        launch.</span>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega__group">
+                  <a class="mega-item" href="shopify-migration">
+                    <svg class="mega-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="M16 3h5v5" />
+                      <path d="M21 3l-7 7" />
+                      <path d="M8 21H3v-5" />
+                      <path d="M3 21l7-7" />
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">Shopify Migration</span>
+                      <span class="mega-item__desc">Move from any platform with your data, SEO and rankings
+                        intact.</span>
+                    </span>
+                  </a>
+                  <a class="mega-item" href="shopify-apps-integrations">
+                    <svg class="mega-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="M12 22v-5" />
+                      <path d="M9 8V2" />
+                      <path d="M15 8V2" />
+                      <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z" />
+                    </svg>
+                    <span class="mega-item__text">
+                      <span class="mega-item__title">Apps &amp; Integrations</span>
+                      <span class="mega-item__desc">Custom apps and reliable connections to your ERP, CRM and
+                        tools.</span>
+                    </span>
+                  </a>
+                </div>
+                <div class="mega__aside">
+                  <p class="mega__heading">Get started</p>
+                  <ul class="mega__links">
+                    <li><a href="services">All Services <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          aria-hidden="true">
+                          <path d="m9 18 6-6-6-6" />
+                        </svg></a></li>
+                    <li><a href="case-studies">Case Studies <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          aria-hidden="true">
+                          <path d="m9 18 6-6-6-6" />
+                        </svg></a></li>
+                    <li><a href="#process">Our Process <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          aria-hidden="true">
+                          <path d="m9 18 6-6-6-6" />
+                        </svg></a></li>
+                    <li><a href="industries">Industries <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          aria-hidden="true">
+                          <path d="m9 18 6-6-6-6" />
+                        </svg></a></li>
+                  </ul>
+                  <a href="#contact" class="btn btn--accent btn--bold mega__cta" data-popup-open aria-haspopup="dialog"
+                    aria-controls="project-modal">Start your project <span class="btn__arrow"
+                      aria-hidden="true">&rarr;</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="about">About Us</a>
+          <!-- Industries dropdown (desktop only) -->
+          <div class="nav-item nav-item--mega nav-item--drop" data-mega>
+            <a href="industries" class="nav-link" aria-haspopup="true" aria-controls="mega-industries">Industries <svg
+                class="nav-link__chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg></a>
+            <div class="mega drop" id="mega-industries">
+              <a class="drop-item" href="industry-fashion-apparel">
+                <svg class="drop-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path
+                    d="M20.4 6.6 16 4a4 4 0 0 1-8 0L3.6 6.6a1 1 0 0 0-.5 1.2l1.2 3.5a1 1 0 0 0 1.3.6L7 11.5V20a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-8.5l1.4.4a1 1 0 0 0 1.3-.6l1.2-3.5a1 1 0 0 0-.5-1.2z" />
+                </svg>
+                <span class="drop-item__title">Fashion &amp; Apparel</span>
+              </a>
+              <a class="drop-item" href="industry-beauty-cosmetics">
+                <svg class="drop-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z" />
+                  <path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" />
+                </svg>
+                <span class="drop-item__title">Beauty &amp; Cosmetics</span>
+              </a>
+              <a class="drop-item" href="industry-food-beverage">
+                <svg class="drop-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M17 8h1a4 4 0 0 1 0 8h-1" />
+                  <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z" />
+                  <path d="M6 2v2M10 2v2M14 2v2" />
+                </svg>
+                <span class="drop-item__title">Food &amp; Beverage</span>
+              </a>
+              <a class="drop-item" href="industry-health-wellness">
+                <svg class="drop-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path
+                    d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z" />
+                  <path d="M3.2 12h4.3l1.5-3 3 6 1.5-3h7.3" />
+                </svg>
+                <span class="drop-item__title">Health &amp; Wellness</span>
+              </a>
+              <a class="drop-item" href="industry-home-lifestyle">
+                <svg class="drop-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3" />
+                  <path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0z" />
+                  <path d="M4 18v2M20 18v2" />
+                </svg>
+                <span class="drop-item__title">Home &amp; Lifestyle</span>
+              </a>
+              <a class="drop-item" href="industry-electronics">
+                <svg class="drop-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="13" rx="2" />
+                  <path d="M8 21h8M12 17v4" />
+                </svg>
+                <span class="drop-item__title">Electronics</span>
+              </a>
+              <a class="drop__all" href="industries">All Industries <svg width="14" height="14" viewBox="0 0 24 24"
+                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="m9 18 6-6-6-6" />
+                </svg></a>
+            </div>
+          </div>
+          <a href="blog/">Blog</a>
+        </nav>
+        <span class="site-header__actions">
+          <a href="https://wa.me/917087079777" class="wa-mini" aria-label="Chat on WhatsApp: +91 7087079777"
+            title="Chat on WhatsApp">
+            <span class="wa-mini__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19"
+                fill="#FFFFFF" aria-hidden="true">
+                <path
+                  d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.21-8.24 8.21zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z" />
+              </svg></span><span class="wa-mini__label"><small>Chat on WhatsApp</small><b>+91 7087079777</b></span>
+          </a>
+          <a href="contact" class="hdr-contact">Contact Us</a>
+          <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu"
+            aria-label="Open menu" data-menu-toggle>
+            <span class="menu-toggle__bar" aria-hidden="true"></span>
+            <span class="menu-toggle__bar" aria-hidden="true"></span>
+          </button>
+        </span>
+      </div>
+    </header>
+
+    <!-- Mobile menu (shown at ≤991px via the header toggle) -->
+    <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+      <nav class="mobile-menu__nav" aria-label="Mobile">
+        <a href="case-studies">Case Studies <span aria-hidden="true">&rarr;</span></a>
+        <div class="mm-group" data-mm-group>
+          <button type="button" class="mm-group__toggle" aria-expanded="false" aria-controls="mm-services">Services <svg
+              class="mm-group__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg></button>
+          <div class="mm-group__panel" id="mm-services">
+            <div class="mm-group__inner">
+              <a class="mm-sub" href="services">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                  <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                  <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                  <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">All Services</span><span class="mm-sub__desc">See
+                    everything we offer in one place.</span></span>
+              </a>
+              <a class="mm-sub" href="shopify-design">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                  <path d="M2 2l7.586 7.586" />
+                  <circle cx="11" cy="11" r="2" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Shopify Design</span><span
+                    class="mm-sub__desc">Conversion-led storefronts your team can merchandise without a
+                    developer.</span></span>
+              </a>
+              <a class="mm-sub" href="shopify-dev">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m16 18 6-6-6-6" />
+                  <path d="m8 6-6 6 6 6" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Shopify Development</span><span
+                    class="mm-sub__desc">Custom themes engineered for speed, built on clean, maintainable
+                    Liquid.</span></span>
+              </a>
+              <a class="mm-sub" href="shopify-plus">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m12 2 9 5-9 5-9-5 9-5z" />
+                  <path d="m3 12 9 5 9-5" />
+                  <path d="m3 17 9 5 9-5" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Shopify Plus</span><span
+                    class="mm-sub__desc">Multi-store, B2B and automation for high-growth and enterprise
+                    brands.</span></span>
+              </a>
+              <a class="mm-sub" href="shopify-migration">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 3h5v5" />
+                  <path d="M21 3l-7 7" />
+                  <path d="M8 21H3v-5" />
+                  <path d="M3 21l7-7" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Shopify Migration</span><span
+                    class="mm-sub__desc">Move from any platform with your data, SEO and rankings intact.</span></span>
+              </a>
+              <a class="mm-sub" href="shopify-apps-integrations">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22v-5" />
+                  <path d="M9 8V2" />
+                  <path d="M15 8V2" />
+                  <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Apps &amp; Integrations</span><span
+                    class="mm-sub__desc">Custom apps and reliable connections to your ERP, CRM and tools.</span></span>
+              </a>
+              <a class="mm-sub" href="shopify-cro-growth">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 7-8.5 8.5-5-5L2 17" />
+                  <path d="M16 7h6v6" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">CRO &amp; Ongoing Growth</span><span
+                    class="mm-sub__desc">Research, A/B testing and continuous optimization after launch.</span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="about">About Us <span aria-hidden="true">&rarr;</span></a>
+        <div class="mm-group" data-mm-group>
+          <button type="button" class="mm-group__toggle" aria-expanded="false" aria-controls="mm-industries">Industries
+            <svg class="mm-group__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg></button>
+          <div class="mm-group__panel" id="mm-industries">
+            <div class="mm-group__inner">
+              <a class="mm-sub" href="industries">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                  <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                  <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                  <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">All Industries</span></span>
+              </a>
+              <a class="mm-sub" href="industry-fashion-apparel">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M20.4 6.6 16 4a4 4 0 0 1-8 0L3.6 6.6a1 1 0 0 0-.5 1.2l1.2 3.5a1 1 0 0 0 1.3.6L7 11.5V20a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-8.5l1.4.4a1 1 0 0 0 1.3-.6l1.2-3.5a1 1 0 0 0-.5-1.2z" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Fashion &amp; Apparel</span></span>
+              </a>
+              <a class="mm-sub" href="industry-beauty-cosmetics">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z" />
+                  <path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Beauty &amp; Cosmetics</span></span>
+              </a>
+              <a class="mm-sub" href="industry-food-beverage">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17 8h1a4 4 0 0 1 0 8h-1" />
+                  <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z" />
+                  <path d="M6 2v2M10 2v2M14 2v2" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Food &amp; Beverage</span></span>
+              </a>
+              <a class="mm-sub" href="industry-health-wellness">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z" />
+                  <path d="M3.2 12h4.3l1.5-3 3 6 1.5-3h7.3" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Health &amp; Wellness</span></span>
+              </a>
+              <a class="mm-sub" href="industry-home-lifestyle">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3" />
+                  <path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0z" />
+                  <path d="M4 18v2M20 18v2" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Home &amp; Lifestyle</span></span>
+              </a>
+              <a class="mm-sub" href="industry-electronics">
+                <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="13" rx="2" />
+                  <path d="M8 21h8M12 17v4" />
+                </svg>
+                <span class="mm-sub__text"><span class="mm-sub__title">Electronics</span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="blog/">Blog <span aria-hidden="true">&rarr;</span></a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a href="contact" class="btn btn--accent mobile-menu__cta">Contact us</a>
+        <a href="mailto:hello@basiltechsolutions.com" class="mobile-menu__meta">hello@basiltechsolutions.com</a>
+        <a href="tel:+917087079777" class="mobile-menu__meta">+91 7087079777</a>
+      </div>
+    </div>
+
+    <main>
+
+      <!-- ============================== Hero ============================== -->
+      <section id="top" class="hero hero--panels">
+        <!-- Background: two columns of project work (left scrolls up, right scrolls down)
+           that fade towards a clean centre stage behind the title -->
+        <div class="hero__panels" aria-hidden="true">
+          <div class="hero__col hero__col--left" style="--dur:70s">
+            <div class="hero__col-track">
+              <img src="uploads/live-ultimate-marquee.png" alt="">
+              <img src="uploads/bladnoch-marquee.png" alt="">
+              <img src="uploads/nume-hair-marquee.png" alt="">
+              <img src="uploads/bombas-marquee.png" alt="">
+              <img src="uploads/mylashstore-marquee.png" alt="">
+              <img src="uploads/gymshark-marquee.png" alt="">
+              <img src="uploads/live-ultimate-marquee.png" alt="">
+              <img src="uploads/bladnoch-marquee.png" alt="">
+              <img src="uploads/nume-hair-marquee.png" alt="">
+              <img src="uploads/mylashstore-marquee.png" alt="">
+            </div>
+          </div>
+          <div class="hero__col hero__col--right hero__col--down" style="--dur:78s">
+            <div class="hero__col-track">
+              <img src="uploads/gymshark-marquee.png" alt="">
+              <img src="uploads/mylashstore-marquee.png" alt="">
+              <img src="uploads/nume-hair-marquee.png" alt="">
+              <img src="uploads/bladnoch-marquee.png" alt="">
+              <img src="uploads/bombas-marquee.png" alt="">
+              <img src="uploads/live-ultimate-marquee.png" alt="">
+              <img src="uploads/gymshark-marquee.png" alt="">
+              <img src="uploads/mylashstore-marquee.png" alt="">
+              <img src="uploads/nume-hair-marquee.png" alt="">
+              <img src="uploads/bombas-marquee.png" alt="">
+            </div>
+          </div>
+        </div>
+        <div class="hero__shade" aria-hidden="true"></div>
+        <div class="hero__stage" aria-hidden="true">
+          <span class="hero__orb hero__orb--a"></span>
+          <span class="hero__orb hero__orb--b"></span>
+          <!-- Launch floor: a perspective grid flowing towards the viewer, light pulses on its lines -->
+          <span class="hero__horizon"></span>
+          <!-- Three journey icons on the horizon; they glow in turn and swap with the title word -->
+          <span class="hero__journey">
+            <span class="hero__step" style="--i:0" title="Store"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                <path d="M3 6h18" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg></span>
+            <span class="hero__step" style="--i:1" title="Checkout"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2" />
+                <path d="M2 10h20" />
+                <path d="M6 15h4" />
+              </svg></span>
+            <span class="hero__step" style="--i:2" title="Growth"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m22 7-8.5 8.5-5-5L2 17" />
+                <path d="M16 7h6v6" />
+              </svg></span>
+          </span>
+          <span class="hero__floor-wrap"><span class="hero__floor">
+              <span class="hero__pulse" style="--x:-5; --t:3.2s; --d:0s"></span>
+              <span class="hero__pulse" style="--x:-2; --t:2.6s; --d:1.1s"></span>
+              <span class="hero__pulse" style="--x:1; --t:3.6s; --d:0.4s"></span>
+              <span class="hero__pulse" style="--x:3; --t:2.8s; --d:1.9s"></span>
+              <span class="hero__pulse" style="--x:-8; --t:3.4s; --d:2.6s"></span>
+              <span class="hero__pulse" style="--x:6; --t:3s; --d:1.4s"></span>
+              <span class="hero__pulse" style="--x:0; --t:4s; --d:3.2s"></span>
+            </span></span>
+        </div>
+
+        <!-- Floating commerce icons — hidden for now. To bring them back, remove this comment wrapper.
+      <div class="hero__icons" data-hero-icons aria-hidden="true">
+        <span class="hi hi--bag hi--accent" style="--k:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
+        <span class="hi hi--card" style="--k:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/></svg></span>
+        <span class="hi hi--cart" style="--k:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
+        <span class="hi hi--truck" style="--k:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span>
+        <span class="hi hi--chart" style="--k:4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path class="hi-bar hi-bar--1" d="M8 17v-4"/><path class="hi-bar hi-bar--2" d="M13 17V9"/><path class="hi-bar hi-bar--3" d="M18 17V5"/></svg></span>
+        <span class="hi hi--tag hi--accent" style="--k:5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.42l8.7 8.7a2.43 2.43 0 0 0 3.42 0l6.58-6.58a2.43 2.43 0 0 0 0-3.42Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
+      </div>
+      -->
+
+        <div class="hero__content">
+          <p class="hero__kicker" data-reveal>200+ Shopify stores delivered</p>
+          <h1 class="hero__headline" data-reveal>
+            <span class="hero__headline-line">We build</span>
+            <span class="hero__headline-line hero__headline-line--accent">Shopify <span class="hero__rotator"
+                data-rotator data-words="Experiences|Brands|Websites" aria-hidden="true"><span
+                  class="hero__rotator-word">Experiences</span><span class="hero__rotator-sweep"></span></span><span
+                class="visually-hidden">experiences</span></span>
+            <span class="hero__headline-line">that sells.</span>
+          </h1>
+        </div>
+
+        <div class="hero__actions" data-reveal>
+          <a href="#contact" class="btn btn--accent btn--glow hero__cta-main" data-popup-open aria-haspopup="dialog"
+            aria-controls="project-modal">Start Your Project <span class="btn__arrow"
+              aria-hidden="true">&rarr;</span></a>
+          <a href="#featured" class="btn hero__cta-alt">View Selected Work</a>
+        </div>
+
+      </section>
+
+      <!-- ============================== Certifications & partners ============================== -->
+      <section class="dark-section trust trust--merged" aria-label="Certifications and partners">
+        <div class="trust__bar" data-reveal>
+          <ul class="trust__badges">
+            <li class="trust__badge trust__badge--seal"><img src="uploads/logo-iso-9001.png" alt="ISO 9001 certified"
+                width="112" height="99" loading="lazy"></li>
+            <li class="trust__badge"><img src="uploads/logo-shopify-plus.png" alt="Shopify Plus" width="233" height="51"
+                loading="lazy"></li>
+            <li class="trust__badge"><img src="uploads/logo-shopify-partners.png" alt="Shopify Partners" width="242"
+                height="43" loading="lazy"></li>
+            <li class="trust__badge"><img src="uploads/logo-meta.png" alt="Meta" width="178" height="36" loading="lazy">
+            </li>
+            <li class="trust__badge trust__badge--upwork"><img src="uploads/logo-top-rated-plus.png?v=2"
+                alt="Upwork Top Rated Plus" width="243" height="60" loading="lazy"></li>
+            <!-- Copies for the seamless loop on tablets/phones (hidden on desktop) -->
+            <li class="trust__badge trust__badge--seal trust__badge--dup" aria-hidden="true"><img
+                src="uploads/logo-iso-9001.png" alt="" data-alt="ISO 9001 certified" width="112" height="99"
+                loading="lazy"></li>
+            <li class="trust__badge trust__badge--dup" aria-hidden="true"><img src="uploads/logo-shopify-plus.png"
+                alt="" data-alt="Shopify Plus" width="233" height="51" loading="lazy"></li>
+            <li class="trust__badge trust__badge--dup" aria-hidden="true"><img src="uploads/logo-shopify-partners.png"
+                alt="" data-alt="Shopify Partners" width="242" height="43" loading="lazy"></li>
+            <li class="trust__badge trust__badge--dup" aria-hidden="true"><img src="uploads/logo-meta.png" alt=""
+                data-alt="Meta" width="178" height="36" loading="lazy"></li>
+            <li class="trust__badge trust__badge--upwork trust__badge--dup" aria-hidden="true"><img
+                src="uploads/logo-top-rated-plus.png?v=2" alt="" data-alt="Upwork Top Rated Plus" width="243"
+                height="60" loading="lazy"></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============================== Featured work ============================== -->
+      <section id="featured" class="light-section" aria-labelledby="featured-title">
+        <div class="container">
+          <div class="featured__head" data-reveal>
+            <div>
+              <div class="eyebrow eyebrow--ink">Featured work</div>
+              <h2 id="featured-title" class="title title--ink">Shopify stores built <em>for growth.</em></h2>
+            </div>
+            <p>Explore some of our recent Shopify projects where strategy, design, and technology come together to
+              create powerful ecommerce experiences.</p>
+          </div>
+
+          <div class="case-slider" data-slider data-reveal>
+            <div class="featured__list" data-slider-track aria-label="Case studies">
+              <article class="case">
+                <div class="case__media">
+                  <img src="uploads/live-ultimate-main.png" alt="Live Ultimate" loading="lazy">
+                  <a class="case__media-link" href="case-study-live-ultimate" tabindex="-1" aria-hidden="true"><span class="case__media-arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+                </div>
+                <div class="case__body">
+                  <div class="case__industry">Health &amp; Wellness</div>
+                  <h3 class="case__title">A conversion-focused Shopify strategy for a premium wellness brand</h3>
+                  <dl class="case__facts">
+                    <div class="case__fact">
+                      <dt>Challenge</dt>
+                      <dd>Detailed ingredient information and multiple purchase options made comparing products and
+                        choosing a subscription harder than it needed to be, especially on mobile.</dd>
+                    </div>
+                    <div class="case__fact">
+                      <dt>Solution</dt>
+                      <dd>Simpler product discovery, clearer product pages and an easier choice between one-time
+                        purchases and subscriptions.</dd>
+                    </div>
+                  </dl>
+                  <ul class="case__tags">
+                    <li>Shopify</li>
+                    <li>CRO</li>
+                    <li>Subscriptions</li>
+                    <li>Mobile UX</li>
+                  </ul>
+                  <div class="case__metrics">
+                    <div>
+                      <div class="case__metric-value">+350%</div>
+                      <div class="case__metric-label">Conversion rate</div>
+                    </div>
+                    <div>
+                      <div class="case__metric-value">+20%</div>
+                      <div class="case__metric-label">Add-to-cart rate</div>
+                    </div>
+                    <div>
+                      <div class="case__metric-value">+30</div>
+                      <div class="case__metric-label">Subscription orders</div>
+                    </div>
+                  </div>
+                  <a href="case-study-live-ultimate" class="btn btn--ink btn--bold case__link">View Case Study <span
+                      class="btn__arrow" aria-hidden="true">&rarr;</span></a>
+                </div>
+              </article>
+
+              <article class="case case--reverse">
+                <div class="case__media">
+                  <img src="uploads/bladnoch-main.png" alt="Bladnoch" loading="lazy">
+                  <a class="case__media-link" href="case-study-bladnoch" tabindex="-1" aria-hidden="true"><span class="case__media-arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+                </div>
+                <div class="case__body">
+                  <div class="case__industry">Premium Whisky & Distillery Tourism</div>
+                  <h3 class="case__title">Connecting 200 years of whisky heritage with modern ecommerce</h3>
+                  <dl class="case__facts">
+                    <div class="case__fact">
+                      <dt>Challenge</dt>
+                      <dd>Whisky collections, distillery tour bookings and international shoppers each needed a
+                        different journey, without losing Bladnoch&rsquo;s premium identity.</dd>
+                    </div>
+                    <div class="case__fact">
+                      <dt>Solution</dt>
+                      <dd>Clearer collection navigation, a simpler whisky buying journey and market-specific routes for
+                        international customers.</dd>
+                    </div>
+                  </dl>
+                  <ul class="case__tags">
+                    <li>Shopify</li>
+                    <li>Ecommerce UX</li>
+                    <li>CRO</li>
+                    <li>International</li>
+                  </ul>
+                  <div class="case__metrics">
+                    <div>
+                      <div class="case__metric-value">+50%</div>
+                      <div class="case__metric-label">Collection engagement</div>
+                    </div>
+                    <div>
+                      <div class="case__metric-value">+75%</div>
+                      <div class="case__metric-label">Checkout conversion</div>
+                    </div>
+                    <div>
+                      <div class="case__metric-value">+442%</div>
+                      <div class="case__metric-label">Intl. organic traffic</div>
+                    </div>
+                  </div>
+                  <a href="case-study-bladnoch" class="btn btn--ink btn--bold case__link">View Case Study <span
+                      class="btn__arrow" aria-hidden="true">&rarr;</span></a>
+                </div>
+              </article>
+
+              <article class="case">
+                <div class="case__media">
+                  <img src="uploads/nume-hair-main.png" alt="NuMe Hair" loading="lazy">
+                  <a class="case__media-link" href="case-study-nume-hair" tabindex="-1" aria-hidden="true"><span class="case__media-arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+                </div>
+                <div class="case__body">
+                  <div class="case__industry">Beauty & Hair Styling</div>
+                  <h3 class="case__title">A Shopify experience built for 300% conversion growth</h3>
+                  <dl class="case__facts">
+                    <div class="case__fact">
+                      <dt>Challenge</dt>
+                      <dd>A wide range of styling tools for different hair types, with shoppers from Google, social and
+                        ads needing clear specs and easy comparisons before buying.</dd>
+                    </div>
+                    <div class="case__fact">
+                      <dt>Solution</dt>
+                      <dd>Clearer collection navigation and filters, conversion-focused product pages and digital
+                        marketing joined into one journey.</dd>
+                    </div>
+                  </dl>
+                  <ul class="case__tags">
+                    <li>Shopify</li>
+                    <li>CRO</li>
+                    <li>Digital Marketing</li>
+                    <li>SEO</li>
+                  </ul>
+                  <div class="case__metrics">
+                    <div>
+                      <div class="case__metric-value">+300%</div>
+                      <div class="case__metric-label">Conversion rate</div>
+                    </div>
+                    <div>
+                      <div class="case__metric-value">+100%</div>
+                      <div class="case__metric-label">Add-to-cart rate</div>
+                    </div>
+                    <div>
+                      <div class="case__metric-value">+1,075%</div>
+                      <div class="case__metric-label">Organic traffic</div>
+                    </div>
+                  </div>
+                  <a href="case-study-nume-hair" class="btn btn--ink btn--bold case__link">View Case Study <span
+                      class="btn__arrow" aria-hidden="true">&rarr;</span></a>
+                </div>
+              </article>
+            </div>
+            <div class="slider-controls slider-controls--light" data-slider-controls>
+              <button type="button" class="slider-btn" data-slider-prev aria-label="Previous case study"><svg width="18"
+                  height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg></button>
+              <div class="slider-dots" data-slider-dots></div>
+              <button type="button" class="slider-btn" data-slider-next aria-label="Next case study"><svg width="18"
+                  height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6" />
+                </svg></button>
+            </div>
+          </div>
+          <div class="case-studies-btn-wrapper">
+            <a href="case-studies" class="btn btn--accent btn--glow hero__cta-main">View All Case Studies 
+              <!-- <span class="btn__arrow" aria-hidden="true">&rarr;</span>  -->
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============================== About ============================== -->
+      <section id="about" class="dark-section bg-glow-top about" aria-labelledby="about-title">
+        <div class="deco ring about__ring" aria-hidden="true"></div>
+        <div class="about__content">
+          <span class="tag-pill" data-reveal>About us</span>
+          <h2 id="about-title" class="title about__title" data-reveal>Your Shopify partner for <em>long-term ecommerce
+              growth.</em></h2>
+          <p class="lead about__lead" data-reveal>We help brands transform their ecommerce vision into high-performing
+            Shopify stores. Our approach combines creative design, technical expertise, and ecommerce strategy to build
+            stores that are not only visually impressive but also optimized for customer engagement and business growth.
+          </p>
+          <div class="about__pillars" data-reveal>
+            <span class="about__pillar">Strategy</span>
+            <span class="about__pillar">Design</span>
+            <span class="about__pillar">Engineering</span>
+          </div>
+          <div class="about__stats" data-reveal>
+            <div class="stat">
+              <div class="stat__value">200<span>+</span></div>
+              <div class="stat__label">Shopify projects delivered</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value">10<span>+</span></div>
+              <div class="stat__label">Years of experience</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value">98<span>%</span></div>
+              <div class="stat__label">Client satisfaction rate</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Overlapping CTA ============================== -->
+      <section class="cta-band" aria-labelledby="cta-title">
+        <div class="cta-card" data-reveal>
+          <span class="deco cta-card__stripes" aria-hidden="true"></span>
+          <span class="deco cta-card__glow" aria-hidden="true"></span>
+          <div class="cta-card__text">
+            <div class="eyebrow eyebrow--wide">Let's build together</div>
+            <h2 id="cta-title" class="title cta-card__title">Have a Shopify project <em>in mind?</em></h2>
+            <p>Tell us where your store is today. We will come back with a clear plan, timeline and the numbers we would
+              aim to move.</p>
+          </div>
+          <div class="cta-card__actions">
+            <a href="#contact" class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open
+              aria-haspopup="dialog" aria-controls="project-modal">Start your project <span class="btn__arrow"
+                aria-hidden="true">&rarr;</span></a>
+            <a href="mailto:hello@basiltechsolutions.com" class="btn btn--white">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Services ============================== -->
+      <section id="services" class="light-section" aria-labelledby="services-title">
+        <div class="services__grid">
+          <div class="services__intro sticky-col" data-reveal>
+            <span class="services__pill"><span class="dot"></span>Shopify Services</span>
+            <h2 id="services-title" class="title title--ink services__title">We build better <em>Shopify stores</em>
+            </h2>
+            <p>Whether you are launching a new store, migrating from another platform, redesigning what you already have
+              or scaling on Shopify Plus, we can help. We offer a full suite of Shopify services built to grow your
+              business — wherever you are in your ecommerce journey.</p>
+            <div class="services__actions">
+              <a href="services" class="btn btn--ink">All Services</a>
+            </div>
+          </div>
+
+          <div class="accordion" data-accordion>
+            <div class="acc-item is-open">
+              <button type="button" class="acc-item__trigger" aria-expanded="true" aria-controls="svc-panel-0"
+                id="svc-btn-0">
+                <span class="acc-item__title">Shopify Design</span>
+                <span class="acc-item__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 9.5 12 15.5l6-6" />
+                  </svg></span>
+              </button>
+              <div class="acc-item__panel" id="svc-panel-0" role="region" aria-labelledby="svc-btn-0">
+                <div class="acc-item__clip">
+                  <div class="acc-item__body">
+                    <p>Storefront design that pairs brand craft with conversion, delivered as a system your team can
+                      merchandise without a developer.</p>
+                    <ul class="acc-points">
+                      <li>
+                        <div><strong>Store &amp; web design</strong><span>Storefront concepts built around your brand,
+                            catalogue and buying journey.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>UX/UI and identity</strong><span>Interface systems, style guides and components
+                            that stay consistent across templates.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Responsive design</strong><span>Layouts designed mobile-first, where most of your
+                            traffic and revenue sits.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Design systems</strong><span>Reusable sections your merchandising team can
+                            rearrange without code.</span></div>
+                      </li>
+                    </ul>
+                    <a href="shopify-design" class="text-link acc-item__more">Explore Shopify Design <span
+                        aria-hidden="true">&rarr;</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button type="button" class="acc-item__trigger" aria-expanded="false" aria-controls="svc-panel-1"
+                id="svc-btn-1">
+                <span class="acc-item__title">Shopify Development</span>
+                <span class="acc-item__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 9.5 12 15.5l6-6" />
+                  </svg></span>
+              </button>
+              <div class="acc-item__panel" id="svc-panel-1" role="region" aria-labelledby="svc-btn-1">
+                <div class="acc-item__clip">
+                  <div class="acc-item__body">
+                    <p>Custom storefronts and themes engineered for performance, built on clean Liquid your team can
+                      maintain.</p>
+                    <ul class="acc-points">
+                      <li>
+                        <div><strong>Custom theme development</strong><span>Themes written from scratch in clean,
+                            documented Liquid.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Section architecture</strong><span>Flexible sections and blocks so pages can be
+                            built without developer time.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Headless &amp; Hydrogen</strong><span>React storefronts on Shopify when a custom
+                            front end is the right call.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Performance engineering</strong><span>Core Web Vitals work, script control and
+                            speed tuning before launch.</span></div>
+                      </li>
+                    </ul>
+                    <a href="shopify-dev" class="text-link acc-item__more">Explore Shopify Development <span
+                        aria-hidden="true">&rarr;</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button type="button" class="acc-item__trigger" aria-expanded="false" aria-controls="svc-panel-2"
+                id="svc-btn-2">
+                <span class="acc-item__title">Shopify Plus</span>
+                <span class="acc-item__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 9.5 12 15.5l6-6" />
+                  </svg></span>
+              </button>
+              <div class="acc-item__panel" id="svc-panel-2" role="region" aria-labelledby="svc-btn-2">
+                <div class="acc-item__clip">
+                  <div class="acc-item__body">
+                    <p>Advanced solutions for high-growth and enterprise merchants running complex, multi-market
+                      operations.</p>
+                    <ul class="acc-points">
+                      <li>
+                        <div><strong>Multi-store and Markets</strong><span>Regional storefronts, localized pricing and
+                            centralized operations.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>B2B and wholesale</strong><span>Company accounts, tiered catalogues and payment
+                            terms on native Shopify B2B.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Launchpad and Flow</strong><span>Automated launches, sales events and back-office
+                            workflows.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Peak event readiness</strong><span>Load planning and checkout hardening ahead of
+                            your biggest trading days.</span></div>
+                      </li>
+                    </ul>
+                    <a href="shopify-plus" class="text-link acc-item__more">Explore Shopify Plus <span
+                        aria-hidden="true">&rarr;</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button type="button" class="acc-item__trigger" aria-expanded="false" aria-controls="svc-panel-3"
+                id="svc-btn-3">
+                <span class="acc-item__title">Shopify Migration</span>
+                <span class="acc-item__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 9.5 12 15.5l6-6" />
+                  </svg></span>
+              </button>
+              <div class="acc-item__panel" id="svc-panel-3" role="region" aria-labelledby="svc-btn-3">
+                <div class="acc-item__clip">
+                  <div class="acc-item__body">
+                    <p>Plan, migrate, test and launch with minimal disruption, from any platform onto Shopify.</p>
+                    <ul class="acc-points">
+                      <li>
+                        <div><strong>Platform migrations</strong><span>Magento, WooCommerce, BigCommerce and Salesforce
+                            Commerce moves.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Data mapping</strong><span>Products, customers, orders and content transferred with
+                            their relationships intact.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>SEO and redirects</strong><span>Redirect maps and metadata carried over to protect
+                            existing rankings.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Post-launch QA</strong><span>Structured testing and monitoring through the first
+                            weeks of trading.</span></div>
+                      </li>
+                    </ul>
+                    <a href="shopify-migration" class="text-link acc-item__more">Explore Shopify Migration <span
+                        aria-hidden="true">&rarr;</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button type="button" class="acc-item__trigger" aria-expanded="false" aria-controls="svc-panel-4"
+                id="svc-btn-4">
+                <span class="acc-item__title">Apps &amp; Integrations</span>
+                <span class="acc-item__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 9.5 12 15.5l6-6" />
+                  </svg></span>
+              </button>
+              <div class="acc-item__panel" id="svc-panel-4" role="region" aria-labelledby="svc-btn-4">
+                <div class="acc-item__clip">
+                  <div class="acc-item__body">
+                    <p>Custom apps and reliable connections between Shopify and the systems your business already runs
+                      on.</p>
+                    <ul class="acc-points">
+                      <li>
+                        <div><strong>Custom app development</strong><span>Public and private apps built for workflows no
+                            existing app covers.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>ERP, OMS and CRM</strong><span>Two-way syncs that keep inventory, orders and
+                            customer data aligned.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Payments and shipping</strong><span>Gateway, tax and carrier integrations
+                            configured for your markets.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>APIs and middleware</strong><span>GraphQL and REST services that hold the stack
+                            together reliably.</span></div>
+                      </li>
+                    </ul>
+                    <a href="shopify-apps-integrations" class="text-link acc-item__more">Explore Apps &amp; Integrations
+                      <span aria-hidden="true">&rarr;</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="acc-item">
+              <button type="button" class="acc-item__trigger" aria-expanded="false" aria-controls="svc-panel-5"
+                id="svc-btn-5">
+                <span class="acc-item__title">CRO &amp; Ongoing Growth</span>
+                <span class="acc-item__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 9.5 12 15.5l6-6" />
+                  </svg></span>
+              </button>
+              <div class="acc-item__panel" id="svc-panel-5" role="region" aria-labelledby="svc-btn-5">
+                <div class="acc-item__clip">
+                  <div class="acc-item__body">
+                    <p>Research, testing and continuous optimization so the store keeps improving after launch.</p>
+                    <ul class="acc-points">
+                      <li>
+                        <div><strong>Conversion optimization</strong><span>Prioritised fixes on the templates that carry
+                            the most revenue.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>A/B testing</strong><span>Structured experiments reported on lift, not
+                            traffic.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Analytics and reporting</strong><span>Dashboards tracking the KPIs agreed at
+                            kickoff.</span></div>
+                      </li>
+                      <li>
+                        <div><strong>Managed support</strong><span>Retainers with defined response times and a rolling
+                            roadmap.</span></div>
+                      </li>
+                    </ul>
+                    <a href="shopify-cro-growth" class="text-link acc-item__more">Explore CRO &amp; Ongoing Growth <span
+                        aria-hidden="true">&rarr;</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Why us ============================== -->
+      <section id="why" class="dark-section section-pad why" aria-labelledby="why-title">
+        <div class="deco deco-grid" aria-hidden="true"></div>
+        <div class="deco deco-stripes" aria-hidden="true"></div>
+        <div class="inner">
+          <div class="head-narrow" data-reveal>
+            <div class="eyebrow">Why us</div>
+            <h2 id="why-title" class="title">Why brands choose <em>our Shopify agency.</em></h2>
+            <p class="lead">Building a successful Shopify store requires more than development. We combine strategy,
+              creativity, and technology to create ecommerce experiences built for growth.</p>
+          </div>
+          <!-- Below 1199px: swipeable row with a right-edge fade (no arrows/dots) -->
+          <div class="why-slider" data-slider>
+            <div class="why__cards" data-slider-track aria-label="Why brands choose us">
+              <div class="why-card" data-reveal>
+                <span class="why-card__num">01</span>
+                <h3 class="why-card__title">Strategy First</h3>
+                <p class="why-card__desc">We understand your business goals, customers, and market before creating
+                  solutions.</p>
+              </div>
+              <div class="why-card" data-reveal>
+                <span class="why-card__num">02</span>
+                <h3 class="why-card__title">Conversion Focused</h3>
+                <p class="why-card__desc">Every design and development decision is focused on improving customer
+                  experience and sales.</p>
+              </div>
+              <div class="why-card" data-reveal>
+                <span class="why-card__num">03</span>
+                <h3 class="why-card__title">Shopify Expertise</h3>
+                <p class="why-card__desc">Our team understands Shopify's ecosystem, capabilities, and best practices.
+                </p>
+              </div>
+              <div class="why-card" data-reveal>
+                <span class="why-card__num">04</span>
+                <h3 class="why-card__title">Long-Term Partnership</h3>
+                <p class="why-card__desc">We support brands beyond launch with continuous improvements and optimization.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Industries ============================== -->
+      <section id="industries" class="light-section industries" aria-labelledby="industries-title">
+        <div class="container">
+          <div class="head-narrow" data-reveal>
+            <div class="eyebrow eyebrow--ink">Industries</div>
+            <h2 id="industries-title" class="title title--ink">Shopify solutions for <em>every industry.</em></h2>
+            <p class="lead lead--ink">Our Shopify solutions are built to support brands across multiple industries with
+              unique customer needs.</p>
+          </div>
+          <div class="ind-slider" data-slider>
+            <div class="ind-row" data-slider-track aria-label="Industries">
+              <a class="indp" href="industry-fashion-apparel"
+                aria-label="Fashion &amp; Apparel — Shopify stores for fashion brands">
+                <img src="uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" alt="Fashion &amp; Apparel"
+                  loading="lazy">
+                <span class="indp__shade" aria-hidden="true"></span>
+                <span class="indp__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M8 7h9v9" />
+                  </svg></span>
+                <div class="indp__caption">
+                  <div class="indp-body">
+                    <p>Premium online stores designed to showcase collections and increase sales.</p>
+                  </div>
+                  <h3 class="indp__title">Fashion &amp; Apparel</h3>
+                </div>
+              </a>
+              <a class="indp" href="industry-beauty-cosmetics"
+                aria-label="Beauty &amp; Cosmetics — Shopify stores for beauty &amp; cosmetics brands">
+                <img src="uploads/photo-1596462502278-27bfdc403348-0f0853bc.avif" alt="Beauty &amp; Cosmetics"
+                  loading="lazy">
+                <span class="indp__shade" aria-hidden="true"></span>
+                <span class="indp__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M8 7h9v9" />
+                  </svg></span>
+                <div class="indp__caption">
+                  <div class="indp-body">
+                    <p>Customer-focused ecommerce experiences built for growing beauty brands.</p>
+                  </div>
+                  <h3 class="indp__title">Beauty &amp; Cosmetics</h3>
+                </div>
+              </a>
+              <a class="indp" href="industry-food-beverage"
+                aria-label="Food &amp; Beverage — Shopify stores for food &amp; beverage brands">
+                <img src="uploads/louis-hansel-IipiNCpQw0k-unsplash-4cb1b0d9.jpg" alt="Food &amp; Beverage"
+                  loading="lazy">
+                <span class="indp__shade" aria-hidden="true"></span>
+                <span class="indp__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M8 7h9v9" />
+                  </svg></span>
+                <div class="indp__caption">
+                  <div class="indp-body">
+                    <p>Easy-to-use Shopify stores that simplify product discovery and purchasing.</p>
+                  </div>
+                  <h3 class="indp__title">Food &amp; Beverage</h3>
+                </div>
+              </a>
+              <a class="indp" href="industry-health-wellness"
+                aria-label="Health &amp; Wellness — Shopify stores for health &amp; wellness brands">
+                <img src="uploads/gabin-vallet-J154nEkpzlQ-unsplash-0d61bf99.jpg" alt="Health &amp; Wellness"
+                  loading="lazy">
+                <span class="indp__shade" aria-hidden="true"></span>
+                <span class="indp__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M8 7h9v9" />
+                  </svg></span>
+                <div class="indp__caption">
+                  <div class="indp-body">
+                    <p>Trust-focused ecommerce solutions for health-driven brands.</p>
+                  </div>
+                  <h3 class="indp__title">Health &amp; Wellness</h3>
+                </div>
+              </a>
+              <a class="indp" href="industry-home-lifestyle"
+                aria-label="Home &amp; Lifestyle — Shopify stores for home &amp; lifestyle brands">
+                <img src="uploads/helena-lopes-e3OUQGT9bWU-unsplash-5b1b0f89.jpg" alt="Home &amp; Lifestyle"
+                  loading="lazy">
+                <span class="indp__shade" aria-hidden="true"></span>
+                <span class="indp__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M8 7h9v9" />
+                  </svg></span>
+                <div class="indp__caption">
+                  <div class="indp-body">
+                    <p>Beautiful storefronts designed around customer experience.</p>
+                  </div>
+                  <h3 class="indp__title">Home &amp; Lifestyle</h3>
+                </div>
+              </a>
+              <a class="indp" href="industry-electronics"
+                aria-label="Electronics — Shopify stores for electronics brands">
+                <img src="uploads/alexandre-debieve-FO7JIlwjOtU-unsplash-59e6b586.jpg" alt="Electronics" loading="lazy">
+                <span class="indp__shade" aria-hidden="true"></span>
+                <span class="indp__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M8 7h9v9" />
+                  </svg></span>
+                <div class="indp__caption">
+                  <div class="indp-body">
+                    <p>Scalable Shopify solutions for product-driven businesses.</p>
+                  </div>
+                  <h3 class="indp__title">Electronics</h3>
+                </div>
+              </a>
+            </div>
+            <div class="slider-controls slider-controls--light" data-slider-controls>
+              <button type="button" class="slider-btn" data-slider-prev aria-label="Previous industry"><svg width="18"
+                  height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg></button>
+              <div class="slider-dots" data-slider-dots></div>
+              <button type="button" class="slider-btn" data-slider-next aria-label="Next industry"><svg width="18"
+                  height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6" />
+                </svg></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Process ============================== -->
+      <section id="process" class="dark-section section-pad process" aria-labelledby="process-title">
+        <div class="deco deco-grid" aria-hidden="true"></div>
+        <div class="deco deco-stripes" aria-hidden="true"></div>
+        <div class="inner">
+          <div class="center" data-reveal>
+            <div class="eyebrow">Process</div>
+            <h2 id="process-title" class="title">Our Shopify <em>development process.</em></h2>
+            <p class="lead process__lead">A proven process that transforms your ecommerce idea into a successful Shopify
+              store.</p>
+          </div>
+
+          <!-- Below 1199px: swipeable row with a right-edge fade (no arrows/dots) -->
+          <div class="steps-slider" data-slider data-reveal>
+            <ol class="steps" data-steps data-slider-track aria-label="Our process, 6 steps">
+              <li class="step">
+                <div class="step__node" data-node><span class="step__ring">1</span><span class="step__line"
+                    aria-hidden="true"><span class="step__fill"></span></span></div>
+                <h3 class="step__title">Discover</h3>
+                <p class="step__desc">Understand the business, the customers and the commercial goals behind the
+                  project.</p>
+              </li>
+              <li class="step">
+                <div class="step__node" data-node><span class="step__ring">2</span><span class="step__line"
+                    aria-hidden="true"><span class="step__fill"></span></span></div>
+                <h3 class="step__title">Strategize</h3>
+                <p class="step__desc">Define UX direction, technology choices and the Shopify architecture the store
+                  will run on.</p>
+              </li>
+              <li class="step">
+                <div class="step__node" data-node><span class="step__ring">3</span><span class="step__line"
+                    aria-hidden="true"><span class="step__fill"></span></span></div>
+                <h3 class="step__title">Design</h3>
+                <p class="step__desc">Create the storefront experience as a design system, not a set of one-off pages.
+                </p>
+              </li>
+              <li class="step">
+                <div class="step__node" data-node><span class="step__ring">4</span><span class="step__line"
+                    aria-hidden="true"><span class="step__fill"></span></span></div>
+                <h3 class="step__title">Develop</h3>
+                <p class="step__desc">Build a fast, scalable Shopify store with clean, maintainable code.</p>
+              </li>
+              <li class="step">
+                <div class="step__node" data-node><span class="step__ring">5</span><span class="step__line"
+                    aria-hidden="true"><span class="step__fill"></span></span></div>
+                <h3 class="step__title">Integrate &amp; Test</h3>
+                <p class="step__desc">Connect the tools your operations depend on and test every path before launch.</p>
+              </li>
+              <li class="step">
+                <div class="step__node" data-node><span class="step__ring">6</span><span class="step__line"
+                    aria-hidden="true"><span class="step__fill"></span></span></div>
+                <h3 class="step__title">Launch &amp; Grow</h3>
+                <p class="step__desc">Launch, monitor and keep optimizing against the numbers we agreed on.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="process__note" data-reveal>
+            <span class="dot"></span>Expert Shopify team delivering <strong>strategy, design and development.</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Growth engine ============================== -->
+      <section class="dark-section growth" aria-labelledby="growth-title">
+        <div class="growth__grid">
+          <div>
+            <h2 id="growth-title" class="growth__title" data-reveal>Turn Your Shopify Store Into A <em>Growth
+                Engine</em></h2>
+            <div class="growth__ctas" data-reveal>
+              <a href="#contact" class="btn btn--accent btn--bold btn--glow">Get started</a>
+              <a href="#services" class="btn btn--line">See what we fix <span class="btn__arrow"
+                  aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+          <div class="ticker">
+            <div class="ticker__glow" aria-hidden="true"></div>
+            <div class="ticker__track" data-marquee>
+              <span>Low conversion rates</span>
+              <span>Poor mobile experience</span>
+              <span>Slow page speed</span>
+              <span>Limited scalability</span>
+              <span>Disconnected tools</span>
+              <span>Missed revenue opportunities</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Shopify Plus ============================== -->
+      <section id="plus" class="white-section plus" aria-labelledby="plus-title">
+        <div class="plus__grid">
+          <div class="plus__text" data-reveal>
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Shopify Plus Partner</div>
+            <h2 id="plus-title" class="title title--ink">High-growth brands trust us as their <em>Shopify Plus
+                Partner.</em></h2>
+            <p>We work with enterprise merchants on new builds, cross-platform migrations and ongoing managed support. A
+              decade of complex commerce implementations means we can take on the technical, operational and experience
+              side of a programme together.</p>
+            <p>As a Shopify Plus partner we support B2C and B2B brands scaling their storefronts, customizing the
+              platform and building for sustainable growth — with an in-house accelerator that shortens time to launch.
+            </p>
+            <div class="plus__ctas">
+              <a href="shopify-plus" class="btn btn--ink">Work with our Shopify Plus experts</a>
+              <a href="case-studies" class="btn btn--light">Success stories <span class="btn__arrow"
+                  aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+          <div class="plus__badge" data-reveal>
+            <img src="uploads/pasted-1790070092272-0.png" alt="Shopify Plus Partner" loading="lazy">
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Ready CTA ============================== -->
+      <section class="dark-section ready" aria-labelledby="ready-title">
+        <div class="deco deco-grid" aria-hidden="true"></div>
+        <div class="deco deco-stripes" aria-hidden="true"></div>
+        <span class="deco ready__glow" aria-hidden="true"></span>
+        <div class="ready__grid" data-reveal>
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 id="ready-title" class="title ready__title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a href="#contact" class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open
+              aria-haspopup="dialog" aria-controls="project-modal">Start Your Shopify Project <span class="btn__arrow"
+                aria-hidden="true">&rarr;</span></a>
+            <a href="mailto:hello@basiltechsolutions.com" class="btn btn--outline">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Migrate ============================== -->
+      <section id="migrate" class="dark-section section-pad migrate" aria-labelledby="migrate-title">
+        <div class="migrate__grid">
+          <div class="migrate__text" data-reveal>
+            <div class="eyebrow">Re-platform</div>
+            <h2 id="migrate-title" class="title migrate__title">Migrate to Shopify, <em>keep your SEO.</em></h2>
+            <p class="lead migrate__lead">End-to-end migration from any platform — products, customers, order history
+              and URLs — executed without affecting your search rankings.</p>
+            <a href="shopify-migration" class="btn btn--accent">Explore Shopify migration <span class="btn__arrow"
+                aria-hidden="true">&rarr;</span></a>
+          </div>
+          <div class="migrate__panel" data-reveal>
+            <ul class="platforms">
+              <li class="platform"><span class="platform__mark"
+                  style="--tint: rgba(240,82,44,.16); --ink-c: #F0522C;">M</span>Magento</li>
+              <li class="platform"><span class="platform__mark"
+                  style="--tint: rgba(150,88,232,.16); --ink-c: #9658E8;">W</span>WooCommerce</li>
+              <li class="platform"><span class="platform__mark"
+                  style="--tint: rgba(223,66,117,.16); --ink-c: #DF4275;">P</span>PrestaShop</li>
+              <li class="platform"><span class="platform__mark"
+                  style="--tint: rgba(56,166,224,.16); --ink-c: #38A6E0;">O</span>OpenCart</li>
+              <li class="platform"><span class="platform__mark"
+                  style="--tint: rgba(52,111,255,.16); --ink-c: #6E8BFF;">B</span>BigCommerce</li>
+              <li class="platform"><span class="platform__mark"
+                  style="--tint: rgba(0,161,224,.16); --ink-c: #3FBCEC;">S</span>Salesforce</li>
+            </ul>
+            <div class="migrate__divider"><span>Migrates to</span></div>
+            <div class="migrate__target">
+              <span class="migrate__target-mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30">
+                  <path d="M8.6 9.2 6 27.4 21.2 30.5 26 9.2 21.6 8.8C21 5.4 18.9 2.6 16 2.6S11 5.4 10.4 8.8Z"
+                    fill="#95BF47" />
+                  <path d="M21.6 8.8 26 9.2 21.2 30.5 19.8 9Z" fill="#5E8E3E" />
+                  <path d="M12.9 8.9C13.4 6.3 14.6 4.6 16 4.6s2.6 1.7 3.1 4.3" fill="none" stroke="#fff"
+                    stroke-width="1.2" opacity=".55" />
+                  <path
+                    d="M17.9 13.9c-.7-.4-1.6-.6-2.5-.6-2 0-3.2 1.2-3.2 2.6 0 2.6 4.3 2.4 4.3 4.3 0 .7-.6 1.2-1.5 1.2-1.2 0-2.4-.7-2.4-.7l-.6 2c.7.5 1.9.9 3.1.9 2.2 0 3.6-1.2 3.6-3.1 0-2.8-4.3-2.9-4.3-4.3 0-.5.5-1 1.4-1 .9 0 1.7.4 1.7.4Z"
+                    fill="#fff" />
+                </svg></span>
+              <span class="migrate__target-name">Shopify &middot; Shopify Plus</span>
+            </div>
+            <p class="migrate__note"><span aria-hidden="true">&#10003;</span>Rankings &amp; URL structure preserved</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Testimonials ============================== -->
+      <section id="testimonials" class="light-section testimonials" aria-labelledby="testimonials-title">
+        <div class="testimonials__head">
+          <h2 id="testimonials-title" class="title title--ink testimonials__title" data-reveal>What Our <span>Clients
+              Say</span></h2>
+          <p data-reveal>Trusted by brands that rely on our Shopify expertise to build better ecommerce experiences.</p>
+          <div class="rating" data-reveal>
+            <span class="rating__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.9 average client
+            rating
+          </div>
+        </div>
+
+        <div class="marquee marquee--fade-10">
+          <div class="marquee__track" data-marquee>
+            <figure class="quote-card">
+              <blockquote>The team nailed both strategy and execution. They redesigned our site, built a content funnel,
+                and made everything conversion-focused. Super clear, fast, and reliable. Would work with them again.
+              </blockquote>
+              <figcaption><span class="quote-card__badge" aria-hidden="true">E</span><span
+                  class="quote-card__who"><strong>Ether</strong><small>Sankar Krishna, CPO</small></span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>The team set up my entire course funnel—site, flow, and automations. Smooth process, great
+                team.</blockquote>
+              <figcaption><span class="quote-card__badge" aria-hidden="true">T</span><span
+                  class="quote-card__who"><strong>Techinspire</strong><small>Lekan Awotedu, CEO</small></span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>The team set up my newsletter and video-led content strategy—making our top-of-funnel much
+                stronger. Clear, fast, and effective team.</blockquote>
+              <figcaption><span class="quote-card__badge" aria-hidden="true">M</span><span
+                  class="quote-card__who"><strong>Multicultural Leadership Institute</strong><small>Joy Chen,
+                    CEO</small></span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>The team refreshed our brand, redesigned the website, and delivered Figma design that helped
+                us scale our SaaS product with clarity and consistency.</blockquote>
+              <figcaption><span class="quote-card__badge" aria-hidden="true">C</span><span
+                  class="quote-card__who"><strong>Carrum</strong><small>Ramdev Sharan, Head of Product</small></span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="marquee__track marquee__track--rev" data-marquee>
+            <figure class="quote-card">
+              <blockquote>The team refreshed our brand, redesigned the website, and delivered Figma design that helped
+                us scale our SaaS product with clarity and consistency.</blockquote>
+              <figcaption><span class="quote-card__badge" aria-hidden="true">C</span><span
+                  class="quote-card__who"><strong>Carrum</strong><small>Ramdev Sharan, Head of Product</small></span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>The team set up my newsletter and video-led content strategy—making our top-of-funnel much
+                stronger. Clear, fast, and effective team.</blockquote>
+              <figcaption><span class="quote-card__badge" aria-hidden="true">M</span><span
+                  class="quote-card__who"><strong>Multicultural Leadership Institute</strong><small>Joy Chen,
+                    CEO</small></span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>The team set up my entire course funnel—site, flow, and automations. Smooth process, great
+                team.</blockquote>
+              <figcaption><span class="quote-card__badge" aria-hidden="true">T</span><span
+                  class="quote-card__who"><strong>Techinspire</strong><small>Lekan Awotedu, CEO</small></span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>The team nailed both strategy and execution. They redesigned our site, built a content funnel,
+                and made everything conversion-focused. Super clear, fast, and reliable. Would work with them again.
+              </blockquote>
+              <figcaption><span class="quote-card__badge" aria-hidden="true">E</span><span
+                  class="quote-card__who"><strong>Ether</strong><small>Sankar Krishna, CPO</small></span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Integrations ============================== -->
+      <section id="integrations" class="dark-section bg-glow-top integrations" aria-labelledby="integrations-title">
+        <div class="deco deco-grid" aria-hidden="true"></div>
+        <div class="deco deco-stripes" aria-hidden="true"></div>
+        <div class="integrations__head" data-reveal>
+          <div class="eyebrow">Integrations</div>
+          <h2 id="integrations-title" class="title">Connected with your <em>ecommerce ecosystem.</em></h2>
+          <p class="lead">We integrate Shopify with powerful tools that help businesses improve marketing, operations,
+            and customer experience.</p>
+        </div>
+        <div class="marquee marquee--fade-10">
+          <div class="marquee__track" data-marquee>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(24,24,27,.08); --ink-c: #18181B;">K</span><span class="integ__text"><span
+                  class="integ__name">Klaviyo</span><span class="integ__kind">Email &amp; SMS</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(110,139,255,.14); --ink-c: #2F49B8;">R</span><span class="integ__text"><span
+                  class="integ__name">Recharge</span><span class="integ__kind">Subscriptions</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(0,150,136,.14); --ink-c: #00796B;">G</span><span class="integ__text"><span
+                  class="integ__name">Gorgias</span><span class="integ__kind">Support</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(33,33,33,.08); --ink-c: #212121;">Y</span><span class="integ__text"><span
+                  class="integ__name">Yotpo</span><span class="integ__kind">Reviews &amp; loyalty</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(99,91,255,.14); --ink-c: #635BFF;">S</span><span class="integ__text"><span
+                  class="integ__name">Stripe</span><span class="integ__kind">Payments</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(232,140,10,.14); --ink-c: #B86E00;">GA</span><span class="integ__text"><span
+                  class="integ__name">Google Analytics</span><span class="integ__kind">Analytics</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(24,119,242,.14); --ink-c: #1877F2;">M</span><span class="integ__text"><span
+                  class="integ__name">Meta Pixel</span><span class="integ__kind">Advertising</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(75,81,98,.12); --ink-c: #4B5162;">E</span><span class="integ__text"><span
+                  class="integ__name">ERP Systems</span><span class="integ__kind">Operations</span></span></div>
+          </div>
+          <div class="marquee__track marquee__track--rev" data-marquee>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(75,81,98,.12); --ink-c: #4B5162;">E</span><span class="integ__text"><span
+                  class="integ__name">ERP Systems</span><span class="integ__kind">Operations</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(24,119,242,.14); --ink-c: #1877F2;">M</span><span class="integ__text"><span
+                  class="integ__name">Meta Pixel</span><span class="integ__kind">Advertising</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(232,140,10,.14); --ink-c: #B86E00;">GA</span><span class="integ__text"><span
+                  class="integ__name">Google Analytics</span><span class="integ__kind">Analytics</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(99,91,255,.14); --ink-c: #635BFF;">S</span><span class="integ__text"><span
+                  class="integ__name">Stripe</span><span class="integ__kind">Payments</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(33,33,33,.08); --ink-c: #212121;">Y</span><span class="integ__text"><span
+                  class="integ__name">Yotpo</span><span class="integ__kind">Reviews &amp; loyalty</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(0,150,136,.14); --ink-c: #00796B;">G</span><span class="integ__text"><span
+                  class="integ__name">Gorgias</span><span class="integ__kind">Support</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(110,139,255,.14); --ink-c: #2F49B8;">R</span><span class="integ__text"><span
+                  class="integ__name">Recharge</span><span class="integ__kind">Subscriptions</span></span></div>
+            <div class="integ"><span class="integ__mark"
+                style="--tint: rgba(24,24,27,.08); --ink-c: #18181B;">K</span><span class="integ__text"><span
+                  class="integ__name">Klaviyo</span><span class="integ__kind">Email &amp; SMS</span></span></div>
+          </div>
+        </div>
+        <div class="integrations__foot" data-reveal>
+          <span>ERP, OMS, PIM and 100+ more apps connected to your store.</span>
+          <a href="shopify-apps-integrations" class="text-link">Explore apps &amp; integrations <span
+              aria-hidden="true">&rarr;</span></a>
+        </div>
+      </section>
+
+      <!-- ============================== Insights ============================== -->
+      <section id="insights" class="white-section insights" aria-labelledby="insights-title">
+        <div class="container">
+          <div class="insights__head" data-reveal>
+            <div>
+              <div class="eyebrow eyebrow--ink">Insights</div>
+              <h2 id="insights-title" class="title title--ink">See our latest <em>Shopify thinking.</em></h2>
+            </div>
+            <a href="blog/" class="btn btn--light">See all insights <span class="btn__arrow"
+                aria-hidden="true">&rarr;</span></a>
+          </div>
+          <div class="posts-slider" data-slider>
+            <div class="posts" data-slider-track aria-label="Latest insights">
+              <a href="blog/shopify-website-cost-2027" class="post-card post-card--dark blog-post-card">
+                <span class="post-title">How Much Does a Shopify Website Cost in 2027?</span>
+                <span class="post-img" aria-hidden="true"><img src="uploads/Shopify-2027-Main.png"
+                    alt="" loading="lazy"><span class="post-img__shade"></span></span>
+              </a>
+              <a href="blog/shopify-landing-page-for-meta-ads" class="post-card blog-post-card">
+                <span class="post-title">How to Build a High-Converting Shopify Landing Page for Meta Ads</span>
+                <span class="post-img" aria-hidden="true"><img src="uploads/Landing-Meta.png" alt=""
+                    loading="lazy"><span class="post-img__shade"></span></span>
+              </a>
+              <a href="blog/shopify-subscriptions-vs-one-time-purchases" class="post-card blog-post-card">
+                <span class="post-title">Shopify Subscriptions vs One-Time Purchases: What Works for Your Brand?</span>
+                <span class="post-img" aria-hidden="true"><img src="uploads/Works-brand-Main.png"
+                    alt="" loading="lazy"><span class="post-img__shade"></span></span>
+              </a>
+            </div>
+            <div class="slider-controls slider-controls--light" data-slider-controls>
+              <button type="button" class="slider-btn" data-slider-prev aria-label="Previous article"><svg width="18"
+                  height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg></button>
+              <div class="slider-dots" data-slider-dots></div>
+              <button type="button" class="slider-btn" data-slider-next aria-label="Next article"><svg width="18"
+                  height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6" />
+                </svg></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== FAQ ============================== -->
+      <section id="faq" class="dark-section faq" aria-labelledby="faq-title">
+        <div class="deco deco-grid" aria-hidden="true"></div>
+        <div class="deco deco-stripes" aria-hidden="true"></div>
+        <div class="faq-grid" data-faq>
+          <div class="sticky-col" data-reveal>
+            <div class="eyebrow eyebrow--tight">FAQs</div>
+            <h2 id="faq-title" class="title">Frequently asked <em>questions.</em></h2>
+            <div class="faq-cats" role="tablist" aria-label="FAQ categories">
+              <button type="button" class="faq-cat is-active" role="tab" aria-selected="true" data-cat="0"><span
+                  class="faq-cat__bar" aria-hidden="true"></span><span class="faq-cat__label">Getting
+                  Started</span><span class="faq-cat__arrow" aria-hidden="true">&rarr;</span></button>
+              <button type="button" class="faq-cat" role="tab" aria-selected="false" data-cat="1"><span
+                  class="faq-cat__bar" aria-hidden="true"></span><span class="faq-cat__label">Design &amp;
+                  Build</span><span class="faq-cat__arrow" aria-hidden="true">&rarr;</span></button>
+              <button type="button" class="faq-cat" role="tab" aria-selected="false" data-cat="2"><span
+                  class="faq-cat__bar" aria-hidden="true"></span><span class="faq-cat__label">Shopify Plus</span><span
+                  class="faq-cat__arrow" aria-hidden="true">&rarr;</span></button>
+              <button type="button" class="faq-cat" role="tab" aria-selected="false" data-cat="3"><span
+                  class="faq-cat__bar" aria-hidden="true"></span><span class="faq-cat__label">Support &amp;
+                  Growth</span><span class="faq-cat__arrow" aria-hidden="true">&rarr;</span></button>
+            </div>
+          </div>
+
+          <!-- Each .faq-item carries data-cat; main.js wires up the toggles and filtering. -->
+          <div class="faq-list">
+            <div class="faq-item is-open" data-cat="0">
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="true"><span>How do
+                    we start working together?</span><span class="faq-item__icon" aria-hidden="true">+</span></button>
+              </h3>
+              <div class="faq-item__panel">
+                <p>We begin with a discovery call to understand your business, goals and current setup. From there we
+                  share a scope, timeline and fixed proposal before any work starts.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="0">
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>How
+                    much does Shopify development cost?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Pricing depends on scope, design, functionality, integrations and requirements. Most projects we take
+                  on sit between a focused theme build and a full custom Shopify Plus programme.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="0">
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>How
+                    long does a Shopify store take?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Timelines depend on project complexity. A focused build typically runs 4 to 8 weeks; larger Plus
+                  programmes run longer. We confirm a clear timeline after discovery.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="0">
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Do you
+                    work with our existing team?</span><span class="faq-item__icon" aria-hidden="true">+</span></button>
+              </h3>
+              <div class="faq-item__panel">
+                <p>Yes. We can lead the full project or plug into your in-house design, development and marketing teams
+                  as an extension of them.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="0">
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>What
+                    do you need from us to get started?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Brand assets, access to your current store or analytics, and one decision maker on your side. We
+                  handle the rest of the setup.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="0">
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Can
+                    you migrate our existing store?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Yes. We handle migration of products, customers, orders, content and relevant functionality while
+                  considering SEO and continuity.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="0">
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Do you
+                    sign NDAs and contracts?</span><span class="faq-item__icon" aria-hidden="true">+</span></button>
+              </h3>
+              <div class="faq-item__panel">
+                <p>Yes. Every engagement runs under a signed agreement, and we are happy to work under your NDA before
+                  discovery starts.</p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-cat="1" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>How do
+                    you ensure my store aligns with my brand?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>We start from your brand guidelines, audience and positioning, then design the storefront system
+                  around them so every template and component stays on brand.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="1" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Do you
+                    design custom themes or use existing ones?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Both. We build fully custom themes when the brand needs it, and customise a strong base theme when
+                  speed to launch matters more.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="1" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>How
+                    many rounds of revisions are included?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Two structured review rounds per design milestone. Because we review in-browser early, projects
+                  rarely need more than that.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="1" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Will
+                    the store be fast on mobile?</span><span class="faq-item__icon" aria-hidden="true">+</span></button>
+              </h3>
+              <div class="faq-item__panel">
+                <p>Yes. We build mobile-first, keep third-party scripts under control and benchmark Core Web Vitals
+                  before launch.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="1" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Can
+                    you build custom functionality?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Yes. Custom apps, bundles, product configurators, subscription flows and headless front ends are all
+                  within scope.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="1" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Do you
+                    handle content and product data?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>We can. Content structure, product templates and data imports are part of the build when you need
+                  them to be.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="1" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Is the
+                    store accessible?</span><span class="faq-item__icon" aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>We build to WCAG 2.1 AA as a baseline, covering contrast, keyboard navigation, focus states and
+                  semantic markup.</p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-cat="2" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Does
+                    Shopify Plus support multi-store and multi-currency?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Yes. You can run multiple storefronts and sell in over 130 currencies, either as separate stores per
+                  market or through Shopify Markets, with localized pricing and centralized operations.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="2" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Can
+                    Shopify Plus handle high-traffic events like Black Friday?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Yes. The platform scales automatically for peak events, with a global CDN and a checkout engineered
+                  for very high transaction volumes.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="2" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Should
+                    we upgrade to Shopify Plus?</span><span class="faq-item__icon" aria-hidden="true">+</span></button>
+              </h3>
+              <div class="faq-item__panel">
+                <p>It pays off once you need checkout customisation, B2B, multiple markets or higher automation. We can
+                  model the case with your current numbers.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="2" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Can
+                    you customise the Plus checkout?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Yes. Checkout extensibility, Shopify Functions and custom discount or shipping logic are all
+                  supported on Plus.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="2" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Do you
+                    build B2B and wholesale on Shopify?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Yes. We set up B2B catalogues, company accounts, tiered pricing and payment terms using native
+                  Shopify B2B.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="2" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Can
+                    you automate our operations?</span><span class="faq-item__icon" aria-hidden="true">+</span></button>
+              </h3>
+              <div class="faq-item__panel">
+                <p>We use Shopify Flow and API integrations to automate fulfilment, tagging, fraud checks and other
+                  repeat operations.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="2" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Do you
+                    handle replatforming from Magento or WooCommerce?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Yes. Cross-platform migrations are a core part of our work, including data, SEO and integration
+                  mapping.</p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-cat="3" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Do you
+                    offer ongoing support after launch?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Yes. We provide ongoing maintenance, optimization and support through monthly retainers sized to your
+                  roadmap.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="3" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>How
+                    will we track progress and measure success?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>You get a shared scope with milestones during the build, and analytics dashboards tracking the KPIs
+                  we agreed on after launch.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="3" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>What
+                    does a growth retainer include?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>A prioritised backlog, CRO experiments, performance work, new features and reporting on what each
+                  change moved.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="3" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>How
+                    fast do you respond to issues?</span><span class="faq-item__icon"
+                    aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Critical issues are acknowledged within a few business hours, with response times defined in your
+                  SLA.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="3" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Do you
+                    run A/B tests?</span><span class="faq-item__icon" aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Yes. We run structured experiments on key templates and report on lift, not just traffic.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="3" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Can
+                    you train our team?</span><span class="faq-item__icon" aria-hidden="true">+</span></button></h3>
+              <div class="faq-item__panel">
+                <p>Yes. Every project ends with handover documentation and a walkthrough so your team can run the store
+                  confidently.</p>
+              </div>
+            </div>
+            <div class="faq-item" data-cat="3" hidden>
+              <h3 class="faq-item__q"><button type="button" class="faq-item__trigger" aria-expanded="false"><span>Who
+                    owns the code and the store?</span><span class="faq-item__icon" aria-hidden="true">+</span></button>
+              </h3>
+              <div class="faq-item__panel">
+                <p>You do. All code, assets and accounts belong to you from day one.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== Contact ============================== -->
+      <section id="contact" class="light-section contact" aria-labelledby="contact-title">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal>
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 id="contact-title" class="title title--ink">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+
+          <form class="contact-form" action="handlers/mail.php" method="POST" id="contactForm" novalidate>
+            <div class="contact-form__head">
+              <span class="contact-form__icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24"
+                  fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+                  <rect x="2.5" y="13" width="4.5" height="6.5" rx="2" />
+                  <rect x="17" y="13" width="4.5" height="6.5" rx="2" />
+                </svg></span>
+              <h3 class="contact-form__title">Start Your Shopify Growth Journey</h3>
+            </div>
+            <label class="visually-hidden" for="cf-name">Name</label>
+            <input class="field" id="cf-name" name="name" type="text" placeholder="Enter your name" autocomplete="name">
+            <div class="field-error"></div>
+            <label class="visually-hidden" for="cf-email">Email</label>
+            <input class="field" id="cf-email" name="email" type="email" placeholder="Enter your email"
+              autocomplete="email">
+            <div class="field-error"></div>
+            <label class="visually-hidden" for="cf-industry">Industry</label>
+            <select class="field" id="cf-industry" name="industry">
+              <option value="">Select your industry</option>
+              <option>Fashion &amp; Apparel</option>
+              <option>Beauty &amp; Cosmetics</option>
+              <option>Food &amp; Beverage</option>
+              <option>Health &amp; Wellness</option>
+              <option>Home &amp; Lifestyle</option>
+              <option>Electronics</option>
+              <option>Other</option>
+            </select>
+            <div class="field-error"></div>
+            <label class="visually-hidden" for="cf-phone">Phone number</label>
+            <input class="field" id="cf-phone" name="phone" type="tel" placeholder="Enter your phone number"
+              autocomplete="tel">
+            <div class="field-error"></div>
+            <label class="visually-hidden" for="cf-message">Message</label>
+            <textarea class="field" id="cf-message" name="message" rows="4"
+              placeholder="Enter your message&hellip;"></textarea>
+            <button type="submit" class="contact-form__submit" data-submit-label>Send Your Message</button>
+            <div id="formMessage" style="display:none;"></div>
+          </form>
+
+          <div class="contact__details" data-reveal>
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a href="mailto:hello@basiltechsolutions.com" class="contact__link">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a href="mailto:hello@basiltechsolutions.com" class="contact__link">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon&ndash;Fri from 9am to 6pm.</p>
+              <a href="tel:+917087079777" class="contact__phone"><svg width="16" height="16" viewBox="0 0 24 24"
+                  fill="none" stroke="#2F49B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z" />
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+
+    </main>
+
+    <!-- ============================== Footer ============================== -->
+    <footer class="site-footer">
+      <span class="site-footer__bar" aria-hidden="true"></span>
+      <!-- Link columns become accordions below 768px (see initFooterAccordion in main.js) -->
+      <div class="footer-cols">
+        <div class="footer-col footer-col--acc">
+          <h2 class="footer-heading"><button type="button" class="footer-acc__trigger"
+              aria-controls="footer-shopify">Shopify<svg class="footer-acc__icon" width="14" height="14"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg></button></h2>
+          <div class="footer-acc__panel" id="footer-shopify">
+            <div class="footer-acc__inner">
+              <ul class="footer-links">
+                <li><a href="shopify-plus">Shopify Plus Dev</a></li>
+                <li><a href="shopify-plus">Shopify B2B</a></li>
+                <li><a href="shopify-cro-growth">Shopify Maintenance</a></li>
+                <li><a href="#services">Shopify POS</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col footer-col--acc">
+          <h2 class="footer-heading"><button type="button" class="footer-acc__trigger"
+              aria-controls="footer-services">Services<svg class="footer-acc__icon" width="14" height="14"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg></button></h2>
+          <div class="footer-acc__panel" id="footer-services">
+            <div class="footer-acc__inner">
+             <ul class="footer-links">
+                <li><a href="shopify-design">Shopify Design</a></li>
+                <li><a href="shopify-plus">Shopify Plus</a></li>
+                <li><a href="shopify-migration">Shopify Migration</a></li>
+                <li><a href="shopify-dev">Shopify Development</a></li>
+                <li><a href="shopify-cro-growth">CRO & Ongoing Growth</a></li>
+                <li><a href="shopify-apps-integrations">Apps & Integrations</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col footer-col--acc">
+          <h2 class="footer-heading"><button type="button" class="footer-acc__trigger"
+              aria-controls="footer-industries">Industries<svg class="footer-acc__icon" width="14" height="14"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg></button></h2>
+          <div class="footer-acc__panel" id="footer-industries">
+            <div class="footer-acc__inner">
+              <ul class="footer-links">
+                <li><a href="industry-fashion-apparel">Fashion &amp; Apparel</a></li>
+                <li><a href="industry-beauty-cosmetics">Beauty &amp; Cosmetics</a></li>
+                <li><a href="industry-food-beverage">Food &amp; Beverage</a></li>
+                <li><a href="industry-health-wellness">Health &amp; Wellness</a></li>
+                <li><a href="industry-home-lifestyle">Home &amp; Lifestyle</a></li>
+                <li><a href="industry-electronics">Electronics</a></li>
+                <li><a href="industries">All Industries</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col footer-col--acc">
+          <h2 class="footer-heading"><button type="button" class="footer-acc__trigger" aria-controls="footer-office">Our
+              office<svg class="footer-acc__icon" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg></button></h2>
+          <div class="footer-acc__panel" id="footer-office">
+            <div class="footer-acc__inner">
+              <address>E-287, 4th Floor, Sector 75,<br>Industrial Area Phase 8-A,<br>Sahibzada Ajit Singh
+                Nagar,<br>Punjab 160055, India</address>
+              <h3 class="footer-heading footer-heading--spaced">Need assistance?</h3>
+              <a href="contact" class="footer-link">Submit a support request</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col footer-col--social">
+          <h2 class="footer-heading">Follow us</h2>
+          <div class="socials">
+            <a href="https://www.facebook.com/basiltechsolutions" class="social" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.54-1.5h1.66V3.63c-.29-.04-1.28-.13-2.43-.13-2.4 0-4.04 1.47-4.04 4.16V9.9H7.5V13h2.73v8z" /></svg></a>
+            <a href="https://www.instagram.com/basiltechsolutions" class="social" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85C2.42 3.92 3.93 2.42 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2zm0 3.1a6.7 6.7 0 1 0 0 13.4 6.7 6.7 0 0 0 0-13.4zm0 11.05a4.35 4.35 0 1 1 0-8.7 4.35 4.35 0 0 1 0 8.7zm6.96-11.32a1.56 1.56 0 1 0 0 3.13 1.56 1.56 0 0 0 0-3.13z" /></svg></a>
+            <a href="https://x.com/basiltechindia" class="social" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z" /></svg></a>
+            <a href="https://www.pinterest.com/basiltechsolutions" class="social" aria-label="Pinterest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12.02 0C5.4 0 .03 5.37.03 11.99c0 5.08 3.16 9.42 7.62 11.16-.11-.95-.2-2.4.04-3.44.22-.94 1.41-5.96 1.41-5.96s-.36-.72-.36-1.78c0-1.66.97-2.91 2.17-2.91 1.02 0 1.52.77 1.52 1.69 0 1.03-.65 2.57-.99 3.99-.29 1.19.6 2.17 1.78 2.17 2.13 0 3.77-2.25 3.77-5.49 0-2.86-2.06-4.87-5.01-4.87-3.41 0-5.41 2.56-5.41 5.2 0 1.03.39 2.14.89 2.74.1.12.11.23.08.35-.09.38-.29 1.2-.33 1.36-.05.23-.17.27-.4.17-1.5-.69-2.43-2.88-2.43-4.65 0-3.78 2.75-7.25 7.92-7.25 4.16 0 7.39 2.97 7.39 6.92 0 4.14-2.61 7.46-6.23 7.46-1.21 0-2.35-.63-2.76-1.38l-.75 2.85c-.27 1.05-1 2.35-1.5 3.15 1.12.35 2.31.54 3.55.54 6.61 0 11.99-5.37 11.99-11.99C24 5.39 18.62.03 12.02 0z" /></svg></a>
+            <a href="https://www.youtube.com/@basiltechsolutions" class="social" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z" /></svg></a>
+          </div>
+          <h2 class="footer-heading footer-heading--spaced">Call us today</h2>
+          <a href="tel:+917087079777" class="footer-phone"><span class="footer-phone__icon" aria-hidden="true"><svg
+                width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z" />
+              </svg></span>+91 7087079777</a>
+        </div>
+      </div>
+
+      <div class="footer-mid">
+        <img class="footer-mid__logo" src="uploads/basil-logo.svg?v=1" alt="Basil Tech" loading="lazy">
+        <div class="newsletter">
+          <div class="newsletter__label" id="newsletter-label">Sign up for our newsletter</div>
+          <form class="newsletter__form" data-newsletter-form aria-labelledby="newsletter-label" novalidate>
+            <input type="email" name="email" placeholder="Enter your email" aria-label="Email address"
+              autocomplete="email">
+            <button type="submit">Subscribe</button>
+            <div class="newsletter__error"></div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Basil Tech — a Shopify development agency specializing in Shopify Plus
+          ecommerce, custom app development, migrations, API integrations and conversion optimization.</p>
+        <div class="footer-legal">
+          <a href="privacy-policy">Privacy Policy</a>
+          <a href="terms-and-conditions">Terms & Conditions</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <div class="fab-stack fab-dial" data-fab-dial>
+      <div class="fab-dial__options" id="fab-options">
+        <a href="https://wa.me/917087079777" class="fab-dial__option" aria-label="Chat on WhatsApp"
+          title="Chat on WhatsApp">
+          <span class="fab-dial__label" aria-hidden="true">Chat on WhatsApp</span>
+          <span class="fab fab--wa"><span class="fab__stripes" aria-hidden="true"></span><svg viewBox="0 0 24 24"
+              width="24" height="24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.21-8.24 8.21zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z" />
+            </svg></span>
+        </a>
+        <a href="tel:+917087079777" class="fab-dial__option" aria-label="Call us" title="Call us">
+          <span class="fab-dial__label" aria-hidden="true">Call +91 7087079777</span>
+          <span class="fab fab--call"><span class="fab__stripes" aria-hidden="true"></span><svg viewBox="0 0 24 24"
+              width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path
+                d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" />
+            </svg></span>
+        </a>
+        <a href="mailto:hello@basiltechsolutions.com" class="fab-dial__option" aria-label="Email us" title="Email us">
+          <span class="fab-dial__label" aria-hidden="true">Email our team</span>
+          <span class="fab fab--mail"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"
+              aria-hidden="true">
+              <path
+                d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 4.8-8-4.8V6l8 4.8L20 6v2.2z" />
+            </svg></span>
+        </a>
+      </div>
+      <div class="fab-dial__main">
+        <!-- Cursive title that appears above the button every few seconds (edit the text freely) -->
+        <span class="fab-dial__title" aria-hidden="true">
+          <span class="fab-dial__title-text">Let's talk Shopify!</span>
+          <svg class="fab-dial__title-arrow" width="34" height="26" viewBox="0 0 34 26" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 3c9 1 18 6 23 17" />
+            <path d="M19 17.5 26.5 21l1.5-8" />
+          </svg>
+        </span>
+        <button type="button" class="fab-dial__toggle" data-fab-toggle aria-expanded="false" aria-controls="fab-options"
+          aria-label="Contact us">
+          <span class="fab__stripes" aria-hidden="true"></span>
+          <span class="fab-dial__badge" aria-hidden="true"></span>
+          <svg class="fab-dial__icon fab-dial__icon--chat" viewBox="0 0 24 24" width="24" height="24" fill="none"
+            stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a8.5 8.5 0 0 1-12.4 7.55L3 21l1.5-5.1A8.5 8.5 0 1 1 21 12Z" />
+            <path d="M8.5 12h.01M12 12h.01M15.5 12h.01" />
+          </svg>
+          <svg class="fab-dial__icon fab-dial__icon--close" viewBox="0 0 24 24" width="22" height="22" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" hidden
+    data-project-modal>
+    <div class="project-modal__backdrop" data-modal-close></div>
+    <div class="project-modal__dialog">
+      <button type="button" class="project-modal__close" data-modal-close aria-label="Close"><svg width="18" height="18"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg></button>
+
+      <aside class="project-modal__side">
+        <span class="project-modal__eyebrow"><span class="dot"></span>Let&rsquo;s build together</span>
+        <h2 id="pm-title" class="project-modal__title">Start your <em>Shopify project.</em></h2>
+        <p class="project-modal__lead">Share your goals, current store URL and what you want to build or improve.
+          We&rsquo;ll review the details and discuss the next steps.</p>
+        <ul class="project-modal__points">
+          <li>200+ Shopify stores delivered</li>
+          <li>Strategy, design &amp; development in one team</li>
+          <li>Migrations that keep your SEO</li>
+        </ul>
+        <div class="project-modal__contact">
+          <a href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          <a href="tel:+917087079777">+91 7087079777</a>
+        </div>
+      </aside>
+
+      <form class="contact-form project-modal__form" action="handlers/mail.php" method="POST" id="popupForm" novalidate>
+        <div class="contact-form__head">
+          <span class="contact-form__icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+              <rect x="2.5" y="13" width="4.5" height="6.5" rx="2" />
+              <rect x="17" y="13" width="4.5" height="6.5" rx="2" />
+            </svg></span>
+          <h3 class="contact-form__title">Tell us about your project</h3>
+        </div>
+        <label class="visually-hidden" for="pf-name">Name</label>
+        <input class="field" id="pf-name" name="name" type="text" placeholder="Enter your name" autocomplete="name">
+        <div class="field-error"></div>
+        <label class="visually-hidden" for="pf-email">Email</label>
+        <input class="field" id="pf-email" name="email" type="email" placeholder="Enter your email"
+          autocomplete="email">
+        <div class="field-error"></div>
+        <label class="visually-hidden" for="pf-industry">Industry</label>
+        <select class="field" id="pf-industry" name="industry">
+          <option value="">Select your industry</option>
+          <option>Fashion &amp; Apparel</option>
+          <option>Beauty &amp; Cosmetics</option>
+          <option>Food &amp; Beverage</option>
+          <option>Health &amp; Wellness</option>
+          <option>Home &amp; Lifestyle</option>
+          <option>Electronics</option>
+          <option>Other</option>
+        </select>
+        <div class="field-error"></div>
+        <label class="visually-hidden" for="pf-phone">Phone number</label>
+        <input class="field" id="pf-phone" name="phone" type="tel" placeholder="Enter your phone number"
+          autocomplete="tel">
+        <div class="field-error"></div>
+        <label class="visually-hidden" for="pf-message">Message</label>
+        <textarea class="field" id="pf-message" name="message" rows="3"
+          placeholder="Enter your message&hellip;"></textarea>
+        <button type="submit" class="contact-form__submit">Send Your Message</button>
+        <div id="popupFormMessage" style="display:none;"></div>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>

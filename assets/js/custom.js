@@ -1,0 +1,298 @@
+/* ==========================================================================
+   Forms
+   - Contact form (#contactForm) and the "Start your project" pop-up (#popupForm)
+     post to handlers/mail.php, which replies with plain text.
+   - Footer newsletter ([data-newsletter-form]) posts to handlers/newsletter.php,
+     which replies with JSON { status, message }.
+   Each part checks the form exists first, so pages without a contact form
+   (the case studies) still get a working pop-up and newsletter.
+   ========================================================================== */
+(function () {
+
+    var SUCCESS_COLOR = '#1c7f0d';
+    var ERROR_COLOR = '#d93025';
+
+    var patterns = {
+        // Letters in any language, spaces, apostrophes, hyphens and dots (e.g. O'Brien, José, Anne-Marie)
+        name: /^[\p{L}\s'.-]+$/u,
+        email: /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/,
+        // Digits with optional +, spaces, dashes, dots or brackets; 7-15 digits in total
+        phone: /^\+?[\d\s().-]+$/
+    };
+
+    function errorFor(field) {
+        var next = field.nextElementSibling;
+        return next && next.classList.contains('field-error') ? next : null;
+    }
+
+    function showError(field, text) {
+        var error = errorFor(field);
+        field.setAttribute('aria-invalid', text ? 'true' : 'false');
+        if (!error) return;
+        error.textContent = text;
+        error.style.display = text ? 'block' : 'none';
+    }
+
+    function validateField(field) {
+        var value = field.value.trim();
+
+        // Message is optional
+        if (field.name === 'message') {
+            return true;
+        }
+
+        if (value === '') {
+            showError(field, 'This field is required.');
+            return false;
+        }
+
+        if (field.name === 'name' && !patterns.name.test(value)) {
+            showError(field, 'Name should contain letters only.');
+            return false;
+        }
+
+        if (field.name === 'email' && !patterns.email.test(value)) {
+            showError(field, 'Please enter a valid email address.');
+            return false;
+        }
+
+        if (field.name === 'phone') {
+            var digits = value.replace(/\D/g, '').length;
+            if (!patterns.phone.test(value) || digits < 7 || digits > 15) {
+                showError(field, 'Please enter a valid phone number.');
+                return false;
+            }
+        }
+
+        showError(field, '');
+        return true;
+    }
+
+    function showMessage(box, text, ok) {
+        if (!box) return;
+        box.textContent = text;
+        box.style.display = 'block';
+        box.style.color = ok ? SUCCESS_COLOR : ERROR_COLOR;
+        box.setAttribute('role', ok ? 'status' : 'alert');
+    }
+
+    function hideMessage(box) {
+        if (!box) return;
+        box.textContent = '';
+        box.style.display = 'none';
+    }
+
+    /* Thank-you pop-up shown after a successful send (built once, reused by every form) */
+    var thanks = null;
+
+    function buildThanks() {
+        var wrap = document.createElement('div');
+        wrap.className = 'ty-modal';
+        wrap.hidden = true;
+        wrap.innerHTML =
+            '<div class="ty-modal__backdrop" data-ty-close></div>' +
+            '<div class="ty-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="ty-title" aria-describedby="ty-text">' +
+                '<button type="button" class="ty-modal__x" data-ty-close aria-label="Close">' +
+                    '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>' +
+                '</button>' +
+                '<span class="ty-modal__icon" aria-hidden="true">' +
+                    '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="ty-modal__tick" d="M5 12.5l4.5 4.5L19 7.5"/></svg>' +
+                '</span>' +
+                '<h2 class="ty-modal__title" id="ty-title"></h2>' +
+                '<p class="ty-modal__text" id="ty-text"></p>' +
+            '</div>';
+        document.body.appendChild(wrap);
+
+        var lastFocus = null;
+        var closeTimer;
+
+        function close() {
+            wrap.classList.remove('is-open');
+            document.documentElement.classList.remove('ty-open');
+            closeTimer = setTimeout(function () { wrap.hidden = true; }, 320);
+            if (lastFocus && lastFocus.focus) lastFocus.focus();
+        }
+
+        wrap.querySelectorAll('[data-ty-close]').forEach(function (el) {
+            el.addEventListener('click', close);
+        });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && !wrap.hidden) close();
+        });
+
+        return {
+            open: function (title, text) {
+                clearTimeout(closeTimer);
+                lastFocus = document.activeElement;
+                wrap.querySelector('.ty-modal__title').textContent = title;
+                wrap.querySelector('.ty-modal__text').textContent = text;
+                wrap.hidden = false;
+                document.documentElement.classList.add('ty-open');
+                void wrap.offsetWidth;          // paint the closed state first so it animates in
+                wrap.classList.add('is-open');
+                setTimeout(function () { wrap.querySelector('.ty-modal__x').focus(); }, 60);
+            }
+        };
+    }
+
+    function showThanks(title, text) {
+        if (!thanks) thanks = buildThanks();
+        thanks.open(title, text);
+    }
+
+    /* Contact form + pop-up form -> handlers/mail.php */
+    function initEnquiryForm(form, messageBox) {
+        if (!form) return;
+
+        var button = form.querySelector('button[type="submit"]');
+        var buttonText = button ? button.textContent : 'Send Your Message';
+        var fields = form.querySelectorAll('.field');
+
+        fields.forEach(function (field) {
+            field.addEventListener('input', function () { validateField(field); });
+            field.addEventListener('change', function () { validateField(field); });
+        });
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            hideMessage(messageBox);
+
+            var valid = true;
+            var firstInvalid = null;
+
+            fields.forEach(function (field) {
+                if (!validateField(field)) {
+                    valid = false;
+                    if (!firstInvalid) firstInvalid = field;
+                }
+            });
+
+            if (!valid) {
+                if (firstInvalid) firstInvalid.focus();
+                return;
+            }
+
+            button.disabled = true;
+            button.textContent = 'Sending...';
+
+            fetch(form.getAttribute('action') || '/handlers/mail.php', {
+                method: 'POST',
+                body: new FormData(form)
+            })
+            .then(function (response) {
+                return response.text().then(function (text) {
+                    return { ok: response.ok, text: text.trim() };
+                });
+            })
+            .then(function (result) {
+                var sent = result.ok && result.text.indexOf('Message sent successfully') !== -1;
+
+                if (sent) {
+                    form.reset();
+                    fields.forEach(function (field) { showError(field, ''); });
+
+                    // Inside the "Start your project" pop-up: close it first, then show the thank-you
+                    var projectModal = form.closest('[data-project-modal]');
+                    var closeBtn = projectModal && projectModal.querySelector('.project-modal__close');
+                    var delay = 0;
+                    if (closeBtn) { closeBtn.click(); delay = 380; }
+
+                    setTimeout(function () {
+                        showThanks('Thank you!', 'Your message has been sent. Our team will review your details and get back to you shortly.');
+                    }, delay);
+                } else {
+                    // Server-side validation messages are short plain text; anything else gets a generic message
+                    var text = result.text && result.text.length < 160 && result.text.indexOf('<') === -1
+                        ? result.text
+                        : 'Unable to send your message. Please try again later.';
+                    showMessage(messageBox, text, false);
+                }
+            })
+            .catch(function (error) {
+                console.error(error);
+                showMessage(messageBox, 'Something went wrong. Please try again.', false);
+            })
+            .then(function () {
+                button.disabled = false;
+                button.textContent = buttonText;
+            });
+        });
+    }
+
+    /* Footer newsletter -> handlers/newsletter.php */
+    function initNewsletter(form) {
+        var emailInput = form.querySelector('input[name="email"]');
+        var button = form.querySelector('button[type="submit"]');
+        var error = form.querySelector('.newsletter__error');
+        var buttonText = button ? button.textContent : 'Subscribe';
+
+        if (!emailInput || !button || !error) return;
+
+        function show(text, ok) {
+            error.textContent = text;
+            error.style.display = text ? 'block' : 'none';
+            error.style.color = ok ? SUCCESS_COLOR : '#ff3b30';
+            error.setAttribute('role', ok ? 'status' : 'alert');
+        }
+
+        function validateEmail() {
+            var value = emailInput.value.trim();
+
+            if (value === '') {
+                show('This field is required.', false);
+                return false;
+            }
+
+            if (!patterns.email.test(value)) {
+                show('Please enter a valid email address.', false);
+                return false;
+            }
+
+            show('', true);
+            return true;
+        }
+
+        emailInput.addEventListener('input', validateEmail);
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            if (!validateEmail()) {
+                emailInput.focus();
+                return;
+            }
+
+            button.disabled = true;
+            button.textContent = 'Sending...';
+
+            fetch('/handlers/newsletter.php', {
+                method: 'POST',
+                body: new FormData(form)
+            })
+            .then(function (response) {
+                return response.json();
+            })
+            .then(function (result) {
+                if (result.status === 'success') {
+                    show('', true);
+                    emailInput.value = '';
+                    showThanks('You’re subscribed!', 'Thank you for subscribing. You’ll get our latest Shopify insights straight to your inbox.');
+                } else {
+                    show(result.message || 'Unable to subscribe right now. Please try again later.', false);
+                }
+            })
+            .catch(function () {
+                show('Something went wrong. Please try again.', false);
+            })
+            .then(function () {
+                button.disabled = false;
+                button.textContent = buttonText;
+            });
+        });
+    }
+
+    initEnquiryForm(document.getElementById('contactForm'), document.getElementById('formMessage'));
+    initEnquiryForm(document.getElementById('popupForm'), document.getElementById('popupFormMessage'));
+    document.querySelectorAll('[data-newsletter-form]').forEach(initNewsletter);
+
+})();

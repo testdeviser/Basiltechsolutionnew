@@ -1,0 +1,126 @@
+# ==========================================
+# DIRECTORY INDEX
+# ==========================================
+
+DirectoryIndex index.html
+
+# Custom "page not found" page
+ErrorDocument 404 /404.html
+
+
+# ==========================================
+# URL REWRITING
+# ==========================================
+
+# MultiViews would guess /about -> about.html on its own and bypass the rules below
+Options -MultiViews
+
+RewriteEngine On
+RewriteBase /
+
+
+# ==========================================
+# REDIRECT /index.html (and /index) TO /
+# ==========================================
+
+RewriteCond %{THE_REQUEST} \s/+index(?:\.html)?(?:[\s?]|$) [NC]
+RewriteRule ^index(?:\.html)?$ / [R=301,L]
+
+
+# ==========================================
+# OLD GOOGLE ADS LANDING PAGE
+# /landing and /landing/... -> /shopify-development/ (301, keeps ?gclid etc.)
+# ==========================================
+
+RewriteRule ^landing(?:/.*)?$ /shopify-development/ [R=301,L]
+
+
+# ==========================================
+# CLEAN URLS (hide the .html extension)
+# ==========================================
+
+# Old links: /about.html -> /about (301, keeps any ?query)
+# THE_REQUEST only matches what the visitor asked for, so this never loops with the rule below
+RewriteCond %{THE_REQUEST} \s/+([^\s?]+)\.html(?:[\s?]|$) [NC]
+RewriteRule ^ /%1 [R=301,L,NE]
+
+# Trailing slash on a page: /about/ -> /about (301)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# Clean URL: /about is served from about.html (address bar keeps /about)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
+
+
+# ==========================================
+# DISABLE DIRECTORY LISTING
+# ==========================================
+
+Options -Indexes
+
+# ==========================================
+# PREVENT CACHING OF HTML FILES
+# ==========================================
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(html|htm)$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </FilesMatch>
+</IfModule>
+
+
+# ==========================================
+# ALWAYS CHECK CSS / JS FOR UPDATES
+# Browsers keep a copy but ask the server before using it. Unchanged files
+# get a quick "304 Not Modified"; a newly uploaded file loads straight away,
+# so the ?v= number in the HTML no longer has to be changed by hand.
+# ==========================================
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "no-cache, must-revalidate"
+        Header unset Expires
+    </FilesMatch>
+</IfModule>
+
+
+# ==========================================
+# BLOCK SENSITIVE CONFIGURATION FILES
+# ==========================================
+
+<FilesMatch "^(\.env|\.user\.ini|php\.ini)$">
+    Require all denied
+</FilesMatch>
+
+
+# ==========================================
+# cPanel-generated PHP INI directives
+# ==========================================
+
+# BEGIN cPanel-generated php ini directives, do not edit
+<IfModule php8_module>
+   php_value error_log "/home/basiltech/logs/php.error.log"
+   php_flag log_errors On
+</IfModule>
+
+<IfModule lsapi_module>
+   php_value error_log "/home/basiltech/logs/php.error.log"
+   php_flag log_errors On
+</IfModule>
+# END cPanel-generated php ini directives
+
+
+# ==========================================
+# cPanel PHP 8.1 handler
+# ==========================================
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php81” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php81 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

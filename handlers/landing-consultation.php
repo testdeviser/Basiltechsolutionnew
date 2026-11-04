@@ -48,14 +48,29 @@ $name     = lp_field('name', 120);
 $email    = lp_field('email', 160);
 $country  = lp_field('country', 8);
 $phone    = lp_field('phone', 30);
-$industry = lp_field('industry', 80);
 $service  = lp_field('service', 80);
-$business = lp_field('store', 200);
 $message  = lp_field('message', 3000);
 $pageUrl  = lp_field('page_url', 600);
 
+/* New form fields (Nov 2026), same as the main contact form */
+$company  = lp_field('company', 200);
+$website  = lp_field('website', 200);
+$budget   = lp_field('budget', 80);
+$timeline = lp_field('timeline', 80);
+
+/* Old form (a page still open in a visitor's browser) sent industry + store instead */
+$industry = lp_field('industry', 80);
+$store    = lp_field('store', 200);
+$isOldForm = ($industry !== '' && $budget === '');
+
+/* Sheet / database "Business" column: company name (old form: its business/website box) */
+$business = $company !== '' ? $company : $store;
+
 /* ---------- Validation (mirrors landing.js) ---------- */
-if ($name === '' || $email === '' || $phone === '' || $industry === '' || $service === '') {
+$missing = $isOldForm
+    ? ($name === '' || $email === '' || $phone === '' || $industry === '' || $service === '')
+    : ($name === '' || $email === '' || $phone === '' || $service === '' || $budget === '' || $message === '');
+if ($missing) {
     http_response_code(400);
     echo 'Please fill in all required fields.';
     exit;
@@ -83,6 +98,7 @@ if (preg_match('/[\r\n]/', $name . $email)) {
 
 $fullPhone = $country . ' ' . $digits;
 
+/* Each field has its own sheet column (see google-sheet.php; shared with the main contact form) */
 $sheetLead = [
     'name'     => $name,
     'email'    => $email,
@@ -92,6 +108,9 @@ $sheetLead = [
     'business' => $business,
     'message'  => $message,
     'page_url' => $pageUrl,
+    'website'  => $website,
+    'budget'   => $budget,
+    'timeline' => $timeline,
 ];
 
 /* ---------- Send the email ---------- */
@@ -130,11 +149,16 @@ try {
     $rows = [
         'Name'               => $name,
         'Email'              => $email,
-        'Phone'              => $fullPhone,
-        'Industry'           => $industry,
+        'Phone / WhatsApp'   => $fullPhone,
+        'Company / Brand'    => $business,
+        'Website'            => $website,
         'Service needed'     => $service,
-        'Business / website' => $business,
+        'Budget'             => $budget,
+        'Start timeline'     => $timeline,
     ];
+    if ($isOldForm) {
+        $rows['Industry'] = $industry;   // only the old form asks for it
+    }
     $table = '';
     foreach ($rows as $label => $value) {
         $table .= '<tr><td style="padding:8px 14px 8px 0;color:#6B7084;white-space:nowrap;vertical-align:top">'
@@ -153,8 +177,10 @@ try {
 
     $mail->AltBody =
         "New free consultation request (Google Ads landing page)\n\n" .
-        "Name: $name\nEmail: $email\nPhone: $fullPhone\nIndustry: $industry\n" .
-        "Service needed: $service\nBusiness / website: " . ($business ?: '-') . "\n\n" .
+        "Name: $name\nEmail: $email\nPhone / WhatsApp: $fullPhone\n" .
+        "Company / Brand: " . ($business ?: '-') . "\nWebsite: " . ($website ?: '-') . "\n" .
+        "Service needed: $service\nBudget: " . ($budget ?: '-') . "\nStart timeline: " . ($timeline ?: '-') . "\n" .
+        ($isOldForm ? "Industry: $industry\n" : '') . "\n" .
         "Message:\n" . ($message ?: '-') . "\n\nPage: " . ($pageUrl ?: '-');
 
     $mail->send();
@@ -181,7 +207,9 @@ try {
                     ':email'    => $email,
                     ':industry' => $industry,
                     ':phone'    => $fullPhone,
-                    ':message'  => "[Google Ads landing page]\nService: $service\nBusiness / website: " . ($business ?: '-') . "\n\n" . ($message ?: '-'),
+                    ':message'  => "[Google Ads landing page]\nService: $service\nCompany / Brand: " . ($business ?: '-')
+                                 . "\nWebsite: " . ($website ?: '-') . "\nBudget: " . ($budget ?: '-')
+                                 . "\nTimeline: " . ($timeline ?: '-') . "\n\n" . ($message ?: '-'),
                 ]);
             }
         } catch (Throwable $e) {

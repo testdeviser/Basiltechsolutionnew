@@ -66,7 +66,7 @@ function lp_google_token(array $key) {
 
 /* Adds one row to the Leads tab at row 2, just under the header, so the newest
    lead is always on top. Columns are in the same order as the header row.
-   Missing fields are left blank (the main site form has no "service" or
+   Missing fields are left blank (e.g. new forms have no "industry"; old ones no
    "business" question). Never throws: failures go to the error log. */
 function lp_push_to_sheet(array $lead) {
     try {
@@ -81,10 +81,15 @@ function lp_push_to_sheet(array $lead) {
 
         $f = function ($k) use ($lead) { return (string) ($lead[$k] ?? ''); };
         $submitted = new DateTime('now', new DateTimeZone('Asia/Kolkata'));
+        // A..N, same order as the header row. Column M ("Comments") is for the team:
+        // the new row leaves it empty. Page URL is always the last column.
         $row = [
-            $submitted->format('d M Y, H:i'),
-            $f('name'), $f('email'), $f('phone'), $f('industry'), $f('service'),
-            $f('business'), $f('message'), $f('email_status'), $f('page_url'),
+            $submitted->format('d M Y, H:i'),                                  // A Submitted on
+            $f('name'), $f('email'), $f('phone'), $f('industry'), $f('service'), // B..F
+            $f('business'), $f('message'), $f('email_status'),                 // G..I
+            $f('website'), $f('budget'), $f('timeline'),                       // J..L
+            '',                                                                // M Comments
+            $f('page_url'),                                                    // N Page URL
         ];
 
         // Insert an empty row 2 (styled like the data rows below it), then fill it

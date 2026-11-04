@@ -386,8 +386,11 @@
         if (code === '+91') return /^[6-9]\d{9}$/.test(digits) ? '' : 'Please enter a valid 10-digit mobile number.';
         return digits.length >= 6 && digits.length <= 14 ? '' : 'Please enter a valid phone number.';
       },
-      industry: function (v) { return v ? '' : 'Please select your industry.'; },
-      service: function (v) { return v ? '' : 'Please select a service.'; }
+      // Optional; checked only when something is typed
+      website: function (v) { return !v || /^(https?:\/\/)?[^\s\/.]+(\.[^\s\/.]+)+(\/\S*)?$/i.test(v) ? '' : 'Enter a valid website, e.g. store.com'; },
+      service: function (v) { return v ? '' : 'Please select a service.'; },
+      budget: function (v) { return v ? '' : 'Please select your budget.'; },
+      message: function (v) { return v ? '' : 'Please tell us a little about your project.'; }
     };
 
     function check(field) {

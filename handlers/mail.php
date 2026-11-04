@@ -111,21 +111,7 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
 
 
 /* Row for the Google Sheet; the page URL shows which page the lead came from */
-/* Sheet columns: Name, Email, Phone, Industry, Service, Business, Message, ... (shared with the landing form) */
-$sheetExtra = array_filter([
-    'Website'  => $website,
-    'Budget'   => $budget,
-    'Timeline' => $timeline,
-], 'strlen');
-$sheetMessage = $message;
-if ($sheetExtra) {
-    $parts = [];
-    foreach ($sheetExtra as $label => $value) {
-        $parts[] = $label . ': ' . $value;
-    }
-    $sheetMessage = implode(' | ', $parts) . ($message !== '' ? "\n" . $message : '');
-}
-
+/* Each field has its own sheet column (see google-sheet.php; shared with the landing form) */
 $sheetLead = [
     'name'     => $name,
     'email'    => $email,
@@ -133,8 +119,11 @@ $sheetLead = [
     'industry' => $industry,
     'service'  => $service,
     'business' => $company,
-    'message'  => $sheetMessage,
+    'message'  => $message,
     'page_url' => mail_page_url(),
+    'website'  => $website,
+    'budget'   => $budget,
+    'timeline' => $timeline,
 ];
 
 /* Send mail */

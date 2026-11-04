@@ -20,6 +20,10 @@
  * Google Sheet. Submissions to handlers/*.php get a "success" reply and are
  * printed in this terminal, so you can test the form flow safely.
  *
+ * PAGES ARE ASSEMBLED like on live: <?php include ... ?> lines pull in the shared
+ * header, footer, forms etc. from /partials (tools/php-lite.js). Not for
+ * shopify-development/, which is served exactly as stored.
+ *
  * No install needed: it only uses Node's built-in modules.
  */
 
@@ -28,6 +32,10 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
+// Main-site pages are assembled from /partials like the live server's PHP does
+// (see tools/php-lite.js). shopify-development/ is served exactly as stored.
+const { render: renderPhp } = require('./php-lite');
+const RAW_HTML_DIR = path.join(ROOT, 'shopify-development') + path.sep;
 const PORT = Number(process.env.PORT) || 8000;
 
 const TYPES = {
@@ -55,7 +63,7 @@ const TYPES = {
 };
 
 // Never served (same idea as the "BLOCK SENSITIVE" section of .htaccess, plus local-only folders)
-const BLOCKED = /(^|\/)(\.env.*|\.user\.ini|php\.ini|\.git|\.vscode|\.claude|\.htaccess|tools)(\/|$)/i;
+const BLOCKED = /(^|\/)(\.env.*|\.user\.ini|php\.ini|\.git|\.vscode|\.claude|\.htaccess|tools|partials)(\/|$)/i;
 
 // Fake replies for the PHP form handlers
 const FAKE_HANDLERS = {
@@ -92,7 +100,15 @@ function sendFile(res, file, status = 200) {
   if (['.html', '.htm', '.css', '.js'].includes(ext)) headers['Cache-Control'] = 'no-cache, no-store, must-revalidate';
 
   if (ext === '.html' || ext === '.htm') {
-    let html = fs.readFileSync(file, 'utf8').replace(TRACKING_HOSTS, 'tracking-blocked.invalid');
+    let html;
+    try {
+      html = file.startsWith(RAW_HTML_DIR) ? fs.readFileSync(file, 'utf8') : renderPhp(file);
+    } catch (err) {
+      console.error('\n  ' + err.message);
+      res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
+      return res.end('Page could not be assembled (local staging):\n\n' + err.message);
+    }
+    html = html.replace(TRACKING_HOSTS, 'tracking-blocked.invalid');
     html = html.includes('</body>') ? html.replace('</body>', STAGING_BADGE + '</body>') : html + STAGING_BADGE;
     res.writeHead(status, headers);
     return res.end(html);
@@ -149,15 +165,16 @@ const server = http.createServer((req, res) => {
   try { pathname = decodeURIComponent(url.pathname); } catch { return notFound(res); }
   const rel = pathname.replace(/^\/+/, ''); // like Apache's per-directory match (no leading slash)
 
+  if (BLOCKED.test(rel) || rel.split('/').includes('..')) {
+    res.writeHead(403, { 'Content-Type': 'text/plain' });
+    return res.end('403 Forbidden');
+  }
+
   // Fake PHP form handlers (anywhere under a handlers/ folder, e.g. /handlers/mail.php or /blog/handlers/mail.php)
   const php = rel.match(/(?:^|\/)handlers\/([^/]+\.php)$/i);
   if (php) return fakeForm(req, res, php[1].toLowerCase());
   if (/\.php$/i.test(rel)) return fakeForm(req, res, path.basename(rel).toLowerCase());
 
-  if (BLOCKED.test(rel) || rel.split('/').includes('..')) {
-    res.writeHead(403, { 'Content-Type': 'text/plain' });
-    return res.end('403 Forbidden');
-  }
 
   // /index or /index.html -> /
   if (/^index(\.html)?$/i.test(rel)) return redirect(res, '/', query);

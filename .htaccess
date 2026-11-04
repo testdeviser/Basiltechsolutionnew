@@ -55,6 +55,19 @@ RewriteRule ^(.+)$ $1.html [L]
 
 
 # ==========================================
+# SHARED PAGE PARTS (/partials)
+# Main-site .html pages run through PHP so they can pull in the shared header,
+# footer, forms etc. with <?php include ... ?> (edit a part once, upload one file).
+# The Google Ads landing page folder is excluded: served exactly as stored.
+# partials/_init.php re-sends the no-cache headers below for these pages.
+# ==========================================
+
+<If "%{REQUEST_URI} !~ m#^/shopify-development(/|$)#">
+    AddHandler application/x-httpd-ea-php81 .html
+</If>
+
+
+# ==========================================
 # DISABLE DIRECTORY LISTING
 # ==========================================
 

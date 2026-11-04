@@ -16,7 +16,7 @@
         // Letters in any language, spaces, apostrophes, hyphens and dots (e.g. O'Brien, José, Anne-Marie)
         name: /^[\p{L}\s'.-]+$/u,
         email: /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/,
-        // Digits with optional +, spaces, dashes, dots or brackets; 7-15 digits in total
+        // Digits with optional +, spaces, dashes, dots or brackets (length is checked in validPhone)
         phone: /^\+?[\d\s().-]+$/,
         // A domain with optional http(s):// and path, e.g. mystore.com or https://shop.example.co.in/home
         website: /^(https?:\/\/)?[^\s\/.]+(\.[^\s\/.]+)+(\/\S*)?$/i
@@ -24,6 +24,16 @@
 
     // Fields that may be left empty (they are still checked when something is typed)
     var OPTIONAL = ['company', 'website'];
+
+    /* Same rules as handlers/mail.php:
+       - Indian mobile: 10 digits starting 6-9, optionally with 91 / +91 / 0 in front
+       - Any other country: must start with +, 8-15 digits in total */
+    function validPhone(value) {
+        var digits = value.replace(/\D/g, '');
+        var plus = value.charAt(0) === '+';
+        if (/^(91|0)?[6-9]\d{9}$/.test(digits) && !(plus && digits.length !== 12)) return true;
+        return plus && !/^91/.test(digits) && digits.length >= 8 && digits.length <= 15;
+    }
 
     function errorFor(field) {
         var next = field.nextElementSibling;
@@ -61,12 +71,9 @@
             return false;
         }
 
-        if (field.name === 'phone') {
-            var digits = value.replace(/\D/g, '').length;
-            if (!patterns.phone.test(value) || digits < 7 || digits > 15) {
-                showError(field, 'Please enter a valid phone number.');
-                return false;
-            }
+        if (field.name === 'phone' && !(patterns.phone.test(value) && validPhone(value))) {
+            showError(field, 'Please enter a 10-digit mobile number, or add the country code with + (e.g. +44 7911 123456).');
+            return false;
         }
 
         if (field.name === 'website' && !patterns.website.test(value)) {

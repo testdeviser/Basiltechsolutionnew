@@ -102,6 +102,20 @@ if ($details) {
     $storedMessage = implode("\n", $lines) . "\n\nProject details:\n" . $message;
 }
 
+/* Validate and tidy the phone number (same rules as assets/js/custom.js).
+   Indian mobiles are saved as "+91 98146 29413"; other countries as "+<digits>". */
+$phoneDigits = preg_replace('/\D/', '', $phone);
+$phonePlus   = substr($phone, 0, 1) === '+';
+if (preg_match('/^(?:91|0)?([6-9]\d{4})(\d{5})$/', $phoneDigits, $pm) && !($phonePlus && strlen($phoneDigits) !== 12)) {
+    $phone = '+91 ' . $pm[1] . ' ' . $pm[2];
+} elseif ($phonePlus && strpos($phoneDigits, '91') !== 0 && strlen($phoneDigits) >= 8 && strlen($phoneDigits) <= 15) {
+    $phone = '+' . $phoneDigits;
+} else {
+    http_response_code(400);
+    echo "Please enter a 10-digit mobile number, or add the country code with + (e.g. +44 7911 123456).";
+    exit;
+}
+
 /* Validate mail */
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     http_response_code(400);

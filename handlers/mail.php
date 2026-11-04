@@ -20,19 +20,48 @@ require __DIR__ . '/google-sheet.php';
 
 $name     = trim($_POST['name'] ?? '');
 $email    = trim($_POST['email'] ?? '');
-$industry = trim($_POST['industry'] ?? '');
 $phone    = trim($_POST['phone'] ?? '');
 $message  = trim($_POST['message'] ?? '');
 
-if (
-    empty($name) ||
-    empty($email) ||
-    empty($industry) ||
-    empty($phone)
-) {
+/* New form fields (Nov 2026) */
+$company  = trim($_POST['company'] ?? '');
+$service  = trim($_POST['service'] ?? '');
+$website  = trim($_POST['website'] ?? '');
+$budget   = trim($_POST['budget'] ?? '');
+$timeline = trim($_POST['timeline'] ?? '');
+
+/* Old form (still open in a visitor's browser): name, email, industry, phone, message */
+$industry = trim($_POST['industry'] ?? '');
+$isOldForm = ($industry !== '' && $service === '');
+
+if ($isOldForm) {
+    $missing = ($name === '' || $email === '' || $phone === '');
+} else {
+    $missing = ($name === '' || $email === '' || $service === '' || $budget === '' || $message === '');
+}
+
+if ($missing) {
     http_response_code(400);
     echo "Please fill in all required fields.";
     exit;
+}
+
+/* The new fields are kept in the existing "message" column of the database */
+$details = array_filter([
+    'Company'   => $company,
+    'Service'   => $service,
+    'Website'   => $website,
+    'Budget'    => $budget,
+    'Timeline'  => $timeline,
+], 'strlen');
+
+$storedMessage = $message;
+if ($details) {
+    $lines = [];
+    foreach ($details as $label => $value) {
+        $lines[] = $label . ': ' . $value;
+    }
+    $storedMessage = implode("\n", $lines) . "\n\nProject details:\n" . $message;
 }
 
 /* Validate mail */
@@ -44,12 +73,29 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
 
 
 /* Row for the Google Sheet; the page URL shows which page the lead came from */
+/* Sheet columns: Name, Email, Phone, Industry, Service, Business, Message, ... (shared with the landing form) */
+$sheetExtra = array_filter([
+    'Website'  => $website,
+    'Budget'   => $budget,
+    'Timeline' => $timeline,
+], 'strlen');
+$sheetMessage = $message;
+if ($sheetExtra) {
+    $parts = [];
+    foreach ($sheetExtra as $label => $value) {
+        $parts[] = $label . ': ' . $value;
+    }
+    $sheetMessage = implode(' | ', $parts) . ($message !== '' ? "\n" . $message : '');
+}
+
 $sheetLead = [
     'name'     => $name,
     'email'    => $email,
     'phone'    => $phone,
     'industry' => $industry,
-    'message'  => $message,
+    'service'  => $service,
+    'business' => $company,
+    'message'  => $sheetMessage,
     'page_url' => lp_page_url(),
 ];
 
@@ -101,71 +147,36 @@ try {
 
     $mail->isHTML(true);
   
-    $safeName = htmlspecialchars(
-        $name,
-        ENT_QUOTES,
-        'UTF-8'
-    );
+    $esc = function ($v) {
+        return htmlspecialchars($v, ENT_QUOTES, 'UTF-8');
+    };
 
-    $safeEmail = htmlspecialchars(
-        $email,
-        ENT_QUOTES,
-        'UTF-8'
-    );
-
-    $safeIndustry = htmlspecialchars(
-        $industry,
-        ENT_QUOTES,
-        'UTF-8'
-    );
-
-    $safePhone = htmlspecialchars(
-        $phone,
-        ENT_QUOTES,
-        'UTF-8'
-    );
-
-    $safeMessage = nl2br(
-        htmlspecialchars(
-            $message,
-            ENT_QUOTES,
-            'UTF-8'
-        )
-    );
+    /* Every field that was filled in, in form order (empty optional fields are left out) */
+    $rows = array_filter([
+        'Name'               => $name,
+        'Email'              => $email,
+        'Company / Brand'    => $company,
+        'Phone / WhatsApp'   => $phone,
+        'Industry'           => $industry,
+        'Service'            => $service,
+        'Website / Store URL'=> $website,
+        'Budget'             => $budget,
+        'Start timeline'     => $timeline,
+    ], 'strlen');
 
    /* email body */
-    $mail->Body = "
-        <h3>New Contact Inquiry</h3>
+    $html = "<h3>New Contact Inquiry</h3>\n";
+    foreach ($rows as $label => $value) {
+        $html .= "<p><strong>{$label}:</strong> " . $esc($value) . "</p>\n";
+    }
+    $html .= "<p><strong>Project details:</strong><br>" . nl2br($esc($message)) . "</p>\n";
+    $mail->Body = $html;
 
-        <p>
-            <strong>Name:</strong> {$safeName}
-        </p>
-
-        <p>
-            <strong>Email:</strong> {$safeEmail}
-        </p>
-
-        <p>
-            <strong>Industry:</strong> {$safeIndustry}
-        </p>
-
-        <p>
-            <strong>Phone:</strong> {$safePhone}
-        </p>
-
-        <p>
-            <strong>Message:</strong><br>
-            {$safeMessage}
-        </p>
-    ";
-
-
-    $mail->AltBody =
-        "Name: $name\n" .
-        "Email: $email\n" .
-        "Industry: $industry\n" .
-        "Phone: $phone\n" .
-        "Message: $message";
+    $text = '';
+    foreach ($rows as $label => $value) {
+        $text .= "$label: $value\n";
+    }
+    $mail->AltBody = $text . "Project details: $message";
 
     $mail->send();
 	
@@ -184,7 +195,7 @@ try {
             ':email'    => $email,
             ':industry' => $industry,
             ':phone'    => $phone,
-            ':message'  => $message
+            ':message'  => $storedMessage
         ]);
 
         echo "Message sent successfully.";

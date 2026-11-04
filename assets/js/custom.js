@@ -17,8 +17,13 @@
         name: /^[\p{L}\s'.-]+$/u,
         email: /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/,
         // Digits with optional +, spaces, dashes, dots or brackets; 7-15 digits in total
-        phone: /^\+?[\d\s().-]+$/
+        phone: /^\+?[\d\s().-]+$/,
+        // A domain with optional http(s):// and path, e.g. mystore.com or https://shop.example.co.in/home
+        website: /^(https?:\/\/)?[^\s\/.]+(\.[^\s\/.]+)+(\/\S*)?$/i
     };
+
+    // Fields that may be left empty (they are still checked when something is typed)
+    var OPTIONAL = ['company', 'phone', 'website', 'timeline'];
 
     function errorFor(field) {
         var next = field.nextElementSibling;
@@ -36,8 +41,8 @@
     function validateField(field) {
         var value = field.value.trim();
 
-        // Message is optional
-        if (field.name === 'message') {
+        if (value === '' && OPTIONAL.indexOf(field.name) !== -1) {
+            showError(field, '');
             return true;
         }
 
@@ -62,6 +67,11 @@
                 showError(field, 'Please enter a valid phone number.');
                 return false;
             }
+        }
+
+        if (field.name === 'website' && !patterns.website.test(value)) {
+            showError(field, 'Please enter a valid website address, e.g. yourstore.com');
+            return false;
         }
 
         showError(field, '');

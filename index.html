@@ -1945,32 +1945,84 @@
                 </svg></span>
               <h3 class="contact-form__title">Start Your Shopify Growth Journey</h3>
             </div>
-            <label class="visually-hidden" for="cf-name">Name</label>
-            <input class="field" id="cf-name" name="name" type="text" placeholder="Enter your name" autocomplete="name">
-            <div class="field-error"></div>
-            <label class="visually-hidden" for="cf-email">Email</label>
-            <input class="field" id="cf-email" name="email" type="email" placeholder="Enter your email"
-              autocomplete="email">
-            <div class="field-error"></div>
-            <label class="visually-hidden" for="cf-industry">Industry</label>
-            <select class="field" id="cf-industry" name="industry">
-              <option value="">Select your industry</option>
-              <option>Fashion &amp; Apparel</option>
-              <option>Beauty &amp; Cosmetics</option>
-              <option>Food &amp; Beverage</option>
-              <option>Health &amp; Wellness</option>
-              <option>Home &amp; Lifestyle</option>
-              <option>Electronics</option>
-              <option>Other</option>
-            </select>
-            <div class="field-error"></div>
-            <label class="visually-hidden" for="cf-phone">Phone number</label>
-            <input class="field" id="cf-phone" name="phone" type="tel" placeholder="Enter your phone number"
-              autocomplete="tel">
-            <div class="field-error"></div>
-            <label class="visually-hidden" for="cf-message">Message</label>
-            <textarea class="field" id="cf-message" name="message" rows="4"
-              placeholder="Enter your message&hellip;"></textarea>
+            <div class="field-row">
+              <div class="field-col">
+                <label class="field-label" for="cf-name">Full Name <span class="field-req" aria-hidden="true">*</span></label>
+                <input class="field" id="cf-name" name="name" type="text" placeholder="Your full name" autocomplete="name" aria-required="true">
+                <div class="field-error"></div>
+              </div>
+              <div class="field-col">
+                <label class="field-label" for="cf-email">Business Email <span class="field-req" aria-hidden="true">*</span></label>
+                <input class="field" id="cf-email" name="email" type="email" placeholder="name@company.com" autocomplete="email" aria-required="true">
+                <div class="field-error"></div>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field-col">
+                <label class="field-label" for="cf-company">Company / Brand Name</label>
+                <input class="field" id="cf-company" name="company" type="text" placeholder="Your brand name" autocomplete="organization">
+                <div class="field-error"></div>
+              </div>
+              <div class="field-col">
+                <label class="field-label" for="cf-phone">Phone / WhatsApp</label>
+                <input class="field" id="cf-phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel">
+                <div class="field-error"></div>
+              </div>
+            </div>
+            <div class="field-col">
+              <label class="field-label" for="cf-service">What Shopify service do you need? <span class="field-req" aria-hidden="true">*</span></label>
+              <select class="field" id="cf-service" name="service" aria-required="true">
+                <option value="">Select a Shopify service</option>
+                <option>Shopify Store Design / Redesign</option>
+                <option>Shopify Development / Custom Theme</option>
+                <option>Shopify Plus / B2B Development</option>
+                <option>Migration to Shopify</option>
+                <option>Custom Shopify Apps &amp; Integrations</option>
+                <option>Shopify SEO Services</option>
+                <option>Google Ads &amp; Meta Ads Management</option>
+                <option>Shopify Digital Marketing</option>
+                <option>CRO &amp; Ongoing Shopify Support</option>
+                <option>Multiple Services / Need Guidance</option>
+              </select>
+              <div class="field-error"></div>
+            </div>
+            <div class="field-col">
+              <label class="field-label" for="cf-website">Current Website / Shopify Store URL</label>
+              <input class="field" id="cf-website" name="website" type="text" placeholder="https://yourstore.com (if available)" inputmode="url" autocomplete="url">
+              <div class="field-error"></div>
+            </div>
+            <div class="field-row">
+              <div class="field-col">
+                <label class="field-label" for="cf-budget">Estimated Project Budget <span class="field-req" aria-hidden="true">*</span></label>
+                <select class="field" id="cf-budget" name="budget" aria-required="true">
+                  <option value="">Select budget</option>
+                  <option>₹30,000–₹50,000</option>
+                  <option>₹50,000–₹80,000</option>
+                  <option>₹80,000–₹1,25,000</option>
+                  <option>₹1,25,000+</option>
+                  <option>Not sure yet</option>
+                </select>
+                <div class="field-error"></div>
+              </div>
+              <div class="field-col">
+                <label class="field-label" for="cf-timeline">When would you like to start?</label>
+                <select class="field" id="cf-timeline" name="timeline">
+                  <option value="">Select timeline</option>
+                  <option>As soon as possible</option>
+                  <option>Within 2–4 weeks</option>
+                  <option>Within 1–3 months</option>
+                  <option>After 3 months</option>
+                  <option>Just exploring</option>
+                </select>
+                <div class="field-error"></div>
+              </div>
+            </div>
+            <div class="field-col">
+              <label class="field-label" for="cf-message">Tell Us About Your Project <span class="field-req" aria-hidden="true">*</span></label>
+              <textarea class="field" id="cf-message" name="message" rows="4" aria-required="true"
+                placeholder="What would you like to build, improve, or solve? Share your goals, challenges and any important features."></textarea>
+              <div class="field-error"></div>
+            </div>
             <button type="submit" class="contact-form__submit" data-submit-label>Send Your Message</button>
             <div id="formMessage" style="display:none;"></div>
           </form>
@@ -2225,32 +2277,84 @@
             </svg></span>
           <h3 class="contact-form__title">Tell us about your project</h3>
         </div>
-        <label class="visually-hidden" for="pf-name">Name</label>
-        <input class="field" id="pf-name" name="name" type="text" placeholder="Enter your name" autocomplete="name">
-        <div class="field-error"></div>
-        <label class="visually-hidden" for="pf-email">Email</label>
-        <input class="field" id="pf-email" name="email" type="email" placeholder="Enter your email"
-          autocomplete="email">
-        <div class="field-error"></div>
-        <label class="visually-hidden" for="pf-industry">Industry</label>
-        <select class="field" id="pf-industry" name="industry">
-          <option value="">Select your industry</option>
-          <option>Fashion &amp; Apparel</option>
-          <option>Beauty &amp; Cosmetics</option>
-          <option>Food &amp; Beverage</option>
-          <option>Health &amp; Wellness</option>
-          <option>Home &amp; Lifestyle</option>
-          <option>Electronics</option>
-          <option>Other</option>
-        </select>
-        <div class="field-error"></div>
-        <label class="visually-hidden" for="pf-phone">Phone number</label>
-        <input class="field" id="pf-phone" name="phone" type="tel" placeholder="Enter your phone number"
-          autocomplete="tel">
-        <div class="field-error"></div>
-        <label class="visually-hidden" for="pf-message">Message</label>
-        <textarea class="field" id="pf-message" name="message" rows="3"
-          placeholder="Enter your message&hellip;"></textarea>
+        <div class="field-row">
+          <div class="field-col">
+            <label class="field-label" for="pf-name">Full Name <span class="field-req" aria-hidden="true">*</span></label>
+            <input class="field" id="pf-name" name="name" type="text" placeholder="Your full name" autocomplete="name" aria-required="true">
+            <div class="field-error"></div>
+          </div>
+          <div class="field-col">
+            <label class="field-label" for="pf-email">Business Email <span class="field-req" aria-hidden="true">*</span></label>
+            <input class="field" id="pf-email" name="email" type="email" placeholder="name@company.com" autocomplete="email" aria-required="true">
+            <div class="field-error"></div>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field-col">
+            <label class="field-label" for="pf-company">Company / Brand Name</label>
+            <input class="field" id="pf-company" name="company" type="text" placeholder="Your brand name" autocomplete="organization">
+            <div class="field-error"></div>
+          </div>
+          <div class="field-col">
+            <label class="field-label" for="pf-phone">Phone / WhatsApp</label>
+            <input class="field" id="pf-phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel">
+            <div class="field-error"></div>
+          </div>
+        </div>
+        <div class="field-col">
+          <label class="field-label" for="pf-service">What Shopify service do you need? <span class="field-req" aria-hidden="true">*</span></label>
+          <select class="field" id="pf-service" name="service" aria-required="true">
+            <option value="">Select a Shopify service</option>
+            <option>Shopify Store Design / Redesign</option>
+            <option>Shopify Development / Custom Theme</option>
+            <option>Shopify Plus / B2B Development</option>
+            <option>Migration to Shopify</option>
+            <option>Custom Shopify Apps &amp; Integrations</option>
+            <option>Shopify SEO Services</option>
+            <option>Google Ads &amp; Meta Ads Management</option>
+            <option>Shopify Digital Marketing</option>
+            <option>CRO &amp; Ongoing Shopify Support</option>
+            <option>Multiple Services / Need Guidance</option>
+          </select>
+          <div class="field-error"></div>
+        </div>
+        <div class="field-col">
+          <label class="field-label" for="pf-website">Current Website / Shopify Store URL</label>
+          <input class="field" id="pf-website" name="website" type="text" placeholder="https://yourstore.com (if available)" inputmode="url" autocomplete="url">
+          <div class="field-error"></div>
+        </div>
+        <div class="field-row">
+          <div class="field-col">
+            <label class="field-label" for="pf-budget">Estimated Project Budget <span class="field-req" aria-hidden="true">*</span></label>
+            <select class="field" id="pf-budget" name="budget" aria-required="true">
+              <option value="">Select budget</option>
+              <option>₹30,000–₹50,000</option>
+              <option>₹50,000–₹80,000</option>
+              <option>₹80,000–₹1,25,000</option>
+              <option>₹1,25,000+</option>
+              <option>Not sure yet</option>
+            </select>
+            <div class="field-error"></div>
+          </div>
+          <div class="field-col">
+            <label class="field-label" for="pf-timeline">When would you like to start?</label>
+            <select class="field" id="pf-timeline" name="timeline">
+              <option value="">Select timeline</option>
+              <option>As soon as possible</option>
+              <option>Within 2–4 weeks</option>
+              <option>Within 1–3 months</option>
+              <option>After 3 months</option>
+              <option>Just exploring</option>
+            </select>
+            <div class="field-error"></div>
+          </div>
+        </div>
+        <div class="field-col">
+          <label class="field-label" for="pf-message">Tell Us About Your Project <span class="field-req" aria-hidden="true">*</span></label>
+          <textarea class="field" id="pf-message" name="message" rows="3" aria-required="true"
+            placeholder="What would you like to build, improve, or solve? Share your goals, challenges and any important features."></textarea>
+          <div class="field-error"></div>
+        </div>
         <button type="submit" class="contact-form__submit">Send Your Message</button>
         <div id="popupFormMessage" style="display:none;"></div>
       </form>

@@ -37,7 +37,7 @@ $isOldForm = ($industry !== '' && $service === '');
 if ($isOldForm) {
     $missing = ($name === '' || $email === '' || $phone === '');
 } else {
-    $missing = ($name === '' || $email === '' || $service === '' || $budget === '' || $message === '');
+    $missing = ($name === '' || $email === '' || $phone === '' || $service === '' || $budget === '' || $message === '');
 }
 
 if ($missing) {

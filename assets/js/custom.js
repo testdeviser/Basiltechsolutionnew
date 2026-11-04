@@ -23,7 +23,7 @@
     };
 
     // Fields that may be left empty (they are still checked when something is typed)
-    var OPTIONAL = ['company', 'phone', 'website', 'timeline'];
+    var OPTIONAL = ['company', 'website', 'timeline'];
 
     function errorFor(field) {
         var next = field.nextElementSibling;

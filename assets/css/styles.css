@@ -1316,6 +1316,23 @@ em { font-style: italic; }
 .contact-form .field:focus { border-color: var(--ink-accent); box-shadow: 0 0 0 3px rgba(47,73,184,.14); }
 .contact-form .field[aria-invalid="true"] { border-color: #d93025; }
 .contact-form .field[aria-invalid="true"]:focus { box-shadow: 0 0 0 3px rgba(217,48,37,.12); }
+/* Phone: country picker joined to the number box (same idea as the landing page) */
+.contact-form .phone-field { display: flex; min-width: 0; }
+.contact-form .phone-field__code {
+  flex: none; width: 88px; height: 42px; margin: 0;
+  padding: 0 24px 0 10px;
+  border: 1px solid #D5D9E3; border-right: 0; border-radius: 9px 0 0 9px;
+  background: #F4F6FA url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='%236B7084' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 9px center;
+  -webkit-appearance: none; appearance: none; cursor: pointer;
+  font-family: inherit; font-size: 14px; font-weight: 600; line-height: 1.4; color: var(--ink);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  outline: none; transition: border-color .2s ease;
+}
+.contact-form .phone-field .field { flex: 1; min-width: 0; border-radius: 0 9px 9px 0; }
+.contact-form .phone-field__code:hover { border-color: #B9BFCC; }
+.contact-form .phone-field__code:focus { border-color: var(--ink-accent); }
+.contact-form .phone-field:has(.field[aria-invalid="true"]) .phone-field__code { border-color: #d93025; }
+@media (max-width: 600px) { .contact-form .phone-field__code { font-size: 16px; } }
 .contact-form select.field { padding-right: 34px; background-position: right 12px center; color: var(--ink); }
 .contact-form textarea.field { height: 78px; min-height: 64px; padding: 9px 12px; line-height: 1.5; }
 /* Error text sits in the space under its field, so showing it doesn't move the form */

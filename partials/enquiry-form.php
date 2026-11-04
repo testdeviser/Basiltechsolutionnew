@@ -26,7 +26,27 @@
             </div>
             <div class="field-col">
               <label class="field-label" for="<?= $f ?>-phone">Phone / WhatsApp <span class="field-req" aria-hidden="true">*</span></label>
-              <input class="field" id="<?= $f ?>-phone" name="phone" type="tel" placeholder="e.g. +91 98565-12919" maxlength="20" inputmode="tel" autocomplete="tel" aria-required="true">
+              <div class="phone-field">
+                <label class="visually-hidden" for="<?= $f ?>-country">Country code</label>
+                <select class="phone-field__code" id="<?= $f ?>-country" name="country" autocomplete="tel-country-code">
+                  <option value="+91" data-country="IN" selected>🇮🇳 +91 India</option>
+                  <option value="+1" data-country="US">🇺🇸 +1 United States</option>
+                  <option value="+44" data-country="GB">🇬🇧 +44 United Kingdom</option>
+                  <option value="+1" data-country="CA">🇨🇦 +1 Canada</option>
+                  <option value="+61" data-country="AU">🇦🇺 +61 Australia</option>
+                  <option value="+971" data-country="AE">🇦🇪 +971 United Arab Emirates</option>
+                  <option value="+966" data-country="SA">🇸🇦 +966 Saudi Arabia</option>
+                  <option value="+974" data-country="QA">🇶🇦 +974 Qatar</option>
+                  <option value="+65" data-country="SG">🇸🇬 +65 Singapore</option>
+                  <option value="+64" data-country="NZ">🇳🇿 +64 New Zealand</option>
+                  <option value="+353" data-country="IE">🇮🇪 +353 Ireland</option>
+                  <option value="+49" data-country="DE">🇩🇪 +49 Germany</option>
+                  <option value="+33" data-country="FR">🇫🇷 +33 France</option>
+                  <option value="+31" data-country="NL">🇳🇱 +31 Netherlands</option>
+                  <option value="+27" data-country="ZA">🇿🇦 +27 South Africa</option>
+                </select>
+                <input class="field" id="<?= $f ?>-phone" name="phone" type="tel" placeholder="98565-12919" maxlength="20" inputmode="tel" autocomplete="tel-national" aria-required="true">
+              </div>
               <div class="field-error"></div>
             </div>
           </div>

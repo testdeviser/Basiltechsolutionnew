@@ -25,74 +25,117 @@
     // Fields that may be left empty (they are still checked when something is typed)
     var OPTIONAL = ['company', 'website'];
 
-    /* Same rules as handlers/mail.php:
-       - Indian mobile: 10 digits starting 6-9, optionally with 91 / +91 / 0 in front
-       - Any other country: must start with +, 8-15 digits in total */
-    function validPhone(value) {
-        var digits = value.replace(/\D/g, '');
-        var plus = value.charAt(0) === '+';
-        if (/^(91|0)?[6-9]\d{9}$/.test(digits) && !(plus && digits.length !== 12)) return true;
-        return plus && !/^91/.test(digits) && digits.length >= 8 && digits.length <= 15;
+    /* Phone (same rules as handlers/mail.php). The country code comes from the
+       picker next to the box (India by default):
+       - India (+91): 10-digit mobile starting 6-9, shown as 98565-12919
+       - other countries: 6 to 14 digits */
+    function phoneCode(field) {
+        var sel = field.form && field.form.elements.country;
+        return sel ? sel.value : '+91';
     }
 
-    /* While typing in the phone field: keep only digits and a leading +.
-       Typing without a code adds +91 in front: shown as +91 98146-29413 and
-       stops at 10 digits; a leading 0 or a pasted 91 is dropped first.
-       Other countries (start with +) keep their spaces and stop at 15 digits.
+    function validPhone(value, code) {
+        var digits = value.replace(/\D/g, '');
+        if (code === '+91') return /^[6-9]\d{9}$/.test(digits);
+        return digits.length >= 6 && digits.length <= 14;
+    }
+
+    /* While typing: keep digits only (spaces too for other countries).
+       Pasting a number that starts with + (e.g. +44 7911 123456) picks that
+       country and keeps the rest. India: a leading 0 or 91 is dropped, stops at
+       10 digits, hyphen after 5. Others: up to 14 digits.
        The cursor stays after the same digit, so editing mid-number works. */
     function tidyPhoneInput(field) {
+        var sel = field.form && field.form.elements.country;
         var v = field.value;
         var caret = field.selectionStart == null ? v.length : field.selectionStart;
         var digitsBefore = v.slice(0, caret).replace(/\D/g, '').length;
-        var plus = v.trim().charAt(0) === '+';
         var digits = v.replace(/\D/g, '');
 
-        if (!plus && digits) {
-            // Indian number typed without a code: drop leading 0s or a pasted 91,
-            // then put +91 in front (the cursor moves with it)
-            var zeros = digits.match(/^0*/)[0].length;
-            digits = digits.slice(zeros); digitsBefore = Math.max(0, digitsBefore - zeros);
-            if (digits.length > 10 && digits.indexOf('91') === 0) {
-                digits = digits.slice(2); digitsBefore = Math.max(0, digitsBefore - 2);
+        if (sel && v.trim().charAt(0) === '+') {
+            // Typed or pasted with a country code: once the digits after + match a
+            // code in the list, pick that country and keep the rest in the box.
+            // Until then (e.g. "+4" could still become +44 or +49) keep "+digits".
+            var exact = null, pending = false;
+            Array.prototype.forEach.call(sel.options, function (o) {
+                var c = o.value.replace(/\D/g, '');
+                if (digits.indexOf(c) === 0 && (!exact || c.length > exact.value.length - 1)) exact = o;
+                if (c.length > digits.length && c.indexOf(digits) === 0) pending = true;
+            });
+            if (!exact || (pending && digits.length <= exact.value.length - 1 && digits.length < 4 && !/\s/.test(v.slice(1 + digits.length)))) {
+                var keep = '+' + digits.slice(0, 15);
+                if (keep !== field.value) field.value = keep;
+                return;
             }
-            if (digits) { digits = '91' + digits; digitsBefore += 2; plus = true; }
+            var cut = exact.value.length - 1;
+            if (sel.value !== exact.value) {
+                sel.value = exact.value;
+                sel.dispatchEvent(new Event('change', { bubbles: true }));
+            }
+            digits = digits.slice(cut); digitsBefore = Math.max(0, digitsBefore - cut);
+            v = v.replace(/^\s*\+\s*/, '').replace(new RegExp('^' + exact.value.slice(1).split('').join('\\s*')), '');
         }
 
         var out;
-        if (!plus || digits.indexOf('91') === 0) {
-            // India: [+91 ]98146-29413
-            var cc = plus ? '91' : '';
-            var local = digits.slice(cc.length, cc.length + 10);
-            digits = cc + local;
-            out = (plus ? '+91' + (local ? ' ' : '') : '') +
-                  (local.length > 5 ? local.slice(0, 5) + '-' + local.slice(5) : local);
+        if (phoneCode(field) === '+91') {
+            var zeros = digits.match(/^0*/)[0].length;
+            digits = digits.slice(zeros); digitsBefore = Math.max(0, digitsBefore - zeros);
+            if (digits.length > 10 && digits.indexOf('91') === 0) { digits = digits.slice(2); digitsBefore = Math.max(0, digitsBefore - 2); }
+            digits = digits.slice(0, 10);
+            out = digits.length > 5 ? digits.slice(0, 5) + '-' + digits.slice(5) : digits;
         } else {
-            // Other countries: keep the visitor's spacing, max 15 digits
-            out = '+';
+            out = '';
             var count = 0, rest = v.replace(/[^\d ]/g, '');
-            for (var i = 0; i < rest.length && count < 15; i++) {
+            for (var i = 0; i < rest.length && count < 14; i++) {
                 var c = rest.charAt(i);
-                if (c === ' ') { if (out.length > 1 && out.slice(-1) !== ' ') out += ' '; continue; }
+                if (c === ' ') { if (out && out.slice(-1) !== ' ') out += ' '; continue; }
                 out += c; count++;
             }
             digits = out.replace(/\D/g, '');
         }
 
-        if (out === v) return;
+        if (out === field.value) return;
         field.value = out;
-        // Put the cursor back after the same number of digits
         digitsBefore = Math.min(digitsBefore, digits.length);
         var pos = 0, seen = 0;
         while (pos < out.length && seen < digitsBefore) {
             if (/\d/.test(out.charAt(pos))) seen++;
             pos++;
         }
-        if (digitsBefore === 0 && plus) pos = 1;
         try { field.setSelectionRange(pos, pos); } catch (e) {}
     }
 
+    /* Country picker: closed it shows flag + code only; open, the country names too.
+       Changing country re-checks the number and updates the example placeholder. */
+    function initCountryPicker(form) {
+        var sel = form.elements.country;
+        var phone = form.elements.phone;
+        if (!sel || !phone) return;
+        var labels = Array.prototype.map.call(sel.options, function (o) { return o.text; });
+        var compact = function () {
+            Array.prototype.forEach.call(sel.options, function (o, i) {
+                o.text = o.selected ? labels[i].split(' ').slice(0, 2).join(' ') : labels[i];
+            });
+        };
+        var full = function () { Array.prototype.forEach.call(sel.options, function (o, i) { o.text = labels[i]; }); };
+        sel.addEventListener('mousedown', full);
+        sel.addEventListener('focus', full);
+        sel.addEventListener('blur', compact);
+        sel.addEventListener('change', function () {
+            compact();
+            phone.placeholder = sel.value === '+91' ? '98565-12919' : 'Phone number';
+            if (phone.value) { tidyPhoneInput(phone); validateField(phone); }
+        });
+        form.addEventListener('reset', function () {
+            setTimeout(function () { compact(); phone.placeholder = '98565-12919'; }, 0);
+        });
+        compact();
+    }
+
     function errorFor(field) {
-        var next = field.nextElementSibling;
+        // The phone box sits inside .phone-field with the country picker
+        var box = field.parentElement && field.parentElement.classList.contains('phone-field') ? field.parentElement : field;
+        var next = box.nextElementSibling;
         return next && next.classList.contains('field-error') ? next : null;
     }
 
@@ -127,8 +170,9 @@
             return false;
         }
 
-        if (field.name === 'phone' && !(patterns.phone.test(value) && validPhone(value))) {
-            showError(field, /^\+(?!91)/.test(value) ? 'Enter a valid number with country code.' : 'Enter a 10-digit mobile number.');
+        if (field.name === 'phone' && !(patterns.phone.test(value) && validPhone(value, phoneCode(field)))) {
+            showError(field, value.charAt(0) === '+' ? 'Pick your country code from the list.'
+                : phoneCode(field) === '+91' ? 'Enter a 10-digit mobile number.' : 'Enter a valid phone number.');
             return false;
         }
 
@@ -220,6 +264,7 @@
         var button = form.querySelector('button[type="submit"]');
         var buttonText = button ? button.textContent : 'Send Your Message';
         var fields = form.querySelectorAll('.field');
+        initCountryPicker(form);
 
         fields.forEach(function (field) {
             if (field.name === 'phone') {

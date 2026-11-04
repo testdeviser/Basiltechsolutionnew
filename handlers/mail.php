@@ -103,16 +103,35 @@ if ($details) {
 }
 
 /* Validate and tidy the phone number (same rules as assets/js/custom.js).
-   Indian mobiles are saved as "+91 9814629413"; other countries as "+<digits>". */
+   The form sends the country code from its picker ("country", e.g. +91) and the
+   number separately: India needs a 10-digit mobile (6-9 first), other countries
+   6-14 digits. Saved as "+91 9856512919" / "+44 7911123456".
+   A page opened before the picker existed sends no country: then any number
+   with 7-15 digits is accepted as typed. */
+$country     = trim($_POST['country'] ?? '');
 $phoneDigits = preg_replace('/\D/', '', $phone);
-$phonePlus   = substr($phone, 0, 1) === '+';
-if (preg_match('/^(?:91|0)?([6-9]\d{4})(\d{5})$/', $phoneDigits, $pm) && !($phonePlus && strlen($phoneDigits) !== 12)) {
-    $phone = '+91 ' . $pm[1] . $pm[2];
-} elseif ($phonePlus && strpos($phoneDigits, '91') !== 0 && strlen($phoneDigits) >= 8 && strlen($phoneDigits) <= 15) {
-    $phone = '+' . $phoneDigits;
+if (preg_match('/^\+\d{1,4}$/', $country)) {
+    if ($country === '+91') {
+        $phoneDigits = preg_replace('/^0+/', '', $phoneDigits);
+        if (strlen($phoneDigits) === 12 && strpos($phoneDigits, '91') === 0) $phoneDigits = substr($phoneDigits, 2);
+        $phoneOk = (bool) preg_match('/^[6-9]\d{9}$/', $phoneDigits);
+    } else {
+        $phoneOk = strlen($phoneDigits) >= 6 && strlen($phoneDigits) <= 14;
+    }
+    $phone = $country . ' ' . $phoneDigits;
 } else {
+    $phonePlus = substr(ltrim($phone), 0, 1) === '+';
+    if ($phonePlus && strpos($phoneDigits, '91') === 0) {
+        $phoneOk = (bool) preg_match('/^91[6-9]\d{9}$/', $phoneDigits);
+        $phone   = '+91 ' . substr($phoneDigits, 2);
+    } else {
+        $phoneOk = strlen($phoneDigits) >= 7 && strlen($phoneDigits) <= 15;
+        $phone   = ($phonePlus ? '+' : '') . $phoneDigits;
+    }
+}
+if (!$phoneOk) {
     http_response_code(400);
-    echo "Please enter a valid 10-digit mobile number, or your number with country code (+).";
+    echo "Please enter a valid phone number.";
     exit;
 }
 

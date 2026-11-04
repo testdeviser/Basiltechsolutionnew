@@ -112,7 +112,7 @@ if (preg_match('/^(?:91|0)?([6-9]\d{4})(\d{5})$/', $phoneDigits, $pm) && !($phon
     $phone = '+' . $phoneDigits;
 } else {
     http_response_code(400);
-    echo "Please enter a 10-digit mobile number, or add the country code with + (e.g. +44 7911 123456).";
+    echo "Please enter a valid 10-digit mobile number, or your number with country code (+).";
     exit;
 }
 

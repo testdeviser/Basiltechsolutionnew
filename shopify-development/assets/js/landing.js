@@ -388,6 +388,7 @@
       },
       // Optional; checked only when something is typed
       website: function (v) { return !v || /^(https?:\/\/)?[^\s\/.]+(\.[^\s\/.]+)+(\/\S*)?$/i.test(v) ? '' : 'Enter a valid website, e.g. store.com'; },
+      industry: function (v) { return v ? '' : 'Please select your industry.'; },
       service: function (v) { return v ? '' : 'Please select a service.'; },
       budget: function (v) { return v ? '' : 'Please select your budget.'; },
       timeline: function (v) { return v ? '' : 'Please select when you would like to start.'; },
@@ -410,6 +411,41 @@
       f.addEventListener('input', function () { if (f.getAttribute('aria-invalid') === 'true') check(f); });
     });
 
+    /* Phone box while typing (same idea as the main site's forms):
+       India (+91): digits only, a leading 0 or pasted 91 is dropped, stops at
+       10 digits and shows as 98565-12919. Other countries: digits and spaces,
+       up to 14 digits. The cursor stays after the same digit. */
+    var phoneInput = form.elements.phone;
+    function tidyPhone() {
+      var v = phoneInput.value;
+      var caret = phoneInput.selectionStart == null ? v.length : phoneInput.selectionStart;
+      var before = v.slice(0, caret).replace(/\D/g, '').length;
+      var digits = v.replace(/\D/g, '');
+      var out;
+      if (!form.elements.country || form.elements.country.value === '+91') {
+        var zeros = digits.match(/^0*/)[0].length;
+        digits = digits.slice(zeros); before = Math.max(0, before - zeros);
+        if (digits.length > 10 && digits.indexOf('91') === 0) { digits = digits.slice(2); before = Math.max(0, before - 2); }
+        digits = digits.slice(0, 10);
+        out = digits.length > 5 ? digits.slice(0, 5) + '-' + digits.slice(5) : digits;
+      } else {
+        out = ''; var count = 0, rest = v.replace(/[^\d ]/g, '');
+        for (var i = 0; i < rest.length && count < 14; i++) {
+          var c = rest.charAt(i);
+          if (c === ' ') { if (out && out.slice(-1) !== ' ') out += ' '; continue; }
+          out += c; count++;
+        }
+        digits = out.replace(/\D/g, '');
+      }
+      if (out === v) return;
+      phoneInput.value = out;
+      before = Math.min(before, digits.length);
+      var pos = 0, seen = 0;
+      while (pos < out.length && seen < before) { if (/\d/.test(out.charAt(pos))) seen++; pos++; }
+      try { phoneInput.setSelectionRange(pos, pos); } catch (err) {}
+    }
+    phoneInput.addEventListener('input', tidyPhone);
+
     var country = form.elements.country;
     if (country) {
       // Closed dropdown shows flag + code only; the open list shows the country names too
@@ -425,10 +461,13 @@
       country.addEventListener('change', function () {
         compact();
         var p = form.elements.phone;
-        var desk = country.value === '+91' ? '98765 43210' : 'Phone number';
+        var india = country.value === '+91';
+        var desk = india ? '98565-12919' : 'Phone number';
+        var mob = india ? '98565-12919 *' : 'Phone number *';
         p.setAttribute('data-ph-desktop', desk);
-        if (!phoneMQ.matches) p.placeholder = desk;
-        if (p.value) check(p);
+        p.setAttribute('data-ph-mobile', mob);
+        p.placeholder = phoneMQ.matches ? mob : desk;
+        if (p.value) { tidyPhone(); check(p); }
       });
       country.addEventListener('blur', compact);
       compact();

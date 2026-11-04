@@ -26,7 +26,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
     rel="stylesheet" />
-  <link href="../assets/css/styles.css?v=8.3" rel="stylesheet">
+  <link href="../assets/css/styles.css?v=8.4" rel="stylesheet">
   <!-- Intro loader: switched on before first paint (skipped for reduced motion).
        main.js runs the timeline; the timeout is a safety net if it never loads. -->
   <script>
@@ -39,7 +39,7 @@
     })(document.documentElement);
   </script>
   <script defer="" src="../assets/js/main.js?v=30"></script>
-  <script defer="" src="../assets/js/custom.js?v=7"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
   <script
     type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Your Shopify Store Gets Traffic but No Sales? Here Are 15 Possible Reasons", "description": "Getting Shopify traffic but no sales? Discover 15 reasons visitors aren't buying and learn how to fix conversion, product page and checkout issues.", "datePublished": "2026-10-16", "dateModified": "2026-10-16", "mainEntityOfPage": "https://basiltechsolutions.com/blog/shopify-traffic-but-no-sales/", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
   <script
@@ -1542,12 +1542,12 @@
               </div>
               <div class="field-col">
                 <label class="field-label" for="cf-phone">Phone / WhatsApp <span class="field-req" aria-hidden="true">*</span></label>
-                <input class="field" id="cf-phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel" aria-required="true">
+                <input class="field" id="cf-phone" name="phone" type="tel" placeholder="e.g. +91 98565-12919" maxlength="20" inputmode="tel" autocomplete="tel" aria-required="true">
                 <div class="field-error"></div>
               </div>
             </div>
             <div class="field-col">
-              <label class="field-label" for="cf-service">What Shopify service do you need? <span class="field-req" aria-hidden="true">*</span></label>
+              <label class="field-label" for="cf-service">What Shopify Service Do You Need? <span class="field-req" aria-hidden="true">*</span></label>
               <select class="field" id="cf-service" name="service" aria-required="true">
                 <option value="">Select a Shopify service</option>
                 <option>Shopify Store Design / Redesign</option>
@@ -1563,27 +1563,43 @@
               </select>
               <div class="field-error"></div>
             </div>
-            <div class="field-col">
-              <label class="field-label" for="cf-website">Current Website / Shopify Store URL</label>
-              <input class="field" id="cf-website" name="website" type="text" placeholder="https://yourstore.com (if available)" inputmode="url" autocomplete="url">
-              <div class="field-error"></div>
-            </div>
+            <div class="field-row">
+              <div class="field-col">
+                <label class="field-label" for="cf-industry">Industry <span class="field-req" aria-hidden="true">*</span></label>
+                <select class="field" id="cf-industry" name="industry" aria-required="true">
+                  <option value="">Select your industry</option>
+                  <option>Fashion &amp; Apparel</option>
+                  <option>Beauty &amp; Cosmetics</option>
+                  <option>Health &amp; Wellness</option>
+                  <option>Food &amp; Beverage</option>
+                  <option>Home &amp; Lifestyle</option>
+                  <option>Electronics</option>
+                  <option>Jewellery &amp; Accessories</option>
+                  <option>Other</option>
+                </select>
+                <div class="field-error"></div>
+              </div>
+              <div class="field-col">
+                <label class="field-label" for="cf-website">Website / Shopify Store URL</label>
+                <input class="field" id="cf-website" name="website" type="text" placeholder="yourstore.com" inputmode="url" autocomplete="url">
+                <div class="field-error"></div>
+              </div>
+              </div>
             <div class="field-row">
               <div class="field-col">
                 <label class="field-label" for="cf-budget">Estimated Project Budget <span class="field-req" aria-hidden="true">*</span></label>
                 <select class="field" id="cf-budget" name="budget" aria-required="true">
                   <option value="">Select budget</option>
-                  <option>Under ₹30,000</option>
-                  <option>₹30,000–₹50,000</option>
-                  <option>₹50,000–₹80,000</option>
-                  <option>₹80,000–₹1,25,000</option>
-                  <option>₹1,25,000+</option>
+                  <option>₹30,000–₹80,000</option>
+                  <option>₹80,000–₹1.5 Lakh</option>
+                  <option>₹1.5 Lakh–₹3 Lakh</option>
+                  <option>₹3 Lakh+</option>
                   <option>Not sure yet</option>
                 </select>
                 <div class="field-error"></div>
               </div>
               <div class="field-col">
-                <label class="field-label" for="cf-timeline">When would you like to start? <span class="field-req" aria-hidden="true">*</span></label>
+                <label class="field-label" for="cf-timeline">When Would You Like to Start? <span class="field-req" aria-hidden="true">*</span></label>
                 <select class="field" id="cf-timeline" name="timeline" aria-required="true">
                   <option value="">Select timeline</option>
                   <option>As soon as possible</option>
@@ -1869,12 +1885,12 @@
           </div>
           <div class="field-col">
             <label class="field-label" for="pf-phone">Phone / WhatsApp <span class="field-req" aria-hidden="true">*</span></label>
-            <input class="field" id="pf-phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel" aria-required="true">
+            <input class="field" id="pf-phone" name="phone" type="tel" placeholder="e.g. +91 98565-12919" maxlength="20" inputmode="tel" autocomplete="tel" aria-required="true">
             <div class="field-error"></div>
           </div>
         </div>
         <div class="field-col">
-          <label class="field-label" for="pf-service">What Shopify service do you need? <span class="field-req" aria-hidden="true">*</span></label>
+          <label class="field-label" for="pf-service">What Shopify Service Do You Need? <span class="field-req" aria-hidden="true">*</span></label>
           <select class="field" id="pf-service" name="service" aria-required="true">
             <option value="">Select a Shopify service</option>
             <option>Shopify Store Design / Redesign</option>
@@ -1890,27 +1906,43 @@
           </select>
           <div class="field-error"></div>
         </div>
-        <div class="field-col">
-          <label class="field-label" for="pf-website">Current Website / Shopify Store URL</label>
-          <input class="field" id="pf-website" name="website" type="text" placeholder="https://yourstore.com (if available)" inputmode="url" autocomplete="url">
-          <div class="field-error"></div>
-        </div>
+        <div class="field-row">
+          <div class="field-col">
+            <label class="field-label" for="pf-industry">Industry <span class="field-req" aria-hidden="true">*</span></label>
+            <select class="field" id="pf-industry" name="industry" aria-required="true">
+              <option value="">Select your industry</option>
+              <option>Fashion &amp; Apparel</option>
+              <option>Beauty &amp; Cosmetics</option>
+              <option>Health &amp; Wellness</option>
+              <option>Food &amp; Beverage</option>
+              <option>Home &amp; Lifestyle</option>
+              <option>Electronics</option>
+              <option>Jewellery &amp; Accessories</option>
+              <option>Other</option>
+            </select>
+            <div class="field-error"></div>
+          </div>
+          <div class="field-col">
+            <label class="field-label" for="pf-website">Website / Shopify Store URL</label>
+            <input class="field" id="pf-website" name="website" type="text" placeholder="yourstore.com" inputmode="url" autocomplete="url">
+            <div class="field-error"></div>
+          </div>
+          </div>
         <div class="field-row">
           <div class="field-col">
             <label class="field-label" for="pf-budget">Estimated Project Budget <span class="field-req" aria-hidden="true">*</span></label>
             <select class="field" id="pf-budget" name="budget" aria-required="true">
               <option value="">Select budget</option>
-              <option>Under ₹30,000</option>
-              <option>₹30,000–₹50,000</option>
-              <option>₹50,000–₹80,000</option>
-              <option>₹80,000–₹1,25,000</option>
-              <option>₹1,25,000+</option>
+              <option>₹30,000–₹80,000</option>
+              <option>₹80,000–₹1.5 Lakh</option>
+              <option>₹1.5 Lakh–₹3 Lakh</option>
+              <option>₹3 Lakh+</option>
               <option>Not sure yet</option>
             </select>
             <div class="field-error"></div>
           </div>
           <div class="field-col">
-            <label class="field-label" for="pf-timeline">When would you like to start? <span class="field-req" aria-hidden="true">*</span></label>
+            <label class="field-label" for="pf-timeline">When Would You Like to Start? <span class="field-req" aria-hidden="true">*</span></label>
             <select class="field" id="pf-timeline" name="timeline" aria-required="true">
               <option value="">Select timeline</option>
               <option>As soon as possible</option>

@@ -1288,6 +1288,10 @@ em { font-style: italic; }
 .contact-form { container-type: inline-size; }
 .field-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 12px; }
 .field-col { min-width: 0; position: relative; padding-bottom: 17px; }
+/* Two fields side by side always line up: if one label wraps (narrow screen,
+   big text setting), its label grows and both boxes still start at the same height */
+.field-row > .field-col { display: flex; flex-direction: column; }
+.field-row > .field-col > .field-label { flex: 1 0 auto; }
 @container (max-width: 400px) { .field-row { grid-template-columns: minmax(0, 1fr); } }
 @supports not (container-type: inline-size) {
   @media (max-width: 560px) { .field-row { grid-template-columns: minmax(0, 1fr); } }

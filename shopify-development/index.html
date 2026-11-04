@@ -19,8 +19,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
   <!-- Landing page only: its own stylesheet and script, separate from the main site -->
-  <link rel="stylesheet" href="assets/css/landing.css?v=10.0" id="lp-css" onload="window.lpCssReady=true" onerror="window.lpCssReady=true">
-  <script src="assets/js/landing.js?v=2.6" defer></script>
+  <link rel="stylesheet" href="assets/css/landing.css?v=10.3" id="lp-css" onload="window.lpCssReady=true" onerror="window.lpCssReady=true">
+  <script src="assets/js/landing.js?v=2.9" defer></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -86,51 +86,57 @@
           <h2>Book Free Shopify Consultation</h2>
           <form class="lp-form" action="/handlers/landing-consultation.php" method="POST" id="lpForm" novalidate>
             <div class="lp-form__row">
-              <div class="lp-field"><label for="lp-name">Full Name <span class="lp-req" aria-hidden="true">*</span></label><input id="lp-name" name="name" type="text" autocomplete="name" placeholder="Your full name" data-ph-mobile="Full name *"><span class="lp-field__error"></span></div>
-              <div class="lp-field"><label for="lp-email">Business Email <span class="lp-req" aria-hidden="true">*</span></label><input id="lp-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" data-ph-mobile="Business email *"><span class="lp-field__error"></span></div>
+              <div class="lp-field"><label for="lp-name">Full Name <span class="lp-req" aria-hidden="true">*</span></label><input id="lp-name" name="name" type="text" autocomplete="name" placeholder="Your full name" data-ph-mobile="Full Name *"><span class="lp-field__error"></span></div>
+              <div class="lp-field"><label for="lp-email">Business Email <span class="lp-req" aria-hidden="true">*</span></label><input id="lp-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" data-ph-mobile="Business Email *"><span class="lp-field__error"></span></div>
             </div>
-            <div class="lp-field"><label for="lp-phone">Phone / WhatsApp <span class="lp-req" aria-hidden="true">*</span></label>
-                <div class="lp-phone">
-                  <label class="visually-hidden" for="lp-country">Country code</label>
-                  <select class="lp-phone__code" id="lp-country" name="country">
-                    <option value="+91" data-country="IN" selected>🇮🇳 +91 India</option>
-                    <option value="+1" data-country="US">🇺🇸 +1 United States</option>
-                    <option value="+44" data-country="GB">🇬🇧 +44 United Kingdom</option>
-                    <option value="+1" data-country="CA">🇨🇦 +1 Canada</option>
-                    <option value="+61" data-country="AU">🇦🇺 +61 Australia</option>
-                    <option value="+971" data-country="AE">🇦🇪 +971 United Arab Emirates</option>
-                    <option value="+966" data-country="SA">🇸🇦 +966 Saudi Arabia</option>
-                    <option value="+974" data-country="QA">🇶🇦 +974 Qatar</option>
-                    <option value="+65" data-country="SG">🇸🇬 +65 Singapore</option>
-                    <option value="+64" data-country="NZ">🇳🇿 +64 New Zealand</option>
-                    <option value="+353" data-country="IE">🇮🇪 +353 Ireland</option>
-                    <option value="+49" data-country="DE">🇩🇪 +49 Germany</option>
-                    <option value="+33" data-country="FR">🇫🇷 +33 France</option>
-                    <option value="+31" data-country="NL">🇳🇱 +31 Netherlands</option>
-                    <option value="+27" data-country="ZA">🇿🇦 +27 South Africa</option>
-                  </select>
-                  <input id="lp-phone" name="phone" type="tel" inputmode="tel" maxlength="16" autocomplete="tel-national" placeholder="98765 43210" data-ph-mobile="Phone / WhatsApp *">
+            <div class="lp-form__row lp-form__row--phone">
+              <div class="lp-field"><label for="lp-company">Company / Brand Name</label><input id="lp-company" name="company" type="text" autocomplete="organization" placeholder="Your brand name" data-ph-mobile="Company / Brand Name"><span class="lp-field__error"></span></div>
+              <div class="lp-field"><label for="lp-phone">Phone / WhatsApp <span class="lp-req" aria-hidden="true">*</span></label>
+                  <div class="lp-phone">
+                    <label class="visually-hidden" for="lp-country">Country code</label>
+                    <select class="lp-phone__code" id="lp-country" name="country">
+                      <option value="+91" data-country="IN" selected>🇮🇳 +91 India</option>
+                      <option value="+1" data-country="US">🇺🇸 +1 United States</option>
+                      <option value="+44" data-country="GB">🇬🇧 +44 United Kingdom</option>
+                      <option value="+1" data-country="CA">🇨🇦 +1 Canada</option>
+                      <option value="+61" data-country="AU">🇦🇺 +61 Australia</option>
+                      <option value="+971" data-country="AE">🇦🇪 +971 United Arab Emirates</option>
+                      <option value="+966" data-country="SA">🇸🇦 +966 Saudi Arabia</option>
+                      <option value="+974" data-country="QA">🇶🇦 +974 Qatar</option>
+                      <option value="+65" data-country="SG">🇸🇬 +65 Singapore</option>
+                      <option value="+64" data-country="NZ">🇳🇿 +64 New Zealand</option>
+                      <option value="+353" data-country="IE">🇮🇪 +353 Ireland</option>
+                      <option value="+49" data-country="DE">🇩🇪 +49 Germany</option>
+                      <option value="+33" data-country="FR">🇫🇷 +33 France</option>
+                      <option value="+31" data-country="NL">🇳🇱 +31 Netherlands</option>
+                      <option value="+27" data-country="ZA">🇿🇦 +27 South Africa</option>
+                    </select>
+                    <input id="lp-phone" name="phone" type="tel" inputmode="tel" maxlength="16" autocomplete="tel-national" placeholder="98565-12919" data-ph-mobile="98565-12919 *">
                 </div><span class="lp-field__error"></span></div>
-            <div class="lp-form__row">
-              <div class="lp-field"><label for="lp-company">Company / Brand Name <span class="lp-optional">(optional)</span></label><input id="lp-company" name="company" type="text" autocomplete="organization" placeholder="Your brand name" data-ph-mobile="Company / brand name (optional)"><span class="lp-field__error"></span></div>
-              <div class="lp-field"><label for="lp-website">Website / Store URL <span class="lp-optional">(optional)</span></label><input id="lp-website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourstore.com (if available)" data-ph-mobile="Website / store URL (optional)"><span class="lp-field__error"></span></div>
             </div>
-            <div class="lp-field"><label for="lp-service">What Shopify service do you need? <span class="lp-req" aria-hidden="true">*</span></label>
+            <div class="lp-field"><label for="lp-service">What Shopify Service Do You Need? <span class="lp-req" aria-hidden="true">*</span></label>
                 <select id="lp-service" name="service">
-                  <option value="" data-ph-mobile="Shopify service needed *">Select a Shopify service</option>
+                  <option value="" data-ph-mobile="Shopify Service Needed *">Select a Shopify service</option>
                   <option>Shopify Store Design / Redesign</option><option>Shopify Development / Custom Theme</option><option>Shopify Plus / B2B Development</option><option>Migration to Shopify</option><option>Custom Shopify Apps &amp; Integrations</option><option>Shopify SEO Services</option><option>Google Ads &amp; Meta Ads Management</option><option>Shopify Digital Marketing</option><option>CRO &amp; Ongoing Shopify Support</option><option>Multiple Services / Need Guidance</option>
+              </select><span class="lp-field__error"></span></div>
+            <div class="lp-form__row">
+              <div class="lp-field"><label for="lp-industry">Industry <span class="lp-req" aria-hidden="true">*</span></label>
+                  <select id="lp-industry" name="industry">
+                    <option value="" data-ph-mobile="Industry *">Select your industry</option><option>Fashion &amp; Apparel</option><option>Beauty &amp; Cosmetics</option><option>Health &amp; Wellness</option><option>Food &amp; Beverage</option><option>Home &amp; Lifestyle</option><option>Electronics</option><option>Jewellery &amp; Accessories</option><option>Other</option>
                 </select><span class="lp-field__error"></span></div>
+              <div class="lp-field"><label for="lp-website">Website / Shopify Store URL</label><input id="lp-website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourstore.com" data-ph-mobile="Website / Shopify Store URL"><span class="lp-field__error"></span></div>
+            </div>
             <div class="lp-form__row">
               <div class="lp-field"><label for="lp-budget">Estimated Project Budget <span class="lp-req" aria-hidden="true">*</span></label>
-                <select id="lp-budget" name="budget">
-                  <option value="" data-ph-mobile="Project budget *">Select budget</option><option>Under ₹30,000</option><option>₹30,000–₹50,000</option><option>₹50,000–₹80,000</option><option>₹80,000–₹1,25,000</option><option>₹1,25,000+</option><option>Not sure yet</option>
+                  <select id="lp-budget" name="budget">
+                    <option value="" data-ph-mobile="Project Budget *">Select budget</option><option>₹30,000–₹80,000</option><option>₹80,000–₹1.5 Lakh</option><option>₹1.5 Lakh–₹3 Lakh</option><option>₹3 Lakh+</option><option>Not sure yet</option>
                 </select><span class="lp-field__error"></span></div>
-              <div class="lp-field"><label for="lp-timeline">When would you like to start? <span class="lp-req" aria-hidden="true">*</span></label>
-                <select id="lp-timeline" name="timeline">
-                  <option value="" data-ph-mobile="Start date *">Select timeline</option><option>As soon as possible</option><option>Within 2–4 weeks</option><option>Within 1–3 months</option><option>After 3 months</option><option>Just exploring</option>
+              <div class="lp-field"><label for="lp-timeline">When Would You Like to Start? <span class="lp-req" aria-hidden="true">*</span></label>
+                  <select id="lp-timeline" name="timeline">
+                    <option value="" data-ph-mobile="Start Date *">Select timeline</option><option>As soon as possible</option><option>Within 2–4 weeks</option><option>Within 1–3 months</option><option>After 3 months</option><option>Just exploring</option>
                 </select><span class="lp-field__error"></span></div>
             </div>
-            <div class="lp-field"><label for="lp-message">Tell Us About Your Project <span class="lp-req" aria-hidden="true">*</span></label><textarea id="lp-message" name="message" rows="2" placeholder="What would you like to build, improve, or solve?" data-ph-mobile="Tell us about your project *"></textarea><span class="lp-field__error"></span></div>
+            <div class="lp-field"><label for="lp-message">Tell Us About Your Project <span class="lp-req" aria-hidden="true">*</span></label><textarea id="lp-message" name="message" rows="2" placeholder="What would you like to build, improve, or solve? Share your goals, challenges and any important features." data-ph-mobile="Tell Us About Your Project *"></textarea><span class="lp-field__error"></span></div>
             <!-- Spam trap: hidden from people, bots fill it in -->
             <div class="lp-hp" aria-hidden="true"><label for="lp-company-site">Leave this field empty</label><input id="lp-company-site" name="company_site" type="text" tabindex="-1" autocomplete="off"></div>
             <button type="submit" class="lp-btn lp-btn--primary lp-form__submit">Book Free Consultation <span aria-hidden="true">&rarr;</span></button>

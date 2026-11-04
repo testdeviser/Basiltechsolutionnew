@@ -35,6 +35,62 @@
         return plus && !/^91/.test(digits) && digits.length >= 8 && digits.length <= 15;
     }
 
+    /* While typing in the phone field: keep only digits and a leading +.
+       Typing without a code adds +91 in front: shown as +91 98146-29413 and
+       stops at 10 digits; a leading 0 or a pasted 91 is dropped first.
+       Other countries (start with +) keep their spaces and stop at 15 digits.
+       The cursor stays after the same digit, so editing mid-number works. */
+    function tidyPhoneInput(field) {
+        var v = field.value;
+        var caret = field.selectionStart == null ? v.length : field.selectionStart;
+        var digitsBefore = v.slice(0, caret).replace(/\D/g, '').length;
+        var plus = v.trim().charAt(0) === '+';
+        var digits = v.replace(/\D/g, '');
+
+        if (!plus && digits) {
+            // Indian number typed without a code: drop leading 0s or a pasted 91,
+            // then put +91 in front (the cursor moves with it)
+            var zeros = digits.match(/^0*/)[0].length;
+            digits = digits.slice(zeros); digitsBefore = Math.max(0, digitsBefore - zeros);
+            if (digits.length > 10 && digits.indexOf('91') === 0) {
+                digits = digits.slice(2); digitsBefore = Math.max(0, digitsBefore - 2);
+            }
+            if (digits) { digits = '91' + digits; digitsBefore += 2; plus = true; }
+        }
+
+        var out;
+        if (!plus || digits.indexOf('91') === 0) {
+            // India: [+91 ]98146-29413
+            var cc = plus ? '91' : '';
+            var local = digits.slice(cc.length, cc.length + 10);
+            digits = cc + local;
+            out = (plus ? '+91' + (local ? ' ' : '') : '') +
+                  (local.length > 5 ? local.slice(0, 5) + '-' + local.slice(5) : local);
+        } else {
+            // Other countries: keep the visitor's spacing, max 15 digits
+            out = '+';
+            var count = 0, rest = v.replace(/[^\d ]/g, '');
+            for (var i = 0; i < rest.length && count < 15; i++) {
+                var c = rest.charAt(i);
+                if (c === ' ') { if (out.length > 1 && out.slice(-1) !== ' ') out += ' '; continue; }
+                out += c; count++;
+            }
+            digits = out.replace(/\D/g, '');
+        }
+
+        if (out === v) return;
+        field.value = out;
+        // Put the cursor back after the same number of digits
+        digitsBefore = Math.min(digitsBefore, digits.length);
+        var pos = 0, seen = 0;
+        while (pos < out.length && seen < digitsBefore) {
+            if (/\d/.test(out.charAt(pos))) seen++;
+            pos++;
+        }
+        if (digitsBefore === 0 && plus) pos = 1;
+        try { field.setSelectionRange(pos, pos); } catch (e) {}
+    }
+
     function errorFor(field) {
         var next = field.nextElementSibling;
         return next && next.classList.contains('field-error') ? next : null;
@@ -72,7 +128,7 @@
         }
 
         if (field.name === 'phone' && !(patterns.phone.test(value) && validPhone(value))) {
-            showError(field, 'Please enter a 10-digit mobile number, or add the country code with + (e.g. +44 7911 123456).');
+            showError(field, /^\+(?!91)/.test(value) ? 'Enter a valid number with country code.' : 'Enter a 10-digit mobile number.');
             return false;
         }
 
@@ -166,6 +222,16 @@
         var fields = form.querySelectorAll('.field');
 
         fields.forEach(function (field) {
+            if (field.name === 'phone') {
+                // Filter as they type; only clear an error mid-typing, show it on leaving the field
+                field.addEventListener('input', function () {
+                    tidyPhoneInput(field);
+                    if (field.getAttribute('aria-invalid') === 'true') validateField(field);
+                });
+                field.addEventListener('blur', function () { if (field.value.trim()) validateField(field); });
+                field.addEventListener('change', function () { tidyPhoneInput(field); validateField(field); });
+                return;
+            }
             field.addEventListener('input', function () { validateField(field); });
             field.addEventListener('change', function () { validateField(field); });
         });

@@ -155,13 +155,11 @@ try {
         'Phone / WhatsApp'   => $fullPhone,
         'Company / Brand'    => $business,
         'Website'            => $website,
+        'Industry'           => $industry,
         'Service needed'     => $service,
         'Budget'             => $budget,
         'Start timeline'     => $timeline,
     ];
-    if ($isOldForm) {
-        $rows['Industry'] = $industry;   // only the old form asks for it
-    }
     $table = '';
     foreach ($rows as $label => $value) {
         $table .= '<tr><td style="padding:8px 14px 8px 0;color:#6B7084;white-space:nowrap;vertical-align:top">'
@@ -182,8 +180,8 @@ try {
         "New free consultation request (Google Ads landing page)\n\n" .
         "Name: $name\nEmail: $email\nPhone / WhatsApp: $fullPhone\n" .
         "Company / Brand: " . ($business ?: '-') . "\nWebsite: " . ($website ?: '-') . "\n" .
-        "Service needed: $service\nBudget: " . ($budget ?: '-') . "\nStart timeline: " . ($timeline ?: '-') . "\n" .
-        ($isOldForm ? "Industry: $industry\n" : '') . "\n" .
+        "Industry: " . ($industry ?: '-') . "\n" .
+        "Service needed: $service\nBudget: " . ($budget ?: '-') . "\nStart timeline: " . ($timeline ?: '-') . "\n\n" .
         "Message:\n" . ($message ?: '-') . "\n\nPage: " . ($pageUrl ?: '-');
 
     $mail->send();

@@ -86,10 +86,10 @@
           <h2>Book Free Shopify Consultation</h2>
           <form class="lp-form" action="/handlers/landing-consultation.php" method="POST" id="lpForm" novalidate>
             <div class="lp-form__row">
-              <div class="lp-field"><label for="lp-name">Full Name *</label><input id="lp-name" name="name" type="text" autocomplete="name" placeholder="Your full name" data-ph-mobile="Full name *"><span class="lp-field__error"></span></div>
-              <div class="lp-field"><label for="lp-email">Business Email *</label><input id="lp-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" data-ph-mobile="Business email *"><span class="lp-field__error"></span></div>
+              <div class="lp-field"><label for="lp-name">Full Name <span class="lp-req" aria-hidden="true">*</span></label><input id="lp-name" name="name" type="text" autocomplete="name" placeholder="Your full name" data-ph-mobile="Full name *"><span class="lp-field__error"></span></div>
+              <div class="lp-field"><label for="lp-email">Business Email <span class="lp-req" aria-hidden="true">*</span></label><input id="lp-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" data-ph-mobile="Business email *"><span class="lp-field__error"></span></div>
             </div>
-            <div class="lp-field"><label for="lp-phone">Phone / WhatsApp *</label>
+            <div class="lp-field"><label for="lp-phone">Phone / WhatsApp <span class="lp-req" aria-hidden="true">*</span></label>
                 <div class="lp-phone">
                   <label class="visually-hidden" for="lp-country">Country code</label>
                   <select class="lp-phone__code" id="lp-country" name="country">
@@ -115,22 +115,22 @@
               <div class="lp-field"><label for="lp-company">Company / Brand Name <span class="lp-optional">(optional)</span></label><input id="lp-company" name="company" type="text" autocomplete="organization" placeholder="Your brand name" data-ph-mobile="Company / brand name (optional)"><span class="lp-field__error"></span></div>
               <div class="lp-field"><label for="lp-website">Website / Store URL <span class="lp-optional">(optional)</span></label><input id="lp-website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourstore.com (if available)" data-ph-mobile="Website / store URL (optional)"><span class="lp-field__error"></span></div>
             </div>
-            <div class="lp-field"><label for="lp-service">What Shopify service do you need? *</label>
+            <div class="lp-field"><label for="lp-service">What Shopify service do you need? <span class="lp-req" aria-hidden="true">*</span></label>
                 <select id="lp-service" name="service">
                   <option value="" data-ph-mobile="Shopify service needed *">Select a Shopify service</option>
                   <option>Shopify Store Design / Redesign</option><option>Shopify Development / Custom Theme</option><option>Shopify Plus / B2B Development</option><option>Migration to Shopify</option><option>Custom Shopify Apps &amp; Integrations</option><option>Shopify SEO Services</option><option>Google Ads &amp; Meta Ads Management</option><option>Shopify Digital Marketing</option><option>CRO &amp; Ongoing Shopify Support</option><option>Multiple Services / Need Guidance</option>
                 </select><span class="lp-field__error"></span></div>
             <div class="lp-form__row">
-              <div class="lp-field"><label for="lp-budget">Estimated Project Budget *</label>
+              <div class="lp-field"><label for="lp-budget">Estimated Project Budget <span class="lp-req" aria-hidden="true">*</span></label>
                 <select id="lp-budget" name="budget">
                   <option value="" data-ph-mobile="Project budget *">Select budget</option><option>Under ₹30,000</option><option>₹30,000–₹50,000</option><option>₹50,000–₹80,000</option><option>₹80,000–₹1,25,000</option><option>₹1,25,000+</option><option>Not sure yet</option>
                 </select><span class="lp-field__error"></span></div>
-              <div class="lp-field"><label for="lp-timeline">When would you like to start?</label>
+              <div class="lp-field"><label for="lp-timeline">When would you like to start? <span class="lp-req" aria-hidden="true">*</span></label>
                 <select id="lp-timeline" name="timeline">
-                  <option value="" data-ph-mobile="Start date (optional)">Select timeline</option><option>As soon as possible</option><option>Within 2–4 weeks</option><option>Within 1–3 months</option><option>After 3 months</option><option>Just exploring</option>
+                  <option value="" data-ph-mobile="Start date *">Select timeline</option><option>As soon as possible</option><option>Within 2–4 weeks</option><option>Within 1–3 months</option><option>After 3 months</option><option>Just exploring</option>
                 </select><span class="lp-field__error"></span></div>
             </div>
-            <div class="lp-field"><label for="lp-message">Tell Us About Your Project *</label><textarea id="lp-message" name="message" rows="2" placeholder="What would you like to build, improve, or solve?" data-ph-mobile="Tell us about your project *"></textarea><span class="lp-field__error"></span></div>
+            <div class="lp-field"><label for="lp-message">Tell Us About Your Project <span class="lp-req" aria-hidden="true">*</span></label><textarea id="lp-message" name="message" rows="2" placeholder="What would you like to build, improve, or solve?" data-ph-mobile="Tell us about your project *"></textarea><span class="lp-field__error"></span></div>
             <!-- Spam trap: hidden from people, bots fill it in -->
             <div class="lp-hp" aria-hidden="true"><label for="lp-company-site">Leave this field empty</label><input id="lp-company-site" name="company_site" type="text" tabindex="-1" autocomplete="off"></div>
             <button type="submit" class="lp-btn lp-btn--primary lp-form__submit">Book Free Consultation <span aria-hidden="true">&rarr;</span></button>

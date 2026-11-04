@@ -350,6 +350,7 @@ html.lp-locked { overflow: hidden; }
 }
 .lp-form-card__badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(18,166,106,.18); }
 .lp-optional { font-weight: 500; color: var(--muted); }
+.lp-req { color: #E5484D; font-weight: 700; }
 
 /* Phone with a fixed +91 prefix */
 .lp-phone { display: flex; }

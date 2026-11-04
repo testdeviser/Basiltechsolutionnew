@@ -390,6 +390,7 @@
       website: function (v) { return !v || /^(https?:\/\/)?[^\s\/.]+(\.[^\s\/.]+)+(\/\S*)?$/i.test(v) ? '' : 'Enter a valid website, e.g. store.com'; },
       service: function (v) { return v ? '' : 'Please select a service.'; },
       budget: function (v) { return v ? '' : 'Please select your budget.'; },
+      timeline: function (v) { return v ? '' : 'Please select when you would like to start.'; },
       message: function (v) { return v ? '' : 'Please tell us a little about your project.'; }
     };
 

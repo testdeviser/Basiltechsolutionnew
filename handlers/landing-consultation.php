@@ -69,7 +69,7 @@ $business = $company !== '' ? $company : $store;
 /* ---------- Validation (mirrors landing.js) ---------- */
 $missing = $isOldForm
     ? ($name === '' || $email === '' || $phone === '' || $industry === '' || $service === '')
-    : ($name === '' || $email === '' || $phone === '' || $service === '' || $budget === '' || $message === '');
+    : ($name === '' || $email === '' || $phone === '' || $service === '' || $budget === '' || $timeline === '' || $message === '');
 if ($missing) {
     http_response_code(400);
     echo 'Please fill in all required fields.';

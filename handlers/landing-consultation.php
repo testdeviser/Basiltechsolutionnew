@@ -96,9 +96,9 @@ if (preg_match('/[\r\n]/', $name . $email)) {
     exit;
 }
 
-// Indian mobiles as "+91 98146 29413" (same as the main contact form)
+// Indian mobiles as "+91 9814629413" (same as the main contact form)
 $fullPhone = $country === '+91'
-    ? '+91 ' . substr($digits, 0, 5) . ' ' . substr($digits, 5)
+    ? '+91 ' . $digits
     : $country . ' ' . $digits;
 
 /* Each field has its own sheet column (see google-sheet.php; shared with the main contact form) */

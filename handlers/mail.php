@@ -103,11 +103,11 @@ if ($details) {
 }
 
 /* Validate and tidy the phone number (same rules as assets/js/custom.js).
-   Indian mobiles are saved as "+91 98146 29413"; other countries as "+<digits>". */
+   Indian mobiles are saved as "+91 9814629413"; other countries as "+<digits>". */
 $phoneDigits = preg_replace('/\D/', '', $phone);
 $phonePlus   = substr($phone, 0, 1) === '+';
 if (preg_match('/^(?:91|0)?([6-9]\d{4})(\d{5})$/', $phoneDigits, $pm) && !($phonePlus && strlen($phoneDigits) !== 12)) {
-    $phone = '+91 ' . $pm[1] . ' ' . $pm[2];
+    $phone = '+91 ' . $pm[1] . $pm[2];
 } elseif ($phonePlus && strpos($phoneDigits, '91') !== 0 && strlen($phoneDigits) >= 8 && strlen($phoneDigits) <= 15) {
     $phone = '+' . $phoneDigits;
 } else {

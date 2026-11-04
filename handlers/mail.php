@@ -17,6 +17,44 @@ require __DIR__ . '/db-config.php';
 /* Google Sheet lead log (same sheet as the Shopify development landing page) */
 require __DIR__ . '/google-sheet.php';
 
+/* db-config.php turns error display on; keep PHP warnings out of the reply text */
+ini_set('display_errors', 0);
+
+/*
+ * Wrappers around google-sheet.php, so this form keeps working even if the
+ * server has an older copy of that file (e.g. one without lp_page_url()).
+ * A sheet problem is logged and never stops the email or the database.
+ */
+function mail_page_url() {
+    if (function_exists('lp_page_url')) {
+        return lp_page_url();
+    }
+    $url = trim((string) ($_POST['page_url'] ?? ''));
+    if ($url === '') {
+        $url = trim((string) ($_SERVER['HTTP_REFERER'] ?? ''));
+    }
+    return substr($url, 0, 600);
+}
+
+function mail_finish_reply() {
+    if (function_exists('lp_finish_reply')) {
+        lp_finish_reply();
+    } elseif (function_exists('fastcgi_finish_request')) {
+        fastcgi_finish_request();
+    }
+}
+
+function mail_push_to_sheet(array $lead) {
+    try {
+        if (!function_exists('lp_push_to_sheet')) {
+            throw new RuntimeException('lp_push_to_sheet() missing: upload handlers/google-sheet.php');
+        }
+        lp_push_to_sheet($lead);
+    } catch (Throwable $e) {
+        error_log('Lead sheet error (mail.php): ' . $e->getMessage());
+    }
+}
+
 
 $name     = trim($_POST['name'] ?? '');
 $email    = trim($_POST['email'] ?? '');
@@ -96,7 +134,7 @@ $sheetLead = [
     'service'  => $service,
     'business' => $company,
     'message'  => $sheetMessage,
-    'page_url' => lp_page_url(),
+    'page_url' => mail_page_url(),
 ];
 
 /* Send mail */
@@ -179,9 +217,22 @@ try {
     $mail->AltBody = $text . "Project details: $message";
 
     $mail->send();
-	
+
+    /*
+     * Same order as landing-consultation.php (whose leads reach the sheet):
+     * confirm to the visitor, then the Google Sheet, then the database.
+     * Each step is wrapped so a problem in one never stops the others.
+     */
+    echo "Message sent successfully.";
+    mail_finish_reply();
+    mail_push_to_sheet($sheetLead + ['email_status' => 'Sent']);
+
 	/* Save to database */
     try {
+
+        if (!isset($pdo)) {
+            throw new RuntimeException('no database connection');
+        }
 
         $stmt = $pdo->prepare("
             INSERT INTO basil_contact_form_entries
@@ -198,21 +249,13 @@ try {
             ':message'  => $storedMessage
         ]);
 
-        echo "Message sent successfully.";
+    } catch (Throwable $e) {
 
-    } catch (PDOException $e) {
-
+        // Email was already sent, so the visitor has already been told it worked
         error_log(
             'Database Error: ' . $e->getMessage()
         );
-
-        // Email was already sent, so don't tell the user
-        // that the entire submission failed.
-        echo "Message sent successfully.";
     }
-
-    lp_finish_reply();
-    lp_push_to_sheet($sheetLead + ['email_status' => 'Sent']);
 
 
 } catch (Exception $e) {
@@ -226,8 +269,8 @@ try {
     echo "Unable to send your message. Please try again later.";
 
     // Keep the lead even though the email failed
-    lp_finish_reply();
-    lp_push_to_sheet($sheetLead + ['email_status' => 'Failed']);
+    mail_finish_reply();
+    mail_push_to_sheet($sheetLead + ['email_status' => 'Failed']);
 }
 
 ?>

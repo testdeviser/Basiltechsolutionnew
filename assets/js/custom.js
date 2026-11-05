@@ -258,6 +258,56 @@
     }
 
     /* Contact form + pop-up form -> handlers/mail.php */
+    /* Chip groups (e.g. "When would you like to start?"): one radio must be picked */
+    function validateGroup(group) {
+        var ok = !!group.querySelector('input:checked');
+        var error = group.querySelector('.field-error');
+        group.setAttribute('aria-invalid', ok ? 'false' : 'true');
+        if (error) {
+            error.textContent = ok ? '' : 'Please choose when you would like to start.';
+            error.style.display = ok ? 'none' : 'block';
+        }
+        return ok;
+    }
+
+    /* Budget slider (₹30K to ₹3L+), sent in the hidden "budget" field. The track
+       is split in three equal parts, matching the marks: ₹30K–1.5L, ₹1.5L–3L,
+       then the last third is ₹3L+. Amounts move in ₹10,000 steps and are sent
+       as e.g. "₹1,20,000" or "₹3,00,000+". Same as the Google Ads landing page. */
+    function initBudgetSlider(form) {
+        var range = form.querySelector('[data-budget-range]');
+        if (!range) return;
+        var shown = form.querySelector('[data-budget-value]');
+        var hint = form.querySelector('[data-budget-hint]');
+        var hidden = form.elements.budget;
+        var third = 100 / 3;
+        var amountAt = function (pos) {
+            if (pos > 2 * third) return null; // ₹3L+
+            var a = pos <= third ? 30000 + (pos / third) * 120000 : 150000 + ((pos - third) / third) * 150000;
+            return Math.round(a / 10000) * 10000;
+        };
+        var hintFor = function (a) {
+            if (a === null) return 'Shopify Plus or large project';
+            if (a < 80000) return 'Starter or quick fixes';
+            if (a < 150000) return 'Custom theme or redesign';
+            return 'Advanced build or migration';
+        };
+        var paint = function () {
+            var pos = +range.value;
+            var a = amountAt(pos);
+            var text = a === null ? '₹3,00,000+' : '₹' + a.toLocaleString('en-IN');
+            range.style.setProperty('--pct', pos + '%');
+            hidden.value = text;
+            shown.textContent = text;
+            hint.textContent = hintFor(a);
+            range.setAttribute('aria-valuetext', text);
+        };
+        range.addEventListener('input', paint);
+        range.addEventListener('change', paint);
+        form.addEventListener('reset', function () { setTimeout(paint, 0); });
+        paint();
+    }
+
     function initEnquiryForm(form, messageBox) {
         if (!form) return;
 
@@ -265,6 +315,18 @@
         var buttonText = button ? button.textContent : 'Send Your Message';
         var fields = form.querySelectorAll('.field');
         initCountryPicker(form);
+        var groups = form.querySelectorAll('[data-group]');
+        initBudgetSlider(form);
+        groups.forEach(function (group) {
+            group.addEventListener('change', function () { validateGroup(group); });
+        });
+        form.addEventListener('reset', function () {
+            groups.forEach(function (group) {
+                group.removeAttribute('aria-invalid');
+                var error = group.querySelector('.field-error');
+                if (error) { error.textContent = ''; error.style.display = 'none'; }
+            });
+        });
 
         fields.forEach(function (field) {
             if (field.name === 'phone') {
@@ -292,6 +354,15 @@
                 if (!validateField(field)) {
                     valid = false;
                     if (!firstInvalid) firstInvalid = field;
+                }
+            });
+            groups.forEach(function (group) {
+                if (!validateGroup(group)) {
+                    valid = false;
+                    // jump to whichever problem comes first on screen
+                    if (!firstInvalid || (group.compareDocumentPosition(firstInvalid) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+                        firstInvalid = group.querySelector('input');
+                    }
                 }
             });
 

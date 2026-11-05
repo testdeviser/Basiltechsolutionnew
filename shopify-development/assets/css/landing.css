@@ -1706,3 +1706,224 @@ html.lp-at-end .lp-fab, html.lp-at-end .lp-wa-float { opacity: 0; visibility: hi
 /* v10.3 — Company + Phone row: phone column wider so the number fits beside the country picker */
 .lp-form__row--phone { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
 @media (max-width: 575px) { .lp-form__row--phone { grid-template-columns: minmax(0, 1fr); } }
+
+
+/* =====================================================================
+   v11.0 — Consultation form: Estimated Budget is a slider (₹30K to ₹3L+),
+   Company field removed, Phone sits beside Website. Scoped to #lpForm.lpf.
+   ===================================================================== */
+#lpForm.lpf .lpf-label {
+  display: block; padding: 0; margin: 0 0 2px;
+  font-size: 13.5px; font-weight: 600; line-height: 1.6; color: var(--ink);
+}
+#lpForm.lpf .lpf-budget__value { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; min-height: 34px; }
+#lpForm.lpf .lpf-budget__value strong { font-size: 22px; font-weight: 800; letter-spacing: -.01em; color: var(--blue); }
+#lpForm.lpf .lpf-budget__value span { font-size: 13px; color: var(--muted); text-align: right; }
+#lpForm.lpf .lpf-range {
+  -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 6px; margin: 8px 0;
+  padding: 0; border: 0; border-radius: 99px; outline: none; cursor: pointer; box-shadow: none;
+  background: linear-gradient(to right, var(--blue-2) var(--pct, 0%), var(--line-blue) var(--pct, 0%));
+}
+#lpForm.lpf .lpf-range::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none; width: 22px; height: 22px; border-radius: 50%;
+  background: #fff; border: 5px solid var(--blue-2); box-shadow: 0 2px 8px rgba(47, 73, 184, .35);
+}
+#lpForm.lpf .lpf-range::-moz-range-thumb { width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 5px solid var(--blue-2); }
+#lpForm.lpf .lpf-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px rgba(110, 139, 255, .3); }
+#lpForm.lpf .lpf-ticks { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--muted); }
+
+/* Phone (with country picker) gets the wider column next to Website */
+#lpForm.lpf .lp-form__row--phone-first { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+@media (max-width: 575px) { #lpForm.lpf .lp-form__row--phone-first { grid-template-columns: minmax(0, 1fr); } }
+
+/* Narrow form card (small laptops ~1024px): Name/Email and Phone/Website stack
+   so the email and number placeholders aren't cut off */
+#consult { container-type: inline-size; }
+@container (max-width: 470px) {
+  #lpForm.lpf .lp-form__row--name-email,
+  #lpForm.lpf .lp-form__row--phone-first,
+  #lpForm.lpf .lp-form__row--industry-time { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}
+
+
+/* =====================================================================
+   v11.1 — "Trusted by" client logos under the hero (our 6 case studies).
+   Grey silhouettes, slow auto-scroll that pauses on hover.
+   About 6 logos visible on desktop, 3 on phones.
+   ===================================================================== */
+.lp-clients { padding: 34px 0 10px; }
+.lp-clients__title { margin-bottom: 14px; }
+.lp-clients__title strong { font-weight: 700; color: var(--blue); }
+.lp-clients__marquee {
+  position: relative; overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+          mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+}
+.lp-clients__track {
+  display: flex; align-items: center; width: 200%; margin: 0; padding: 0; list-style: none;
+  animation: lp-clients-scroll 42s linear infinite;
+}
+.lp-clients__marquee:hover .lp-clients__track,
+.lp-clients__marquee:focus-within .lp-clients__track { animation-play-state: paused; }
+@keyframes lp-clients-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+.lp-clients__item { flex: 0 0 calc(100% / 12); display: flex; align-items: center; justify-content: center; height: 64px; padding: 0 14px; }
+.lp-clients__item img, .lp-clients__mark {
+  display: block; max-width: 100%;
+  /* every logo becomes the same soft grey, whatever its own colour */
+  filter: brightness(0) opacity(.42);
+  transition: filter .25s ease;
+}
+.lp-clients__item:hover img, .lp-clients__item:hover .lp-clients__mark { filter: brightness(0) opacity(.7); }
+.lp-clients__item img { height: 22px; width: auto; object-fit: contain; }
+.lp-clients__item--bladnoch img { height: 50px; }
+.lp-clients__item--nume-hair img { height: 17px; }
+.lp-clients__item--gymshark img { height: 20px; }
+.lp-clients__item--my-lash-store img { height: 36px; }
+.lp-clients__item--live-ultimate img { height: 19px; }
+.lp-clients__mark { display: inline-flex; align-items: center; gap: 7px; }
+.lp-clients__mark img { height: 26px; filter: none; }
+.lp-clients__word { font: 800 25px/1 var(--font); letter-spacing: .02em; color: #000; }
+
+@media (max-width: 767px) {
+  .lp-clients { padding: 26px 0 6px; }
+  .lp-clients__track { width: 400%; animation-duration: 30s; }   /* 3 logos on screen */
+  .lp-clients__item { height: 56px; padding: 0 10px; }
+  .lp-clients__item--bladnoch img { height: 42px; }
+  .lp-clients__item--my-lash-store img { height: 30px; }
+  .lp-clients__word { font-size: 21px; }
+  .lp-clients__mark img { height: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp-clients__track { animation: none; width: 100%; flex-wrap: wrap; justify-content: center; }
+  .lp-clients__item { flex-basis: auto; }
+  .lp-clients__item[aria-hidden="true"] { display: none; }
+  .lp-clients__marquee { -webkit-mask-image: none; mask-image: none; }
+}
+
+
+/* =====================================================================
+   v11.2 — Hero trust badges (replaces "Why choose us"), after the services
+   row: Shopify Plus Partner | Google Reviews 4.9 | Upwork Top Rated Plus | ISO 9001.
+   One row with thin dividers on desktop/tablet, 2 x 2 on phones.
+   ===================================================================== */
+.lp-trust {
+  list-style: none; margin: 26px 0 0; padding: 0;
+  display: flex; align-items: center; flex-wrap: nowrap;
+}
+.lp-trust__item {
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 5px;
+  padding: 0 18px; min-height: 52px; border-left: 1px solid var(--line);
+}
+.lp-trust__item:first-child { padding-left: 0; border-left: 0; }
+.lp-trust__item:last-child { padding-right: 0; }
+.lp-trust__logo { display: block; width: auto; object-fit: contain; }
+.lp-trust__logo--plus { height: 24px; }
+.lp-trust__logo--upwork { height: 30px; }
+.lp-trust__logo--iso { height: 44px; }
+.lp-trust__sub { font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); line-height: 1.2; white-space: nowrap; }
+.lp-trust__item--iso { flex-direction: row; align-items: center; gap: 9px; }
+.lp-trust__sub--side { color: var(--ink); letter-spacing: .04em; }
+.lp-trust__g { display: inline-flex; align-items: center; gap: 7px; }
+.lp-trust__g .lp-gicon { width: 22px; height: 22px; }
+.lp-trust__name { font-size: 15px; font-weight: 800; color: var(--ink); white-space: nowrap; }
+.lp-trust__item--google .lp-trust__sub { text-transform: none; letter-spacing: 0; font-weight: 600; font-size: 12px; color: var(--text); }
+.lp-trust__stars { color: var(--star); letter-spacing: 1px; font-size: 12.5px; }
+
+/* Narrower desktops: slightly smaller so the four still fit on one line */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .lp-trust__item { padding: 0 12px; }
+  .lp-trust__logo--plus { height: 20px; }
+  .lp-trust__logo--upwork { height: 26px; }
+  .lp-trust__logo--iso { height: 38px; }
+  .lp-trust__name { font-size: 13.5px; }
+}
+/* Tablets and phones: the hero text sits under the form; centre the badges */
+@media (max-width: 991px) {
+  .lp-trust { justify-content: center; margin: 4px auto 0; }
+}
+@media (max-width: 575px) {
+  .lp-trust { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 0; width: 100%; max-width: 360px; }
+  .lp-trust__item { align-items: center; padding: 0 10px; border-left: 0; min-height: 48px; text-align: center; }
+  .lp-trust__item:nth-child(even) { border-left: 1px solid var(--line); }
+  .lp-trust__item:first-child { padding-left: 10px; }
+  .lp-trust__item--iso { justify-content: center; }
+  .lp-trust__logo--plus { height: 21px; }
+  .lp-trust__logo--upwork { height: 27px; }
+  .lp-trust__logo--iso { height: 38px; }
+  .lp-trust__name { font-size: 14px; }
+}
+
+
+/* =====================================================================
+   v11.3 — "When Would You Like to Start?" as chips (Industry removed)
+   ===================================================================== */
+#lpForm.lpf .lpf-group { border: 0; padding: 0; min-width: 0; }
+#lpForm.lpf legend.lpf-label { float: none; width: 100%; margin-bottom: 8px; }
+#lpForm.lpf .lpf-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+#lpForm.lpf .lpf-chip { position: relative; display: inline-flex; margin: 0; cursor: pointer; }
+#lpForm.lpf .lpf-chip input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+#lpForm.lpf .lpf-chip span {
+  display: inline-flex; align-items: center; padding: 9px 16px; border-radius: 999px;
+  background: #FDFBF8; border: 1px solid var(--line); color: var(--ink);
+  font: 600 14.5px/1.2 var(--font);
+  transition: background .2s ease, border-color .2s ease, color .2s ease, box-shadow .2s ease;
+}
+#lpForm.lpf .lpf-chip:hover span { border-color: var(--blue-soft); }
+#lpForm.lpf .lpf-chip input:checked + span {
+  background: linear-gradient(135deg, var(--blue-2), var(--blue)); border-color: transparent; color: #fff;
+  box-shadow: 0 8px 18px -8px rgba(47, 73, 184, .8);
+}
+#lpForm.lpf .lpf-chip input:focus-visible + span { outline: 2px solid var(--blue-soft); outline-offset: 2px; }
+#lpForm.lpf .lpf-group[aria-invalid="true"] .lpf-chip span { border-color: #E5484D; }
+@media (max-width: 575px) {
+  #lpForm.lpf .lpf-chip span { padding: 8px 13px; font-size: 14px; }
+}
+
+/* v11.3 — trust row as in the reference: Shopify Plus Partner | Clutch | Trustpilot | Upwork */
+.lp-trust__item--shopify { flex-direction: row; align-items: center; gap: 9px; }
+.lp-trust__bag { height: 34px; width: auto; display: block; }
+.lp-trust__stack { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); line-height: 1.25; }
+.lp-trust__clutch { position: relative; font: 800 25px/1 var(--font); letter-spacing: -.03em; color: #17313B; }
+.lp-trust__clutch-dot { position: absolute; right: -8px; top: 3px; width: 6px; height: 6px; border-radius: 50%; background: #EF4335; }
+.lp-trust__stars--red { color: #EF4335; }
+.lp-trust__item--clutch .lp-trust__sub, .lp-trust__item--tp .lp-trust__sub { text-transform: uppercase; letter-spacing: .02em; font-size: 10.5px; font-weight: 800; color: var(--ink); display: inline-flex; align-items: center; gap: 4px; }
+.lp-trust__tp { display: inline-flex; align-items: center; gap: 4px; font: 700 20px/1 var(--font); letter-spacing: -.02em; color: #191919; }
+.lp-trust__tp-boxes { display: inline-flex; gap: 2px; }
+.lp-trust__tp-box { display: inline-grid; place-items: center; width: 13px; height: 13px; background: #00B67A; }
+@media (min-width: 992px) and (max-width: 1199px) {
+  .lp-trust__clutch { font-size: 21px; }
+  .lp-trust__tp { font-size: 17px; }
+  .lp-trust__bag { height: 28px; }
+  .lp-trust__stack { font-size: 10px; }
+}
+@media (max-width: 575px) {
+  .lp-trust__item--shopify { justify-content: center; }
+  .lp-trust__clutch { font-size: 22px; }
+  .lp-trust__tp { font-size: 18px; }
+}
+.lp-trust__item { flex: none; }
+.lp-trust__logo--upwork { height: 32px; max-width: none; }
+@media (min-width: 992px) and (max-width: 1199px) { .lp-trust__logo--upwork { height: 26px; } }
+#lpForm.lpf fieldset.lpf-group { margin-left: 0; margin-right: 0; margin-bottom: 20px; padding: 0; }
+#lpForm.lpf fieldset.lpf-group > legend { padding: 0; margin-left: 0; }
+
+/* v11.4 — Upwork removed from the banner row: three badges. Phones: Shopify + Clutch, then Trustpilot centred */
+@media (max-width: 575px) {
+  .lp-trust__item:last-child { grid-column: 1 / -1; border-left: 0; padding-top: 2px; }
+}
+
+/* v11.5 — responsive fixes
+   Tablets: 4 client logos on screen (6 was too tight, logos touched) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .lp-clients__track { width: 300%; animation-duration: 36s; }
+}
+/* Narrow form card (~1024px laptops, phones): taller message box so the hint text isn't cut */
+@container (max-width: 470px) {
+  #lpForm.lpf textarea { min-height: 96px; }
+}
+
+/* v11.6 — real Clutch logo */
+.lp-trust__logo--clutch { height: 26px; width: auto; }
+@media (min-width: 992px) and (max-width: 1199px) { .lp-trust__logo--clutch { height: 22px; } }
+@media (max-width: 575px) { .lp-trust__logo--clutch { height: 24px; } }

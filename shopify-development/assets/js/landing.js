@@ -388,28 +388,73 @@
       },
       // Optional; checked only when something is typed
       website: function (v) { return !v || /^(https?:\/\/)?[^\s\/.]+(\.[^\s\/.]+)+(\/\S*)?$/i.test(v) ? '' : 'Enter a valid website, e.g. store.com'; },
-      industry: function (v) { return v ? '' : 'Please select your industry.'; },
       service: function (v) { return v ? '' : 'Please select a service.'; },
       budget: function (v) { return v ? '' : 'Please select your budget.'; },
       timeline: function (v) { return v ? '' : 'Please select when you would like to start.'; },
       message: function (v) { return v ? '' : 'Please tell us a little about your project.'; }
     };
 
-    function check(field) {
-      var rule = rules[field.name];
+    /* Chip groups (e.g. the start-date chips) live in a [data-group] box;
+       ordinary fields in .lp-field. check() takes a field name. */
+    function groupOf(name) { return form.querySelector('[data-group="' + name + '"]'); }
+    function check(name) {
+      if (typeof name !== 'string') name = name.name;
+      var rule = rules[name];
       if (!rule) return true;
-      var msg = rule(field.value.trim());
-      var err = field.closest('.lp-field').querySelector('.lp-field__error');
+      var el = form.elements[name];
+      var msg = rule(String((el && el.value) || '').trim());
+      var group = groupOf(name);
+      var box = group || el.closest('.lp-field');
+      var err = box.querySelector('.lp-field__error');
       if (err) err.textContent = msg;
-      field.setAttribute('aria-invalid', msg ? 'true' : 'false');
+      (group || el).setAttribute('aria-invalid', msg ? 'true' : 'false');
       return !msg;
     }
+    function isInvalid(name) { return (groupOf(name) || form.elements[name]).getAttribute('aria-invalid') === 'true'; }
 
     Object.keys(rules).forEach(function (name) {
+      if (groupOf(name)) {
+        form.addEventListener('change', function (e) { if (e.target.name === name) check(name); });
+        return;
+      }
       var f = form.elements[name];
-      f.addEventListener('change', function () { check(f); });
-      f.addEventListener('input', function () { if (f.getAttribute('aria-invalid') === 'true') check(f); });
+      f.addEventListener('change', function () { check(name); });
+      f.addEventListener('input', function () { if (isInvalid(name)) check(name); });
     });
+
+    /* Budget slider (₹30K to ₹3L+), sent in the hidden "budget" field. The track
+       is split in three equal parts, matching the marks: ₹30K–1.5L, ₹1.5L–3L,
+       then the last third is ₹3L+. Amounts move in ₹10,000 steps and are sent
+       as e.g. "₹1,20,000" or "₹3,00,000+". */
+    var range = $('[data-budget-range]', form);
+    if (range) {
+      var shown = $('[data-budget-value]', form);
+      var hint = $('[data-budget-hint]', form);
+      var hidden = form.elements.budget;
+      var amountAt = function (pos) {
+        var third = 100 / 3;
+        if (pos > 2 * third) return null; // last third: ₹3L+
+        var a = pos <= third ? 30000 + (pos / third) * 120000 : 150000 + ((pos - third) / third) * 150000;
+        return Math.round(a / 10000) * 10000;
+      };
+      var hintFor = function (a) {
+        if (a === null) return 'Shopify Plus or large project';
+        if (a < 80000) return 'Starter or quick fixes';
+        if (a < 150000) return 'Custom theme or redesign';
+        return 'Advanced build or migration';
+      };
+      var paint = function () {
+        var pos = +range.value;
+        var a = amountAt(pos);
+        var text = a === null ? '₹3,00,000+' : '₹' + a.toLocaleString('en-IN');
+        range.style.setProperty('--pct', pos + '%');
+        hidden.value = text; shown.textContent = text; hint.textContent = hintFor(a);
+        range.setAttribute('aria-valuetext', text);
+      };
+      range.addEventListener('input', paint);
+      range.addEventListener('change', paint);
+      paint();
+    }
 
     /* Phone box while typing (same idea as the main site's forms):
        India (+91): digits only, a leading 0 or pasted 91 is dropped, stops at
@@ -467,7 +512,7 @@
         p.setAttribute('data-ph-desktop', desk);
         p.setAttribute('data-ph-mobile', mob);
         p.placeholder = phoneMQ.matches ? mob : desk;
-        if (p.value) { tidyPhone(); check(p); }
+        if (p.value) { tidyPhone(); check('phone'); }
       });
       country.addEventListener('blur', compact);
       compact();
@@ -477,11 +522,20 @@
       e.preventDefault();
       status.hidden = true;
       var firstBad = null;
-      Object.keys(rules).forEach(function (name) {
-        var f = form.elements[name];
-        if (!check(f) && !firstBad) firstBad = f;
+      // Check in on-screen order, so the first problem shown is the one we jump to
+      var boxOf = function (n) { return groupOf(n) || form.elements[n]; };
+      Object.keys(rules).sort(function (a, b) {
+        return boxOf(a).compareDocumentPosition(boxOf(b)) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1;
+      }).forEach(function (name) {
+        if (!check(name) && !firstBad) firstBad = name;
       });
-      if (firstBad) { firstBad.focus(); return; }
+      if (firstBad) {
+        var g = groupOf(firstBad);
+        var target = g ? g.querySelector('input') : form.elements[firstBad];
+        if (g) g.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        target.focus({ preventScroll: !!g });
+        return;
+      }
 
       // /handlers/landing-consultation.php reads every field separately
       var data = new FormData(form);

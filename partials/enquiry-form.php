@@ -18,12 +18,7 @@
               <div class="field-error"></div>
             </div>
           </div>
-          <div class="field-row">
-            <div class="field-col">
-              <label class="field-label" for="<?= $f ?>-company">Company / Brand Name</label>
-              <input class="field" id="<?= $f ?>-company" name="company" type="text" placeholder="Your brand name" autocomplete="organization">
-              <div class="field-error"></div>
-            </div>
+          <div class="field-row field-row--phone">
             <div class="field-col">
               <label class="field-label" for="<?= $f ?>-phone">Phone / WhatsApp <span class="field-req" aria-hidden="true">*</span></label>
               <div class="phone-field">
@@ -49,6 +44,11 @@
               </div>
               <div class="field-error"></div>
             </div>
+            <div class="field-col">
+              <label class="field-label" for="<?= $f ?>-website">Website / Shopify Store URL</label>
+              <input class="field" id="<?= $f ?>-website" name="website" type="text" placeholder="yourstore.com" inputmode="url" autocomplete="url">
+              <div class="field-error"></div>
+            </div>
           </div>
           <div class="field-col">
             <label class="field-label" for="<?= $f ?>-service">What Shopify Service Do You Need? <span class="field-req" aria-hidden="true">*</span></label>
@@ -67,53 +67,22 @@
             </select>
             <div class="field-error"></div>
           </div>
-          <div class="field-row">
-            <div class="field-col">
-              <label class="field-label" for="<?= $f ?>-industry">Industry <span class="field-req" aria-hidden="true">*</span></label>
-              <select class="field" id="<?= $f ?>-industry" name="industry" aria-required="true">
-                <option value="">Select your industry</option>
-                <option>Fashion &amp; Apparel</option>
-                <option>Beauty &amp; Cosmetics</option>
-                <option>Health &amp; Wellness</option>
-                <option>Food &amp; Beverage</option>
-                <option>Home &amp; Lifestyle</option>
-                <option>Electronics</option>
-                <option>Jewellery &amp; Accessories</option>
-                <option>Other</option>
-              </select>
-              <div class="field-error"></div>
+          <div class="field-col field-group" data-group="timeline">
+            <span class="field-label" id="<?= $f ?>-timeline-label">When Would You Like to Start? <span class="field-req" aria-hidden="true">*</span></span>
+            <div class="field-chips" role="radiogroup" aria-labelledby="<?= $f ?>-timeline-label" aria-required="true">
+              <label class="field-chip"><input type="radio" name="timeline" value="As soon as possible"><span>ASAP</span></label>
+              <label class="field-chip"><input type="radio" name="timeline" value="Within 2–4 weeks"><span>2–4 weeks</span></label>
+              <label class="field-chip"><input type="radio" name="timeline" value="Within 1–3 months"><span>1–3 months</span></label>
+              <label class="field-chip"><input type="radio" name="timeline" value="Just exploring"><span>Just exploring</span></label>
             </div>
-            <div class="field-col">
-              <label class="field-label" for="<?= $f ?>-website">Website / Shopify Store URL</label>
-              <input class="field" id="<?= $f ?>-website" name="website" type="text" placeholder="yourstore.com" inputmode="url" autocomplete="url">
-              <div class="field-error"></div>
-            </div>
-            </div>
-          <div class="field-row">
-            <div class="field-col">
-              <label class="field-label" for="<?= $f ?>-budget">Estimated Project Budget <span class="field-req" aria-hidden="true">*</span></label>
-              <select class="field" id="<?= $f ?>-budget" name="budget" aria-required="true">
-                <option value="">Select budget</option>
-                <option>₹30,000–₹80,000</option>
-                <option>₹80,000–₹1.5 Lakh</option>
-                <option>₹1.5 Lakh–₹3 Lakh</option>
-                <option>₹3 Lakh+</option>
-                <option>Not sure yet</option>
-              </select>
-              <div class="field-error"></div>
-            </div>
-            <div class="field-col">
-              <label class="field-label" for="<?= $f ?>-timeline">When Would You Like to Start? <span class="field-req" aria-hidden="true">*</span></label>
-              <select class="field" id="<?= $f ?>-timeline" name="timeline" aria-required="true">
-                <option value="">Select timeline</option>
-                <option>As soon as possible</option>
-                <option>Within 2–4 weeks</option>
-                <option>Within 1–3 months</option>
-                <option>After 3 months</option>
-                <option>Just exploring</option>
-              </select>
-              <div class="field-error"></div>
-            </div>
+            <div class="field-error"></div>
+          </div>
+          <div class="field-col field-budget">
+            <span class="field-label" id="<?= $f ?>-budget-label">Estimated Budget <span class="field-req" aria-hidden="true">*</span></span>
+            <div class="field-budget__value"><strong data-budget-value>₹30,000</strong><span data-budget-hint>Starter or quick fixes</span></div>
+            <input class="field-range" type="range" min="0" max="100" step="1" value="0" data-budget-range aria-labelledby="<?= $f ?>-budget-label" aria-valuetext="₹30,000">
+            <div class="field-ticks" aria-hidden="true"><span>₹30K</span><span>₹1.5L</span><span>₹3L</span><span>₹3L+</span></div>
+            <input type="hidden" name="budget" value="₹30,000">
           </div>
           <div class="field-col">
             <label class="field-label" for="<?= $f ?>-message">Tell Us About Your Project <span class="field-req" aria-hidden="true">*</span></label>

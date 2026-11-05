@@ -1333,6 +1333,45 @@ em { font-style: italic; }
 .contact-form .phone-field__code:focus { border-color: var(--ink-accent); }
 .contact-form .phone-field:has(.field[aria-invalid="true"]) .phone-field__code { border-color: #d93025; }
 @media (max-width: 600px) { .contact-form .phone-field__code { font-size: 16px; } }
+/* Start-date chips + budget slider (Nov 2026, same as the landing page form) */
+.contact-form .field-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.contact-form .field-chip { position: relative; display: inline-flex; margin: 0; cursor: pointer; }
+.contact-form .field-chip input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.contact-form .field-chip span {
+  display: inline-flex; align-items: center; height: 38px; padding: 0 14px; border-radius: 999px;
+  background: #fff; border: 1px solid #D5D9E3; color: var(--ink);
+  font-size: 14px; font-weight: 600; line-height: 1;
+  transition: background .2s ease, border-color .2s ease, color .2s ease, box-shadow .2s ease;
+}
+.contact-form .field-chip:hover span { border-color: #B9BFCC; }
+.contact-form .field-chip input:checked + span { background: var(--ink-accent); border-color: var(--ink-accent); color: #fff; box-shadow: 0 6px 14px -8px rgba(47,73,184,.8); }
+.contact-form .field-chip input:focus-visible + span { outline: 2px solid var(--ink-accent); outline-offset: 2px; }
+.contact-form .field-group[aria-invalid="true"] .field-chip span { border-color: #d93025; }
+
+.contact-form .field-budget__value { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; min-height: 28px; }
+.contact-form .field-budget__value strong { font-size: 20px; font-weight: 800; letter-spacing: -.01em; color: var(--ink-accent); }
+.contact-form .field-budget__value span { font-size: 12.5px; color: #6B7084; text-align: right; }
+.contact-form .field-range {
+  -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 6px; margin: 8px 0 6px;
+  padding: 0; border: 0; border-radius: 99px; outline: none; cursor: pointer;
+  background: linear-gradient(to right, var(--ink-accent) var(--pct, 0%), #E3E7F0 var(--pct, 0%));
+}
+.contact-form .field-range::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none; width: 20px; height: 20px; border-radius: 50%;
+  background: #fff; border: 5px solid var(--ink-accent); box-shadow: 0 2px 6px rgba(47,73,184,.35);
+}
+.contact-form .field-range::-moz-range-thumb { width: 10px; height: 10px; border-radius: 50%; background: #fff; border: 5px solid var(--ink-accent); }
+.contact-form .field-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px rgba(47,73,184,.25); }
+.contact-form .field-ticks { display: flex; justify-content: space-between; font-size: 11px; color: #6B7084; }
+
+/* Phone (with country picker) gets the wider column next to Website */
+.contact-form .field-row--phone { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+@container (max-width: 400px) { .contact-form .field-row--phone { grid-template-columns: minmax(0, 1fr); } }
+@supports not (container-type: inline-size) {
+  @media (max-width: 560px) { .contact-form .field-row--phone { grid-template-columns: minmax(0, 1fr); } }
+}
+@media (max-width: 600px) { .contact-form .field-chip span { height: 36px; padding: 0 12px; font-size: 13.5px; } }
+@media (max-width: 600px) { .contact-form textarea.field { height: 96px; } }
 .contact-form select.field { padding-right: 34px; background-position: right 12px center; color: var(--ink); }
 .contact-form textarea.field { height: 78px; min-height: 64px; padding: 9px 12px; line-height: 1.5; }
 /* Error text sits in the space under its field, so showing it doesn't move the form */

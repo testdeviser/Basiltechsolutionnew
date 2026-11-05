@@ -1742,7 +1742,8 @@ html.lp-at-end .lp-fab, html.lp-at-end .lp-wa-float { opacity: 0; visibility: hi
 @container (max-width: 470px) {
   #lpForm.lpf .lp-form__row--name-email,
   #lpForm.lpf .lp-form__row--phone-first,
-  #lpForm.lpf .lp-form__row--industry-time { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  #lpForm.lpf .lp-form__row--industry-time,
+  #lpForm.lpf .lp-form__row--budget-time { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }
 
 
@@ -1927,3 +1928,12 @@ html.lp-at-end .lp-fab, html.lp-at-end .lp-wa-float { opacity: 0; visibility: hi
 .lp-trust__logo--clutch { height: 26px; width: auto; }
 @media (min-width: 992px) and (max-width: 1199px) { .lp-trust__logo--clutch { height: 22px; } }
 @media (max-width: 575px) { .lp-trust__logo--clutch { height: 24px; } }
+
+/* v11.7 — "Your phone number *" fits beside the country picker on small phones */
+@media (max-width: 767px) {
+  #lpForm.lpf .lp-phone select.lp-phone__code { width: 80px; padding-left: 8px; padding-right: 18px; background-position: right 6px center; }
+  #lpForm.lpf .lp-phone input { padding-left: 10px; padding-right: 8px; }
+}
+@media (max-width: 345px) {
+  #lpForm.lpf .lp-phone input::placeholder { font-size: 13.5px; }
+}

@@ -1372,6 +1372,12 @@ em { font-style: italic; }
 }
 @media (max-width: 600px) { .contact-form .field-chip span { height: 36px; padding: 0 12px; font-size: 13.5px; } }
 @media (max-width: 600px) { .contact-form textarea.field { height: 96px; } }
+/* "Your phone number" fits beside the country picker on the smallest phones */
+@media (max-width: 345px) {
+  .contact-form .phone-field__code { width: 78px; padding-left: 8px; padding-right: 20px; background-position: right 6px center; }
+  .contact-form .phone-field .field { padding-left: 10px; padding-right: 8px; }
+  .contact-form .phone-field .field::placeholder { font-size: 13.5px; }
+}
 .contact-form select.field { padding-right: 34px; background-position: right 12px center; color: var(--ink); }
 .contact-form textarea.field { height: 78px; min-height: 64px; padding: 9px 12px; line-height: 1.5; }
 /* Error text sits in the space under its field, so showing it doesn't move the form */

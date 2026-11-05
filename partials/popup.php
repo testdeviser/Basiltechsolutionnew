@@ -10,7 +10,7 @@
       <h2 id="pm-title" class="project-modal__title">Start your <em>Shopify project.</em></h2>
       <p class="project-modal__lead">Share your goals, current store URL and what you want to build or improve. We&rsquo;ll review the details and discuss the next steps.</p>
       <ul class="project-modal__points">
-        <li>200+ Shopify stores delivered</li>
+        <li>250+ Shopify stores delivered</li>
         <li>Strategy, design &amp; development in one team</li>
         <li>Migrations that keep your SEO</li>
       </ul>

@@ -52,7 +52,7 @@
       </div>
       <div class="lp-wrap lp-hero__grid">
         <div class="lp-hero__text">
-          <span class="lp-pill">Shopify Agency &middot; Shopify Plus Partner &middot; 200+ Shopify Stores Delivered</span>
+          <span class="lp-pill">Shopify Agency &middot; Shopify Plus Partner &middot; 250+ Shopify Stores Delivered</span>
           <h1>We build Shopify experiences that <em>sell.</em></h1>
           <p class="lp-lead">Your Shopify partner for long-term ecommerce growth. We combine creative design, technical expertise and ecommerce strategy to build stores that look great and are built for customer engagement and business growth.</p>
           <div class="lp-platforms-row lp-services-row">
@@ -82,7 +82,7 @@
           <form class="lp-form lpf" action="/handlers/landing-consultation.php" method="POST" id="lpForm" novalidate>
             <div class="lp-form__row lp-form__row--name-email">
               <div class="lp-field"><label for="lp-name">Full Name <span class="lp-req" aria-hidden="true">*</span></label><input id="lp-name" name="name" type="text" autocomplete="name" placeholder="Your full name" data-ph-mobile="Full Name *"><span class="lp-field__error"></span></div>
-              <div class="lp-field"><label for="lp-email">Business Email <span class="lp-req" aria-hidden="true">*</span></label><input id="lp-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" data-ph-mobile="Business Email *"><span class="lp-field__error"></span></div>
+              <div class="lp-field"><label for="lp-email">Email Address <span class="lp-req" aria-hidden="true">*</span></label><input id="lp-email" name="email" type="email" autocomplete="email" placeholder="Your email address" data-ph-mobile="Email Address *"><span class="lp-field__error"></span></div>
             </div>
             <div class="lp-form__row lp-form__row--phone-first">
               <div class="lp-field"><label for="lp-phone">Phone / WhatsApp <span class="lp-req" aria-hidden="true">*</span></label>
@@ -105,7 +105,7 @@
                       <option value="+31" data-country="NL">🇳🇱 +31 Netherlands</option>
                       <option value="+27" data-country="ZA">🇿🇦 +27 South Africa</option>
                     </select>
-                    <input id="lp-phone" name="phone" type="tel" inputmode="tel" maxlength="16" autocomplete="tel-national" placeholder="98565-12919" data-ph-mobile="98565-12919 *">
+                    <input id="lp-phone" name="phone" type="tel" inputmode="tel" maxlength="16" autocomplete="tel-national" placeholder="Your phone number" data-ph-mobile="Your phone number *">
                 </div><span class="lp-field__error"></span></div>
               <div class="lp-field"><label for="lp-website">Website / Shopify Store URL</label><input id="lp-website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourstore.com" data-ph-mobile="Website / Store URL"><span class="lp-field__error"></span></div>
             </div>
@@ -114,23 +114,15 @@
                   <option value="" data-ph-mobile="Shopify Service Needed *">Select a Shopify service</option>
                   <option>Shopify Store Design / Redesign</option><option>Shopify Development / Custom Theme</option><option>Shopify Plus / B2B Development</option><option>Migration to Shopify</option><option>Custom Shopify Apps &amp; Integrations</option><option>Shopify SEO Services</option><option>Google Ads &amp; Meta Ads Management</option><option>Shopify Digital Marketing</option><option>CRO &amp; Ongoing Shopify Support</option><option>Multiple Services / Need Guidance</option>
               </select><span class="lp-field__error"></span></div>
-            <fieldset class="lp-field lpf-group" data-group="timeline">
-              <legend class="lpf-label">When Would You Like to Start? <span class="lp-req" aria-hidden="true">*</span></legend>
-              <div class="lpf-chips">
-                <label class="lpf-chip"><input type="radio" name="timeline" value="As soon as possible"><span>ASAP</span></label>
-                <label class="lpf-chip"><input type="radio" name="timeline" value="Within 2–4 weeks"><span>2–4 weeks</span></label>
-                <label class="lpf-chip"><input type="radio" name="timeline" value="Within 1–3 months"><span>1–3 months</span></label>
-                <label class="lpf-chip"><input type="radio" name="timeline" value="Just exploring"><span>Just exploring</span></label>
-              </div>
-              <span class="lp-field__error"></span>
-            </fieldset>
-            <div class="lp-field lpf-budget">
-              <span class="lpf-label" id="lpf-budget-label">Estimated Budget <span class="lp-req" aria-hidden="true">*</span></span>
-              <div class="lpf-budget__value"><strong data-budget-value>₹30,000</strong><span data-budget-hint>Starter or quick fixes</span></div>
-              <input class="lpf-range is-set" type="range" min="0" max="100" step="1" value="0" data-budget-range aria-labelledby="lpf-budget-label" aria-valuetext="₹30,000">
-              <div class="lpf-ticks" aria-hidden="true"><span>₹30K</span><span>₹1.5L</span><span>₹3L</span><span>₹3L+</span></div>
-              <input type="hidden" name="budget" value="₹30,000">
-              <span class="lp-field__error"></span>
+            <div class="lp-form__row lp-form__row--budget-time">
+              <div class="lp-field"><label for="lp-budget">Estimated Budget <span class="lp-req" aria-hidden="true">*</span></label>
+                <select id="lp-budget" name="budget">
+                  <option value="" data-ph-mobile="Project Budget *">Select budget</option><option>₹30,000–₹80,000</option><option>₹80,000–₹1.5 Lakh</option><option>₹1.5 Lakh–₹3 Lakh</option><option>₹3 Lakh+</option>
+                </select><span class="lp-field__error"></span></div>
+              <div class="lp-field"><label for="lp-timeline">When Would You Like to Start? <span class="lp-req" aria-hidden="true">*</span></label>
+                <select id="lp-timeline" name="timeline">
+                  <option value="" data-ph-mobile="Start Date *">Select timeline</option><option>Within 7 days</option><option>7 days to 1 month</option><option>1 month to 3 months</option>
+                </select><span class="lp-field__error"></span></div>
             </div>
             <div class="lp-field"><label for="lp-message">Tell Us About Your Project <span class="lp-req" aria-hidden="true">*</span></label><textarea id="lp-message" name="message" rows="2" placeholder="What would you like to build, improve, or solve? Share your goals, challenges and any important features." data-ph-mobile="Tell Us About Your Project *"></textarea><span class="lp-field__error"></span></div>
             <!-- Spam trap: hidden from people, bots fill it in -->
@@ -148,7 +140,7 @@
     <!-- ============================== Trusted by (client logos, slow auto-scroll) ============================== -->
     <section class="lp-clients" aria-labelledby="lp-clients-title">
       <div class="lp-wrap">
-        <h2 class="lp-logos__title lp-clients__title" id="lp-clients-title">Trusted by <strong>200+</strong> growing Shopify brands</h2>
+        <h2 class="lp-logos__title lp-clients__title" id="lp-clients-title">Trusted by <strong>250+</strong> growing Shopify brands</h2>
         <!-- Scrolls slowly, pauses on hover; the second set of logos makes the loop seamless -->
         <div class="lp-clients__marquee">
           <ul class="lp-clients__track">
@@ -236,7 +228,7 @@
     <section class="lp-stats" aria-label="Basil Tech in numbers">
       <div class="lp-wrap">
         <dl class="lp-stats__list">
-          <div><dt>Shopify projects delivered</dt><dd>200<span>+</span></dd></div>
+          <div><dt>Shopify projects delivered</dt><dd>250<span>+</span></dd></div>
           <div><dt>Years of experience</dt><dd>10<span>+</span></dd></div>
           <div><dt>Client satisfaction rate</dt><dd>98<span>%</span></dd></div>
           <div><dt>Average client rating</dt><dd>4.9<span class="lp-star">&#9733;</span></dd></div>
@@ -379,7 +371,7 @@
           <p class="lp-lead">We help brands transform their ecommerce vision into high-performing Shopify stores. Our approach combines creative design, technical expertise, and ecommerce strategy to build stores that are not only visually impressive but also optimized for customer engagement and business growth.</p>
         </div>
         <dl class="lp-about__stats">
-          <div><dt>Shopify projects delivered</dt><dd>200<span>+</span></dd></div>
+          <div><dt>Shopify projects delivered</dt><dd>250<span>+</span></dd></div>
           <div><dt>Years of experience</dt><dd>10<span>+</span></dd></div>
           <div><dt>Client satisfaction rate</dt><dd>98<span>%</span></dd></div>
           <div><dt>Average client rating</dt><dd>4.9<span class="lp-star">&#9733;</span></dd></div>

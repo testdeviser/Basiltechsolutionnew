@@ -13,8 +13,8 @@
               <div class="field-error"></div>
             </div>
             <div class="field-col">
-              <label class="field-label" for="<?= $f ?>-email">Business Email <span class="field-req" aria-hidden="true">*</span></label>
-              <input class="field" id="<?= $f ?>-email" name="email" type="email" placeholder="name@company.com" autocomplete="email" aria-required="true">
+              <label class="field-label" for="<?= $f ?>-email">Email Address <span class="field-req" aria-hidden="true">*</span></label>
+              <input class="field" id="<?= $f ?>-email" name="email" type="email" placeholder="Your email address" autocomplete="email" aria-required="true">
               <div class="field-error"></div>
             </div>
           </div>
@@ -40,7 +40,7 @@
                   <option value="+31" data-country="NL">🇳🇱 +31 Netherlands</option>
                   <option value="+27" data-country="ZA">🇿🇦 +27 South Africa</option>
                 </select>
-                <input class="field" id="<?= $f ?>-phone" name="phone" type="tel" placeholder="98565-12919" maxlength="20" inputmode="tel" autocomplete="tel-national" aria-required="true">
+                <input class="field" id="<?= $f ?>-phone" name="phone" type="tel" placeholder="Your phone number" maxlength="20" inputmode="tel" autocomplete="tel-national" aria-required="true">
               </div>
               <div class="field-error"></div>
             </div>
@@ -67,22 +67,28 @@
             </select>
             <div class="field-error"></div>
           </div>
-          <div class="field-col field-group" data-group="timeline">
-            <span class="field-label" id="<?= $f ?>-timeline-label">When Would You Like to Start? <span class="field-req" aria-hidden="true">*</span></span>
-            <div class="field-chips" role="radiogroup" aria-labelledby="<?= $f ?>-timeline-label" aria-required="true">
-              <label class="field-chip"><input type="radio" name="timeline" value="As soon as possible"><span>ASAP</span></label>
-              <label class="field-chip"><input type="radio" name="timeline" value="Within 2–4 weeks"><span>2–4 weeks</span></label>
-              <label class="field-chip"><input type="radio" name="timeline" value="Within 1–3 months"><span>1–3 months</span></label>
-              <label class="field-chip"><input type="radio" name="timeline" value="Just exploring"><span>Just exploring</span></label>
+          <div class="field-row">
+            <div class="field-col">
+              <label class="field-label" for="<?= $f ?>-budget">Estimated Budget <span class="field-req" aria-hidden="true">*</span></label>
+              <select class="field" id="<?= $f ?>-budget" name="budget" aria-required="true">
+                <option value="">Select budget</option>
+                <option>₹30,000–₹80,000</option>
+                <option>₹80,000–₹1.5 Lakh</option>
+                <option>₹1.5 Lakh–₹3 Lakh</option>
+                <option>₹3 Lakh+</option>
+              </select>
+              <div class="field-error"></div>
             </div>
-            <div class="field-error"></div>
-          </div>
-          <div class="field-col field-budget">
-            <span class="field-label" id="<?= $f ?>-budget-label">Estimated Budget <span class="field-req" aria-hidden="true">*</span></span>
-            <div class="field-budget__value"><strong data-budget-value>₹30,000</strong><span data-budget-hint>Starter or quick fixes</span></div>
-            <input class="field-range" type="range" min="0" max="100" step="1" value="0" data-budget-range aria-labelledby="<?= $f ?>-budget-label" aria-valuetext="₹30,000">
-            <div class="field-ticks" aria-hidden="true"><span>₹30K</span><span>₹1.5L</span><span>₹3L</span><span>₹3L+</span></div>
-            <input type="hidden" name="budget" value="₹30,000">
+            <div class="field-col">
+              <label class="field-label" for="<?= $f ?>-timeline">When Would You Like to Start? <span class="field-req" aria-hidden="true">*</span></label>
+              <select class="field" id="<?= $f ?>-timeline" name="timeline" aria-required="true">
+                <option value="">Select timeline</option>
+                <option>Within 7 days</option>
+                <option>7 days to 1 month</option>
+                <option>1 month to 3 months</option>
+              </select>
+              <div class="field-error"></div>
+            </div>
           </div>
           <div class="field-col">
             <label class="field-label" for="<?= $f ?>-message">Tell Us About Your Project <span class="field-req" aria-hidden="true">*</span></label>

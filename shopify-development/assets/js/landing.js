@@ -507,8 +507,8 @@
         compact();
         var p = form.elements.phone;
         var india = country.value === '+91';
-        var desk = india ? '98565-12919' : 'Phone number';
-        var mob = india ? '98565-12919 *' : 'Phone number *';
+        var desk = 'Your phone number';
+        var mob = 'Your phone number *';
         p.setAttribute('data-ph-desktop', desk);
         p.setAttribute('data-ph-mobile', mob);
         p.placeholder = phoneMQ.matches ? mob : desk;

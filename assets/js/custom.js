@@ -123,11 +123,11 @@
         sel.addEventListener('blur', compact);
         sel.addEventListener('change', function () {
             compact();
-            phone.placeholder = sel.value === '+91' ? '98565-12919' : 'Phone number';
+            phone.placeholder = 'Your phone number';
             if (phone.value) { tidyPhoneInput(phone); validateField(phone); }
         });
         form.addEventListener('reset', function () {
-            setTimeout(function () { compact(); phone.placeholder = '98565-12919'; }, 0);
+            setTimeout(function () { compact(); phone.placeholder = 'Your phone number'; }, 0);
         });
         compact();
     }

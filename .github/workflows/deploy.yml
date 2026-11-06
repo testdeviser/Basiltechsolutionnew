@@ -1,5 +1,11 @@
-# Uploads the site to the live server whenever main changes.
+# Uploads ONLY the files that changed to the live server whenever main changes.
 # Also adds a "Run workflow" button in the Actions tab for manual deploys.
+#
+# How it knows what changed:
+#   After each successful deploy, the commit id is saved on the server in .deploy-sha.
+#   The next deploy asks git which files changed since that commit and uploads only those
+#   (and deletes files that were deleted in git). Files that exist only on the server
+#   (e.g. handlers/db-config.php) are never touched.
 name: Deploy to live server
 
 on:
@@ -15,27 +21,70 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      # Same server details as .vscode/sftp.json
+      FTP_HOST: ftp.basiltechsolutions.com
+      FTP_USER: developer@basiltechsolutions.com
+      # Password is stored safely in GitHub: Settings → Secrets and variables → Actions
+      FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+      PUSH_BEFORE: ${{ github.event.before }}
     steps:
-      - name: Get the code
+      - name: Get the code (with history, to compare commits)
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Upload changed files via FTP
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          # Same server details as .vscode/sftp.json
-          server: ftp.basiltechsolutions.com
-          username: developer@basiltechsolutions.com
-          # Password is stored safely in GitHub: Settings → Secrets and variables → Actions
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftp
-          port: 21
-          local-dir: ./
-          server-dir: ./
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .github/**
-            .vscode/**
-            .claude/**
-            node_modules/**
-            tools/**
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$FTP_PASSWORD" ]; then echo "::error::Secret FTP_PASSWORD is missing"; exit 1; fi
+
+          ftp() { curl -sS --fail --retry 2 --connect-timeout 30 --user "$FTP_USER:$FTP_PASSWORD" "$@"; }
+          urlpath() { python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1]))' "$1"; }
+
+          # 1) Work out which commit is currently live
+          BASE=""
+          if ftp "ftp://$FTP_HOST/.deploy-sha" -o "$RUNNER_TEMP/live-sha" 2>/dev/null; then
+            BASE=$(tr -dc '0-9a-f' < "$RUNNER_TEMP/live-sha")
+            echo "Live server is at commit: $BASE"
+          fi
+          if [ -z "$BASE" ] || ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            BASE="${PUSH_BEFORE:-}"
+            echo "No usable .deploy-sha on server; using previous commit of this push: $BASE"
+          fi
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            BASE=$(git rev-parse HEAD~1)
+            echo "Falling back to the commit before this one: $BASE"
+          fi
+
+          if [ "$BASE" = "$GITHUB_SHA" ]; then
+            echo "Server is already up to date. Nothing to upload."
+            exit 0
+          fi
+
+          # 2) Upload changed files, delete removed files
+          uploaded=0; deleted=0
+          echo "### Deploy $BASE → $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+          while IFS=$'\t' read -r status path; do
+            case "$path" in
+              .github/*|.vscode/*|.claude/*|tools/*|node_modules/*|.gitignore) continue ;;
+            esac
+            if [ "$status" = "D" ]; then
+              echo "Deleting  $path"
+              ftp "ftp://$FTP_HOST/" -Q "DELE $path" -o /dev/null || echo "::warning::Could not delete $path (maybe already gone)"
+              echo "- 🗑 $path" >> "$GITHUB_STEP_SUMMARY"
+              deleted=$((deleted+1))
+            else
+              echo "Uploading $path"
+              ftp --ftp-create-dirs -T "$path" "ftp://$FTP_HOST/$(urlpath "$path")"
+              echo "- ⬆ $path" >> "$GITHUB_STEP_SUMMARY"
+              uploaded=$((uploaded+1))
+            fi
+          done < <(git -c core.quotepath=off diff --name-status --no-renames "$BASE" "$GITHUB_SHA")
+
+          # 3) Remember what is live now (only reached if every upload succeeded)
+          echo "$GITHUB_SHA" > "$RUNNER_TEMP/new-sha"
+          ftp -T "$RUNNER_TEMP/new-sha" "ftp://$FTP_HOST/.deploy-sha"
+          echo "Done: $uploaded uploaded, $deleted deleted."
+          echo "**$uploaded uploaded, $deleted deleted**" >> "$GITHUB_STEP_SUMMARY"

@@ -1937,3 +1937,57 @@ html.lp-at-end .lp-fab, html.lp-at-end .lp-wa-float { opacity: 0; visibility: hi
 @media (max-width: 345px) {
   #lpForm.lpf .lp-phone input::placeholder { font-size: 13.5px; }
 }
+
+/* ===== Footer trust badges (6 Nov 2026): Upwork | Clutch | GoodFirms | Trustpilot | Shopify ===== */
+.lp-badges { list-style: none; margin: 44px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.lp-badge { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 96px; padding: 16px 14px; background: var(--card); border-radius: var(--radius); box-shadow: 0 1px 2px rgba(20,24,43,.04), 0 6px 18px rgba(20,24,43,.05); color: var(--ink); }
+.lp-badge--col { flex-direction: column; gap: 6px; }
+/* Upwork */
+.lp-badge__up { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 8px; background: #14A800; color: #fff; font: 800 22px/1 var(--font); letter-spacing: -.04em; padding-bottom: 4px; }
+.lp-badge__upwork { display: flex; flex-direction: column; font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; white-space: nowrap; }
+.lp-badge__upwork-top { padding-bottom: 5px; border-bottom: 2px solid var(--ink); }
+.lp-badge__upwork-bot { display: inline-flex; align-items: center; gap: 4px; padding-top: 5px; }
+/* Clutch */
+.lp-badge__clutch { display: flex; flex-direction: column; }
+.lp-badge__label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; line-height: 1; margin-bottom: 3px; }
+.lp-badge__clutch img { display: block; height: 26px; width: auto; }
+.lp-badge__clutch-rate { display: flex; flex-direction: column; font-size: 11.5px; font-weight: 700; text-transform: uppercase; color: #EF4335; white-space: nowrap; line-height: 1.3; }
+.lp-badge__stars { color: #EF4335; font-size: 15px; letter-spacing: 1px; }
+/* GoodFirms */
+.lp-badge__gf { display: inline-flex; align-items: center; gap: 9px; padding: 10px 14px; border-radius: 6px; background: #2F80ED; color: #fff; }
+.lp-badge__gf > span { display: flex; flex-direction: column; }
+.lp-badge__gf-name { font: 600 19px/1.1 var(--font); letter-spacing: -.01em; }
+.lp-badge__gf-sub { font-size: 10.5px; font-weight: 600; opacity: .95; white-space: nowrap; }
+/* Trustpilot */
+.lp-badge__tp { display: inline-flex; align-items: center; gap: 4px; font: 700 24px/1 var(--font); letter-spacing: -.02em; color: #191919; }
+.lp-badge__tp-rate { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 800; text-transform: uppercase; white-space: nowrap; }
+/* Shopify */
+.lp-badge__shop { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 4px; background: #000; }
+.lp-badge__shop img { height: 28px; width: auto; filter: brightness(0) invert(1); }
+.lp-badge__shop-text { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .16em; line-height: 1.3; }
+
+@media (max-width: 1199px) {
+  .lp-badges { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  .lp-badges { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 32px; }
+  .lp-badge { min-height: 84px; padding: 14px 10px; }
+  .lp-badge:last-child { grid-column: 1 / -1; }
+  .lp-badge__up, .lp-badge__shop { width: 38px; height: 38px; }
+  .lp-badge__up { font-size: 18px; }
+  .lp-badge__upwork, .lp-badge__clutch-rate { font-size: 10px; }
+  .lp-badge__label { white-space: nowrap; }
+  .lp-badge--clutch { flex-direction: column; gap: 4px; }
+  .lp-badge--clutch .lp-badge__clutch-rate { flex-direction: row; align-items: center; gap: 5px; }
+  .lp-badge__stars { font-size: 12px; }
+  .lp-badge__gf { gap: 7px; padding: 8px 10px; }
+  .lp-badge__gf svg { width: 24px; height: 24px; }
+  .lp-badge__gf-name { font-size: 15px; }
+  .lp-badge__gf-sub { font-size: 9.5px; }
+  .lp-badge__tp { font-size: 20px; }
+  .lp-badge__tp svg { width: 24px; height: 24px; }
+  .lp-badge__tp-rate { flex-direction: column; gap: 4px; font-size: 10px; }
+}
+@media (max-width: 380px) {
+  .lp-badges { grid-template-columns: minmax(0, 1fr); }
+}

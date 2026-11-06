@@ -139,7 +139,7 @@ h1 em, h2 em { font-style: normal; color: var(--blue); }
 }
 .lp-field select { appearance: none; -webkit-appearance: none; padding-right: 38px; cursor: pointer;
   background: #FDFBF8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236B7084' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center; }
-.lp-field textarea { resize: vertical; min-height: 84px; }
+.lp-field textarea { resize: vertical; min-height: 84px; display: block; vertical-align: top; }
 .lp-field input::placeholder, .lp-field textarea::placeholder { color: #A3A6B4; }
 .lp-field input:focus, .lp-field select:focus, .lp-field textarea:focus { border-color: var(--blue-soft); background-color: #fff; box-shadow: 0 0 0 4px rgba(110,139,255,.16); }
 .lp-field [aria-invalid="true"] { border-color: #E5484D; }

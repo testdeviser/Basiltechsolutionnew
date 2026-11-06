@@ -1,5 +1,6 @@
-# Uploads ONLY the files that changed to the live server whenever main changes.
-# Also adds a "Run workflow" button in the Actions tab for manual deploys.
+# Uploads ONLY the files that changed to the live server.
+# Manual only: Actions tab → "Deploy to live server" → Run workflow (branch: main).
+# Merging into main does NOT deploy by itself.
 #
 # How it knows what changed:
 #   After each successful deploy, the commit id is saved on the server in .deploy-sha.
@@ -9,8 +10,6 @@
 name: Deploy to live server
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 # Never run two deploys at the same time

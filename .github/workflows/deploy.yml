@@ -22,8 +22,10 @@ jobs:
       - name: Upload changed files via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
+          # Same server details as .vscode/sftp.json
+          server: ftp.basiltechsolutions.com
+          username: developer@basiltechsolutions.com
+          # Password is stored safely in GitHub: Settings → Secrets and variables → Actions
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftp
           port: 21

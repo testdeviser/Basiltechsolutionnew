@@ -1938,6 +1938,28 @@ html.lp-at-end .lp-fab, html.lp-at-end .lp-wa-float { opacity: 0; visibility: hi
   #lpForm.lpf .lp-phone input::placeholder { font-size: 13.5px; }
 }
 
+/* v11.8 — phones: all three hero trust badges on one row, equal visual weight (was 2 + Trustpilot orphaned below) */
+@media (max-width: 575px) {
+  .lp-trust { grid-template-columns: repeat(3, auto); justify-content: center; gap: 0; max-width: none; margin-top: 20px; }
+  .lp-trust__item, .lp-trust__item:first-child, .lp-trust__item:last-child { grid-column: auto; padding: 0 10px; border-left: 1px solid var(--line); min-height: 44px; gap: 5px; }
+  .lp-trust__item:first-child { border-left: 0; }
+  .lp-trust__item--shopify { gap: 6px; }
+  .lp-trust__bag { height: 26px; }
+  .lp-trust__stack { font-size: 9px; letter-spacing: .1em; text-align: left; }
+  .lp-trust__logo--clutch { height: 18px; }
+  .lp-trust__tp { font-size: 15px; }
+  .lp-trust__tp-star { width: 16px; height: 16px; }
+  .lp-trust__item--clutch .lp-trust__sub, .lp-trust__item--tp .lp-trust__sub { flex-direction: column; gap: 3px; font-size: 9px; }
+  .lp-trust__stars { font-size: 11px; }
+  .lp-trust__tp-box { width: 11px; height: 11px; }
+}
+@media (max-width: 359px) {
+  .lp-trust__item, .lp-trust__item:first-child, .lp-trust__item:last-child { padding: 0 6px; }
+  .lp-trust__bag { height: 22px; }
+  .lp-trust__stack, .lp-trust__item--clutch .lp-trust__sub, .lp-trust__item--tp .lp-trust__sub { font-size: 8px; }
+  .lp-trust__tp { font-size: 13px; }
+}
+
 /* ===== Footer trust badges (6 Nov 2026): Upwork | Clutch | Shopify Plus | Trustpilot | Shopify ===== */
 .lp-badges { list-style: none; margin: 44px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
 .lp-badge__plus { display: block; height: 34px; width: auto; max-width: 100%; }
@@ -1948,6 +1970,7 @@ html.lp-at-end .lp-fab, html.lp-at-end .lp-wa-float { opacity: 0; visibility: hi
 .lp-badge__upwork { display: flex; flex-direction: column; font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; white-space: nowrap; }
 .lp-badge__upwork-top { padding-bottom: 5px; border-bottom: 2px solid var(--ink); }
 .lp-badge__upwork-bot { display: inline-flex; align-items: center; gap: 4px; padding-top: 5px; }
+.lp-badge__upwork-img { display: block; width: 100%; max-width: 220px; height: auto; }
 /* Clutch */
 .lp-badge__clutch { display: flex; flex-direction: column; }
 .lp-badge__label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; line-height: 1; margin-bottom: 3px; }

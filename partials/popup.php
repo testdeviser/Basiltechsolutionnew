@@ -28,6 +28,7 @@ $formTitle = 'Tell us about your project';
 $rows = '3';
 $submitAttr = '';
 $msgId = 'popupFormMessage';
+$submitLabel = 'Send Your Message';
 include __DIR__ . '/enquiry-form.php'; ?>
   </div>
 </div>

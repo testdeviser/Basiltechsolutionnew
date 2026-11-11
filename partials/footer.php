@@ -11,7 +11,7 @@
             <ul class="footer-links">
               <li><a href="/shopify-plus">Shopify Plus Dev</a></li>
               <li><a href="/shopify-plus">Shopify B2B</a></li>
-              <li><a href="/shopify-cro-growth">Shopify Maintenance</a></li>
+              <li><a href="/shopify-marketing-cro">Shopify Maintenance</a></li>
               <li><a href="<?= $home ?>#services">Shopify POS</a></li>
             </ul>
           </div>
@@ -26,7 +26,7 @@
                 <li><a href="/shopify-plus">Shopify Plus</a></li>
                 <li><a href="/shopify-migration">Shopify Migration</a></li>
                 <li><a href="/shopify-dev">Shopify Development</a></li>
-                <li><a href="/shopify-cro-growth">CRO & Ongoing Growth</a></li>
+                <li><a href="/shopify-marketing-cro">Shopify Marketing &amp; CRO</a></li>
                 <li><a href="/shopify-apps-integrations">Apps & Integrations</a></li>
               </ul>
           </div>

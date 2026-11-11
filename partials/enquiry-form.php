@@ -96,6 +96,6 @@
               placeholder="What would you like to build, improve, or solve? Share your goals, challenges and any important features."></textarea>
             <div class="field-error"></div>
           </div>
-          <button type="submit" class="contact-form__submit"<?= $submitAttr ?>>Send Your Message</button>
+          <button type="submit" class="contact-form__submit"<?= $submitAttr ?>><?= $submitLabel ?></button>
       <div id="<?= $msgId ?>" style="display:none;"></div>
         </form>

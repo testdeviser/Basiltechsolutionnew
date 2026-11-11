@@ -6,6 +6,7 @@
  *
  *   <?php $name = 'text'; ?>                 set a text setting
  *   <?php $name = ['a', 'b']; ?>             set a list
+ *   <?php $name = $other ?? 'text'; ?>      use $other if the page set it, else 'text'
  *   <?php include __DIR__ . '/partials/header.php'; ?>   (also require / _once)
  *   <?= $name ?>                             print a setting
  *   <?= cur('key') ?>                        ' aria-current="page"' if key is in $current
@@ -63,6 +64,9 @@ function runStatements(code, file, vars, out, depth) {
     let mm;
     if ((mm = st.match(new RegExp(`^\\$(\\w+)\\s*=\\s*(${STR})$`)))) {
       vars[mm[1]] = unquote(mm[2]);
+    } else if ((mm = st.match(new RegExp(`^\\$(\\w+)\\s*=\\s*\\$(\\w+)\\s*\\?\\?\\s*(${STR})$`)))) {
+      // $a = $b ?? 'default';  (page-level override with a fallback)
+      vars[mm[1]] = mm[2] in vars ? vars[mm[2]] : unquote(mm[3]);
     } else if ((mm = st.match(/^\$(\w+)\s*=\s*\[([\s\S]*)\]$/))) {
       const items = mm[2].match(new RegExp(STR, 'g')) || [];
       const rest = mm[2].replace(new RegExp(STR, 'g'), '').replace(/[\s,]/g, '');

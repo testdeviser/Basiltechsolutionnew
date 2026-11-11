@@ -1446,6 +1446,8 @@ textarea.field { resize: vertical; line-height: 1.6; }
 .contact-form__submit:hover { background: var(--ink-accent); transform: translateY(-2px); box-shadow: 0 16px 32px -16px rgba(47,73,184,.6); }
 
 .contact__details { display: grid; gap: 34px; align-content: end; }
+/* Desktop: contact details stay in view beside the form, like the intro column (static below 992px via .sticky-col rule) */
+.contact__details.sticky-col { align-self: start; }
 .contact__details h3 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.022em; color: var(--ink); }
 .contact__details p { margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: var(--ink-body); }
 .contact__link { display: inline-block; margin-top: 6px; font-size: 16px; color: var(--ink-accent); transition: opacity .25s ease; }
@@ -2119,6 +2121,7 @@ img.blog-inner-img+h3 { margin-top: 0; }
   /* Contact: centred intro */
   .contact__intro { text-align: center; }
   .contact__intro .title, .contact__intro p { margin-left: auto; margin-right: auto; }
+  .contact__details { text-align: center; justify-items: center; }
 
  
 }
@@ -6144,3 +6147,234 @@ html.ty-open { overflow: hidden; }
 /* v8.3 footer socials: always one row; circles shrink slightly in narrow columns instead of wrapping */
 .socials { flex-wrap: nowrap; gap: 8px; }
 .social { flex: 0 1 40px; width: auto; min-width: 30px; height: auto; aspect-ratio: 1 / 1; }
+
+/* =====================================================================
+   v8.5 (11 Nov 2026) — Shopify Marketing & CRO page (shopify-marketing-cro)
+   New blocks: hero channel links, four service cards, full-funnel row, FAQ.
+   Desktop first; phone/tablet fine-tuning to follow after approval.
+   ===================================================================== */
+/* Hero: quick links to the four services */
+.mc-hero__channels { margin: 26px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px 10px; }
+.mc-hero__channels a {
+  display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px;
+  font-size: 13.5px; font-weight: 500; color: var(--muted); text-decoration: none;
+  border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.03);
+  transition: color .25s ease, border-color .25s ease, background .25s ease;
+}
+.mc-hero__channels a::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.mc-hero__channels a:hover { color: var(--white); border-color: rgba(110,139,255,.5); background: rgba(110,139,255,.08); }
+
+/* Hero board (Marketing & CRO page)
+   - Board keeps a fixed shape so the dashboard (16:10) and the cards scale together at every width.
+   - Images fill their 16:10 frames edge to edge (no crop, no light strip at the edges).
+   - Cards straddle the dashboard edges without covering content: top-left (Ads), top-right (SEO), bottom (CRO, Email). */
+.mc-hero .sd-board { height: auto; aspect-ratio: 60 / 43; }
+.mc-hero .sd-board__screen--main, .mc-hero .sd-board__screen--back { height: auto; aspect-ratio: 16 / 10; }
+.mc-hero .sd-board__screen img { height: 100%; object-fit: cover; object-position: center; }
+.mc-hero .sd-board__screen--main { top: 19.5%; left: 0; width: 82%; background: #0B0D12; }
+.mc-hero .sd-board__screen--back { top: 0; right: 0; width: 58%; }
+.mc-hero .sd-chip--type { top: calc(19.5% - 62px); left: -5%; right: auto; bottom: auto; }
+.mc-hero .sd-chip--palette { top: -18px; right: -2%; left: auto; bottom: auto; }
+.mc-hero .sd-chip--devices { bottom: calc(9% - 36px); left: 14%; right: auto; top: auto; }
+.mc-hero .sd-chip--button { bottom: calc(9% - 36px); right: -4%; left: auto; top: auto; }
+@media (max-width: 575px) {
+  .mc-hero .sd-board { margin-bottom: 18px; }
+  .mc-hero .sd-chip--type { top: calc(19.5% - 50px); left: 0; }
+  .mc-hero .sd-chip--palette { top: -24px; right: 0; }
+  .mc-hero .sd-chip--devices { bottom: calc(9% - 26px); left: 6%; }
+  .mc-hero .sd-chip--button { bottom: calc(9% - 26px); right: 0; }
+}
+
+/* Four service cards (2 x 2) */
+.mc-svc { padding: 96px 24px; }
+.mc-svc__grid {
+  margin: 48px auto 0; padding: 0; list-style: none; max-width: var(--container);
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px;
+}
+.mc-card {
+  position: relative; display: flex; flex-direction: column; padding: 34px 34px 28px;
+  border-radius: 22px; background: var(--light); border: 1px solid transparent; overflow: hidden;
+  scroll-margin-top: 110px;
+  transition: translate .35s var(--ease), background .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+.mc-card::after {
+  content: ""; position: absolute; right: -90px; top: -90px; width: 240px; height: 240px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(110,139,255,.22), transparent); opacity: 0; transition: opacity .35s ease; pointer-events: none;
+}
+.mc-card:hover { translate: 0 -4px; background: var(--white); border-color: rgba(47,73,184,.18); box-shadow: 0 30px 56px -30px rgba(47,73,184,.5); }
+.mc-card:hover::after { opacity: 1; }
+.mc-card__top { display: flex; align-items: flex-start; justify-content: space-between; }
+.mc-card__icon {
+  display: grid; place-items: center; width: 54px; height: 54px; border-radius: 15px;
+  background: linear-gradient(135deg, var(--accent), var(--ink-accent)); color: var(--white);
+  box-shadow: 0 12px 24px -12px rgba(47,73,184,.8);
+}
+.mc-card__num {
+  font-size: 56px; font-weight: 700; line-height: .85; letter-spacing: -0.05em;
+  background: linear-gradient(180deg, rgba(47,73,184,.4), rgba(110,139,255,.1));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.mc-card__title { margin: 26px 0 0; font-size: 26px; line-height: 1.15; font-weight: 700; letter-spacing: -0.03em; color: var(--ink); }
+.mc-card__desc { margin: 10px 0 0; font-size: 15.5px; line-height: 1.6; color: var(--ink-body); max-width: 46ch; }
+.mc-card__list { margin: 22px 0 0; padding: 20px 0 0; list-style: none; display: grid; gap: 11px; border-top: 1px solid var(--ink-line); }
+.mc-card__list li { position: relative; padding-left: 28px; font-size: 15px; line-height: 1.45; color: var(--ink-text); }
+.mc-card__list li::before {
+  content: ""; position: absolute; left: 0; top: 2px; width: 18px; height: 18px; border-radius: 50%;
+  background: rgba(47,73,184,.1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232F49B8' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 10px no-repeat;
+}
+.mc-card__kpi {
+  margin: auto 0 0; padding-top: 24px; font-size: 14px; font-weight: 600; color: var(--ink);
+  display: flex; flex-direction: column; gap: 4px;
+}
+.mc-card__kpi span { font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-accent); }
+
+/* Full funnel: Attract -> Convert -> Retain */
+.mc-funnel { padding: 96px 24px; background: radial-gradient(70% 90% at 50% 0%, #141C36 0%, var(--bg) 70%); }
+.mc-funnel__row {
+  margin: 52px auto 0; padding: 0; list-style: none; max-width: var(--container);
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 46px;
+}
+.mc-stage {
+  position: relative; padding: 32px 30px 30px; border-radius: 20px;
+  background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015));
+  border: 1px solid rgba(255,255,255,.09);
+}
+.mc-stage:nth-child(2) { border-color: rgba(110,139,255,.35); background: linear-gradient(180deg, rgba(110,139,255,.14), rgba(110,139,255,.03)); }
+/* arrow between stages */
+.mc-stage:not(:last-child)::after {
+  content: ""; position: absolute; top: 50%; right: -36px; width: 26px; height: 26px; translate: 0 -50%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236E8BFF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.mc-stage__step { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.mc-stage__title { margin: 14px 0 0; font-size: 34px; line-height: 1; font-weight: 700; letter-spacing: -0.035em; color: var(--white); }
+.mc-stage__desc { margin: 14px 0 0; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.mc-stage__tags { margin: 22px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.mc-stage__tags li { padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 500; color: var(--text); background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); }
+
+.mc-stage { display: flex; flex-direction: column; }
+.mc-stage__kpi {
+  margin: auto 0 0; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.1); translate: 0 0;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;
+}
+.mc-stage__tags { margin-bottom: 24px; }
+.mc-stage__kpi span { flex-basis: 100%; margin-bottom: 4px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+.mc-stage__kpi strong { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; color: var(--white); }
+.mc-stage__kpi abbr { text-decoration: none; cursor: help; }
+.mc-stage__kpi i { font-style: normal; font-size: 16px; font-weight: 600; color: var(--accent); }
+
+/* Challenges: Problem -> Business impact -> Our approach; seams line up across each row */
+.sd-chal__impact { grid-column: 1 / -1; margin: 0; padding-top: 16px; border-top: 1px dashed var(--ink-line); font-size: 15px; line-height: 1.6; color: var(--ink-body); }
+.mc-chal .sd-chal__fix { padding-top: 26px; }
+.sd-chal__impact span { display: block; margin-bottom: 6px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: #B4532A; }
+@media (min-width: 768px) { /* 2-up layouts: problem/approach seams line up across each row */
+  .mc-chal .sd-chal__card { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
+  .mc-chal .sd-chal__problem { align-content: start; }
+}
+
+/* Mid-page CTA: supporting line under the headline */
+.mc-ready__lead { margin: 16px 0 0; max-width: 52ch; }
+.mc-ready .ready__title { max-width: 24ch; }
+
+/* FAQ (native details/summary) */
+/* FAQ: white band so it separates from the light contact section below (and a hairline from the white case studies above) */
+.mc-faq { background: var(--white); border-top: 1px solid var(--ink-line); }
+.mc-faq__grid { max-width: var(--container); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start; }
+.mc-faq .sd-head .title { max-width: 13ch; }
+.mc-faq .lead a { color: var(--ink-accent); font-weight: 600; }
+.mc-faq__list { display: grid; gap: 12px; }
+.mc-faq__item { border-radius: 16px; background: var(--light); border: 1px solid var(--ink-line); transition: border-color .25s ease, box-shadow .25s ease, background .25s ease; }
+.mc-faq__item[open] { background: var(--white); border-color: rgba(47,73,184,.25); box-shadow: 0 20px 40px -28px rgba(47,73,184,.45); }
+.mc-faq__item summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 18px;
+  padding: 20px 24px; font-size: 17px; font-weight: 600; letter-spacing: -0.015em; color: var(--ink);
+}
+.mc-faq__item summary::-webkit-details-marker { display: none; }
+.mc-faq__item summary::after {
+  content: "+"; flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+  font-size: 20px; font-weight: 400; line-height: 1; color: var(--ink-accent); background: rgba(47,73,184,.08);
+  transition: rotate .3s var(--ease), background .25s ease, color .25s ease;
+}
+.mc-faq__item[open] summary::after { rotate: 45deg; background: var(--ink-accent); color: var(--white); }
+.mc-faq__item p { margin: 0; padding: 0 24px 22px; font-size: 15px; line-height: 1.65; color: var(--ink-body); max-width: 62ch; }
+
+/* ---------- Shopify Marketing & CRO: responsive (site breakpoints 1199 · 991 · 767 · 575 · 399) ---------- */
+/* ≤1199px: small laptops / large tablets */
+@media (max-width: 1199px) {
+  .mc-card { padding: 30px 28px 26px; }
+  .mc-card__title { font-size: 23px; }
+  .mc-card__num { font-size: 48px; }
+  .mc-funnel__row { gap: 40px; }
+  .mc-stage { padding: 28px 24px 26px; }
+  .mc-stage:not(:last-child)::after { right: -33px; }
+  .mc-stage__title { font-size: 30px; }
+  .mc-faq__grid { gap: 48px; }
+}
+
+/* ≤991px: tablets — funnel and FAQ stack, service cards stay 2-up */
+@media (max-width: 991px) {
+  .mc-svc, .mc-funnel { padding: 80px 24px; }
+  .mc-svc__grid { margin-top: 40px; gap: 18px; }
+  .mc-card { padding: 26px 22px 22px; border-radius: 20px; }
+  .mc-card__icon { width: 48px; height: 48px; border-radius: 13px; }
+  .mc-card__num { font-size: 42px; }
+  .mc-card__title { margin-top: 22px; font-size: 21px; }
+  .mc-card__desc { font-size: 15px; }
+  .mc-card__list { margin-top: 18px; padding-top: 16px; gap: 9px; }
+  .mc-card__list li { font-size: 14.5px; }
+
+  .mc-funnel__row { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin-top: 40px; gap: 44px; }
+  .mc-stage:not(:last-child)::after { top: auto; bottom: -35px; right: 50%; translate: 50% 0; rotate: 90deg; }
+
+  .mc-faq__grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .mc-faq .sd-head .title { max-width: none; }
+}
+
+/* ≤767px: large phones / small tablets — single column */
+@media (max-width: 767px) {
+  .mc-svc, .mc-funnel { padding: 72px 24px; }
+  .mc-svc__grid { grid-template-columns: minmax(0, 1fr); max-width: 560px; }
+  .mc-card { scroll-margin-top: 90px; }
+  .mc-ready__lead { margin-left: auto; margin-right: auto; }
+  .mc-ready .ready__title { max-width: 20ch; }
+  .mc-faq .sd-head--left { text-align: left; }
+}
+
+/* ≤575px: phones — 20px gutters, tighter type */
+@media (max-width: 575px) {
+  .mc-hero__channels { margin-top: 22px; gap: 8px; }
+  .mc-hero__channels a { padding: 6px 12px; font-size: 12.5px; }
+  .mc-svc, .mc-funnel { padding: 64px 20px; }
+  .mc-svc__grid { margin-top: 32px; gap: 14px; }
+  .mc-card { padding: 22px 20px 20px; border-radius: 18px; }
+  .mc-card:hover { translate: none; }
+  .mc-card__icon { width: 44px; height: 44px; border-radius: 12px; }
+  .mc-card__icon svg { width: 21px; height: 21px; }
+  .mc-card__num { font-size: 36px; }
+  .mc-card__title { margin-top: 18px; font-size: 20px; }
+  .mc-card__desc { font-size: 14.5px; }
+  .mc-card__kpi { padding-top: 18px; font-size: 13.5px; }
+
+  .mc-funnel__row { margin-top: 32px; gap: 40px; }
+  .mc-stage { padding: 24px 20px 22px; border-radius: 18px; }
+  .mc-stage__title { font-size: 27px; }
+  .mc-stage__desc { font-size: 14.5px; }
+  .mc-stage__tags { margin-top: 18px; margin-bottom: 20px; }
+  .mc-stage__tags li { font-size: 12.5px; padding: 4px 11px; }
+  .mc-stage__kpi strong { font-size: 17px; }
+
+  .sd-chal__impact { font-size: 14px; padding-top: 14px; }
+  .mc-chal .sd-chal__fix { padding: 22px 20px 22px; }
+
+  .mc-faq__list { gap: 10px; }
+  .mc-faq__item { border-radius: 14px; }
+  .mc-faq__item summary { padding: 16px 18px; font-size: 15.5px; gap: 14px; }
+  .mc-faq__item summary::after { width: 28px; height: 28px; font-size: 18px; }
+  .mc-faq__item p { padding: 0 18px 18px; font-size: 14.5px; }
+}
+
+/* ≤399px: small phones */
+@media (max-width: 399px) {
+  .mc-card__list li { font-size: 14px; padding-left: 26px; }
+  .mc-stage__kpi strong { font-size: 16px; }
+  .mc-faq__item summary { font-size: 15px; }
+}

@@ -37,11 +37,11 @@
                     <span class="mega-item__desc">Multi-store, B2B and automation for high-growth and enterprise brands.</span>
                   </span>
                 </a>
-                <a class="mega-item" href="/shopify-cro-growth"<?= cur('nav:/shopify-cro-growth') ?>>
+                <a class="mega-item" href="/shopify-marketing-cro"<?= cur('nav:/shopify-marketing-cro') ?>>
                   <svg class="mega-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>
                   <span class="mega-item__text">
-                    <span class="mega-item__title">CRO &amp; Ongoing Growth</span>
-                    <span class="mega-item__desc">Research, A/B testing and continuous optimization after launch.</span>
+                    <span class="mega-item__title">Shopify Marketing &amp; CRO</span>
+                    <span class="mega-item__desc">SEO, Google &amp; Meta ads, email &amp; SMS and conversion optimization.</span>
                   </span>
                 </a>
               </div>
@@ -152,9 +152,9 @@
             <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg>
             <span class="mm-sub__text"><span class="mm-sub__title">Apps &amp; Integrations</span><span class="mm-sub__desc">Custom apps and reliable connections to your ERP, CRM and tools.</span></span>
           </a>
-          <a class="mm-sub" href="/shopify-cro-growth"<?= cur('mm:/shopify-cro-growth') ?>>
+          <a class="mm-sub" href="/shopify-marketing-cro"<?= cur('mm:/shopify-marketing-cro') ?>>
             <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>
-            <span class="mm-sub__text"><span class="mm-sub__title">CRO &amp; Ongoing Growth</span><span class="mm-sub__desc">Research, A/B testing and continuous optimization after launch.</span></span>
+            <span class="mm-sub__text"><span class="mm-sub__title">Shopify Marketing &amp; CRO</span><span class="mm-sub__desc">SEO, Google &amp; Meta ads, email &amp; SMS and conversion optimization.</span></span>
           </a>
         </div></div>
       </div>

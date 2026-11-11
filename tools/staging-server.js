@@ -182,6 +182,9 @@ const server = http.createServer((req, res) => {
   // /landing and /landing/... -> /shopify-development/
   if (/^landing(\/.*)?$/.test(rel)) return redirect(res, '/shopify-development/', query);
 
+  // Renamed service page (11 Nov 2026): /shopify-cro-growth -> /shopify-marketing-cro
+  if (/^shopify-cro-growth(\.html)?\/?$/.test(rel)) return redirect(res, '/shopify-marketing-cro', query);
+
   // /about.html -> /about
   if (/\.html$/i.test(rel)) return redirect(res, '/' + rel.replace(/\.html$/i, ''), query);
 

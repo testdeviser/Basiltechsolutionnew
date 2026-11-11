@@ -7,4 +7,5 @@ $formTitle = 'Start Your Shopify Growth Journey';
 $rows = '4';
 $submitAttr = ' data-submit-label';
 $msgId = 'formMessage';
+$submitLabel = $contactSubmit ?? 'Send Your Message';
 include __DIR__ . '/enquiry-form.php'; ?>

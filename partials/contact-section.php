@@ -1,16 +1,20 @@
 <?php /* Contact section near the bottom of most pages (form: contact-form.php).
-   Shared by every main-site page: edit here once, upload this one file. */ ?>
+   Shared by every main-site page: edit here once, upload this one file.
+   A page can set $contactTitle / $contactLead / $contactSubmit before including this
+   file to change the wording (e.g. shopify-marketing-cro.html); others get the defaults. */
+$contactTitle = $contactTitle ?? 'Let’s Talk About <em>Your Shopify Project.</em>';
+$contactLead = $contactLead ?? 'Share your goals, current store URL and what you want to build or improve. We’ll review the details and discuss the next steps.'; ?>
 <section id="contact" class="light-section contact" aria-labelledby="contact-title">
       <div class="contact-grid">
         <div class="contact__intro sticky-col" data-reveal>
           <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
-          <h2 id="contact-title" class="title title--ink">Let’s Talk About <em>Your Shopify Project.</em></h2>
-          <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and discuss the next steps.</p>
+          <h2 id="contact-title" class="title title--ink"><?= $contactTitle ?></h2>
+          <p><?= $contactLead ?></p>
         </div>
 
         <?php include __DIR__ . '/contact-form.php'; ?>
 
-        <div class="contact__details" data-reveal>
+        <div class="contact__details sticky-col" data-reveal>
           <div>
             <h3>Chat to sales</h3>
             <p>Speak to our senior Shopify team.</p>

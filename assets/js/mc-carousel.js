@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Step carousel (Shopify Marketing & CRO page)
+   Step carousel (Ecommerce Growth Marketing page)
    - [data-mc-carousel] holds a [data-mc-track] list; it moves one item at a
      time and loops by appending a hidden copy of every item.
    - Optional: data-autoplay="ms", [data-mc-prev] / [data-mc-next] buttons and

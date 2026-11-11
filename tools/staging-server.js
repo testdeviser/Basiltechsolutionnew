@@ -182,8 +182,8 @@ const server = http.createServer((req, res) => {
   // /landing and /landing/... -> /shopify-development/
   if (/^landing(\/.*)?$/.test(rel)) return redirect(res, '/shopify-development/', query);
 
-  // Renamed service page (11 Nov 2026): /shopify-cro-growth -> /shopify-marketing-cro
-  if (/^shopify-cro-growth(\.html)?\/?$/.test(rel)) return redirect(res, '/shopify-marketing-cro', query);
+  // Renamed service page (11 Nov 2026): old slugs -> /ecommerce-growth-marketing
+  if (/^(shopify-cro-growth|shopify-marketing-cro)(\.html)?\/?$/.test(rel)) return redirect(res, '/ecommerce-growth-marketing', query);
 
   // /about.html -> /about
   if (/\.html$/i.test(rel)) return redirect(res, '/' + rel.replace(/\.html$/i, ''), query);

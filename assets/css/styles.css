@@ -6149,7 +6149,7 @@ html.ty-open { overflow: hidden; }
 .social { flex: 0 1 40px; width: auto; min-width: 30px; height: auto; aspect-ratio: 1 / 1; }
 
 /* =====================================================================
-   v8.5 (11 Nov 2026) — Shopify Marketing & CRO page (shopify-marketing-cro)
+   v8.5 (11 Nov 2026) — Ecommerce Growth Marketing page (ecommerce-growth-marketing)
    New blocks: hero channel links, four service cards, full-funnel row, FAQ.
    Desktop first; phone/tablet fine-tuning to follow after approval.
    ===================================================================== */
@@ -6304,7 +6304,7 @@ html.ty-open { overflow: hidden; }
 .mc-faq__item[open] summary::after { rotate: 45deg; background: var(--ink-accent); color: var(--white); }
 .mc-faq__item p { margin: 0; padding: 0 24px 22px; font-size: 15px; line-height: 1.65; color: var(--ink-body); max-width: 62ch; }
 
-/* ---------- Shopify Marketing & CRO: responsive (site breakpoints 1199 · 991 · 767 · 575 · 399) ---------- */
+/* ---------- Ecommerce Growth Marketing: responsive (site breakpoints 1199 · 991 · 767 · 575 · 399) ---------- */
 /* ≤1199px: small laptops / large tablets */
 @media (max-width: 1199px) {
   .mc-card { padding: 30px 28px 26px; }
@@ -6622,7 +6622,7 @@ html.ty-open { overflow: hidden; }
 .mc-card__icon--duo { width: auto; padding: 0 14px; display: flex; align-items: center; gap: 10px; }
 .mc-card__icon svg { display: block; }
 
-/* v9.9 — Shopify Marketing & CRO: responsive pass for the new sections */
+/* v9.9 — Ecommerce Growth Marketing: responsive pass for the new sections */
 @media (max-width: 1199px) {
   .mc-cases__track { gap: 16px; }
   .mc-case { flex-basis: 232px; }
@@ -6778,3 +6778,226 @@ html.ty-open { overflow: hidden; }
   .mc-stage__icon svg { width: 26px; height: 26px; }
   .mc-stage__top + .mc-stage__title { margin-top: 18px; }
 }
+
+/* v10.6 — credentials logos now SVG (sharp on retina); balance optical sizes */
+.mc-cert--iso img { height: 112px; }
+.mc-cert--upwork img { height: 66px; }
+@media (max-width: 991px) { .mc-cert--iso img { height: 96px; } .mc-cert--upwork img { height: 56px; } }
+@media (max-width: 575px) { .mc-cert--iso img { height: 80px; } .mc-cert--upwork img { height: 44px; } }
+
+/* v10.7 — credentials: client-supplied ISO stamp + the Upwork badge used on the Shopify landing page */
+.mc-cert--iso img { height: 118px; }
+.mc-cert--upwork { padding: 0 22px; }
+.mc-cert--upwork img { height: auto; width: 100%; max-width: 270px; }
+@media (max-width: 991px) { .mc-cert--iso img { height: 100px; } .mc-cert--upwork img { max-width: 220px; } }
+@media (max-width: 575px) { .mc-cert--iso img { height: 82px; } .mc-cert--upwork { padding: 0 12px; } .mc-cert--upwork img { max-width: 100%; } }
+
+/* v10.8 — challenges table as client stories: brand | challenge | solution | result */
+.mc-table--brands tbody th { width: 19%; }
+.mc-table--brands td:nth-child(2) { width: 29%; }
+.mc-table--brands td:nth-child(3) { width: 30%; }
+.mc-table__brand { display: flex; align-items: center; height: 56px; }
+.mc-table__brand img { display: block; width: auto; height: auto; max-width: 150px; max-height: 44px; }
+.mc-table__brand--bladnoch img { max-height: 56px; filter: brightness(0); }
+.mc-table__brand--live-ultimate img { max-width: 156px; }
+.mc-table__mark { display: inline-flex; align-items: center; gap: 8px; font: 800 26px/1 var(--font-sans); letter-spacing: .02em; color: #000; }
+.mc-table__mark img { height: 26px; width: auto; }
+.mc-table__client { display: block; margin-top: 14px; font-size: 16px; font-weight: 700; color: var(--ink); }
+.mc-table__industry { display: inline-block; margin-top: 8px; padding: 4px 10px; border-radius: 999px; background: var(--light); border: 1px solid var(--ink-line); font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: #4B5162; }
+.mc-table__chal { display: flex; align-items: center; gap: 12px; }
+.mc-table--brands .mc-table__icon { width: 40px; height: 40px; margin: 0; flex: none; border-radius: 11px; }
+.mc-table--brands .mc-table__icon svg { width: 24px; height: 24px; }
+.mc-table--brands .mc-table__name { font-size: 16.5px; font-weight: 700; color: var(--ink); }
+.mc-table__text { display: block; margin-top: 10px; }
+@media (max-width: 991px) {
+  .mc-table--brands tbody th, .mc-table--brands td:nth-child(2), .mc-table--brands td:nth-child(3) { width: auto; }
+  .mc-table--brands tbody th { flex-wrap: wrap; align-items: center; gap: 4px 12px; padding-bottom: 10px; border-bottom: 1px solid var(--ink-line); }
+  .mc-table__brand { height: 44px; flex: 0 0 100%; }
+  .mc-table__brand img { max-height: 36px; }
+  .mc-table__brand--bladnoch img { max-height: 44px; }
+  .mc-table__client { margin-top: 4px; }
+  .mc-table__industry { margin-top: 4px; }
+  .mc-table--brands td[data-label="Challenge"] { padding-top: 18px; }
+}
+
+/* v11.0 — client stories: challenge (red) vs solution (green) colour-coding */
+.mc-table--brands { --chal: #D93025; --chal-bg: #FFF5F4; --chal-bg-h: #FFEDEB; --sol: #188038; --sol-bg: #F1FAF4; --sol-bg-h: #E6F6EC; }
+.mc-table--brands thead th:nth-child(2) { color: #FF8F86; }
+.mc-table--brands thead th:nth-child(3) { color: #6EDC95; }
+.mc-table--brands thead th:nth-child(2)::before,
+.mc-table--brands thead th:nth-child(3)::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 10px; border-radius: 50%; vertical-align: 1px; background: currentColor; }
+.mc-table--brands tbody td:nth-child(2) { background: var(--chal-bg); }
+.mc-table--brands tbody tr:hover td:nth-child(2) { background: var(--chal-bg-h); }
+.mc-table--brands tbody td:nth-child(2) .mc-table__name { color: #A50E0E; }
+.mc-table--brands tbody td:nth-child(3) { background: var(--sol-bg); color: #0D3B1E; }
+.mc-table--brands tbody tr:hover td:nth-child(3) { background: var(--sol-bg-h); }
+.mc-table--brands tbody td:nth-child(3)::before { background-color: var(--sol); box-shadow: 0 6px 14px -6px rgba(24,128,56,.6); }
+.mc-table--brands tbody tr + tr td:nth-child(2) { border-top-color: rgba(217,48,37,.12); }
+.mc-table--brands tbody tr + tr td:nth-child(3) { border-top-color: rgba(24,128,56,.14); }
+@media (max-width: 991px) {
+  .mc-table--brands tbody td:nth-child(2) { margin: 14px 14px 0; padding: 16px; border-radius: 14px; }
+  .mc-table--brands tbody td:nth-child(2)::before { color: var(--chal); }
+  .mc-table--brands tbody td:nth-child(3) { margin-top: 10px; background: var(--sol-bg); }
+  .mc-table--brands tbody tr:hover td:nth-child(2) { background: var(--chal-bg); }
+  .mc-table--brands tbody tr:hover td:nth-child(3) { background: var(--sol-bg); }
+  .mc-table--brands tbody td:nth-child(3)::before {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23188038'/%3E%3Cpath d='M17.5 8 10.2 15.5 6.5 11.8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") left center / 18px no-repeat;
+    color: var(--sol); box-shadow: none;
+  }
+}
+@media (max-width: 575px) {
+  .mc-table--brands tbody td:nth-child(2) { margin: 12px 10px 0; padding: 14px; }
+}
+
+/* v11.1 — brand column: logo only, centred in the row */
+.mc-table--brands tbody th { vertical-align: middle; }
+.mc-table__brand { height: auto; min-height: 60px; }
+.mc-table__brand img { max-width: 168px; max-height: 52px; }
+.mc-table__brand--bladnoch img { max-height: 74px; }
+.mc-table__brand--live-ultimate img { max-width: 176px; }
+.mc-table__mark { font-size: 30px; }
+.mc-table__mark img { height: 30px; }
+@media (max-width: 991px) {
+  .mc-table--brands tbody th { padding: 20px 22px 16px; }
+  .mc-table__brand { min-height: 0; height: 48px; }
+  .mc-table__brand img { max-height: 40px; }
+  .mc-table__brand--bladnoch img { max-height: 48px; }
+  .mc-table__mark { font-size: 26px; }
+  .mc-table__mark img { height: 26px; }
+}
+
+/* v11.2 — brand logos centred horizontally in their column */
+.mc-table--brands thead th:first-child { text-align: center; }
+.mc-table__brand { justify-content: center; }
+@media (max-width: 991px) {
+  .mc-table--brands tbody th { justify-content: center; }
+}
+
+/* v11.3 — challenge cells: title + text only (no icon) */
+.mc-table--brands td:nth-child(2) .mc-table__name { display: block; }
+.mc-table--brands .mc-table__text { margin-top: 8px; }
+
+/* v11.4 — solution cells: short green title + text, mirroring the challenge cells */
+.mc-table--brands td:nth-child(3) .mc-table__name { display: block; color: #137333; }
+.mc-table--brands td:nth-child(3) { font-weight: 400; color: #3A4050; }
+
+/* v11.5 — hero case cards: green growth arrow at the top-right of each figure */
+.mc-case__stat { display: inline-flex; align-items: flex-start; gap: .08em; }
+.mc-case__trend { flex: none; width: .5em; height: auto; margin-top: -.12em; filter: drop-shadow(0 4px 10px rgba(122,201,67,.35)); }
+
+/* v11.6 — hero growth icon: clean trending-up line in a soft green circle */
+.mc-case__stat { gap: .14em; }
+.mc-case__trend {
+  flex: none; width: .44em; height: .44em; margin-top: .02em; filter: none;
+  display: grid; place-items: center; border-radius: 50%;
+  background: rgba(74, 222, 128, .16); border: 1px solid rgba(74, 222, 128, .35); color: #4ADE80;
+}
+.mc-case__trend svg { width: 58%; height: 58%; display: block; }
+
+/* v11.6 — "Our clients": static bordered grid (same look as the old credentials grid) */
+.mc-clients__grid { margin-top: 48px; }
+.mc-client img { height: 34px; }
+.mc-client--bladnoch img { height: 92px; filter: brightness(0); }
+.mc-client--live-ultimate img { height: 30px; }
+.mc-client--gymshark img { height: 28px; }
+.mc-client--my-lash-store img { height: 64px; }
+.mc-client--nume-hair img { height: 28px; }
+.mc-client__mark { display: inline-flex; align-items: center; gap: 9px; font: 800 36px/1 var(--font-sans); letter-spacing: .02em; color: #000; }
+.mc-client .mc-client__mark img { height: 36px; }
+@media (max-width: 991px) {
+  .mc-clients__grid { margin-top: 40px; }
+  .mc-client--bladnoch img { height: 76px; } .mc-client--my-lash-store img { height: 54px; }
+}
+@media (max-width: 575px) {
+  .mc-clients__grid { margin-top: 32px; }
+  .mc-client img { height: 26px; }
+  .mc-client--bladnoch img { height: 62px; } .mc-client--live-ultimate img { height: 20px; }
+  .mc-client--gymshark img { height: 18px; } .mc-client--my-lash-store img { height: 42px; }
+  .mc-client--nume-hair img { height: 20px; }
+  .mc-client__mark { font-size: 26px; gap: 7px; } .mc-client .mc-client__mark img { height: 26px; }
+}
+
+/* v11.6 — Credentials: full-width slider with edge fades */
+.mc-certs { padding-left: 0; padding-right: 0; }
+.mc-certs > .inner { padding: 0 24px; }
+.mc-creds { margin-top: 48px; }
+.mc-creds__viewport {
+  overflow: hidden; padding: 6px 0 26px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14%, #000 86%, transparent 100%);
+          mask-image: linear-gradient(90deg, transparent 0, #000 14%, #000 86%, transparent 100%);
+}
+.mc-creds__track { margin: 0; padding: 0; list-style: none; display: flex; gap: 20px; transition: transform .8s cubic-bezier(.65, 0, .35, 1); will-change: transform; }
+.mc-cred {
+  flex: 0 0 300px; height: 150px; padding: 0 30px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--white); border: 1px solid var(--ink-line); border-radius: 20px;
+  transition: border-color .3s ease, box-shadow .3s ease;
+}
+.mc-cred:hover { border-color: #C9D1DE; box-shadow: 0 18px 40px -26px rgba(11,13,18,.35); }
+.mc-cred img { display: block; width: auto; max-width: 100%; height: 44px; object-fit: contain; }
+.mc-cred.mc-cert--iso img { height: 104px; }
+.mc-cred.mc-cert--shopify-plus img { height: 46px; }
+.mc-cred.mc-cert--shopify-partners img { height: 40px; }
+.mc-cred.mc-cert--meta img { height: 42px; }
+.mc-cred.mc-cert--google-ads img { height: 46px; }
+.mc-cred.mc-cert--upwork { padding: 0 22px; }
+.mc-cred.mc-cert--upwork img { height: auto; width: 100%; max-width: 250px; }
+@media (max-width: 991px) {
+  .mc-creds { margin-top: 40px; }
+  .mc-cred { flex-basis: 250px; height: 130px; padding: 0 24px; }
+  .mc-cred.mc-cert--iso img { height: 88px; }
+  .mc-cred img { height: 38px; }
+  .mc-creds__viewport { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 10%, #000 90%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 10%, #000 90%, transparent 100%); }
+}
+@media (max-width: 575px) {
+  .mc-certs > .inner { padding: 0 20px; }
+  .mc-creds { margin-top: 32px; }
+  .mc-creds__track { gap: 14px; }
+  .mc-cred { flex-basis: 200px; height: 108px; padding: 0 18px; border-radius: 16px; }
+  .mc-cred.mc-cert--iso img { height: 74px; }
+  .mc-cred img { height: 30px; }
+  .mc-cred.mc-cert--upwork { padding: 0 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .mc-creds__track { transition: none; } }
+
+/* v11.7 — Credentials: continuous marquee (3 identical sets; moves one set = 1/3 of the track) */
+.mc-creds__track.mc-marquee { width: max-content; gap: 0; transition: none; animation: mc-marquee 42s linear infinite; }
+.mc-marquee .mc-cred { margin-right: 20px; }
+.mc-creds:hover .mc-marquee { animation-play-state: paused; }
+@keyframes mc-marquee { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-33.3333%, 0, 0); } }
+@media (max-width: 991px) { .mc-creds__track.mc-marquee { animation-duration: 34s; } }
+@media (max-width: 575px) { .mc-marquee .mc-cred { margin-right: 14px; } .mc-creds__track.mc-marquee { animation-duration: 28s; } }
+@media (prefers-reduced-motion: reduce) { .mc-creds__track.mc-marquee { animation: none; } }
+
+/* v11.8 — Credentials marquee: smaller tiles and logos */
+.mc-cred { flex-basis: 220px; width: 220px; height: 110px; padding: 0 22px; border-radius: 16px; }
+.mc-marquee .mc-cred { margin-right: 16px; }
+.mc-cred img { height: 32px; }
+.mc-cred.mc-cert--iso img { height: 76px; }
+.mc-cred.mc-cert--shopify-plus img { height: 34px; }
+.mc-cred.mc-cert--shopify-partners img { height: 29px; }
+.mc-cred.mc-cert--meta img { height: 30px; }
+.mc-cred.mc-cert--google-ads img { height: 34px; }
+.mc-cred.mc-cert--upwork { padding: 0 16px; }
+.mc-cred.mc-cert--upwork img { max-width: 186px; }
+.mc-creds__track.mc-marquee { animation-duration: 36s; }
+@media (max-width: 991px) {
+  .mc-cred { flex-basis: 190px; width: 190px; height: 96px; padding: 0 18px; }
+  .mc-cred img { height: 28px; }
+  .mc-cred.mc-cert--iso img { height: 66px; }
+  .mc-cred.mc-cert--upwork img { max-width: 160px; }
+  .mc-creds__track.mc-marquee { animation-duration: 30s; }
+}
+@media (max-width: 575px) {
+  .mc-cred { flex-basis: 160px; width: 160px; height: 84px; padding: 0 14px; border-radius: 14px; }
+  .mc-marquee .mc-cred { margin-right: 12px; }
+  .mc-cred img { height: 24px; }
+  .mc-cred.mc-cert--iso img { height: 58px; }
+  .mc-cred.mc-cert--upwork { padding: 0 10px; }
+  .mc-cred.mc-cert--upwork img { max-width: 140px; }
+  .mc-creds__track.mc-marquee { animation-duration: 26s; }
+}
+
+/* v11.9 — image icons inside service tiles */
+.mc-card__icon img { display: block; width: auto; height: 32px; }
+@media (max-width: 575px) { .mc-card__icon img { height: 26px; } }

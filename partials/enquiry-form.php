@@ -1,7 +1,7 @@
 <?php /* Enquiry form fields, shared by the contact form and the pop-up.
    Settings ($f, $formId, ...) come from contact-form.php / popup.php.
    Shared by every main-site page: edit here once, upload this one file. */ ?>
-<?php // Defaults; a page can set these before its forms to show its own options (e.g. shopify-marketing-cro.html)
+<?php // Defaults; a page can set these before its forms to show its own options (e.g. ecommerce-growth-marketing.html)
 $formServiceOptions = $formServiceOptions ?? '              <option value="">Select a Shopify service</option>
               <option>Shopify Store Design / Redesign</option>
               <option>Shopify Development / Custom Theme</option>

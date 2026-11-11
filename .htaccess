@@ -36,12 +36,15 @@ RewriteRule ^landing(?:/.*)?$ /shopify-development/ [R=301,L]
 
 
 # ==========================================
-# SERVICE PAGE RENAMED (11 Nov 2026)
-# /shopify-cro-growth -> /shopify-marketing-cro (301, keeps ?gclid etc.)
+# SERVICE PAGE RENAMED
+# 11 Nov 2026: /shopify-cro-growth -> Shopify Marketing & CRO page
+# 11 Nov 2026: /shopify-marketing-cro -> /ecommerce-growth-marketing (Ecommerce Growth Marketing)
+# Both old URLs go straight to the current page (301, keeps ?gclid etc.)
 # Old content is archived at /shopify-cro-growth-old (noindex)
 # ==========================================
 
-RewriteRule ^shopify-cro-growth(?:\.html)?/?$ /shopify-marketing-cro [R=301,L]
+RewriteRule ^shopify-cro-growth(?:\.html)?/?$ /ecommerce-growth-marketing [R=301,L]
+RewriteRule ^shopify-marketing-cro(?:\.html)?/?$ /ecommerce-growth-marketing [R=301,L]
 
 
 # ==========================================

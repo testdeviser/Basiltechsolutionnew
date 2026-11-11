@@ -1,6 +1,26 @@
 <?php /* Enquiry form fields, shared by the contact form and the pop-up.
    Settings ($f, $formId, ...) come from contact-form.php / popup.php.
    Shared by every main-site page: edit here once, upload this one file. */ ?>
+<?php // Defaults; a page can set these before its forms to show its own options (e.g. shopify-marketing-cro.html)
+$formServiceOptions = $formServiceOptions ?? '              <option value="">Select a Shopify service</option>
+              <option>Shopify Store Design / Redesign</option>
+              <option>Shopify Development / Custom Theme</option>
+              <option>Shopify Plus / B2B Development</option>
+              <option>Migration to Shopify</option>
+              <option>Custom Shopify Apps &amp; Integrations</option>
+              <option>Shopify SEO Services</option>
+              <option>Google Ads &amp; Meta Ads Management</option>
+              <option>Shopify Digital Marketing</option>
+              <option>CRO &amp; Ongoing Shopify Support</option>
+              <option>Multiple Services / Need Guidance</option>
+';
+$formBudgetLabel = $formBudgetLabel ?? 'Estimated Budget';
+$formBudgetOptions = $formBudgetOptions ?? '                <option value="">Select budget</option>
+                <option>₹30,000–₹80,000</option>
+                <option>₹80,000–₹1.5 Lakh</option>
+                <option>₹1.5 Lakh–₹3 Lakh</option>
+                <option>₹3 Lakh+</option>
+'; ?>
 <form class="<?= $formClass ?>" action="/handlers/mail.php" method="POST" id="<?= $formId ?>" novalidate>
           <div class="contact-form__head">
             <span class="contact-form__icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="2.5" y="13" width="4.5" height="6.5" rx="2"/><rect x="17" y="13" width="4.5" height="6.5" rx="2"/></svg></span>
@@ -53,29 +73,15 @@
           <div class="field-col">
             <label class="field-label" for="<?= $f ?>-service">What Shopify Service Do You Need? <span class="field-req" aria-hidden="true">*</span></label>
             <select class="field" id="<?= $f ?>-service" name="service" aria-required="true">
-              <option value="">Select a Shopify service</option>
-              <option>Shopify Store Design / Redesign</option>
-              <option>Shopify Development / Custom Theme</option>
-              <option>Shopify Plus / B2B Development</option>
-              <option>Migration to Shopify</option>
-              <option>Custom Shopify Apps &amp; Integrations</option>
-              <option>Shopify SEO Services</option>
-              <option>Google Ads &amp; Meta Ads Management</option>
-              <option>Shopify Digital Marketing</option>
-              <option>CRO &amp; Ongoing Shopify Support</option>
-              <option>Multiple Services / Need Guidance</option>
+<?= $formServiceOptions ?>
             </select>
             <div class="field-error"></div>
           </div>
           <div class="field-row">
             <div class="field-col">
-              <label class="field-label" for="<?= $f ?>-budget">Estimated Budget <span class="field-req" aria-hidden="true">*</span></label>
+              <label class="field-label" for="<?= $f ?>-budget"><?= $formBudgetLabel ?> <span class="field-req" aria-hidden="true">*</span></label>
               <select class="field" id="<?= $f ?>-budget" name="budget" aria-required="true">
-                <option value="">Select budget</option>
-                <option>₹30,000–₹80,000</option>
-                <option>₹80,000–₹1.5 Lakh</option>
-                <option>₹1.5 Lakh–₹3 Lakh</option>
-                <option>₹3 Lakh+</option>
+<?= $formBudgetOptions ?>
               </select>
               <div class="field-error"></div>
             </div>

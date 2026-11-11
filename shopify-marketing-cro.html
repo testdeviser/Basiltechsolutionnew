@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="assets/css/styles.css?v=8.4" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=10.5" />
   <!-- Intro loader: switched on before first paint (skipped for reduced motion).
        main.js runs the timeline; the timeout is a safety net if it never loads. -->
   <script>
@@ -31,6 +31,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is included in your e-commerce marketing services?", "acceptedAnswer": {"@type": "Answer", "text": "Our e-commerce marketing services cover four areas: e-commerce SEO, Google & Meta Ads, email & SMS marketing, and conversion rate optimization (CRO). Every engagement includes GA4 and conversion tracking, a prioritised growth roadmap and monthly performance reporting."}}, {"@type": "Question", "name": "Do you specialize in Shopify marketing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our work is focused on Shopify and Shopify Plus stores. Because our team also builds Shopify stores, we can handle tracking, landing pages, product feeds and on-site improvements ourselves instead of relying on a separate developer."}}, {"@type": "Question", "name": "Can you manage Google Ads and Meta Ads together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We plan Google Shopping, Performance Max and Search alongside Facebook and Instagram campaigns, so budgets, audiences and creative work together. Results are reported side by side, so you can see how each channel contributes to revenue."}}, {"@type": "Question", "name": "How long does e-commerce SEO take to show results?", "acceptedAnswer": {"@type": "Answer", "text": "SEO is a long-term channel. Technical fixes can improve visibility within a few weeks, while meaningful growth in rankings and organic revenue usually builds over several months. Timelines depend on your store’s current health, competition and content, and we set realistic expectations after the initial audit."}}, {"@type": "Question", "name": "How do email and SMS marketing improve customer retention?", "acceptedAnswer": {"@type": "Answer", "text": "Automated flows reach customers at key moments — after a first purchase, when they abandon a cart, or when it’s time to reorder. Combined with segmented campaigns, they encourage repeat purchases and increase customer lifetime value without relying on more ad spend."}}, {"@type": "Question", "name": "Can I choose individual services instead of a complete marketing package?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can start with a single service, such as SEO, paid ads, email & SMS or CRO, and add others as your store grows. Many brands begin with one channel and expand once the foundations are in place."}}]}</script>
   <script src="assets/js/main.js?v=30" defer></script>
   <script src="assets/js/custom.js?v=11" defer></script>
+  <script src="assets/js/mc-carousel.js?v=7" defer></script>
 </head>
 <body>
 
@@ -91,14 +92,91 @@
           </ul>
         </div>
 
-        <!-- Hero board: real project screens + floating channel tags -->
-        <div class="sd-board" aria-hidden="true">
-          <figure class="sd-board__screen sd-board__screen--main"><img src="uploads/marketing-growth-dashboard.webp" alt="" width="1440" height="900"></figure>
-          <figure class="sd-board__screen sd-board__screen--back"><img src="uploads/live-ultimate-main.png" alt="" width="1280" height="800"></figure>
-          <div class="sd-chip sd-chip--palette"><span class="sd-chip__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><span><strong>Ecommerce SEO</strong><small>Organic growth</small></span></div>
-          <div class="sd-chip sd-chip--type"><span class="sd-chip__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></span><span><strong>Google &amp; Meta Ads</strong><small>Profitable acquisition</small></span></div>
-          <div class="sd-chip sd-chip--button"><span class="sd-chip__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><strong>Email &amp; SMS</strong><small>Customer retention</small></span></div>
-          <div class="sd-chip sd-chip--devices"><span class="sd-chip__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span><span><strong>CRO</strong><small>Higher conversions</small></span></div>
+        <!-- Client results slider (mc-carousel.js): steps one card at a time, loops, pauses on hover -->
+        <div class="mc-cases" data-mc-carousel data-autoplay="4500" data-visible="2" role="region" aria-roledescription="carousel" aria-label="Client results">
+          <div class="mc-cases__viewport">
+            <ul class="mc-cases__track" data-mc-track>
+              <li class="mc-case">
+                <a class="mc-case__link mc-case__link--live-ultimate" href="case-study-live-ultimate" aria-label="Live Ultimate: 350% increase in conversion rate. View project">
+                  <img class="mc-case__bg" src="uploads/mc-case-live-ultimate.webp?v=2" alt="" width="660" height="880">
+                  <span class="mc-case__logo"><img src="uploads/clients/live-ultimate.png" alt="Live Ultimate" width="1467" height="203"></span>
+                  <span class="mc-case__stat">350%</span>
+                  <span class="mc-case__label">Increase in Conversion Rate</span>
+                  <span class="mc-case__cta">View Project <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></i></span>
+                </a>
+              </li>
+              <li class="mc-case">
+                <a class="mc-case__link mc-case__link--my-lash-store" href="case-study-my-lash-store" aria-label="My Lash Store: 275% higher return on ad spend. View project">
+                  <img class="mc-case__bg" src="uploads/mc-case-mylashstore.webp?v=2" alt="" width="660" height="880">
+                  <span class="mc-case__logo"><img src="uploads/clients/my-lash-store.png" alt="My Lash Store" width="236" height="78"></span>
+                  <span class="mc-case__stat">275%</span>
+                  <span class="mc-case__label">Higher Return on Ad Spend</span>
+                  <span class="mc-case__cta">View Project <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></i></span>
+                </a>
+              </li>
+              <li class="mc-case">
+                <a class="mc-case__link mc-case__link--bladnoch" href="case-study-bladnoch" aria-label="Bladnoch: 442% international organic traffic growth. View project">
+                  <img class="mc-case__bg" src="uploads/mc-case-bladnoch.webp?v=2" alt="" width="660" height="880">
+                  <span class="mc-case__logo"><img src="uploads/clients/bladnoch.png" alt="Bladnoch Distillery" width="286" height="246"></span>
+                  <span class="mc-case__stat">442%</span>
+                  <span class="mc-case__label">International Organic Traffic Growth</span>
+                  <span class="mc-case__cta">View Project <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></i></span>
+                </a>
+              </li>
+              <li class="mc-case">
+                <a class="mc-case__link mc-case__link--bombas" href="case-study-bombas" aria-label="Bombas: 150% higher repeat purchase rate. View project">
+                  <img class="mc-case__bg" src="uploads/mc-case-bombas.webp?v=2" alt="" width="660" height="880">
+                  <span class="mc-case__logo"><span class="mc-case__mark"><img src="uploads/clients/bombas-bee.png" alt="" width="32" height="32">bombas</span></span>
+                  <span class="mc-case__stat">150%</span>
+                  <span class="mc-case__label">Higher Repeat Purchase Rate</span>
+                  <span class="mc-case__cta">View Project <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></i></span>
+                </a>
+              </li>
+              <li class="mc-case">
+                <a class="mc-case__link mc-case__link--gymshark" href="case-study-gymshark" aria-label="Gymshark: 1,600% organic traffic growth. View project">
+                  <img class="mc-case__bg" src="uploads/mc-case-gymshark.webp?v=2" alt="" width="660" height="880">
+                  <span class="mc-case__logo"><img src="uploads/clients/gymshark.png" alt="Gymshark" width="110" height="20"></span>
+                  <span class="mc-case__stat mc-case__stat--long">1,600%</span>
+                  <span class="mc-case__label">Organic Traffic Growth</span>
+                  <span class="mc-case__cta">View Project <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></i></span>
+                </a>
+              </li>
+              <li class="mc-case">
+                <a class="mc-case__link mc-case__link--nume-hair" href="case-study-nume-hair" aria-label="NuMe Hair: 300% conversion rate growth. View project">
+                  <img class="mc-case__bg" src="uploads/mc-case-nume-hair.webp?v=2" alt="" width="660" height="880">
+                  <span class="mc-case__logo"><img src="uploads/clients/nume-hair.svg" alt="NuMe Hair" width="196" height="24"></span>
+                  <span class="mc-case__stat">300%</span>
+                  <span class="mc-case__label">Conversion Rate Growth</span>
+                  <span class="mc-case__cta">View Project <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></i></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="mc-carousel__controls">
+            <div class="slider-dots" data-mc-dots></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== Trusted by (new) ============================== -->
+    <section class="light-section mc-trusted" aria-labelledby="mc-trusted-title">
+      <div class="inner">
+        <div class="sd-head sd-head--ink" data-reveal>
+          <div class="eyebrow eyebrow--ink">Our clients</div>
+          <h2 id="mc-trusted-title" class="title title--ink">Trusted by <em>250+ growing Shopify brands.</em></h2>
+        </div>
+        <div class="mc-logos" data-mc-carousel data-autoplay="2600" data-reveal role="region" aria-roledescription="carousel" aria-label="Client logos">
+          <div class="mc-logos__viewport">
+            <ul class="mc-logos__track" data-mc-track>
+              <li class="mc-logo mc-logo--bladnoch"><img src="uploads/clients/bladnoch.png" alt="Bladnoch Distillery" width="286" height="246"></li>
+              <li class="mc-logo mc-logo--live-ultimate"><img src="uploads/clients/live-ultimate.png" alt="Live Ultimate" width="1467" height="203"></li>
+              <li class="mc-logo mc-logo--gymshark"><img src="uploads/clients/gymshark.png" alt="Gymshark" width="110" height="20"></li>
+              <li class="mc-logo mc-logo--my-lash-store"><img src="uploads/clients/my-lash-store.png" alt="My Lash Store" width="236" height="78"></li>
+              <li class="mc-logo mc-logo--nume-hair"><img src="uploads/clients/nume-hair.svg" alt="NuMe Hair" width="196" height="24"></li>
+              <li class="mc-logo mc-logo--bombas"><span class="mc-logo__mark" aria-hidden="true"><img src="uploads/clients/bombas-bee.png" alt="" width="32" height="32">bombas</span><span class="visually-hidden">Bombas</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -114,7 +192,7 @@
         <ol class="mc-svc__grid">
           <li id="seo" class="mc-card" data-reveal>
             <div class="mc-card__top">
-              <span class="mc-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M8 13l2-2 2 1.5L15 9"/></svg></span>
+              <span class="mc-card__icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.5z"/></svg></span>
               <span class="mc-card__num">01</span>
             </div>
             <h3 class="mc-card__title">Ecommerce SEO</h3>
@@ -129,7 +207,7 @@
           </li>
           <li id="ads" class="mc-card" data-reveal>
             <div class="mc-card__top">
-              <span class="mc-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>
+              <span class="mc-card__icon mc-card__icon--duo"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="2" width="12" height="44" rx="6" fill="#FBBC04" transform="rotate(30 19 24)"/><rect x="23" y="2" width="12" height="44" rx="6" fill="#4285F4" transform="rotate(-30 29 24)"/><circle cx="10" cy="38" r="6.5" fill="#34A853"/></svg><svg width="34" height="28" viewBox="0 0 48 32" aria-hidden="true"><defs><linearGradient id="mcMeta" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0064E0"/><stop offset="1" stop-color="#0082FB"/></linearGradient></defs><path d="M4 18c0-6.5 3.2-11.5 7.8-11.5 4.6 0 7.9 5.8 12.2 11.5 4.3 5.7 7.6 9.5 11.8 9.5 4.4 0 8.2-4 8.2-10.2 0-6.4-3.4-11.3-7.9-11.3-4.4 0-7.9 5.6-12.1 11.6C19.8 23.7 16.4 27.5 12 27.5 7.4 27.5 4 23.8 4 18Z" fill="none" stroke="url(#mcMeta)" stroke-width="4.6" stroke-linejoin="round"/></svg></span>
               <span class="mc-card__num">02</span>
             </div>
             <h3 class="mc-card__title">Google &amp; Meta Ads</h3>
@@ -144,7 +222,7 @@
           </li>
           <li id="email-sms" class="mc-card" data-reveal>
             <div class="mc-card__top">
-              <span class="mc-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="11" rx="2"/><path d="m2 7 7.5 5L17 7"/><path d="M14 19h6a2 2 0 0 0 2-2v-5"/></svg></span>
+              <span class="mc-card__icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><g transform="translate(0 1) scale(.84)"><path fill="#4285F4" d="M4 14.5V37a3 3 0 0 0 3 3h7V22z"/><path fill="#34A853" d="M44 14.5V37a3 3 0 0 1-3 3h-7V22z"/><path fill="#EA4335" d="M14 22 24 29.5 34 22V11.5L24 19 14 11.5z"/><path fill="#C5221F" d="M4 12.5v2L14 22V11.5l-3-2.3A4.4 4.4 0 0 0 4 12.5z"/><path fill="#FBBC04" d="M44 12.5v2L34 22V11.5l3-2.3a4.4 4.4 0 0 1 7 3.3z"/></g><path d="M32 27h10a5 5 0 0 1 5 5v5a5 5 0 0 1-5 5h-5.5L31 46.5V42a5 5 0 0 1-4-4.9V32a5 5 0 0 1 5-5Z" fill="#4285F4" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><circle cx="32.2" cy="34.5" r="1.7" fill="#fff"/><circle cx="37" cy="34.5" r="1.7" fill="#fff"/><circle cx="41.8" cy="34.5" r="1.7" fill="#fff"/></svg></span>
               <span class="mc-card__num">03</span>
             </div>
             <h3 class="mc-card__title">Email &amp; SMS Marketing</h3>
@@ -159,7 +237,7 @@
           </li>
           <li id="cro" class="mc-card" data-reveal>
             <div class="mc-card__top">
-              <span class="mc-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span>
+              <span class="mc-card__icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="6" width="34" height="9" rx="4.5" fill="#FBBC04"/><rect x="8" y="19" width="22" height="9" rx="4.5" fill="#4285F4"/><rect x="13" y="32" width="12" height="9" rx="4.5" fill="#34A853"/><circle cx="38" cy="36" r="9" fill="#EA4335" stroke="#fff" stroke-width="2.5"/><path d="M38 40.5v-9M34 35l4-4 4 4" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
               <span class="mc-card__num">04</span>
             </div>
             <h3 class="mc-card__title">Conversion Rate Optimization</h3>
@@ -176,64 +254,71 @@
       </div>
     </section>
 
-    <!-- ============================== Full funnel (new) ============================== -->
-    <section class="dark-section mc-funnel" aria-labelledby="mc-funnel-title">
+    <!-- ============================== Certified & recognised by (new) ============================== -->
+    <section class="light-section mc-certs" aria-labelledby="mc-certs-title">
       <div class="inner">
-        <div class="sd-head" data-reveal>
-          <div class="eyebrow">Full-funnel growth</div>
-          <h2 id="mc-funnel-title" class="title">Every channel feeds <em>the next one.</em></h2>
-          <p class="lead">Ads and SEO bring shoppers in, CRO turns them into customers, and email &amp; SMS bring them back. When one team runs all three stages, nothing falls through the gaps.</p>
+        <div class="sd-head sd-head--ink" data-reveal>
+          <div class="eyebrow eyebrow--ink">Credentials</div>
+          <h2 id="mc-certs-title" class="title title--ink">Certified &amp; <em>recognised by.</em></h2>
         </div>
-        <ol class="mc-funnel__row" data-reveal>
-          <li class="mc-stage">
-            <span class="mc-stage__step">Stage 01</span>
-            <h3 class="mc-stage__title">Attract</h3>
-            <p class="mc-stage__desc">Reach shoppers who are ready to buy, through search and paid social.</p>
-            <ul class="mc-stage__tags"><li>SEO</li><li>Google Ads</li><li>Meta Ads</li></ul>
-            <p class="mc-stage__kpi"><span>Metrics we optimize</span><strong>Traffic</strong><i aria-hidden="true">+</i><strong><abbr title="Customer acquisition cost">CAC</abbr></strong></p>
-          </li>
-          <li class="mc-stage">
-            <span class="mc-stage__step">Stage 02</span>
-            <h3 class="mc-stage__title">Convert</h3>
-            <p class="mc-stage__desc">Remove friction so more visitors finish checkout, and each order is worth more.</p>
-            <ul class="mc-stage__tags"><li>CRO</li><li>A/B testing</li><li>Landing pages</li></ul>
-            <p class="mc-stage__kpi"><span>Metrics we optimize</span><strong><abbr title="Conversion rate">CVR</abbr></strong><i aria-hidden="true">+</i><strong><abbr title="Average order value">AOV</abbr></strong></p>
-          </li>
-          <li class="mc-stage">
-            <span class="mc-stage__step">Stage 03</span>
-            <h3 class="mc-stage__title">Retain</h3>
-            <p class="mc-stage__desc">Turn first orders into repeat customers with timely, personal messages.</p>
-            <ul class="mc-stage__tags"><li>Email flows</li><li>SMS</li><li>Loyalty</li></ul>
-            <p class="mc-stage__kpi"><span>Metrics we optimize</span><strong>Repeat Sales</strong><i aria-hidden="true">+</i><strong><abbr title="Customer lifetime value">LTV</abbr></strong></p>
-          </li>
-        </ol>
+        <ul class="mc-certs__grid" data-reveal>
+          <li class="mc-cert mc-cert--iso"><img src="uploads/logo-iso-9001.png" alt="ISO 9001 certified" width="112" height="99" loading="lazy"></li>
+          <li class="mc-cert mc-cert--shopify-plus"><img src="uploads/logo-shopify-plus.png" alt="Shopify Plus" width="233" height="51" loading="lazy"></li>
+          <li class="mc-cert mc-cert--shopify-partners"><img src="uploads/logo-shopify-partners.png" alt="Shopify Partners" width="242" height="43" loading="lazy"></li>
+          <li class="mc-cert mc-cert--meta"><img src="uploads/logo-meta.png" alt="Meta" width="178" height="36" loading="lazy"></li>
+          <li class="mc-cert mc-cert--google-ads"><img src="uploads/logo-google-ads.svg" alt="Google Ads" width="236" height="48" loading="lazy"></li>
+          <li class="mc-cert mc-cert--upwork"><img src="uploads/logo-top-rated-plus.png?v=2" alt="Upwork Top Rated Plus" width="243" height="60" loading="lazy"></li>
+        </ul>
       </div>
     </section>
 
-    <!-- ============================== Intro + testimonial ============================== -->
-    <section class="light-section sd-intro" aria-labelledby="sd-intro-title">
-      <div class="sd-intro__grid">
-        <div data-reveal>
-          <div class="eyebrow eyebrow--ink">Our difference</div>
-          <h2 id="sd-intro-title" class="title title--ink sd-intro__title">Marketing, development and optimization <em>working together.</em></h2>
-          <p>E-commerce growth requires more than individual campaigns. Basil Tech connects Shopify development expertise with performance marketing, conversion improvements, and data-driven optimization to help brands build a stronger foundation for sustainable growth.</p>
-          <ul class="sd-intro__checks">
-            <li>Shopify &amp; E-commerce Expertise</li>
-            <li>Multi-Channel Marketing</li>
-            <li>Conversion &amp; Revenue Optimization</li>
-          </ul>
+    <!-- ============================== Challenges & solutions ============================== -->
+    <section class="light-section sd-chal mc-chal" aria-labelledby="sd-chal-title">
+      <div class="inner">
+        <div class="sd-head sd-head--ink" data-reveal>
+          <div class="eyebrow eyebrow--ink">Growth challenges</div>
+          <h2 id="sd-chal-title" class="title title--ink">When marketing spend grows but <em>profit doesn&rsquo;t.</em></h2>
+          <p class="lead lead--ink">Rising ad costs, one-time buyers and traffic that never converts hold stores back. We fix the whole funnel, not just one channel.</p>
         </div>
-        <figure class="sd-quote" data-reveal>
-          <span class="sd-quote__mark" aria-hidden="true">&ldquo;</span>
-          <span class="rating__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          <blockquote>The team set up my newsletter and video-led content strategy—making our top-of-funnel much stronger. Clear, fast, and effective team.</blockquote>
-          <figcaption class="quote-credit"><span class="quote-credit__badge" aria-hidden="true">M</span><span class="quote-credit__who"><strong>Multicultural Leadership Institute</strong><small>Joy Chen, CEO</small></span></figcaption>
-        </figure>
+        <div class="mc-table-wrap" data-reveal>
+          <table class="mc-table">
+            <caption class="visually-hidden">Growth challenges, their business impact, our approach and the results we achieved</caption>
+            <thead>
+              <tr><th scope="col">Challenge</th><th scope="col">Business impact</th><th scope="col">Our approach</th><th scope="col">Result we achieved</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="mc-table__icon"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="17" fill="#FBBC04"/><path d="M21 11.5v19M26 14.8h-6.6a3.7 3.7 0 0 0 0 7.4h3.2a3.7 3.7 0 0 1 0 7.4H15.8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38" cy="36" r="9" fill="#EA4335" stroke="#fff" stroke-width="2.5"/><path d="M38 40.5v-9M34 35l4-4 4 4" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="mc-table__name">High Advertising Costs</span></th>
+                <td data-label="Business impact">Your campaigns generate clicks, but customer acquisition costs reduce profitability.</td>
+                <td data-label="Our approach">Improve audience targeting, campaign structure, product feeds, and conversion performance to make paid acquisition more efficient.</td>
+                <td class="mc-table__result" data-label="Result we achieved"><strong><span class="mc-table__trend"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>275%</strong><span>Return on ad spend</span><a href="case-study-my-lash-store">My Lash Store <span aria-hidden="true">&rarr;</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mc-table__icon"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 5h34a2.2 2.2 0 0 1 1.7 3.6L27 24.5V37l-8 5V24.5L3.3 8.6A2.2 2.2 0 0 1 5 5Z" fill="#4285F4"/><circle cx="38" cy="36" r="9" fill="#EA4335" stroke="#fff" stroke-width="2.5"/><path d="M35 33l6 6M41 33l-6 6" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/></svg></span><span class="mc-table__name">Traffic That Doesn&rsquo;t Convert</span></th>
+                <td data-label="Business impact">Visitors browse but leave without buying, so every marketing channel works harder for fewer orders.</td>
+                <td data-label="Our approach">Research where shoppers drop off, fix friction on product, cart and checkout pages, and prove each change with A/B tests.</td>
+                <td class="mc-table__result" data-label="Result we achieved"><strong><span class="mc-table__trend"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>350%</strong><span>Conversion rate</span><a href="case-study-live-ultimate">Live Ultimate <span aria-hidden="true">&rarr;</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mc-table__icon"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#188038" stroke-width="3.4" stroke-linecap="round"/><path d="M6.5 15h29l-1.9 25.2a3 3 0 0 1-3 2.8H11.4a3 3 0 0 1-3-2.8Z" fill="#34A853"/><circle cx="38" cy="36" r="9" fill="#EA4335" stroke="#fff" stroke-width="2.5"/><path d="M36 33.6 38.6 32v8.5" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="mc-table__name">Customers Buy Once</span></th>
+                <td data-label="Business impact">Most revenue depends on winning new customers, which keeps acquisition costs high and margins thin.</td>
+                <td data-label="Our approach">Build email and SMS flows, segmentation and win-back campaigns that turn first orders into repeat purchases.</td>
+                <td class="mc-table__result" data-label="Result we achieved"><strong><span class="mc-table__trend"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>150%</strong><span>Repeat purchase rate</span><a href="case-study-bombas">Bombas <span aria-hidden="true">&rarr;</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mc-table__icon"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="24" width="8.5" height="18" rx="3" fill="#FBBC04"/><rect x="14.5" y="13" width="8.5" height="29" rx="3" fill="#4285F4"/><rect x="26" y="5" width="8.5" height="22" rx="3" fill="#34A853"/><circle cx="38" cy="36" r="9" fill="#EA4335" stroke="#fff" stroke-width="2.5"/><path d="M35.3 33.6a2.8 2.8 0 1 1 3.9 2.6c-.8.4-1.2 1-1.2 1.8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="38" cy="41" r="1.5" fill="#fff"/></svg></span><span class="mc-table__name">No Clear View of Performance</span></th>
+                <td data-label="Business impact">Without reliable data, budget goes to channels that look busy instead of the ones that drive profit.</td>
+                <td data-label="Our approach">Set up accurate GA4 and conversion tracking, then report on revenue, CAC and ROAS across every channel in one place.</td>
+                <td class="mc-table__result" data-label="Result we achieved"><strong><span class="mc-table__trend"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>442%</strong><span>International organic traffic</span><a href="case-study-bladnoch">Bladnoch <span aria-hidden="true">&rarr;</span></a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
     <!-- ============================== What's included ============================== -->
-    <section class="white-section section-pad sd-included" aria-labelledby="sd-included-title">
+    <section class="white-section section-pad sd-included mc-included" aria-labelledby="sd-included-title">
       <div class="inner">
         <div class="sd-head sd-head--ink" data-reveal>
           <div class="eyebrow eyebrow--ink">Core capabilities</div>
@@ -301,67 +386,6 @@
       </div>
     </section>
 
-    <!-- ============================== Challenges & solutions ============================== -->
-    <section class="light-section sd-chal mc-chal" aria-labelledby="sd-chal-title">
-      <div class="inner">
-        <div class="sd-head sd-head--ink" data-reveal>
-          <div class="eyebrow eyebrow--ink">Growth challenges</div>
-          <h2 id="sd-chal-title" class="title title--ink">When marketing spend grows but <em>profit doesn&rsquo;t.</em></h2>
-          <p class="lead lead--ink">Rising ad costs, one-time buyers and traffic that never converts hold stores back. We fix the whole funnel, not just one channel.</p>
-        </div>
-        <ol class="sd-chal__grid" data-reveal>
-          <li class="sd-chal__card">
-            <div class="sd-chal__problem">
-              <div class="sd-chal__top"><span class="sd-chal__tag">Challenge</span></div>
-              <span class="sd-chal__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
-              <h3 class="sd-chal__title">High Advertising Costs</h3>
-              <p class="sd-chal__impact"><span>Business impact</span>Your campaigns generate clicks, but customer acquisition costs reduce profitability.</p>
-            </div>
-            <div class="sd-chal__fix">
-              <span class="sd-chal__label">Our approach</span>
-              <p>Improve audience targeting, campaign structure, product feeds, and conversion performance to make paid acquisition more efficient.</p>
-            </div>
-          </li>
-          <li class="sd-chal__card">
-            <div class="sd-chal__problem">
-              <div class="sd-chal__top"><span class="sd-chal__tag">Challenge</span></div>
-              <span class="sd-chal__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg></span>
-              <h3 class="sd-chal__title">Traffic That Doesn&rsquo;t Convert</h3>
-              <p class="sd-chal__impact"><span>Business impact</span>Visitors browse but leave without buying, so every marketing channel works harder for fewer orders.</p>
-            </div>
-            <div class="sd-chal__fix">
-              <span class="sd-chal__label">Our approach</span>
-              <p>Research where shoppers drop off, fix friction on product, cart and checkout pages, and prove each change with A/B tests.</p>
-            </div>
-          </li>
-          <li class="sd-chal__card">
-            <div class="sd-chal__problem">
-              <div class="sd-chal__top"><span class="sd-chal__tag">Challenge</span></div>
-              <span class="sd-chal__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span>
-              <h3 class="sd-chal__title">Customers Buy Once</h3>
-              <p class="sd-chal__impact"><span>Business impact</span>Most revenue depends on winning new customers, which keeps acquisition costs high and margins thin.</p>
-            </div>
-            <div class="sd-chal__fix">
-              <span class="sd-chal__label">Our approach</span>
-              <p>Build email and SMS flows, segmentation and win-back campaigns that turn first orders into repeat purchases.</p>
-            </div>
-          </li>
-          <li class="sd-chal__card">
-            <div class="sd-chal__problem">
-              <div class="sd-chal__top"><span class="sd-chal__tag">Challenge</span></div>
-              <span class="sd-chal__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M7 17V10"/><path d="M12 17V6"/><path d="M17 17v-4"/></svg></span>
-              <h3 class="sd-chal__title">No Clear View of Performance</h3>
-              <p class="sd-chal__impact"><span>Business impact</span>Without reliable data, budget goes to channels that look busy instead of the ones that drive profit.</p>
-            </div>
-            <div class="sd-chal__fix">
-              <span class="sd-chal__label">Our approach</span>
-              <p>Set up accurate GA4 and conversion tracking, then report on revenue, CAC and ROAS across every channel in one place.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
     <!-- ============================== Ready CTA ============================== -->
     <section class="dark-section ready mc-ready" aria-labelledby="ready-title">
       <div class="deco deco-grid" aria-hidden="true"></div>
@@ -380,96 +404,42 @@
       </div>
     </section>
 
-    <!-- ============================== Process ============================== -->
-    <section class="light-section sd-process" aria-labelledby="sd-process-title">
-      <div class="sd-process__inner">
+    <!-- ============================== Full funnel (new) ============================== -->
+    <section class="white-section mc-funnel" aria-labelledby="mc-funnel-title">
+      <div class="inner">
         <div class="sd-head sd-head--ink" data-reveal>
-          <div class="eyebrow eyebrow--ink">Our growth process</div>
-          <h2 id="sd-process-title" class="title title--ink">From first call to <em>continuous growth.</em></h2>
+          <div class="eyebrow eyebrow--ink">Full-funnel growth</div>
+          <h2 id="mc-funnel-title" class="title title--ink">Every channel feeds <em>the next one.</em></h2>
+          <p class="lead lead--ink">Ads and SEO bring shoppers in, CRO turns them into customers, and email &amp; SMS bring them back. When one team runs all three stages, nothing falls through the gaps.</p>
         </div>
-        <ol class="sd-flow" data-reveal>
-          <li class="sd-flow__step sd-flow__step--1">
-            <span class="sd-flow__num">01</span>
-            <h3 class="sd-flow__title">Audit</h3>
-            <p class="sd-flow__desc">We review your store, channels, tracking and numbers to see where growth is being lost.</p>
-            <span class="sd-flow__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+        <ol class="mc-funnel__row" data-reveal>
+          <li class="mc-stage">
+            <div class="mc-stage__top"><span class="mc-stage__icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M18 28 7 39" stroke="#FBBC04" stroke-width="6.5" stroke-linecap="round"/><circle cx="27" cy="18" r="14" fill="#4285F4"/><circle cx="27" cy="18" r="8" fill="#fff"/><circle cx="38" cy="36" r="9" fill="#EA4335" stroke="#fff" stroke-width="2.5"/><path d="M35.2 31.6l7 2.6-3 1.3-1.3 3z" fill="#fff" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M39.3 35.5l2.4 2.4" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><span class="mc-stage__step">Stage 01</span></div>
+            <h3 class="mc-stage__title">Attract</h3>
+            <p class="mc-stage__desc">Reach shoppers who are ready to buy, through search and paid social.</p>
+            <ul class="mc-stage__tags"><li>SEO</li><li>Google Ads</li><li>Meta Ads</li></ul>
+            <p class="mc-stage__kpi"><span>Metrics we optimize</span><strong>Traffic</strong><i aria-hidden="true">+</i><strong><abbr title="Customer acquisition cost">CAC</abbr></strong></p>
           </li>
-          <li class="sd-flow__step sd-flow__step--2">
-            <span class="sd-flow__num">02</span>
-            <h3 class="sd-flow__title">Strategy</h3>
-            <p class="sd-flow__desc">A channel plan and roadmap ranked by impact, with targets agreed up front.</p>
-            <span class="sd-flow__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>
+          <li class="mc-stage">
+            <div class="mc-stage__top"><span class="mc-stage__icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M3 6h5.5l6 26h21" fill="none" stroke="#1A73E8" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.2 11H43l-4.3 15.4a3 3 0 0 1-2.9 2.2H14.1z" fill="#4285F4"/><circle cx="16" cy="40" r="3.8" fill="#FBBC04"/><circle cx="28" cy="40" r="3.8" fill="#FBBC04"/><circle cx="38" cy="36" r="9" fill="#34A853" stroke="#fff" stroke-width="2.5"/><path d="M34 36.2l2.8 2.8 5.2-5.4" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="mc-stage__step">Stage 02</span></div>
+            <h3 class="mc-stage__title">Convert</h3>
+            <p class="mc-stage__desc">Remove friction so more visitors finish checkout, and each order is worth more.</p>
+            <ul class="mc-stage__tags"><li>CRO</li><li>A/B testing</li><li>Landing pages</li></ul>
+            <p class="mc-stage__kpi"><span>Metrics we optimize</span><strong><abbr title="Conversion rate">CVR</abbr></strong><i aria-hidden="true">+</i><strong><abbr title="Average order value">AOV</abbr></strong></p>
           </li>
-          <li class="sd-flow__step sd-flow__step--3">
-            <span class="sd-flow__num">03</span>
-            <h3 class="sd-flow__title">Launch</h3>
-            <p class="sd-flow__desc">Campaigns, flows, content and store improvements go live, with tracking checked first.</p>
-            <span class="sd-flow__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
-          </li>
-          <li class="sd-flow__step sd-flow__step--4">
-            <span class="sd-flow__num">04</span>
-            <h3 class="sd-flow__title">Test &amp; optimize</h3>
-            <p class="sd-flow__desc">We test ads, pages and messages, cut what doesn&rsquo;t work and scale what does.</p>
-            <span class="sd-flow__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 9 5 12 1.8-5.2L21 14Z"/><path d="M7.2 2.2 8 5.1"/><path d="m5.1 8-2.9-.8"/><path d="M14 4.1 12 6"/><path d="m6 12-1.9 2"/></svg></span>
-          </li>
-          <li class="sd-flow__step sd-flow__step--5">
-            <span class="sd-flow__num">05</span>
-            <h3 class="sd-flow__title">Report &amp; scale</h3>
-            <p class="sd-flow__desc">Monthly reporting on revenue and ROI, then budget and effort move to the winners.</p>
-            <span class="sd-flow__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span>
+          <li class="mc-stage">
+            <div class="mc-stage__top"><span class="mc-stage__icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h24a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H18l-8 7v-7H9a6 6 0 0 1-6-6V11a6 6 0 0 1 6-6Z" fill="#34A853"/><path d="M11 14.5h20M11 21.5h13" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="38" cy="36" r="9" fill="#4285F4" stroke="#fff" stroke-width="2.5"/><path d="M41.6 37.2a4 4 0 1 1-.9-4.4M41.4 29.8v3.4H38" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="mc-stage__step">Stage 03</span></div>
+            <h3 class="mc-stage__title">Retain</h3>
+            <p class="mc-stage__desc">Turn first orders into repeat customers with timely, personal messages.</p>
+            <ul class="mc-stage__tags"><li>Email flows</li><li>SMS</li><li>Loyalty</li></ul>
+            <p class="mc-stage__kpi"><span>Metrics we optimize</span><strong>Repeat Sales</strong><i aria-hidden="true">+</i><strong><abbr title="Customer lifetime value">LTV</abbr></strong></p>
           </li>
         </ol>
-        <div class="sd-deliver" data-reveal>
-          <span class="sd-deliver__label">What you receive</span>
-          <ul>
-            <li>Growth audit</li>
-            <li>Channel roadmap</li>
-            <li>Monthly performance report</li>
-            <li>A/B test results</li>
-            <li>Live KPI dashboard</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================== Why Basil Tech (differentiators) ============================== -->
-    <section class="dark-section sd-diff" aria-labelledby="sd-diff-title">
-      <div class="inner sd-diff__grid">
-        <div class="sd-head sd-head--left" data-reveal>
-          <div class="eyebrow">Why Basil Tech</div>
-          <h2 id="sd-diff-title" class="title">Marketing backed by <em>Shopify expertise.</em></h2>
-          <p class="lead">Many agencies offer ads and SEO without storefront development experience. Basil Tech works across both marketing and Shopify implementation &mdash; so the traffic we bring in lands on a store that&rsquo;s built to convert.</p>
-        </div>
-        <div class="sd-diff__table" data-reveal>
-          <span class="sd-diff__vs" aria-hidden="true">vs</span>
-          <div class="sd-diff__labels">
-            <span class="sd-diff__label">Typical agency</span>
-            <span class="sd-diff__label sd-diff__label--us"><img src="uploads/basil-logo.svg?v=1" alt="Basil Tech" width="194" height="30"><em>approach</em></span>
-          </div>
-          <ol class="sd-diff__rows">
-            <li class="sd-diff__row">
-              <p class="sd-diff__them"><span class="sd-diff__x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></span>Generalist agencies working across every platform.</p>
-              <div class="sd-diff__us"><span class="sd-diff__tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><h3>Shopify-Focused Expertise</h3><p>Marketing and technical skills focused on Shopify, so campaigns and store changes are planned together.</p></div></div>
-            </li>
-            <li class="sd-diff__row">
-              <p class="sd-diff__them"><span class="sd-diff__x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></span>Separate agencies for ads, email and the store.</p>
-              <div class="sd-diff__us"><span class="sd-diff__tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><h3>Connected Workflows</h3><p>Development, marketing and CRO share one roadmap, so ideas move from insight to launch without hand-offs.</p></div></div>
-            </li>
-            <li class="sd-diff__row">
-              <p class="sd-diff__them"><span class="sd-diff__x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></span>Reports full of clicks and impressions.</p>
-              <div class="sd-diff__us"><span class="sd-diff__tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><h3>Data-Driven &amp; Transparent</h3><p>Decisions based on tracked data, with clear reporting on revenue, CAC and ROAS.</p></div></div>
-            </li>
-            <li class="sd-diff__row">
-              <p class="sd-diff__them"><span class="sd-diff__x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></span>Fixed packages, whatever the results.</p>
-              <div class="sd-diff__us"><span class="sd-diff__tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><h3>Scalable Strategies</h3><p>Budget and effort scale based on what your store&rsquo;s performance data shows is working.</p></div></div>
-            </li>
-          </ol>
-        </div>
       </div>
     </section>
 
     <!-- ============================== Growth work ============================== -->
-    <section id="sd-work" class="white-section sd-work" aria-labelledby="sd-work-title">
+    <section id="sd-work" class="white-section sd-work mc-work" aria-labelledby="sd-work-title">
       <div class="inner">
         <div class="sd-head sd-head--ink" data-reveal>
           <div class="eyebrow eyebrow--ink">Growth work</div>
@@ -546,6 +516,24 @@
     $contactTitle = 'Let’s Grow Your <em>E&#8209;commerce Business.</em>';
     $contactLead = 'Tell us about your store and growth goals. Our team will help identify opportunities across SEO, advertising, customer retention, and conversion optimization.';
     $contactSubmit = 'Get My Growth Consultation';
+    // Enquiry form options for this page only (also used by the pop-up form)
+    $formServiceOptions = '<option value="">Select a service</option>
+              <option>Ecommerce SEO</option>
+              <option>Google &amp; Meta Ads</option>
+              <option>Email &amp; SMS Marketing</option>
+              <option>Conversion Rate Optimization (CRO)</option>
+              <option>Multiple Services / Full-Funnel Growth</option>
+              <option>Not Sure / Need Guidance</option>
+';
+    $formBudgetLabel = 'Monthly Advertising Budget';
+    $formBudgetOptions = '<option value="">Choose a range</option>
+                <option>Not running ads yet</option>
+                <option>Under $2,000</option>
+                <option>$2,000&ndash;$10,000</option>
+                <option>$10,000&ndash;$50,000</option>
+                <option>Over $50,000</option>
+                <option>Prefer to discuss</option>
+';
     include __DIR__ . '/partials/contact-section.php'; ?>
 
   </main>

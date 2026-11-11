@@ -6216,17 +6216,24 @@ html.ty-open { overflow: hidden; }
 }
 .mc-card__title { margin: 26px 0 0; font-size: 26px; line-height: 1.15; font-weight: 700; letter-spacing: -0.03em; color: var(--ink); }
 .mc-card__desc { margin: 10px 0 0; font-size: 15.5px; line-height: 1.6; color: var(--ink-body); max-width: 46ch; }
-.mc-card__list { margin: 22px 0 0; padding: 20px 0 0; list-style: none; display: grid; gap: 11px; border-top: 1px solid var(--ink-line); }
+.mc-card__list { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 11px; }
 .mc-card__list li { position: relative; padding-left: 28px; font-size: 15px; line-height: 1.45; color: var(--ink-text); }
 .mc-card__list li::before {
   content: ""; position: absolute; left: 0; top: 2px; width: 18px; height: 18px; border-radius: 50%;
   background: rgba(47,73,184,.1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232F49B8' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 10px no-repeat;
 }
+/* "We measure" — highlighted panel at the foot of each service card */
 .mc-card__kpi {
-  margin: auto 0 0; padding-top: 24px; font-size: 14px; font-weight: 600; color: var(--ink);
+  position: relative; margin: auto 0 0; padding: 14px 18px; border-radius: 14px;
   display: flex; flex-direction: column; gap: 4px;
+  font-size: 14.5px; font-weight: 600; line-height: 1.4; color: var(--ink);
+  background: linear-gradient(135deg, rgba(110,139,255,.14), rgba(47,73,184,.07));
+  border: 1px solid rgba(47,73,184,.16);
+  transition: background .35s ease, border-color .35s ease;
 }
 .mc-card__kpi span { font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-accent); }
+.mc-card:hover .mc-card__kpi { background: linear-gradient(135deg, rgba(110,139,255,.2), rgba(47,73,184,.1)); border-color: rgba(47,73,184,.28); }
+.mc-card__list { margin-bottom: 24px; }
 
 /* Full funnel: Attract -> Convert -> Retain */
 .mc-funnel { padding: 96px 24px; background: radial-gradient(70% 90% at 50% 0%, #141C36 0%, var(--bg) 70%); }
@@ -6319,7 +6326,7 @@ html.ty-open { overflow: hidden; }
   .mc-card__num { font-size: 42px; }
   .mc-card__title { margin-top: 22px; font-size: 21px; }
   .mc-card__desc { font-size: 15px; }
-  .mc-card__list { margin-top: 18px; padding-top: 16px; gap: 9px; }
+  .mc-card__list { margin-top: 14px; gap: 9px; }
   .mc-card__list li { font-size: 14.5px; }
 
   .mc-funnel__row { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin-top: 40px; gap: 44px; }
@@ -6352,7 +6359,8 @@ html.ty-open { overflow: hidden; }
   .mc-card__num { font-size: 36px; }
   .mc-card__title { margin-top: 18px; font-size: 20px; }
   .mc-card__desc { font-size: 14.5px; }
-  .mc-card__kpi { padding-top: 18px; font-size: 13.5px; }
+  .mc-card__kpi { padding: 12px 16px; font-size: 13.5px; }
+  .mc-card__list { margin-bottom: 20px; }
 
   .mc-funnel__row { margin-top: 32px; gap: 40px; }
   .mc-stage { padding: 24px 20px 22px; border-radius: 18px; }

@@ -53,6 +53,8 @@ RewriteRule ^shopify-marketing-cro(?:\.html)?/?$ /ecommerce-growth-marketing [R=
 
 # Old links: /about.html -> /about (301, keeps any ?query)
 # THE_REQUEST only matches what the visitor asked for, so this never loops with the rule below
+# (Google Search Console verification files must load at their exact .html address)
+RewriteCond %{REQUEST_URI} !^/google[0-9a-f]+\.html$ [NC]
 RewriteCond %{THE_REQUEST} \s/+([^\s?]+)\.html(?:[\s?]|$) [NC]
 RewriteRule ^ /%1 [R=301,L,NE]
 

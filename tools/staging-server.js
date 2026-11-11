@@ -186,7 +186,8 @@ const server = http.createServer((req, res) => {
   if (/^(shopify-cro-growth|shopify-marketing-cro)(\.html)?\/?$/.test(rel)) return redirect(res, '/ecommerce-growth-marketing', query);
 
   // /about.html -> /about
-  if (/\.html$/i.test(rel)) return redirect(res, '/' + rel.replace(/\.html$/i, ''), query);
+  // (Google Search Console verification files are served as-is, like on live)
+  if (/\.html$/i.test(rel) && !/^google[0-9a-f]+\.html$/i.test(rel)) return redirect(res, '/' + rel.replace(/\.html$/i, ''), query);
 
   const target = path.join(ROOT, rel);
 

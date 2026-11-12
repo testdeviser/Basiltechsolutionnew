@@ -1815,7 +1815,7 @@ html.menu-open .fab-stack { opacity: 0; pointer-events: none; }
 .platform { min-width: 0; }
 .contact__link { overflow-wrap: anywhere; }
 
-img.blog-inner-img { width: 100%; margin: 0 0 12px; border-radius: 10px; object-fit: cover;}
+img.blog-inner-img { width: 100%; height: auto; margin: 0 0 12px; border-radius: 10px; object-fit: cover;}
 img.blog-inner-img+h3 { margin-top: 0; }
 
 

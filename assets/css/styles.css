@@ -7001,3 +7001,11 @@ html.ty-open { overflow: hidden; }
 /* v11.9 — image icons inside service tiles */
 .mc-card__icon img { display: block; width: auto; height: 32px; }
 @media (max-width: 575px) { .mc-card__icon img { height: 26px; } }
+
+/* v12.1 — featured article using a post's wide banner (text sits on the left of the image) */
+.bl-featured--banner .bl-featured__media { background: #eaf1ff; }
+.bl-featured--banner .bl-featured__media img { object-position: left center; }
+@media (max-width: 767px) {
+  .bl-featured--banner .bl-featured__media { aspect-ratio: 1983 / 793; }
+  .bl-featured--banner .bl-featured__media img { object-fit: cover; object-position: center; }
+}

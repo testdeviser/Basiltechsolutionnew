@@ -451,6 +451,11 @@ var HERO_WORD_DELAY = 2200;
     var reset = $('[data-blog-reset]');
     var pager = $('[data-blog-pager]');
     var items = $$('li[data-cat]', grid);
+    var featuredHref = featured ? (featured.getAttribute('href') || '').replace(/^(\.\.\/|\/)+/, '') : '';
+    var featuredItem = featuredHref ? items.filter(function (li) {
+      var a = li.querySelector('a[href]');
+      return a && a.getAttribute('href').replace(/^(\.\.\/|\/)+/, '') === featuredHref;
+    })[0] : null;
     var current = 'all';
     /* Pagination: matching cards are split into pages of PER_PAGE; ?page=N keeps the page on reload / back. */
     var PER_PAGE = 9;
@@ -458,14 +463,17 @@ var HERO_WORD_DELAY = 2200;
 
     function apply() {
       var q = search ? search.value.trim().toLowerCase() : '';
+      /* The featured article sits above the grid on the unfiltered view, so its card is left out there. */
+      var showFeatured = !!featured && current === 'all' && q === '';
       var matches = items.filter(function (li) {
+        if (showFeatured && li === featuredItem) return false;
         var cats = (li.getAttribute('data-cat') || '').split(/\s+/);
         var okCat = current === 'all' || cats.indexOf(current) !== -1;
         var okText = !q || li.textContent.toLowerCase().indexOf(q) !== -1;
         return okCat && okText;
       });
-      var shown = matches.length;
-      var pages = Math.max(1, Math.ceil(shown / PER_PAGE));
+      var shown = matches.length + (showFeatured && featuredItem ? 1 : 0);
+      var pages = Math.max(1, Math.ceil(matches.length / PER_PAGE));
       page = Math.min(Math.max(1, page), pages);
       items.forEach(function (li) { li.hidden = true; });
       matches.slice((page - 1) * PER_PAGE, page * PER_PAGE).forEach(function (li) { li.hidden = false; });

@@ -20,6 +20,20 @@ RewriteBase /
 
 
 # ==========================================
+# DOUBLE SLASHES IN THE URL
+# //shopify-dev -> /shopify-dev, /blog//post -> /blog/post (301, keeps ?gclid etc.)
+# THE_REQUEST is the address exactly as the visitor asked for it.
+# Each pass fixes one spot; any further ones are fixed on the next request.
+# ==========================================
+
+RewriteCond %{THE_REQUEST} \s//+([^\s]*) [NC]
+RewriteRule ^ /%1 [R=301,L,NE]
+
+RewriteCond %{THE_REQUEST} \s(/[^\s?]*?)//+([^\s]*) [NC]
+RewriteRule ^ %1/%2 [R=301,L,NE]
+
+
+# ==========================================
 # REDIRECT /index.html (and /index) TO /
 # ==========================================
 

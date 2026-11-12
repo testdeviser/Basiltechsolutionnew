@@ -14,6 +14,7 @@
  *   /about/        -> 301 to /about
  *   /index(.html)  -> 301 to /
  *   /landing/...   -> 301 to /shopify-development/
+ *   //shopify-dev  -> 301 to /shopify-dev (double slashes collapsed)
  *   unknown pages  -> 404.html
  *
  * FORMS ARE FAKED. Nothing is emailed, saved to the database or sent to the
@@ -159,6 +160,12 @@ function summarize(body, type) {
 }
 
 const server = http.createServer((req, res) => {
+  // Double slashes in the path: //shopify-dev -> /shopify-dev (301, like .htaccess)
+  const rawPath = req.url.split('?')[0];
+  if (/\/\/+/.test(rawPath)) {
+    const q = req.url.slice(rawPath.length);
+    return redirect(res, rawPath.replace(/\/\/+/g, '/'), q);
+  }
   const url = new URL(req.url, 'http://localhost');
   const query = url.search;
   let pathname;

@@ -1,6 +1,23 @@
 <!doctype html>
 <html lang="en-US">
 	<head>
+    <!-- Relative assets work in both a direct file preview and the clean website URL. -->
+    <script>
+      (() => {
+        const base = document.createElement('base');
+        base.href = location.protocol === 'file:'
+          ? new URL('./', location.href).href
+          : new URL('/shopify-development-usa/', location.href).href;
+        document.head.appendChild(base);
+        document.addEventListener('DOMContentLoaded', () => {
+          const page = location.href.split('#')[0];
+          document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.href = page + link.getAttribute('href');
+          });
+        });
+      })();
+    </script>
+
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta name="theme-color" content="#10231d">
@@ -96,7 +113,7 @@
 				  <div class="usa-cases__viewport" id="usa-case-viewport" tabindex="0" aria-label="Case studies. Use the arrow keys to scroll.">
 					<ul class="usa-cases__track">
 		  <li class="usa-case">
-			<a class="usa-case__link usa-case__link--live-ultimate" href="../case-study-live-ultimate" aria-label="Live Ultimate: 350% increase in conversion rate. View project">
+			<a class="usa-case__link usa-case__link--live-ultimate" href="/case-study-live-ultimate" aria-label="Live Ultimate: 350% increase in conversion rate. View project">
 			  <img class="usa-case__bg" src="../uploads/mc-case-live-ultimate.webp?v=2" alt="" width="660" height="880">
 			  <span class="usa-case__logo"><img src="../uploads/clients/live-ultimate.png" alt="Live Ultimate" width="1467" height="203"></span>
 			  <span class="usa-case__stat"><span>350%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
@@ -105,7 +122,7 @@
 			</a>
 		  </li>
 		  <li class="usa-case">
-			<a class="usa-case__link usa-case__link--my-lash-store" href="../case-study-my-lash-store" aria-label="My Lash Store: 275% higher return on ad spend. View project">
+			<a class="usa-case__link usa-case__link--my-lash-store" href="/case-study-my-lash-store" aria-label="My Lash Store: 275% higher return on ad spend. View project">
 			  <img class="usa-case__bg" src="../uploads/mc-case-mylashstore.webp?v=2" alt="" width="660" height="880">
 			  <span class="usa-case__logo"><img src="../uploads/clients/my-lash-store.png" alt="My Lash Store" width="236" height="78"></span>
 			  <span class="usa-case__stat"><span>275%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
@@ -114,7 +131,7 @@
 			</a>
 		  </li>
 		  <li class="usa-case">
-			<a class="usa-case__link usa-case__link--bladnoch" href="../case-study-bladnoch" aria-label="Bladnoch: 442% international organic traffic growth. View project">
+			<a class="usa-case__link usa-case__link--bladnoch" href="/case-study-bladnoch" aria-label="Bladnoch: 442% international organic traffic growth. View project">
 			  <img class="usa-case__bg" src="../uploads/mc-case-bladnoch.webp?v=2" alt="" width="660" height="880">
 			  <span class="usa-case__logo"><img src="../uploads/clients/bladnoch.png" alt="Bladnoch Distillery" width="286" height="246"></span>
 			  <span class="usa-case__stat"><span>442%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
@@ -123,7 +140,7 @@
 			</a>
 		  </li>
 		  <li class="usa-case">
-			<a class="usa-case__link usa-case__link--bombas" href="../case-study-bombas" aria-label="Bombas: 150% higher repeat purchase rate. View project">
+			<a class="usa-case__link usa-case__link--bombas" href="/case-study-bombas" aria-label="Bombas: 150% higher repeat purchase rate. View project">
 			  <img class="usa-case__bg" src="../uploads/mc-case-bombas.webp?v=2" alt="" width="660" height="880">
 			  <span class="usa-case__logo"><span class="usa-case__mark"><img src="../uploads/clients/bombas-bee.png" alt="" width="32" height="32">bombas</span></span>
 			  <span class="usa-case__stat"><span>150%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
@@ -132,7 +149,7 @@
 			</a>
 		  </li>
 		  <li class="usa-case">
-			<a class="usa-case__link usa-case__link--gymshark" href="../case-study-gymshark" aria-label="Gymshark: 1,600% organic traffic growth. View project">
+			<a class="usa-case__link usa-case__link--gymshark" href="/case-study-gymshark" aria-label="Gymshark: 1,600% organic traffic growth. View project">
 			  <img class="usa-case__bg" src="../uploads/mc-case-gymshark.webp?v=2" alt="" width="660" height="880">
 			  <span class="usa-case__logo"><img src="../uploads/clients/gymshark.png" alt="Gymshark" width="110" height="20"></span>
 			  <span class="usa-case__stat usa-case__stat--long"><span>1,600%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
@@ -141,7 +158,7 @@
 			</a>
 		  </li>
 		  <li class="usa-case">
-			<a class="usa-case__link usa-case__link--nume-hair" href="../case-study-nume-hair" aria-label="NuMe Hair: 300% conversion rate growth. View project">
+			<a class="usa-case__link usa-case__link--nume-hair" href="/case-study-nume-hair" aria-label="NuMe Hair: 300% conversion rate growth. View project">
 			  <img class="usa-case__bg" src="../uploads/mc-case-nume-hair.webp?v=2" alt="" width="660" height="880">
 			  <span class="usa-case__logo"><img src="../uploads/clients/nume-hair.svg" alt="NuMe Hair" width="196" height="24"></span>
 			  <span class="usa-case__stat"><span>300%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
@@ -251,7 +268,7 @@
 						<span class="cred-caption">Meta Partner</span>
 					</a>
 					<a class="cred" href="#why" title="Google Partner mention for advertising expertise">
-						<span class="cred-logo"><img src="../shopify-development/assets/images/google-logo.webp" loading="lazy" alt="google-logo" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none'"><span class="cred-fallback cred-fallback-google">Google</span></span>
+						<span class="cred-logo"><img src="/shopify-development/assets/images/google-logo.webp" loading="lazy" alt="google-logo" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none'"><span class="cred-fallback cred-fallback-google">Google</span></span>
 						<span class="cred-caption">Google Partner</span>
 					</a>
 					<a class="cred" href="#reviews" title="Read client feedback">
@@ -644,7 +661,7 @@
 					<!-- Grid on desktop/tablet; below 768px a swipe slider (initSliders in main.js) -->
 					<div class="sd-work-slider is-at-start is-at-end" data-slider="">
 					  <div class="sd-work__grid" data-slider-track="" aria-label="Shopify marketing and CRO case studies">
-						<a class="sd-case" href="case-study-bombas" data-reveal="">
+						<a class="sd-case" href="/case-study-bombas" data-reveal="">
 						  <div class="sd-case__shade" aria-hidden="true"></div>
 						  <div class="sd-case__media"><img src="assets/images/bombas-main-1.png" alt="Bombas storefront" loading="lazy"></div>
 						  <div class="sd-case__body">
@@ -652,7 +669,7 @@
 							<h3 class="sd-case__title">A Shopify Plus experience built for higher repeat purchases</h3>
 						  </div>
 						</a>
-						<a class="sd-case" href="case-study-my-lash-store" data-reveal="">
+						<a class="sd-case" href="/case-study-my-lash-store" data-reveal="">
 						  <div class="sd-case__shade" aria-hidden="true"></div>
 						  <div class="sd-case__media"><img src="assets/images/mylashstore-main-1.png" alt="My Lash Store storefront" loading="lazy"></div>
 						  <div class="sd-case__body">

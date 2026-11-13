@@ -48,6 +48,12 @@ RewriteRule ^index(?:\.html)?$ / [R=301,L]
 
 RewriteRule ^landing(?:/.*)?$ /shopify-development/ [R=301,L]
 
+# USA landing page: dedicated folder, canonical URL without a trailing slash.
+RewriteRule ^shopify-development/shopify-development-usa(?:\.html)?/?$ /shopify-development-usa [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+shopify-development-usa/(?:index(?:\.html)?)?/?(?:[\s?]|$) [NC]
+RewriteRule ^shopify-development-usa/(?:index(?:\.html)?)?/?$ /shopify-development-usa [R=301,L]
+RewriteRule ^shopify-development-usa$ shopify-development-usa/index.html [END]
+
 
 # ==========================================
 # SERVICE PAGE RENAMED
@@ -90,7 +96,7 @@ RewriteRule ^(.+)$ $1.html [L]
 # partials/_init.php re-sends the no-cache headers below for these pages.
 # ==========================================
 
-<If "%{REQUEST_URI} !~ m#^/shopify-development(/|$)#">
+<If "%{REQUEST_URI} !~ m#^/shopify-development(?:-usa)?(/|$)#">
     AddHandler application/x-httpd-ea-php81 .html
 </If>
 

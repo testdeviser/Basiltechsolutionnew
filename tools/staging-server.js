@@ -37,6 +37,7 @@ const ROOT = path.resolve(__dirname, '..');
 // (see tools/php-lite.js). shopify-development/ is served exactly as stored.
 const { render: renderPhp } = require('./php-lite');
 const RAW_HTML_DIR = path.join(ROOT, 'shopify-development') + path.sep;
+const USA_HTML_DIR = path.join(ROOT, 'shopify-development-usa') + path.sep;
 const PORT = Number(process.env.PORT) || 8000;
 
 const TYPES = {
@@ -103,7 +104,7 @@ function sendFile(res, file, status = 200) {
   if (ext === '.html' || ext === '.htm') {
     let html;
     try {
-      html = file.startsWith(RAW_HTML_DIR) ? fs.readFileSync(file, 'utf8') : renderPhp(file);
+      html = file.startsWith(RAW_HTML_DIR) || file.startsWith(USA_HTML_DIR) ? fs.readFileSync(file, 'utf8') : renderPhp(file);
     } catch (err) {
       console.error('\n  ' + err.message);
       res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
@@ -188,6 +189,15 @@ const server = http.createServer((req, res) => {
 
   // /landing and /landing/... -> /shopify-development/
   if (/^landing(\/.*)?$/.test(rel)) return redirect(res, '/shopify-development/', query);
+
+  // Dedicated USA landing folder, with a canonical URL without a trailing slash.
+  if (/^shopify-development\/shopify-development-usa(?:\.html)?\/?$/.test(rel)
+      || /^shopify-development-usa\/(?:index(?:\.html)?)?\/?$/.test(rel)) {
+    return redirect(res, '/shopify-development-usa', query);
+  }
+  if (rel === 'shopify-development-usa') {
+    return sendFile(res, path.join(USA_HTML_DIR, 'index.html'));
+  }
 
   // Renamed service page (11 Nov 2026): old slugs -> /ecommerce-growth-marketing
   if (/^(shopify-cro-growth|shopify-marketing-cro)(\.html)?\/?$/.test(rel)) return redirect(res, '/ecommerce-growth-marketing', query);

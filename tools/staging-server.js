@@ -190,13 +190,13 @@ const server = http.createServer((req, res) => {
   // /landing and /landing/... -> /shopify-development/
   if (/^landing(\/.*)?$/.test(rel)) return redirect(res, '/shopify-development/', query);
 
-  // Dedicated USA landing folder, with a canonical URL without a trailing slash.
+  // Dedicated USA landing folder: follow Apache's trailing-slash directory URL.
   if (/^shopify-development\/shopify-development-usa(?:\.html)?\/?$/.test(rel)
-      || /^shopify-development-usa\/(?:index(?:\.html)?)?\/?$/.test(rel)) {
-    return redirect(res, '/shopify-development-usa', query);
+      || /^shopify-development-usa\/index(?:\.html)?$/.test(rel)) {
+    return redirect(res, '/shopify-development-usa/', query);
   }
   if (rel === 'shopify-development-usa') {
-    return sendFile(res, path.join(USA_HTML_DIR, 'index.html'));
+    return redirect(res, '/shopify-development-usa/', query);
   }
 
   // Renamed service page (11 Nov 2026): old slugs -> /ecommerce-growth-marketing

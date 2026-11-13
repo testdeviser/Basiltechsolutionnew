@@ -48,11 +48,11 @@ RewriteRule ^index(?:\.html)?$ / [R=301,L]
 
 RewriteRule ^landing(?:/.*)?$ /shopify-development/ [R=301,L]
 
-# USA landing page: dedicated folder, canonical URL without a trailing slash.
-RewriteRule ^shopify-development/shopify-development-usa(?:\.html)?/?$ /shopify-development-usa [R=301,L]
-RewriteCond %{THE_REQUEST} \s/+shopify-development-usa/(?:index(?:\.html)?)?/?(?:[\s?]|$) [NC]
-RewriteRule ^shopify-development-usa/(?:index(?:\.html)?)?/?$ /shopify-development-usa [R=301,L]
-RewriteRule ^shopify-development-usa$ shopify-development-usa/index.html [END]
+# USA landing page: use the real directory URL so DirectorySlash cannot loop.
+RewriteRule ^shopify-development/shopify-development-usa(?:\.html)?/?$ /shopify-development-usa/ [R=301,L]
+RewriteRule ^shopify-development-usa$ /shopify-development-usa/ [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+shopify-development-usa/index(?:\.html)?(?:[\s?]|$) [NC]
+RewriteRule ^shopify-development-usa/index(?:\.html)?$ /shopify-development-usa/ [R=301,L]
 
 
 # ==========================================

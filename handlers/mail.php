@@ -201,25 +201,9 @@ try {
 
     $mail->addReplyTo($email, $name);
 
-    /*
-     * TEMPORARY TEST ROUTING (16 Nov 2026): enquiries from the USA landing page
-     * (/shopify-development-usa/ — its contact form and service pop-up) go to the
-     * test inbox; every other page keeps using the normal address.
-     * To switch back, set $usaTestInbox = '' (or delete this block).
-     * The page is read from the form's page_url (falls back to the Referer);
-     * it only chooses between these two fixed addresses.
-     */
-    $usaTestInbox = 'testdeviser@gmail.com';
-    $leadPath     = (string) parse_url(mail_page_url(), PHP_URL_PATH);
-    $fromUsaPage  = (bool) preg_match('#^/shopify-development-usa(/|$)#i', $leadPath);
+    $mail->addAddress('vishnu777now@gmail.com');
 
-    if ($fromUsaPage && $usaTestInbox !== '') {
-        $mail->addAddress($usaTestInbox);
-        $mail->Subject = '[TEST - USA page] New website enquiry from ' . $name;
-    } else {
-        $mail->addAddress('vishnu777now@gmail.com');
-        $mail->Subject = 'New website enquiry from ' . $name;
-    }
+    $mail->Subject = 'New website enquiry from ' . $name;
 
     $mail->isHTML(true);
   

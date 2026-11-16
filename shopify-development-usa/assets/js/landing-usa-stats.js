@@ -1,6 +1,6 @@
 /* Same two-second count-up and easing as shopify-development/assets/js/landing.js. */
 (() => {
-  const desktop = matchMedia('(min-width: 1024px)');
+  const desktop = matchMedia('all'); // count-up now runs on every screen size (the strip shows on all devices)
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
   if (!('IntersectionObserver' in window)) return;
   let initialized = false;

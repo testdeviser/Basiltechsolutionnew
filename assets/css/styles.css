@@ -6222,7 +6222,7 @@ html.ty-open { overflow: hidden; }
   content: ""; position: absolute; left: 0; top: 2px; width: 18px; height: 18px; border-radius: 50%;
   background: rgba(47,73,184,.1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232F49B8' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 10px no-repeat;
 }
-/* "We measure" — highlighted panel at the foot of each service card */
+/* "Where we focus" — highlighted panel at the foot of each service card */
 .mc-card__kpi {
   position: relative; margin: auto 0 0; padding: 14px 18px; border-radius: 14px;
   display: flex; flex-direction: column; gap: 4px;
@@ -7009,3 +7009,30 @@ html.ty-open { overflow: hidden; }
   .bl-featured--banner .bl-featured__media { aspect-ratio: 1983 / 793; }
   .bl-featured--banner .bl-featured__media img { object-fit: cover; object-position: center; }
 }
+
+/* v10 (16 Nov 2026) — Ecommerce marketing page, "Minor Suggestions" doc:
+   growth-challenges table with a warning icon on each challenge, "+" results,
+   square arrow badge, before/target and timeframe chips, "View Case Study" link */
+.mc-table--brands .mc-table__name--alert { display: flex; align-items: flex-start; gap: 8px; }
+.mc-table__alert { flex: none; display: inline-grid; place-items: center; margin-top: 1px; color: var(--chal, #D93025); }
+.mc-table__alert svg { width: 18px; height: 18px; }
+.mc-table--brands .mc-table__result strong { gap: 12px; }
+.mc-table--brands .mc-table__trend { width: 32px; height: 32px; border-radius: 9px; box-shadow: 0 8px 18px -8px rgba(47,73,184,.7); }
+.mc-table--brands .mc-table__trend svg { width: 16px; height: 16px; }
+.mc-table__chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.mc-table__chips span, .mc-table__time {
+  display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px;
+  font-size: 12px; font-weight: 600; line-height: 1.5; white-space: nowrap;
+}
+.mc-table__chips span { background: var(--white); border: 1px solid rgba(47,73,184,.18); color: #3A4050; }
+.mc-table__time { margin-top: 10px; background: rgba(47,73,184,.12); color: var(--ink-accent); }
+.mc-table__chips + .mc-table__time { margin-top: 6px; }
+.mc-table--brands .mc-table__result a { display: flex; width: fit-content; margin-top: 12px; }
+@media (max-width: 767px) {
+  .mc-table__alert svg { width: 16px; height: 16px; }
+  .mc-table--brands .mc-table__trend { width: 28px; height: 28px; border-radius: 8px; }
+}
+.mc-table--brands .mc-table__result > .mc-table__chips { display: flex; margin-top: 10px; font-size: 12px; }
+.mc-table--brands .mc-table__result > .mc-table__time { display: flex; width: fit-content; font-size: 12px; font-weight: 600; }
+.mc-table--brands .mc-table__result > .mc-table__chips + .mc-table__time { margin-top: 6px; }
+.mc-table--brands tbody td:nth-child(2) .mc-table__name.mc-table__name--alert { display: flex; align-items: flex-start; gap: 8px; }

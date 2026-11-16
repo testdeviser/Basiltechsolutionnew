@@ -40,6 +40,8 @@
 	<script src="assets/js/landing-usa-stats.js" defer></script>
 <script src="assets/js/landing-usa-cases.js" defer></script>
 <script src="assets/js/landing-usa-reviews.js" defer></script>
+<script src="assets/js/landing-usa-clients.js" defer></script>
+<script src="assets/js/landing-usa-header.js" defer></script>
 	<script src="assets/js/landing-usa-inquiry.js" defer></script>
 		
 	<script src="../assets/js/custom.js" defer></script>
@@ -55,7 +57,7 @@
 		<header class="header" id="top">
 			<div class="container header-inner">
 				<a href="#top" class="brand" aria-label="Basil Tech home">
-					<img src="https://basiltechsolutions.com/uploads/basil-logo.svg?v=1" alt="Basil Tech" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none'">
+					<img src="https://basiltechsolutions.com/uploads/basil-logo.svg?v=1" alt="Basil Tech" width="195" height="30" onerror="this.style.display='none';this.parentElement.classList.add('brand--fallback')">
 					<span class="brand-fallback">basil<span class="brand-dot">.</span><small>tech</small></span>
 				</a>
 				<nav class="nav" id="primary-nav" aria-label="Primary navigation">
@@ -67,7 +69,7 @@
 				</nav>
 				<div class="nav-right">
 					<a href="#contact" class="button button-primary" data-cta="header">Let's talk <span class="arr">↗</span></a>
-					<button class="menu-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+					<button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu"><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span></button>
 				</div>
 			</div>
 		</header>
@@ -122,7 +124,7 @@
 					<ul class="usa-cases__track">
 		  <li class="usa-case">
 			<a class="usa-case__link usa-case__link--live-ultimate" href="/case-study-live-ultimate" aria-label="Live Ultimate: 350% increase in conversion rate. View project">
-			  <img class="usa-case__bg" src="../uploads/mc-case-live-ultimate.webp?v=2" alt="" width="660" height="880">
+			  <img class="usa-case__bg" src="assets/images/hero-cases/live-ultimate-1280.webp" srcset="assets/images/hero-cases/live-ultimate-720.webp 720w, assets/images/hero-cases/live-ultimate-1280.webp 1280w" sizes="(min-width: 1024px) 700px, 580px" alt="" width="1280" height="800" decoding="async">
 			  <span class="usa-case__logo"><img src="../uploads/clients/live-ultimate.png" alt="Live Ultimate" width="1467" height="203"></span>
 			  <span class="usa-case__stat"><span>350%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
 			  <span class="usa-case__label">Increase in Conversion Rate</span>
@@ -131,7 +133,7 @@
 		  </li>
 		  <li class="usa-case">
 			<a class="usa-case__link usa-case__link--my-lash-store" href="/case-study-my-lash-store" aria-label="My Lash Store: 275% higher return on ad spend. View project">
-			  <img class="usa-case__bg" src="../uploads/mc-case-mylashstore.webp?v=2" alt="" width="660" height="880">
+			  <img class="usa-case__bg" src="assets/images/hero-cases/mylashstore-1280.webp" srcset="assets/images/hero-cases/mylashstore-720.webp 720w, assets/images/hero-cases/mylashstore-1280.webp 1280w" sizes="(min-width: 1024px) 700px, 580px" alt="" width="1280" height="800" decoding="async">
 			  <span class="usa-case__logo"><img src="../uploads/clients/my-lash-store.png" alt="My Lash Store" width="236" height="78"></span>
 			  <span class="usa-case__stat"><span>275%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
 			  <span class="usa-case__label">Higher Return on Ad Spend</span>
@@ -140,7 +142,7 @@
 		  </li>
 		  <li class="usa-case">
 			<a class="usa-case__link usa-case__link--bladnoch" href="/case-study-bladnoch" aria-label="Bladnoch: 442% international organic traffic growth. View project">
-			  <img class="usa-case__bg" src="../uploads/mc-case-bladnoch.webp?v=2" alt="" width="660" height="880">
+			  <img class="usa-case__bg" src="assets/images/hero-cases/bladnoch-1280.webp" srcset="assets/images/hero-cases/bladnoch-720.webp 720w, assets/images/hero-cases/bladnoch-1280.webp 1280w" sizes="(min-width: 1024px) 700px, 580px" alt="" width="1280" height="800" decoding="async">
 			  <span class="usa-case__logo"><img src="../uploads/clients/bladnoch.png" alt="Bladnoch Distillery" width="286" height="246"></span>
 			  <span class="usa-case__stat"><span>442%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
 			  <span class="usa-case__label">International Organic Traffic Growth</span>
@@ -149,7 +151,7 @@
 		  </li>
 		  <li class="usa-case">
 			<a class="usa-case__link usa-case__link--bombas" href="/case-study-bombas" aria-label="Bombas: 150% higher repeat purchase rate. View project">
-			  <img class="usa-case__bg" src="../uploads/mc-case-bombas.webp?v=2" alt="" width="660" height="880">
+			  <img class="usa-case__bg" src="assets/images/hero-cases/bombas-1280.webp" srcset="assets/images/hero-cases/bombas-720.webp 720w, assets/images/hero-cases/bombas-1280.webp 1280w" sizes="(min-width: 1024px) 700px, 580px" alt="" width="1280" height="800" decoding="async">
 			  <span class="usa-case__logo"><span class="usa-case__mark"><img src="../uploads/clients/bombas-bee.png" alt="" width="32" height="32">bombas</span></span>
 			  <span class="usa-case__stat"><span>150%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
 			  <span class="usa-case__label">Higher Repeat Purchase Rate</span>
@@ -158,7 +160,7 @@
 		  </li>
 		  <li class="usa-case">
 			<a class="usa-case__link usa-case__link--gymshark" href="/case-study-gymshark" aria-label="Gymshark: 1,600% organic traffic growth. View project">
-			  <img class="usa-case__bg" src="../uploads/mc-case-gymshark.webp?v=2" alt="" width="660" height="880">
+			  <img class="usa-case__bg" src="assets/images/hero-cases/gymshark-1280.webp" srcset="assets/images/hero-cases/gymshark-720.webp 720w, assets/images/hero-cases/gymshark-1280.webp 1280w" sizes="(min-width: 1024px) 700px, 580px" alt="" width="1280" height="800" decoding="async">
 			  <span class="usa-case__logo"><img src="../uploads/clients/gymshark.png" alt="Gymshark" width="110" height="20"></span>
 			  <span class="usa-case__stat usa-case__stat--long"><span>1,600%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
 			  <span class="usa-case__label">Organic Traffic Growth</span>
@@ -167,7 +169,7 @@
 		  </li>
 		  <li class="usa-case">
 			<a class="usa-case__link usa-case__link--nume-hair" href="/case-study-nume-hair" aria-label="NuMe Hair: 300% conversion rate growth. View project">
-			  <img class="usa-case__bg" src="../uploads/mc-case-nume-hair.webp?v=2" alt="" width="660" height="880">
+			  <img class="usa-case__bg" src="assets/images/hero-cases/nume-hair-1280.webp" srcset="assets/images/hero-cases/nume-hair-720.webp 720w, assets/images/hero-cases/nume-hair-1280.webp 1280w" sizes="(min-width: 1024px) 700px, 580px" alt="" width="1280" height="800" decoding="async">
 			  <span class="usa-case__logo"><img src="../uploads/clients/nume-hair.svg" alt="NuMe Hair" width="196" height="24"></span>
 			  <span class="usa-case__stat"><span>300%</span><span class="usa-case__trend" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></span>
 			  <span class="usa-case__label">Conversion Rate Growth</span>
@@ -251,6 +253,153 @@
 			</div>
 		</aside>
 		<!-- Logo Section End Here -->
+		
+		<!-- Review Section Start Here -->
+		<div id="reviews">
+<section id="usa-reviews-desktop" class="lp-reviews" aria-labelledby="usa-reviews-title">
+      <div class="lp-wrap">
+        <div class="lp-head">
+          <h2 id="usa-reviews-title">What our <em>clients say</em></h2>
+          <div class="lp-rating-group"><p class="lp-rating"><span class="lp-gbadge" aria-hidden="true"><svg class="lp-gicon" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><svg class="lp-verified" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg></span><span class="visually-hidden">Verified Google reviews:</span> <span class="lp-rating__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.9 average client rating</p></div>
+        </div>
+      </div>
+      <div class="lp-slider" data-lp-slider>
+        <div class="lp-slider__viewport">
+          <div class="lp-slider__track" data-lp-track>
+            <figure class="lp-review">
+              <div class="lp-review__top"><div class="lp-review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></div>
+              <blockquote>Basil Tech nailed both strategy and execution. They redesigned our site, built a content funnel and made everything conversion focused. Super clear, fast and reliable. Would work with them again.</blockquote>
+              <figcaption><span class="lp-review__badge" aria-hidden="true">E</span><span><strong>Ether <svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg><span class="visually-hidden">(verified client)</span></strong><small>Sankar Krishna, CPO</small></span></figcaption>
+            </figure>
+            <figure class="lp-review">
+              <div class="lp-review__top"><div class="lp-review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></div>
+              <blockquote>They set up my entire course funnel for me, from the website to the user flow and all the automations behind it. The whole process was smooth from start to finish, and the team was great to work with.</blockquote>
+              <figcaption><span class="lp-review__badge" aria-hidden="true">T</span><span><strong>Techinspire <svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg><span class="visually-hidden">(verified client)</span></strong><small>Lekan Awotedu, CEO</small></span></figcaption>
+            </figure>
+            <figure class="lp-review">
+              <div class="lp-review__top"><div class="lp-review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></div>
+              <blockquote>Our newsletter and video led content strategy, set up by them, made our top of funnel much stronger. Clear, fast and effective team.</blockquote>
+              <figcaption><span class="lp-review__badge" aria-hidden="true">M</span><span><strong>Multicultural Leadership Institute <svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg><span class="visually-hidden">(verified client)</span></strong><small>Joy Chen, CEO</small></span></figcaption>
+            </figure>
+            <figure class="lp-review">
+              <div class="lp-review__top"><div class="lp-review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></div>
+              <blockquote>Working with them, we refreshed our brand and redesigned the website. Their Figma design helped us scale our SaaS product with clarity and consistency.</blockquote>
+              <figcaption><span class="lp-review__badge" aria-hidden="true">C</span><span><strong>Carrum <svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg><span class="visually-hidden">(verified client)</span></strong><small>Ramdev Sharan, Head of Product</small></span></figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="lp-slider__controls">
+          <div class="lp-slider__dots" data-lp-dots></div>
+        </div>
+      </div>
+    </section>
+<section id="usa-reviews-mobile" class="lpu_reviwe-sec">
+			<div class="container">
+				<div class="lpu_inner-review">
+					<div class="review-lt-col">
+						<div class="us-title-col">
+							<div class="eyebrow"><span class="spark"></span> REVIEWS</div>
+							<h2 id="us-title">5-star client feedback and  <em>trusted reviews.</em></h2>
+							<p class="lead">See why clients value Basil Tech for thoughtful execution, ecommerce expertise and dependable collaboration.</p>
+						</div>
+						<div class="lp-rating-group">
+							<p class="lp-rating">
+								<span class="lp-gbadge" aria-hidden="true">
+									<svg class="lp-gicon" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"></path></svg>
+									<svg class="lp-verified" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"></path></svg>
+								</span>
+								<span class="visually-hidden">Verified Google reviews:</span> 
+								<span class="lp-rating__stars" aria-hidden="true">★★★★★</span> 4.9 average client rating
+							</p>
+						</div>
+					</div>
+					<div class="review-rt-col">
+						<div class="reviews-slider">
+							<!-- Slide 1 -->
+							<div class="review-slide">
+								<div class="lp-review__top">
+									<div class="lp-review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+									<svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"></path></svg>
+								</div>
+								<blockquote>Basil Tech nailed both strategy and execution. They redesigned our site, built a content funnel and made everything conversion focused. Super clear, fast and reliable. Would work with them again.</blockquote>
+								
+								<figcaption>
+									<span class="lp-review__badge" aria-hidden="true">E</span>
+									<span>
+										<strong>Ether 
+											<svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"></path></svg>
+											<span class="visually-hidden">(verified client)</span>
+										</strong>
+										<small>Sankar Krishna, CPO</small>
+									</span>
+								</figcaption>
+							</div>
+
+							<!-- Slide 2 -->
+							<div class="review-slide">
+								<div class="lp-review__top">
+									<div class="lp-review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+									<svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"></path></svg>
+								</div>
+								<blockquote>They set up my entire course funnel for me, from the website to the user flow and all the automations behind it. The whole process was smooth from start to finish, and the team was great to work with.</blockquote>
+								
+								<figcaption>
+									<span class="lp-review__badge" aria-hidden="true">T</span>
+									<span>
+										<strong>Techinspire 
+											<svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"></path></svg>
+											<span class="visually-hidden">(verified client)</span>
+										</strong>
+										<small>Lekan Awotedu, CEO</small>
+									</span>
+								</figcaption>
+							</div>
+
+							<!-- Slide 3 -->
+							<div class="review-slide">
+								<div class="lp-review__top">
+									<div class="lp-review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+									<svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"></path></svg>
+								</div>
+								<blockquote>Our newsletter and video led content strategy, set up by them, made our top of funnel much stronger. Clear, fast and effective team.</blockquote>
+								
+								<figcaption>
+									<span class="lp-review__badge" aria-hidden="true">M</span>
+									<span>
+										<strong>Multicultural Leadership Institute  
+											<svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"></path></svg>
+											<span class="visually-hidden">(verified client)</span>
+										</strong>
+										<small>Joy Chen, CEO</small>
+									</span>
+								</figcaption>
+							</div>
+							<!-- Slide 3 -->
+							<div class="review-slide">
+								<div class="lp-review__top">
+									<div class="lp-review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+									<svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"></path></svg>
+								</div>
+								<blockquote>Working with them, we refreshed our brand and redesigned the website. Their Figma design helped us scale our SaaS product with clarity and consistency.</blockquote>
+								
+								<figcaption>
+									<span class="lp-review__badge" aria-hidden="true">C</span>
+									<span>
+										<strong>Carrum   
+											<svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"></path></svg>
+											<span class="visually-hidden">(verified client)</span>
+										</strong>
+										<small>Ramdev Sharan, Head of Product</small>
+									</span>
+								</figcaption>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>			
+		</section>
+</div>
+		<!-- Review Section End Here -->
 		
 		<!-- Logo Section End Here -->
 		<section class="light-section ab-mission lp_usa-real" aria-labelledby="ab-mission-title">
@@ -403,10 +552,6 @@
 				</div>
 				<div class="services-grid" id="services-display" role="tabpanel" aria-labelledby="tab-build">
 					<article class="service" data-service-category="build">
-						<div class="service-icon">
-							<span class="service-number">01 / BUILD</span
-							><span class="service-glyph" aria-hidden="true">↗</span>
-						</div>
 						<h3>Custom Shopify Development</h3>
 						<p>New stores, storefront architecture and fast, merchant-friendly themes built for scale.</p>
 						<a href="#contact" data-prefill="New Shopify store" data-cta="service_build_01"
@@ -414,10 +559,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="build">
-						<div class="service-icon">
-							<span class="service-number">02 / BUILD</span
-							><span class="service-glyph" aria-hidden="true">↗</span>
-						</div>
 						<h3>Shopify UX & Theme Design</h3>
 						<p>Brand-led design, mobile-first shopping and flexible product and collection templates.</p>
 						<a href="#contact" data-prefill="New Shopify store" data-cta="service_build_02"
@@ -425,10 +566,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="build">
-						<div class="service-icon">
-							<span class="service-number">03 / BUILD</span
-							><span class="service-glyph" aria-hidden="true">↗</span>
-						</div>
 						<h3>Shopify Plus & B2B</h3>
 						<p>Wholesale, multi-store, high-volume storefronts and eligible Shopify Plus capabilities.</p>
 						<a href="#contact" data-prefill="Shopify Plus / B2B" data-cta="service_build_03"
@@ -436,10 +573,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="build">
-						<div class="service-icon">
-							<span class="service-number">04 / BUILD</span
-							><span class="service-glyph" aria-hidden="true">↗</span>
-						</div>
 						<h3>Migration to Shopify</h3>
 						<p>WooCommerce, Magento, BigCommerce and other platform moves with redirects and data QA.</p>
 						<a href="#contact" data-prefill="Migration to Shopify" data-cta="service_build_04"
@@ -447,10 +580,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="build">
-						<div class="service-icon">
-							<span class="service-number">05 / BUILD</span
-							><span class="service-glyph" aria-hidden="true">↗</span>
-						</div>
 						<h3>Headless & Hydrogen</h3>
 						<p>Headless storefront planning, Hydrogen or custom frontend integrations where appropriate.</p>
 						<a href="#contact" data-prefill="Headless / custom storefront" data-cta="service_build_05"
@@ -458,10 +587,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="build">
-						<div class="service-icon">
-							<span class="service-number">06 / BUILD</span
-							><span class="service-glyph" aria-hidden="true">↗</span>
-						</div>
 						<h3>Apps & Integrations</h3>
 						<p>Custom Shopify apps, APIs and connections to ERP, CRM, shipping, subscriptions and 3PL.</p>
 						<a href="#contact" data-prefill="Custom app / integrations" data-cta="service_build_06"
@@ -469,10 +594,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="optimize">
-						<div class="service-icon">
-							<span class="service-number">01 / OPTIMIZE</span
-							><span class="service-glyph" aria-hidden="true">✧</span>
-						</div>
 						<h3>Shopify CRO & A/B Testing</h3>
 						<p>Improve PDPs, merchandising, navigation, cart experience and measurable shopper journeys.</p>
 						<a href="#contact" data-prefill="Store redesign / CRO" data-cta="service_optimize_01"
@@ -480,10 +601,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="optimize">
-						<div class="service-icon">
-							<span class="service-number">02 / OPTIMIZE</span
-							><span class="service-glyph" aria-hidden="true">✧</span>
-						</div>
 						<h3>Speed & Core Web Vitals</h3>
 						<p>Review templates, third-party scripts, mobile UX and performance bottlenecks.</p>
 						<a href="#contact" data-prefill="Store speed / optimization" data-cta="service_optimize_02"
@@ -491,10 +608,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="optimize">
-						<div class="service-icon">
-							<span class="service-number">03 / OPTIMIZE</span
-							><span class="service-glyph" aria-hidden="true">✧</span>
-						</div>
 						<h3>Store Redesign</h3>
 						<p>Refresh your visual system, collection browsing and checkout journey without losing your brand.</p>
 						<a href="#contact" data-prefill="Store redesign / CRO" data-cta="service_optimize_03"
@@ -502,10 +615,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="optimize">
-						<div class="service-icon">
-							<span class="service-number">04 / OPTIMIZE</span
-							><span class="service-glyph" aria-hidden="true">✧</span>
-						</div>
 						<h3>Analytics & Attribution</h3>
 						<p>GA4, Google Tag Manager, marketing pixels, event mapping and consent-aware analytics.</p>
 						<a href="#contact" data-prefill="Analytics / tracking" data-cta="service_optimize_04"
@@ -513,10 +622,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="optimize">
-						<div class="service-icon">
-							<span class="service-number">05 / OPTIMIZE</span
-							><span class="service-glyph" aria-hidden="true">✧</span>
-						</div>
 						<h3>Subscriptions & Retention</h3>
 						<p>Plan subscriptions, loyalty, bundles, re-order journeys and lifecycle integrations.</p>
 						<a href="#contact" data-prefill="Ongoing support" data-cta="service_optimize_05"
@@ -524,10 +629,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="optimize">
-						<div class="service-icon">
-							<span class="service-number">06 / OPTIMIZE</span
-							><span class="service-glyph" aria-hidden="true">✧</span>
-						</div>
 						<h3>Maintenance & Support</h3>
 						<p>Technical updates, quality assurance, roadmap delivery and continuous improvement.</p>
 						<a href="#contact" data-prefill="Ongoing support" data-cta="service_optimize_06"
@@ -535,10 +636,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="market">
-						<div class="service-icon">
-							<span class="service-number">01 / MARKET</span
-							><span class="service-glyph" aria-hidden="true">◈</span>
-						</div>
 						<h3>Ecommerce SEO</h3>
 						<p>Technical SEO, collection-page optimization, on-page content and organic discovery plans.</p>
 						<a href="#contact" data-prefill="Ecommerce SEO" data-cta="service_market_01"
@@ -546,10 +643,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="market">
-						<div class="service-icon">
-							<span class="service-number">02 / MARKET</span
-							><span class="service-glyph" aria-hidden="true">◈</span>
-						</div>
 						<h3>Google Ads & PPC</h3>
 						<p>Search, Shopping, Performance Max and remarketing designed around your store economics.</p>
 						<a href="#contact" data-prefill="Google Ads / PPC" data-cta="service_market_02"
@@ -557,10 +650,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="market">
-						<div class="service-icon">
-							<span class="service-number">03 / MARKET</span
-							><span class="service-glyph" aria-hidden="true">◈</span>
-						</div>
 						<h3>SEM & Search Marketing</h3>
 						<p>Coordinate paid and organic search, landing pages, query intent and conversion measurement.</p>
 						<a href="#contact" data-prefill="SEM / search marketing" data-cta="service_market_03"
@@ -568,10 +657,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="market">
-						<div class="service-icon">
-							<span class="service-number">04 / MARKET</span
-							><span class="service-glyph" aria-hidden="true">◈</span>
-						</div>
 						<h3>Meta & Paid Social</h3>
 						<p>Instagram and Facebook campaign journeys, creative testing and retargeting strategy.</p>
 						<a href="#contact" data-prefill="Meta Ads / paid social" data-cta="service_market_04"
@@ -579,10 +664,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="market">
-						<div class="service-icon">
-							<span class="service-number">05 / MARKET</span
-							><span class="service-glyph" aria-hidden="true">◈</span>
-						</div>
 						<h3>Email & SMS Marketing</h3>
 						<p>Welcome flows, cart recovery, post-purchase communication and lifecycle automations.</p>
 						<a href="#contact" data-prefill="Email / SMS marketing" data-cta="service_market_05"
@@ -590,10 +671,6 @@
 						>
 					</article>
 					<article class="service" data-service-category="market">
-						<div class="service-icon">
-							<span class="service-number">06 / MARKET</span
-							><span class="service-glyph" aria-hidden="true">◈</span>
-						</div>
 						<h3>Feeds & Merchant Center</h3>
 						<p>Product feed hygiene, Merchant Center setup support and catalog troubleshooting.</p>
 						<a href="#contact" data-prefill="Product feed / Merchant Center" data-cta="service_market_06"
@@ -835,152 +912,6 @@
 </div>
 		<!-- Ecommerce makret Section End Here -->
 		
-		<!-- Review Section Start Here -->
-		<div id="reviews">
-<section id="usa-reviews-desktop" class="lp-reviews" aria-labelledby="usa-reviews-title">
-      <div class="lp-wrap">
-        <div class="lp-head">
-          <h2 id="usa-reviews-title">What our <em>clients say</em></h2>
-          <div class="lp-rating-group"><p class="lp-rating"><span class="lp-gbadge" aria-hidden="true"><svg class="lp-gicon" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><svg class="lp-verified" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg></span><span class="visually-hidden">Verified Google reviews:</span> <span class="lp-rating__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.9 average client rating</p></div>
-        </div>
-      </div>
-      <div class="lp-slider" data-lp-slider>
-        <div class="lp-slider__viewport">
-          <div class="lp-slider__track" data-lp-track>
-            <figure class="lp-review">
-              <div class="lp-review__top"><div class="lp-review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></div>
-              <blockquote>Basil Tech nailed both strategy and execution. They redesigned our site, built a content funnel and made everything conversion focused. Super clear, fast and reliable. Would work with them again.</blockquote>
-              <figcaption><span class="lp-review__badge" aria-hidden="true">E</span><span><strong>Ether <svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg><span class="visually-hidden">(verified client)</span></strong><small>Sankar Krishna, CPO</small></span></figcaption>
-            </figure>
-            <figure class="lp-review">
-              <div class="lp-review__top"><div class="lp-review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></div>
-              <blockquote>They set up my entire course funnel for me, from the website to the user flow and all the automations behind it. The whole process was smooth from start to finish, and the team was great to work with.</blockquote>
-              <figcaption><span class="lp-review__badge" aria-hidden="true">T</span><span><strong>Techinspire <svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg><span class="visually-hidden">(verified client)</span></strong><small>Lekan Awotedu, CEO</small></span></figcaption>
-            </figure>
-            <figure class="lp-review">
-              <div class="lp-review__top"><div class="lp-review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></div>
-              <blockquote>Our newsletter and video led content strategy, set up by them, made our top of funnel much stronger. Clear, fast and effective team.</blockquote>
-              <figcaption><span class="lp-review__badge" aria-hidden="true">M</span><span><strong>Multicultural Leadership Institute <svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg><span class="visually-hidden">(verified client)</span></strong><small>Joy Chen, CEO</small></span></figcaption>
-            </figure>
-            <figure class="lp-review">
-              <div class="lp-review__top"><div class="lp-review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></div>
-              <blockquote>Working with them, we refreshed our brand and redesigned the website. Their Figma design helped us scale our SaaS product with clarity and consistency.</blockquote>
-              <figcaption><span class="lp-review__badge" aria-hidden="true">C</span><span><strong>Carrum <svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg><span class="visually-hidden">(verified client)</span></strong><small>Ramdev Sharan, Head of Product</small></span></figcaption>
-            </figure>
-          </div>
-        </div>
-        <div class="lp-slider__controls">
-          <div class="lp-slider__dots" data-lp-dots></div>
-        </div>
-      </div>
-    </section>
-<section id="usa-reviews-mobile" class="lpu_reviwe-sec">
-			<div class="container">
-				<div class="lpu_inner-review">
-					<div class="review-lt-col">
-						<div class="us-title-col">
-							<div class="eyebrow"><span class="spark"></span> REVIEWS</div>
-							<h2 id="us-title">5-star client feedback and  <em>trusted reviews.</em></h2>
-							<p class="lead">See why clients value Basil Tech for thoughtful execution, ecommerce expertise and dependable collaboration.</p>
-						</div>
-						<div class="lp-rating-group">
-							<p class="lp-rating">
-								<span class="lp-gbadge" aria-hidden="true">
-									<svg class="lp-gicon" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"></path></svg>
-									<svg class="lp-verified" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"></path></svg>
-								</span>
-								<span class="visually-hidden">Verified Google reviews:</span> 
-								<span class="lp-rating__stars" aria-hidden="true">★★★★★</span> 4.9 average client rating
-							</p>
-						</div>
-					</div>
-					<div class="review-rt-col">
-						<div class="reviews-slider">
-							<!-- Slide 1 -->
-							<div class="review-slide">
-								<div class="lp-review__top">
-									<div class="lp-review__stars" aria-label="5 out of 5 stars">★★★★★</div>
-									<svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"></path></svg>
-								</div>
-								<blockquote>Basil Tech nailed both strategy and execution. They redesigned our site, built a content funnel and made everything conversion focused. Super clear, fast and reliable. Would work with them again.</blockquote>
-								
-								<figcaption>
-									<span class="lp-review__badge" aria-hidden="true">E</span>
-									<span>
-										<strong>Ether 
-											<svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"></path></svg>
-											<span class="visually-hidden">(verified client)</span>
-										</strong>
-										<small>Sankar Krishna, CPO</small>
-									</span>
-								</figcaption>
-							</div>
-
-							<!-- Slide 2 -->
-							<div class="review-slide">
-								<div class="lp-review__top">
-									<div class="lp-review__stars" aria-label="5 out of 5 stars">★★★★★</div>
-									<svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"></path></svg>
-								</div>
-								<blockquote>They set up my entire course funnel for me, from the website to the user flow and all the automations behind it. The whole process was smooth from start to finish, and the team was great to work with.</blockquote>
-								
-								<figcaption>
-									<span class="lp-review__badge" aria-hidden="true">T</span>
-									<span>
-										<strong>Techinspire 
-											<svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"></path></svg>
-											<span class="visually-hidden">(verified client)</span>
-										</strong>
-										<small>Lekan Awotedu, CEO</small>
-									</span>
-								</figcaption>
-							</div>
-
-							<!-- Slide 3 -->
-							<div class="review-slide">
-								<div class="lp-review__top">
-									<div class="lp-review__stars" aria-label="5 out of 5 stars">★★★★★</div>
-									<svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"></path></svg>
-								</div>
-								<blockquote>Our newsletter and video led content strategy, set up by them, made our top of funnel much stronger. Clear, fast and effective team.</blockquote>
-								
-								<figcaption>
-									<span class="lp-review__badge" aria-hidden="true">M</span>
-									<span>
-										<strong>Multicultural Leadership Institute  
-											<svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"></path></svg>
-											<span class="visually-hidden">(verified client)</span>
-										</strong>
-										<small>Joy Chen, CEO</small>
-									</span>
-								</figcaption>
-							</div>
-							<!-- Slide 3 -->
-							<div class="review-slide">
-								<div class="lp-review__top">
-									<div class="lp-review__stars" aria-label="5 out of 5 stars">★★★★★</div>
-									<svg class="lp-gicon" width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"></path></svg>
-								</div>
-								<blockquote>Working with them, we refreshed our brand and redesigned the website. Their Figma design helped us scale our SaaS product with clarity and consistency.</blockquote>
-								
-								<figcaption>
-									<span class="lp-review__badge" aria-hidden="true">C</span>
-									<span>
-										<strong>Carrum   
-											<svg class="lp-verified" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"></path></svg>
-											<span class="visually-hidden">(verified client)</span>
-										</strong>
-										<small>Ramdev Sharan, Head of Product</small>
-									</span>
-								</figcaption>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>			
-		</section>
-</div>
-		<!-- Review Section End Here -->
 		
 		<!-- Contact Section Start Here -->
 		    <section class="contact-section" id="contact" aria-labelledby="contact-title">
@@ -1095,7 +1026,7 @@
         const cards = Array.from(track.children);
         const count = cards.length;
         const controls = root.querySelector('.usa-cases__controls');
-        const desktop = window.matchMedia('(min-width: 1024px)');
+        const desktop = window.matchMedia('all'); // carousel now runs on every screen size
         const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
         let timer;
         let settleTimer;

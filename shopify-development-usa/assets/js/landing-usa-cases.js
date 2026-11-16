@@ -1,14 +1,27 @@
-/* Case-study details adapted from the reference landing page, scoped to USA desktop. */
+/* Case-study details adapted from the reference landing page (all screen sizes). */
 (() => {
   const root = document.querySelector('#usa-work-desktop');
   const modal = document.querySelector('.usa-work-modal');
   if (!root || !modal) return;
-  const desktop = matchMedia('(min-width: 1024px)');
   let opener;
-  let overflow;
+  let overflow = '';
+  let restored = true;
+
+  // Give the page its scroll back as soon as the popup closes (once per opening),
+  // instead of relying only on the dialog's asynchronous "close" event.
+  function restore() {
+    if (restored) return;
+    restored = true;
+    document.documentElement.style.overflow = overflow || '';
+    opener?.focus();
+  }
+  function closeModal() {
+    if (modal.open) modal.close();
+    restore();
+  }
+
   root.querySelectorAll('[data-case-open]').forEach(button => {
     button.addEventListener('click', () => {
-      if (!desktop.matches) return;
       opener = button;
       const template = button.parentElement.querySelector('template[data-case-detail]');
       const content = modal.querySelector('[data-usa-work-content]');
@@ -17,23 +30,23 @@
       modal.querySelector('[data-usa-work-image]').src = button.querySelector('img').src;
       overflow = document.documentElement.style.overflow;
       modal.showModal();
+      restored = false;
       document.documentElement.style.overflow = 'hidden';
+      const scroller = modal.querySelector('.usa-work-modal__grid');
+      if (scroller) scroller.scrollTop = 0;
       modal.querySelector('button').focus();
     });
   });
-  modal.querySelector('.usa-work-modal__close').addEventListener('click', () => modal.close());
+  modal.querySelector('.usa-work-modal__close').addEventListener('click', closeModal);
   modal.addEventListener('click', event => {
     const rect = modal.getBoundingClientRect();
-    if (event.target === modal && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) modal.close();
+    if (event.target === modal && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) closeModal();
   });
-  modal.addEventListener('close', () => {
-    document.documentElement.style.overflow = overflow;
-    opener?.focus();
-  });
+  modal.addEventListener('cancel', () => setTimeout(restore)); // Escape key
+  modal.addEventListener('close', restore);
   modal.querySelector('[data-usa-work-contact]').addEventListener('click', event => {
     event.preventDefault();
-    modal.close();
+    closeModal();
     document.querySelector('#contact').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   });
-  desktop.addEventListener('change', () => { if (!desktop.matches && modal.open) modal.close(); });
 })();

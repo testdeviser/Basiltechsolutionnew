@@ -1,6 +1,6 @@
-/* Review slider copied from the reference landing page, scoped to USA desktop. */
+/* Review slider copied from the reference landing page (all screen sizes). */
 (() => {
-  var desktop = matchMedia('(min-width: 1024px)');
+  var desktop = matchMedia('all'); // slider, dots, auto-advance and swipe on every screen size
   var reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (selector, root) { return (root || document).querySelector(selector); };
   var $$ = function (selector, root) { return Array.from((root || document).querySelectorAll(selector)); };

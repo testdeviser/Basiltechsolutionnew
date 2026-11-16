@@ -1,9 +1,9 @@
-/* One desktop inquiry dialog shared by every USA service card. */
+/* One inquiry dialog shared by every USA service card (all screen sizes). */
 (() => {
   const section = document.querySelector('#services.services');
   const dialog = document.querySelector('#usa-inquiry-dialog');
   if (!section || !dialog) return;
-  const desktop = matchMedia('(min-width: 1024px)');
+  const desktop = matchMedia('all'); // popup opens on desktop, tablet and phone
   const form = dialog.querySelector('form');
   const need = form.elements.service;
   form.elements.page_url.defaultValue = window.location.href;
@@ -19,6 +19,7 @@
     need.value = prefill || '';
     originalOverflow = document.documentElement.style.overflow;
     dialog.showModal();
+    restored = false;
     document.documentElement.style.overflow = 'hidden';
     form.elements.name.focus();
   }
@@ -48,14 +49,26 @@
   };
   desktop.addEventListener('change', sync);
   sync();
-  dialog.querySelector('.usa-inquiry__close').addEventListener('click', () => dialog.close());
+
+  // Give the page its scroll back as soon as the popup closes (runs once per opening),
+  // instead of relying only on the dialog's asynchronous "close" event.
+  let restored = true;
+  function restore() {
+    if (restored) return;
+    restored = true;
+    document.documentElement.style.overflow = originalOverflow || '';
+    opener?.focus();
+  }
+  function closeDialog() {
+    if (dialog.open) dialog.close();
+    restore();
+  }
+  dialog.querySelector('.usa-inquiry__close').addEventListener('click', closeDialog);
   dialog.addEventListener('click', event => {
     const rect = dialog.getBoundingClientRect();
-    if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
+    if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) closeDialog();
   });
-  dialog.addEventListener('close', () => {
-    document.documentElement.style.overflow = originalOverflow;
-    opener?.focus();
-  });
+  dialog.addEventListener('cancel', () => setTimeout(restore)); // Escape key
+  dialog.addEventListener('close', restore);
   // Submission and validation are handled by the shared assets/js/custom.js.
 })();

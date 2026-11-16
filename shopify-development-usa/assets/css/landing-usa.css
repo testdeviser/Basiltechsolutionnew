@@ -50,8 +50,7 @@ img { display: block; max-width: 100%; }
 .button-primary:hover { transform: translateY(-1px); }
 .arr { font-size: 19px; line-height: 1; transition: transform .25s var(--ease); }
 .button:hover .arr { transform: translate(2px, -2px); }
-/* Navigation remains visible on mobile without requiring a toggle script. */
-.menu-toggle { display: none; }
+.header .menu-toggle { display: none; }
 /* Hide scroll helpers until their behavior is implemented. */
 .scroll-progress, .jump-top { display: none; }
 
@@ -63,24 +62,36 @@ img { display: block; max-width: 100%; }
   .nav a { font-size: 13px; }
   .nav-right .button { padding-inline: 18px; font-size: 14px; }
 }
-@media (max-width: 900px) {
-  html { scroll-padding-top: 140px; }
-  .header-inner { flex-wrap: wrap; gap: 0 20px; padding-top: 12px; }
-  .nav-right { margin-left: auto; }
-  .nav { order: 3; width: 100%; margin: 10px 0 0; padding-block: 3px; border-top: 1px solid var(--line); justify-content: space-between; gap: 12px; }
-  .nav a { font-size: 14px; }
+/* Tablet & phone: links move into a drop-down opened by the round menu button
+   (button styles come from the shared styles.css; script: assets/js/landing-usa-header.js). */
+@media (max-width: 991px) {
+  html { scroll-padding-top: 84px; }
+  .header { padding: 0 20px; }
+  .header-inner { position: static; gap: 14px; min-height: 68px; }
+  .nav-right { gap: 10px; margin-left: auto; }
+  .header .menu-toggle { display: block; }
+  .nav { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; margin: 0; padding: 8px 20px 18px; background: rgb(8 9 11 / 98%); border-bottom: 1px solid rgb(106 134 246 / 25%); box-shadow: 0 24px 40px -24px rgb(0 0 0 / 80%); opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .25s ease, transform .25s var(--ease), visibility 0s linear .25s; }
+  .header.is-menu-open .nav { opacity: 1; visibility: visible; transform: none; transition: opacity .25s ease, transform .25s var(--ease), visibility 0s; }
+  .nav a { min-height: 52px; padding: 0 2px; border-bottom: 1px solid var(--line); font-size: 16px; }
+  .nav a:last-child { border-bottom: 0; }
+  .nav a::after { inset: auto auto 12px 2px; width: 28px; }
   .topline-desktop { display: none; }
 }
 @media (max-width: 540px) {
-  .container { padding-inline: 20px; }
-  .topline { font-size: 10px; }
+  .header { padding: 0 16px; }
+  .header .container, .hero .container, .proof-strip .container { padding-inline: 0; }
+  .topline { font-size: 10px; padding-inline: 16px; }
   .topline-inner { gap: 9px; }
-  .brand { flex-basis: 154px; }
-  .brand img { width: 154px; height: 25px; }
-  .nav-right .button { min-height: 44px; padding-inline: 16px; font-size: 13px; gap: 7px; }
-  .nav { flex-wrap: wrap; justify-content: center; column-gap: 20px; row-gap: 0; padding-block: 5px; }
-  .nav a { min-height: 44px; font-size: 12px; }
-  html { scroll-padding-top: 190px; }
+  .header-inner { gap: 10px; min-height: 64px; }
+  .brand { flex: 0 1 142px; min-width: 0; }
+  .brand img { width: 142px; height: 23px; }
+  .nav-right .button { min-height: 40px; padding-inline: 15px; font-size: 13px; gap: 6px; }
+  .nav { padding-inline: 16px; }
+}
+@media (max-width: 359px) {
+  .brand { flex-basis: 118px; }
+  .brand img { width: 118px; height: 20px; }
+  .nav-right .button .arr { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -141,9 +152,9 @@ img { display: block; max-width: 100%; }
     .float-card-line span:nth-child(2) { font-weight:800; color:#4e9353; }
     .accent-chip { position:absolute; top:15px; right:-13px; z-index:4; padding:13px 17px; background:var(--lime); border-radius:8px; transform:rotate(7deg); font-size:10px; line-height:1.5; font-weight:850; letter-spacing:.02em; text-align:center; box-shadow:0 15px 25px #213d2520; }
     .orb { position:absolute; background:#a7d78a; height:38px; width:38px; border-radius:50%; left:26px; top:30px; opacity:.35; filter:blur(.3px); }
-/* USA banner additions: desktop only. Keep the original visual on smaller screens. */
-.usa-cases { display: none; }
-@media (min-width: 1024px) {
+/* USA banner: used on all screen sizes (smaller-screen adjustments are under
+   "RESPONSIVE: HERO" further down). The old storefront mock-up (.hero-visual) is hidden. */
+@media all {
   .hero { padding: 76px 0 80px; background: #08090b; }
   .hero::before { inset: 0; width: auto; height: auto; border-radius: 0; background: radial-gradient(50% 60% at 78% 40%, rgba(110,139,255,.22), transparent 70%), radial-gradient(40% 50% at 10% 0%, rgba(60,89,228,.18), transparent 70%), radial-gradient(rgba(169,198,255,.12) 1px, transparent 1.6px) 0 0 / 26px 26px; -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent); mask-image: linear-gradient(180deg, #000 60%, transparent); }
   .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(36px, 4vw, 64px); }
@@ -193,16 +204,16 @@ img { display: block; max-width: 100%; }
   .usa-case__link:hover .usa-case__cta i { transform: translateX(3px); background: #fff; color: var(--accent-hover); }
   .usa-cases__controls { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 26px; }
 }
-@media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
   .usa-case__bg, .usa-case__cta i, .usa-cases__arrow { transition: none; }
 }
 
-/* Reference banner details, limited to this page's desktop hero. */
+/* Reference banner details (all screen sizes). */
 @property --usa-glow-angle { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
 @keyframes usa-glow-spin { to { --usa-glow-angle: 360deg; } }
 @keyframes usa-glow-pulse { 0%, 100% { opacity: .45; } 50% { opacity: .95; } }
 @keyframes usa-title-shimmer { 0% { background-position: 100% 0; } 55%, 100% { background-position: 0% 0; } }
-@media (min-width: 1024px) {
+@media all {
   .hero-actions .button-primary { position: relative; isolation: isolate; background: var(--accent); box-shadow: 0 18px 40px -12px rgba(110,139,255,.75); }
   .hero-actions .button-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(110,139,255,.35); }
   .hero-actions .button-primary::before { content: ''; position: absolute; inset: -3px; z-index: 1; padding: 2px; border-radius: inherit; pointer-events: none; background: conic-gradient(from var(--usa-glow-angle), rgba(169,198,255,0) 0deg, rgba(169,198,255,0) 200deg, #a9c6ff 280deg, #fff 330deg, rgba(169,198,255,0) 360deg); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); animation: usa-glow-spin 3s linear infinite; }
@@ -216,7 +227,7 @@ img { display: block; max-width: 100%; }
   .usa-cases__dot::before { content: ''; position: absolute; inset: -10px -4px; }
   .usa-cases__dot[aria-current='true'] { width: 24px; background: var(--accent); }
 }
-@media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
   .hero h1 em, .hero-actions .button-primary::before, .hero-actions .button-primary::after { animation: none; }
   .usa-cases__dot, .hero-actions .button { transition: none; }
 }
@@ -230,18 +241,19 @@ img { display: block; max-width: 100%; }
     .proof-names span { font-weight:750; letter-spacing:-.055em; color:#5b705e; white-space:nowrap; font-size:21px; }
     .proof-names span:nth-child(2) { font-weight:500; letter-spacing:.02em; text-transform:uppercase; font-size:18px; }
     .proof-names span:nth-child(3) { font-family:Georgia,serif; font-size:25px; font-style:italic; font-weight:700; }
-/* Client logo strip: USA page, desktop only. */
-.usa-client-marquee { display: none; }
-@keyframes usa-client-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@media (min-width: 1024px) {
+/* Client logo strip: all screen sizes (smaller-screen adjustments under "RESPONSIVE: LOGO ROW"). */
+@media all {
   .proof-strip { background: #fff; padding: 34px 0 24px; }
   .proof-inner { display: block; min-height: 0; padding-block: 0; }
   .proof-label { min-width: 0; color: #6b7084; font: 500 11px/1.8 var(--mono); letter-spacing: .13em; }
   .proof-names { display: none; }
   .usa-client-marquee { display: block; position: relative; overflow: hidden; min-width: 0; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%); }
-  .usa-client-track { display: flex; align-items: center; width: 200%; margin: 0; padding: 0; list-style: none; animation: usa-client-scroll 42s linear infinite; }
-  .usa-client-marquee:hover .usa-client-track { animation-play-state: paused; }
-  .usa-client-item { flex: 0 0 calc(100% / 12); display: flex; align-items: center; justify-content: center; height: 64px; padding: 0 14px; }
+  /* Slick slider (assets/js/landing-usa-clients.js); 6 logos visible. */
+  .usa-client-track { margin: 0; padding: 0; list-style: none; }
+  .usa-client-track:not(.slick-initialized) { display: flex; overflow: hidden; }   /* before the script runs */
+  .usa-client-track:not(.slick-initialized) .usa-client-item { flex: 0 0 calc(100% / 6); }
+  .usa-client-track .slick-track { will-change: transform; }
+  .usa-client-track .usa-client-item { display: flex; align-items: center; justify-content: center; height: 64px; padding: 0 14px; outline: none; }
   .usa-client-item img, .usa-client-mark { display: block; max-width: 100%; filter: none; }
   .usa-client-item:hover img, .usa-client-item:hover .usa-client-mark { filter: none; }
   .usa-client-item img { height: 22px; width: auto; object-fit: contain; }
@@ -255,8 +267,7 @@ img { display: block; max-width: 100%; }
   .usa-client-word { font: 800 25px/1 var(--font); letter-spacing: .02em; color: #000; }
   .usa-client-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 }
-@media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
-  .usa-client-track { animation: none; }
+@media (prefers-reduced-motion: reduce) {
   .usa-client-item img, .usa-client-mark { transition: none; }
 }
 
@@ -294,9 +305,9 @@ img { display: block; max-width: 100%; }
     .tile-icon svg { width:23px; height:23px; stroke-width:1.8; }
     .why-tile h3 { font-size:19px; font-weight:730; margin-bottom:11px; }
     .why-tile p { color:#69766a; font-size:12px; line-height:1.75; margin-bottom:0; }
-/* Why Choose Us — desktop styling for the USA page only. */
+/* Why Choose Us — USA page design on all screen sizes (tablet/phone sizing: "RESPONSIVE: WHY CHOOSE US" further down). */
 .section-why-choose-lpusa .why-icon-modern { display: none; }
-@media (min-width: 1024px) {
+@media all {
   .section-why-choose-lpusa { padding: 100px 24px; color: #0b0d12; background: #fff; color-scheme: light; }
   .section-why-choose-lpusa .why-layout { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(40px, 5vw, 72px); align-items: center; }
   .section-why-choose-lpusa .why-lead { position: static; min-width: 0; }
@@ -326,22 +337,22 @@ img { display: block; max-width: 100%; }
   .section-why-choose-lpusa .why-tile p { margin: 0; color: #4b5162; font-size: 14px; line-height: 1.7; }
   .section-why-choose-lpusa :focus-visible { outline-color: #2f49b8; }
 }
-@media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
   .section-why-choose-lpusa .why-tile, .section-why-choose-lpusa .button, .section-why-choose-lpusa .arr { transition: none; }
 }
 
-/* About-page CTA treatment, limited to the desktop Why Choose Us section. */
-@media (min-width: 1024px) {
+/* About-page CTA treatment for the Why Choose Us button (all screen sizes). */
+@media all {
   .section-why-choose-lpusa .button-primary::before { content: ''; position: absolute; inset: -3px; z-index: 1; padding: 2px; border-radius: inherit; pointer-events: none; background: conic-gradient(from var(--usa-glow-angle), rgba(169,198,255,0) 0deg, rgba(169,198,255,0) 200deg, #a9c6ff 280deg, #fff 330deg, rgba(169,198,255,0) 360deg); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); animation: usa-glow-spin 3s linear infinite; }
   .section-why-choose-lpusa .button-primary::after { content: ''; position: absolute; inset: -2px; z-index: -1; border-radius: inherit; pointer-events: none; box-shadow: 0 0 22px 3px rgba(110,139,255,.6); animation: usa-glow-pulse 2.4s ease-in-out infinite; }
   .section-why-choose-lpusa .button-primary:hover::before { animation-duration: 1.4s; }
 }
-@media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
   .section-why-choose-lpusa .button-primary::before, .section-why-choose-lpusa .button-primary::after { animation: none; }
 }
 
-/* Our Expertise: section-scoped desktop styles, adapted to the Basil design. */
-@media (min-width: 1024px) {
+/* Our Expertise: section-scoped styles, adapted to the Basil design (all screen sizes; compact + tablet/phone: "OUR EXPERTISE" block at the end). */
+@media all {
   #services.services { padding: 100px 24px; background: #f3f5f9; color: #0b0d12; color-scheme: light; }
   #services .services-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 36px; margin-bottom: 36px; }
   #services .section-heading { max-width: 730px; }
@@ -380,12 +391,12 @@ img { display: block; max-width: 100%; }
   #services .text-link { flex: none; color: #2f49b8; font-size: 14px; font-weight: 600; }
   #services :focus-visible { outline-color: #2f49b8; }
 }
-@media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
   #services .service, #services .service-tab, #services .button { transition: none; }
 }
 
-/* Shared USA service inquiry popup — isolated from all site forms. */
-@media (min-width: 1024px) {
+/* Shared USA service inquiry popup — isolated from all site forms (all screen sizes; tablet/phone: "RESPONSIVE: SERVICE POPUP"). */
+@media all {
   #services .service { cursor: pointer; }
   .usa-inquiry { width: min(980px, calc(100vw - 64px)); max-width: none; max-height: calc(100dvh - 64px); padding: 0; border: 0; border-radius: 26px; background: #fff; color: #0b0d12; color-scheme: light; box-shadow: 0 40px 110px rgba(0,0,0,.45); overflow: auto; }
   .usa-inquiry::backdrop { background: rgba(8,9,11,.7); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
@@ -499,16 +510,16 @@ img { display: block; max-width: 100%; }
 .form-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
 .form-field { display:flex; flex-direction:column; gap:8px; margin-bottom:15px; }
 .form-field label { font-size:11px; font-weight:800; color:#425346; }
-.form-field input, .form-field select, .form-field textarea { background:white; border:1px solid #d6dfd1; border-radius:7px; width:100%; min-width:0; outline:none; color:var(--ink); padding:12px 12px; font-size:12px; transition:border-color .2s,box-shadow .2s; }
+.form-field input, .form-field select, .form-field textarea { background:white; border:1px solid #d3d9e8; border-radius:7px; width:100%; min-width:0; outline:none; color:var(--ink); padding:12px 12px; font-size:12px; transition:border-color .2s,box-shadow .2s; }
 .form-field input, .form-field select { height:44px; }
 .form-field textarea { min-height:74px; resize:none; }
-.form-field :is(input,select,textarea):focus { border-color:#64aa6f; box-shadow:0 0 0 3px #8cba8332; }
+.form-field :is(input,select,textarea):focus { outline:none; border-color:#6e8bff; box-shadow:0 0 0 3px rgba(110,139,255,.14); } /* brand blue */
 .form-card .button { width:100%; justify-content:space-between; margin-top:5px; }
 .form-disclaimer { color:#718073; font-size:10px; line-height:1.7; margin:13px 0 0; }
 .form-disclaimer a { text-decoration:underline; }
-.form-status { font-size:11px; line-height:1.5; margin:12px 0 0; color:#3b6c43; }
-/* USA contact section — desktop appearance; shared site form behavior. */
-@media (min-width: 1024px) {
+.form-status { font-size:11px; line-height:1.5; margin:12px 0 0; color:#2f49b8; }
+/* USA contact section — all screen sizes; shared site form behavior (compact + tablet/phone: "CONTACT" block at the end). */
+@media all {
   #contact.contact-section { position: relative; padding: 100px 0; background: radial-gradient(ellipse at 15% 20%, rgba(110,139,255,.15), transparent 55%), #08090b; color: #f2f4f7; }
   #contact .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(48px, 5vw, 78px); align-items: center; }
   #contact .contact-copy { min-width: 0; }
@@ -549,13 +560,11 @@ img { display: block; max-width: 100%; }
   #contact .form-status { margin: 14px 0 0; font-size: 13px; line-height: 1.6; }
 }
 
-/* Required-field indicators, USA desktop forms only. */
-@media (min-width: 1024px) {
-  #contactForm label .usa-required, .usa-inquiry label .usa-required { color: #d93025; }
-}
+/* Required-field indicators: contact form and service popup (all sizes). */
+#contactForm label .usa-required, .usa-inquiry label .usa-required { color: #d93025; }
 
-/* Popup fields use the shared site validation and country picker. */
-@media (min-width: 1024px) {
+/* Popup fields use the shared site validation and country picker (all screen sizes). */
+@media all {
   .usa-inquiry .phone-field { display: flex; min-width: 0; }
   .usa-inquiry .phone-field__code { width: 88px; flex: 0 0 88px; padding-inline: 7px; border-radius: 9px 0 0 9px; background: #f3f5f9; font-size: 11px; }
   .usa-inquiry .phone-field input.field { flex: 1; border-left: 0; border-radius: 0 9px 9px 0; }
@@ -571,9 +580,8 @@ img { display: block; max-width: 100%; }
 /* Lock both USA form textareas, including shared stylesheet overrides. */
 #contactForm textarea, #popupForm textarea { resize: none; }
 
-/* Footer copied from shopify-development/index.html; desktop USA page only. */
-.usa-footer { display: none; }
-@media (min-width: 1024px) {
+/* Footer copied from shopify-development/index.html (all screen sizes; tablet/phone: "FOOTER" block at the end). */
+@media all {
   .usa-footer { display: block; --bg: #fbf8f3; --card: #fff; --ink: #14182b; --muted: #6b7084; --line: #e9e2d6; --blue: #2f49b8; --wa: #12a66a; --radius: 20px; --wrap: 1200px; color-scheme: light; line-height: 1.6; }
   .usa-footer .lp-wrap { max-width: calc(var(--wrap) + 48px); margin: 0 auto; padding: 0 24px; }
   .usa-footer h4 { margin-top: 0; color: var(--ink); font-weight: 700; line-height: 1.12; }
@@ -622,9 +630,8 @@ img { display: block; max-width: 100%; }
   .usa-footer .lp-badges { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-/* Replace desktop hero statistics with the landing page's partner/review badges. */
-.usa-hero-trust { display: none; }
-@media (min-width: 1024px) {
+/* Replace the hero statistics with the landing page's partner/review badges (all screen sizes). */
+@media all {
   .hero .hero-proof { display: none; }
   .hero .usa-hero-trust { display: grid; grid-template-columns: .8fr 1fr 1.25fr; align-items: center; gap: 0; list-style: none; margin: 30px 0 0; padding: 22px 0 0; border-top: 1px solid #23262c; }
   .hero .usa-hero-trust__item { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 6px; min-width: 0; min-height: 52px; padding: 0 16px; color: #f2f4f7; }
@@ -644,9 +651,8 @@ img { display: block; max-width: 100%; }
   .hero .usa-hero-trust__tp-box svg { width: 8px; height: 8px; }
 }
 
-/* Reference stats strip, below USA credentials; desktop only. */
-.usa-stats { display: none; }
-@media (min-width: 1024px) {
+/* Reference stats strip, below USA credentials (all screen sizes; tablet/phone: "RESPONSIVE: STATS STRIP"). */
+@media all {
   .usa-stats { display: block; position: relative; overflow: hidden; padding: 24px 0; color: #fff; background: linear-gradient(110deg, #18205a 0%, #24318f 55%, #2f49b8 100%); }
   .usa-stats::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(rgba(255,255,255,.08) 1.2px, transparent 1.6px) 0 0 / 22px 22px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent); mask-image: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent); }
   .usa-stats .usa-stats__list { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; text-align: center; }
@@ -658,10 +664,10 @@ img { display: block; max-width: 100%; }
   .usa-stats .usa-stats__list .usa-stats__star { margin-left: 3px; color: #f5a524; font-size: .55em; vertical-align: .55em; }
 }
 
-/* Reference six-card case-study section: USA desktop only. */
-#usa-work-desktop { display: none; }
-@media (min-width: 1024px) {
-  #usa-work-mobile { display: none; }
+/* Reference six-card case-study section: all screen sizes (the older #usa-work-mobile version is retired).
+   Compact sizing + tablet/phone layout: "CASE STUDIES" block at the end of this file. */
+#usa-work-mobile { display: none; }
+@media all {
   #usa-work-desktop, .usa-work-modal { --bg-alt: #fffdfa; --card: #fff; --ink: #14182b; --muted: #6b7084; --blue: #2f49b8; --blue-tint: #eef2ff; --line: #e9e2d6; --line-blue: #dce3f5; --radius: 20px; color: #14182b; color-scheme: light; }
   #usa-work-desktop { display: block; position: relative; isolation: isolate; overflow: hidden; padding: 72px 0; background: radial-gradient(ellipse at 0% 35%, rgba(150,175,255,.25), transparent 40%), #fffdfa; }
   #usa-work-desktop .lp-wrap { max-width: 1248px; padding: 0 24px; margin: 0 auto; }
@@ -734,13 +740,12 @@ img { display: block; max-width: 100%; }
   .usa-work-modal .lp-modal__title { color: #14182b; margin-bottom: 0; font-weight: 700; letter-spacing: -.03em; }
   .usa-work-modal .button { margin-top: 26px; align-self: flex-start; }
 }
-@media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
   #usa-work-desktop .lp-case, #usa-work-desktop .lp-case__media img, #usa-work-desktop .lp-case__view { transition: none; }
 }
 
 /* Match the reference logo-row heading; keep the logos in their original colors. */
-.usa-client-title { display: none; }
-@media (min-width: 1024px) {
+@media all {
   .proof-strip .proof-label { display: none; }
   .proof-strip .usa-client-title { display: block; margin: 0 0 14px; color: #6b7084; text-align: center; font: 500 12px/1.6 var(--mono); letter-spacing: .16em; text-transform: uppercase; }
   .proof-strip .usa-client-title strong { color: #2f49b8; font-weight: 700; }
@@ -748,10 +753,10 @@ img { display: block; max-width: 100%; }
   .proof-strip .usa-client-item:hover img, .proof-strip .usa-client-item:hover .usa-client-mark { filter: none; opacity: 1; }
 }
 
-/* Reference compact review slider — USA desktop only. */
-#usa-reviews-desktop { display: none; }
-@media (min-width: 1024px) {
-  #usa-reviews-mobile { display: none; }
+/* Reference compact review slider — all screen sizes (older #usa-reviews-mobile version retired).
+   Cards per view: 3 desktop, 2 tablet, 1 phone — see "REVIEWS" block at the end of this file. */
+#usa-reviews-mobile { display: none; }
+@media all {
   #usa-reviews-desktop { display: block; --wrap: 1200px; --card: #fff; --ink: #14182b; --muted: #6b7084; --line: #e9e2d6; --blue: #2f49b8; --blue-soft: #6e8bff; --star: #f5a524; background: #fffdfa; color: #14182b; color-scheme: light; }
   #usa-reviews-desktop .lp-wrap { max-width: 1248px; margin: 0 auto; padding: 0 24px; }
   #usa-reviews-desktop .lp-head h2 { color: #14182b; line-height: 1.2; font-weight: 700; letter-spacing: -.03em; }
@@ -859,6 +864,692 @@ img { display: block; max-width: 100%; }
   #usa-reviews-desktop { --ease: cubic-bezier(.22, .8, .24, 1); }
   #usa-reviews-desktop .lp-slider__track.is-dragging { transition: none; cursor: grabbing; }
 }
-@media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
   #usa-reviews-desktop .lp-slider__track { transition: none; }
 }
+
+
+/* Hero top spacing: 80px on all screen sizes (overrides the shared styles.css .hero padding-top). */
+section.hero { padding-top: 80px; }
+
+/* ==========================================================================
+   RESPONSIVE: HERO (tablet 768-1023px, phone up to 767px, small phone up to 480px)
+   ========================================================================== */
+/* Compact spacing (all sizes) */
+section.hero { padding-bottom: 64px; }
+.hero-kicker { margin-bottom: 18px; padding: 7px 12px; }
+.hero h1 { margin-bottom: 0; }
+.hero-lede { margin-top: 16px; }
+.hero-actions { margin-top: 26px; gap: 12px; }
+.hero-note { margin-top: 14px; }
+.hero .usa-hero-trust { margin-top: 24px; padding-top: 18px; }
+.usa-case__link { height: 404px; padding: 28px 24px 24px; }
+.usa-case__stat { font-size: 64px; }
+.usa-case__stat--long { font-size: 52px; }
+.usa-case__label { margin-top: 12px; font-size: 16.5px; }
+.usa-case__cta { margin-top: 18px; }
+.usa-cases__controls { margin-top: 20px; }
+
+@media (max-width: 1023px) {
+  section.hero { padding-top: 52px; padding-bottom: 52px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .hero-copy, .hero-lede { max-width: none; }   /* text uses the full width, like the slider below it */
+  .usa-case { flex-basis: calc((100% - 22px) / 2.2); }
+  .usa-case__link { height: 360px; }
+  .usa-case__stat { font-size: 54px; }
+  .usa-case__stat--long { font-size: 44px; }
+}
+@media (max-width: 767px) {
+  section.hero { padding-top: 36px; padding-bottom: 40px; }
+  .hero-grid { gap: 28px; }
+  .hero-kicker { margin-bottom: 14px; padding: 6px 10px; letter-spacing: .06em; }
+  .hero-lede { margin-top: 12px; }
+  /* Natural width side by side; the second button moves to the next line when the row is too narrow. */
+  .hero-actions { flex-direction: row; flex-wrap: wrap; justify-content: flex-start; align-items: center; margin-top: 20px; gap: 10px; }
+  .hero-actions .button { flex: 0 0 auto; width: auto; white-space: nowrap; }
+  .hero-note { margin-top: 12px; }
+  .usa-cases__track { gap: 14px; }
+  .usa-case { flex-basis: 78%; }
+  .usa-case__link { height: 320px; padding: 20px 18px 18px; border-radius: 16px; }
+  .usa-cases__viewport { border-radius: 16px; }
+  .usa-case__logo { height: 40px; }
+  .usa-case__logo img { max-height: 40px; max-width: min(140px, 100%); }
+  .usa-case__stat { font-size: 46px; }
+  .usa-case__stat--long { font-size: 38px; }
+  .usa-case__label { margin-top: 10px; font-size: 15px; }
+  .usa-case__cta { margin-top: 14px; font-size: 14.5px; gap: 10px; }
+  .usa-case__cta i { width: 30px; height: 30px; }
+  .usa-cases__controls { margin-top: 16px; }
+
+  /* Badges: all three in one row, scaled down */
+  .hero .usa-hero-trust { grid-template-columns: .85fr 1fr 1.25fr; margin-top: 20px; padding-top: 16px; }
+  .hero .usa-hero-trust__item { min-height: 40px; padding: 0 10px; gap: 4px; }
+  .hero .usa-hero-trust__item--shopify { gap: 6px; }
+  .hero .usa-hero-trust__bag { height: 26px; }
+  .hero .usa-hero-trust__stack { font-size: 7.5px; letter-spacing: .1em; }
+  .hero .usa-hero-trust__logo--clutch { height: 18px; }
+  .hero .usa-hero-trust__tp { font-size: 14px; gap: 3px; }
+  .hero .usa-hero-trust__tp-star { width: 15px; height: 15px; }
+  .hero .usa-hero-trust__sub { font-size: 7.5px; gap: 3px; }
+  .hero .usa-hero-trust__stars { font-size: 10px; }
+  .hero .usa-hero-trust__tp-box { width: 9px; height: 9px; }
+  .hero .usa-hero-trust__tp-box svg { width: 6px; height: 6px; }
+}
+@media (max-width: 480px) {
+  .usa-case { flex-basis: 84%; }
+}
+@media (max-width: 359px) {
+  .hero .usa-hero-trust__item { padding: 0 6px; }
+  .hero .usa-hero-trust__stack { font-size: 6.5px; }
+  .hero .usa-hero-trust__tp { font-size: 12.5px; }
+}
+
+/* ==========================================================================
+   RESPONSIVE: LOGO ROW ("Trusted by 250+ growing Shopify brands")
+   Logos at once: 6 desktop, 4 tablet, 3 phone, 2 under 360px (assets/js/landing-usa-clients.js)
+   ========================================================================== */
+.proof-strip { padding-top: 26px; padding-bottom: 16px; }
+.proof-strip .usa-client-title { margin-bottom: 10px; }
+@media (max-width: 1023px) {
+  .proof-strip { padding: 22px 20px 12px; }
+  .proof-strip .usa-client-title { font-size: 11px; letter-spacing: .12em; }
+}
+@media (max-width: 767px) {
+  .proof-strip { padding: 18px 16px 8px; }
+  .proof-strip .usa-client-title { margin-bottom: 4px; font-size: 10px; letter-spacing: .1em; }
+  .usa-client-track .usa-client-item { height: 52px; padding: 0 10px; }
+  .usa-client-item--bladnoch img { height: 42px; }
+  .usa-client-item--my-lash-store img { height: 30px; }
+}
+
+/* ==========================================================================
+   TYPE & BUTTON SIZES — matched to the main landing page (/shopify-development/)
+   Reference sizes (desktop → tablet → phone):
+     H1 54 → 34 → 30/28 · section H2 40 → 30 → 24 · intro text 17 → 16 (headings set ~10% below the main page, for a more compact look)
+     card title 17 → 16 · card text 15 → 14.5 · eyebrow 11 · buttons 16px, 16/28 padding (~51px tall)
+     header button 15.5px (~47px) → 14.5 (~41px) → 15 (~42px) · header 84 → 76 → 74 → 70px · logo 210 → 180 → 150px
+   "body" in front of each selector makes these win over the shared styles.css, which loads later.
+   ========================================================================== */
+
+/* Header */
+body .header-inner { min-height: 84px; }
+body .brand { flex-basis: 210px; }
+body .brand img { width: 210px; height: 32px; }
+body .nav-right .button { min-height: 0; padding: 13px 24px; font-size: 15.5px; line-height: 1.2; font-weight: 700; }
+
+/* Headings */
+body .hero h1 { font-size: 54px; line-height: 1.05; }
+body :is(#contact, #services, #why, #us-market, #usa-work-desktop, section) :is(.ab-mission__title h2, .why-lead h2, .services-heading h2, .us-title-col h2, .contact-copy h2, #usa-work-desktop .lp-head h2) { font-size: clamp(28px, 3vw, 40px); line-height: 1.12; }
+body #contact .form-card .form-head h3 { font-size: 24px; line-height: 1.12; }
+body :is(#services, #why, #us-market, section) :is(.why-tile h3, .service h3, .us-feature .ab-value__title) { font-size: 17px; line-height: 1.25; }
+
+/* Text */
+body #top ~ .hero .hero-lede { font-size: 17px; line-height: 1.6; }
+body :is(#contact, #services, #why, #us-market, #usa-work-desktop, section) :is(.ab-mission__lead, .why-lead .side-copy, .section-heading p, .us-title-col .lead, .contact-copy > p, #usa-work-desktop .lp-head p) { font-size: 17px; line-height: 1.6; }
+body :is(#services, #why, #us-market, section) :is(.why-tile p, .service p, .us-feature .ab-value__text) { font-size: 15px; line-height: 1.6; }
+body :is(#top, #contact, #services, #why, #us-market, #usa-work-desktop, main, section) :is(.eyebrow, .hero-kicker, .lp-eyebrow) { font-size: 11px; }
+
+/* Buttons (pill shape kept; size matches the main landing page's large button) */
+body :is(#top, #contact, #services, #why, main, section) :is(.hero-actions .button, .why-lead .button, .services-heading .button, .sd-work__more .btn, .form-card form .button) { min-height: 0; padding: 16px 28px; font-size: 16px; line-height: 1.2; font-weight: 700; }
+body :is(#services, section) :is(.services-heading a.button-outline, .sd-work__more a.btn--light) { padding: 15px 27px; } /* 1px border: same 51px height */
+
+@media (max-width: 1199px) {
+  body .hero h1 { font-size: clamp(34px, 4.2vw, 48px); }
+}
+@media (max-width: 1100px) {
+  body .brand { flex-basis: 180px; }
+  body .brand img { width: 180px; height: 28px; }
+}
+@media (max-width: 991px) {
+  body .header-inner { min-height: 76px; }
+  body .nav-right .button { padding: 11px 18px; font-size: 14.5px; }
+}
+@media (max-width: 767px) {
+  body .header-inner { min-height: 74px; }
+  body .nav-right .button { padding: 12px 20px; font-size: 15.5px; }
+  body :is(#contact, #services, #why, #us-market, #usa-work-desktop, section) :is(.ab-mission__title h2, .why-lead h2, .services-heading h2, .us-title-col h2, .contact-copy h2, #usa-work-desktop .lp-head h2) { font-size: clamp(24px, 6.4vw, 30px); }
+  body #contact .form-card .form-head h3 { font-size: 22px; }
+  body #top ~ .hero .hero-kicker { font-size: 10px; }
+  body :is(#services, #why, #us-market, section) :is(.why-tile h3, .service h3, .us-feature .ab-value__title) { font-size: 16px; }
+  body :is(#contact, #services, #why, #us-market, #usa-work-desktop, section) :is(.ab-mission__lead, .why-lead .side-copy, .section-heading p, .us-title-col .lead, .contact-copy > p, #usa-work-desktop .lp-head p) { font-size: 16px; }
+  body :is(#services, #why, #us-market, section) :is(.why-tile p, .service p, .us-feature .ab-value__text) { font-size: 14.5px; }
+  body #top ~ .hero .hero-actions .button { padding: 14px 22px; font-size: 15.5px; }
+}
+@media (max-width: 575px) {
+  body .hero h1 { font-size: 30px; line-height: 1.1; }
+  body #top ~ .hero .hero-lede { font-size: 15.5px; line-height: 1.55; }
+  body #contact .form-card .form-head h3 { font-size: 20px; }
+}
+@media (max-width: 540px) {
+  body .brand { flex-basis: 150px; }
+  body .brand img { width: 150px; height: 24px; }
+}
+@media (max-width: 399px) {
+  body .hero h1 { font-size: 28px; }
+  body .header-inner { min-height: 70px; }
+  body .brand { flex-basis: min(150px, 40vw); }
+  body .brand img { width: min(150px, 40vw); }
+  body .nav-right .button { padding: 11px 16px; font-size: 15px; }
+}
+@media (max-width: 340px) {
+  body .brand { flex-basis: min(128px, 38vw); }
+  body .brand img { width: min(128px, 38vw); height: 20px; }
+  body .nav-right .button { padding: 10px 13px; font-size: 14px; }
+}
+
+/* ==========================================================================
+   NO SIDEWAYS SCROLL ON TABLETS & PHONES
+   These sections switch to their side-by-side desktop layout only from 1024px;
+   below that the older grids stayed in columns and pushed the page wider than the screen.
+   ========================================================================== */
+body { overflow-x: clip; } /* safety net; "clip" keeps the sticky header working */
+@media (max-width: 1023px) {
+  body .lp_usa-real .ab-mission__head { grid-template-columns: minmax(0, 1fr); gap: 14px; align-items: start; }
+  body .lp_usa-real .cred-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  body .section-why-choose-lpusa .why-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  body .section-why-choose-lpusa .why-lead { position: static; }
+  body .section-why-choose-lpusa .why-tile { min-height: 0; }
+  body #contact .contact-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+}
+@media (max-width: 575px) {
+  body .lp_usa-real .cred-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  body .section-why-choose-lpusa .why-grid { grid-template-columns: minmax(0, 1fr); }
+  body #contact .form-row { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ==========================================================================
+   PHONE SIDE PADDING: every section 15px left & right at 767px and below.
+   The section itself carries the 15px; containers inside it get no extra side padding.
+   ========================================================================== */
+@media (max-width: 767px) {
+  html body :is(.topline, .header, #top ~ .hero, .proof-strip, .lp_usa-real, .section-why-choose-lpusa, #services, #us-market, #usa-work-mobile, #usa-work-desktop, #usa-reviews-mobile, #usa-reviews-desktop, #contact, .usa-footer) { padding-left: 15px; padding-right: 15px; }
+  html body :is(.topline, .header, #top ~ .hero, .proof-strip, .lp_usa-real, .section-why-choose-lpusa, #services, #us-market, #usa-work-mobile, #usa-work-desktop, #usa-reviews-mobile, #usa-reviews-desktop, #contact, .usa-footer) :is(.container, .inner, .lp-wrap) { padding-left: 0; padding-right: 0; }
+  html body .header .nav { padding-left: 15px; padding-right: 15px; }   /* menu drop-down lines up with the page */
+}
+
+/* Hero buttons on very small phones: a little smaller so each label stays on one line. */
+@media (max-width: 359px) {
+  body #top ~ .hero .hero-actions .button { padding: 13px 18px; font-size: 14px; }
+}
+
+/* ==========================================================================
+   CREDENTIALS SECTION ("Real expertise. Visible credibility.") — compact + responsive
+   Tiles per row: 7 desktop (1024px+), 4 tablet, 2 phone (under 576px).
+   ========================================================================== */
+body .lp_usa-real.light-section { padding-top: 64px; padding-bottom: 64px; }
+body .lp_usa-real .inner { gap: 28px; }
+body .lp_usa-real .ab-mission__head { gap: 40px; align-items: end; }
+body .lp_usa-real .ab-mission__title .title { margin-top: 10px; }
+body .lp_usa-real .ab-mission__lead { padding-left: 20px; line-height: 1.6; }
+body .lp_usa-real .cred-grid { gap: 10px; }
+body .lp_usa-real .cred { min-height: 112px; padding: 14px 12px 10px; gap: 10px; border-radius: 14px; }
+body .lp_usa-real .cred-logo { min-height: 40px; }
+body .lp_usa-real .cred-logo img { width: 86%; max-height: 44px; }
+body .lp_usa-real .cred-caption { padding-top: 8px; font-size: 11.5px; }
+
+/* Trustpilot: star + dark wordmark (drawn in the page, no image) */
+body .lp_usa-real .trustpilot-logo { gap: 5px; color: #191919; font: 700 20px/1 var(--font); letter-spacing: -.02em; white-space: nowrap; }
+body .lp_usa-real .trustpilot-logo svg { flex: none; width: 24px; height: 24px; }
+
+@media (max-width: 1199px) and (min-width: 1024px) {
+  body .lp_usa-real .trustpilot-logo { font-size: 16px; }
+  body .lp_usa-real .trustpilot-logo svg { width: 19px; height: 19px; }
+}
+@media (max-width: 1023px) {
+  body .lp_usa-real.light-section { padding-top: 52px; padding-bottom: 52px; }
+  body .lp_usa-real .inner { gap: 24px; }
+  body .lp_usa-real .ab-mission__head { gap: 14px; }
+  body .lp_usa-real .ab-mission__title .title { max-width: none; }
+  body .lp_usa-real .cred-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  body .lp_usa-real .cred { min-height: 104px; }
+}
+@media (max-width: 767px) {
+  body .lp_usa-real.light-section { padding-top: 40px; padding-bottom: 40px; }
+  body .lp_usa-real .inner { gap: 20px; }
+  body .lp_usa-real .ab-mission__head { gap: 12px; }
+  body .lp_usa-real .ab-mission__lead { padding-left: 14px; border-left-width: 2px; }
+  body .lp_usa-real .cred-grid { gap: 8px; }
+  body .lp_usa-real .cred { min-height: 96px; padding: 12px 10px 8px; gap: 8px; border-radius: 12px; }
+  body .lp_usa-real .cred-logo { min-height: 34px; }
+  body .lp_usa-real .cred-logo img { max-height: 36px; }
+  body .lp_usa-real .cred-caption { font-size: 11px; }
+  body .lp_usa-real .trustpilot-logo { font-size: 17px; }
+  body .lp_usa-real .trustpilot-logo svg { width: 20px; height: 20px; }
+}
+@media (max-width: 575px) {
+  body .lp_usa-real .cred-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  body .lp_usa-real .cred:last-child:nth-child(odd) { grid-column: 1 / -1; }   /* 7th tile spans the row instead of sitting alone */
+}
+
+/* WHY CHOOSE US — compact, same section padding as "Real expertise" (64 / 52 / 40px) */
+body .section-why-choose-lpusa { padding-top: 64px; padding-bottom: 64px; }
+body .section-why-choose-lpusa h2 { margin-bottom: 18px; }
+body .section-why-choose-lpusa .side-copy { margin-bottom: 24px; line-height: 1.65; }
+body .section-why-choose-lpusa .why-grid { gap: 14px; }
+body .section-why-choose-lpusa .why-tile { min-height: 0; padding: 22px; border-radius: 18px; }
+body .section-why-choose-lpusa .tile-icon { width: 44px; height: 44px; margin-bottom: 14px; border-radius: 12px; }
+body .section-why-choose-lpusa .why-icon-modern { width: 22px; height: 22px; }
+body .section-why-choose-lpusa .why-tile h3 { margin-bottom: 8px; }
+body .section-why-choose-lpusa .why-tile p { line-height: 1.6; }
+
+/* ==========================================================================
+   RESPONSIVE: WHY CHOOSE US (tablet & phone)
+   ========================================================================== */
+@media (max-width: 1023px) {
+  body .section-why-choose-lpusa { padding-top: 52px; padding-bottom: 52px; }
+  body .section-why-choose-lpusa .why-layout { gap: 28px; }
+  body .section-why-choose-lpusa h2 { margin-bottom: 16px; }
+  body .section-why-choose-lpusa .side-copy { max-width: 640px; margin-bottom: 22px; line-height: 1.65; }
+  body .section-why-choose-lpusa .why-grid { gap: 14px; }
+  body .section-why-choose-lpusa .why-tile { min-height: 0; padding: 22px; border-radius: 18px; }
+  body .section-why-choose-lpusa .tile-icon { width: 44px; height: 44px; margin-bottom: 16px; border-radius: 12px; }
+  body .section-why-choose-lpusa .why-icon-modern { width: 22px; height: 22px; }
+  body .section-why-choose-lpusa .why-tile h3 { margin-bottom: 8px; }
+}
+@media (max-width: 767px) {
+  body .section-why-choose-lpusa { padding-top: 40px; padding-bottom: 40px; }
+  body .section-why-choose-lpusa .eyebrow { margin-bottom: 12px; }
+  body .section-why-choose-lpusa .why-layout { gap: 24px; }
+  body .section-why-choose-lpusa .why-grid { gap: 10px; }
+  body .section-why-choose-lpusa .why-tile { padding: 18px; border-radius: 16px; }
+  body .section-why-choose-lpusa .tile-icon { width: 40px; height: 40px; margin-bottom: 12px; border-radius: 11px; }
+  body .section-why-choose-lpusa .why-icon-modern { width: 20px; height: 20px; }
+}
+
+/* ==========================================================================
+   PHONES: section labels, intro text and buttons match the hero
+   Hero on phones: label 10px · intro 15.5px/1.55 · button 15.5px, 14/22 padding (~47px)
+   Under 360px: button 14px, 13/18 padding (~43px)
+   (Selectors repeat the size rules above so these win.)
+   ========================================================================== */
+@media (max-width: 767px) {
+  body :is(#top, #contact, #services, #why, #us-market, #usa-work-desktop, main, section) :is(.eyebrow, .hero-kicker, .lp-eyebrow) { font-size: 10px; letter-spacing: .06em; }
+  body :is(#contact, #services, #why, #us-market, #usa-work-desktop, section) :is(.ab-mission__lead, .why-lead .side-copy, .section-heading p, .us-title-col .lead, .contact-copy > p, #usa-work-desktop .lp-head p) { font-size: 15.5px; line-height: 1.55; }
+  body :is(#top, #contact, #services, #why, main, section) :is(.hero-actions .button, .why-lead .button, .services-heading .button, .sd-work__more .btn, .form-card form .button) { padding: 14px 22px; font-size: 15.5px; line-height: 1.2; }
+  body :is(#services, section) :is(.services-heading a.button-outline, .sd-work__more a.btn--light) { padding: 13px 21px; } /* 1px border: same height */
+}
+@media (max-width: 359px) {
+  body :is(#top, #contact, #services, #why, main, section) :is(.hero-actions .button, .why-lead .button, .services-heading .button, .sd-work__more .btn, .form-card form .button) { padding: 13px 18px; font-size: 14px; }
+  body :is(#services, section) :is(.services-heading a.button-outline, .sd-work__more a.btn--light) { padding: 12px 17px; }
+}
+/* Services + contact-form buttons: 1px border and a bigger arrow — trim so they match the hero button height */
+@media (max-width: 767px) {
+  body :is(#services, #contact, section) :is(.services-heading a.button-outline, .form-card form button.button) { padding: 13px 21px; }
+  body #contact .form-card form .button .arr { font-size: 15px; line-height: 1; }
+  body #services .services-heading .button .arr::before { font-size: 15px; } /* this button draws its arrow with ::before; the ↗ glyph stays hidden */
+}
+@media (max-width: 359px) {
+  body :is(#services, #contact, section) :is(.services-heading a.button-outline, .form-card form button.button) { padding: 12px 17px; }
+}
+
+/* ==========================================================================
+   RESPONSIVE: STATS STRIP (blue band: 250+ · 10+ · 98% · 4.9)
+   4 across with dividers on desktop and tablet (768px+); on phones a clean 2 x 2 with no divider lines.
+   ========================================================================== */
+@media (max-width: 1023px) {
+  body .usa-stats { padding: 22px 20px; }
+  body .usa-stats .usa-stats__list > div { padding-inline: 6px; }
+  body .usa-stats .usa-stats__list dd { font-size: 30px; }
+  body .usa-stats .usa-stats__list dt { margin-top: 4px; font-size: 13px; line-height: 1.4; white-space: nowrap; }
+}
+@media (max-width: 767px) {
+  body .usa-stats { padding: 20px 15px; }
+  body .usa-stats .usa-stats__list { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 16px; }
+  body .usa-stats .usa-stats__list > div + div { border-left: 0; }
+  body .usa-stats .usa-stats__list dd { font-size: 28px; }
+  body .usa-stats .usa-stats__list dt { font-size: 13px; }
+}
+@media (max-width: 359px) {
+  body .usa-stats .usa-stats__list dd { font-size: 25px; }
+  body .usa-stats .usa-stats__list dt { font-size: 12px; }
+}
+
+/* ==========================================================================
+   OUR EXPERTISE — compact (same section padding as "Real expertise" / "Why choose us": 64 / 52 / 40px)
+   Cards per row: 3 desktop, 2 tablet and phone, 1 under 480px. Tabs scroll sideways on phones.
+   ========================================================================== */
+body #services.services { padding-top: 64px; padding-bottom: 64px; }
+body #services .services-heading { gap: 28px; margin-bottom: 28px; }
+body #services .eyebrow { margin-bottom: 14px; }
+body #services .section-heading p { margin-top: 14px; }
+body #services .services-toolbar { margin-bottom: 18px; }
+body #services .service-tabs { gap: 4px; padding: 5px; border-radius: 12px; }
+body #services .service-tab { min-height: 42px; padding: 10px 14px; gap: 8px; border-radius: 9px; }
+body #services .services-grid { gap: 16px; }
+body #services .service { min-height: 0; padding: 22px; border-radius: 18px; }
+body #services .service h3 { margin-bottom: 8px; }
+body #services .service p { margin-bottom: 16px; }
+
+@media (max-width: 1023px) {
+  body #services.services { padding-top: 52px; padding-bottom: 52px; padding-left: 20px; padding-right: 20px; }
+  body #services .services-heading { flex-direction: column; align-items: flex-start; gap: 18px; margin-bottom: 24px; }
+  body #services .services-toolbar { flex-wrap: wrap; gap: 10px; }
+  body #services .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+}
+@media (max-width: 767px) {
+  body #services.services { padding-top: 40px; padding-bottom: 40px; padding-left: 15px; padding-right: 15px; }
+  body #services .eyebrow { margin-bottom: 12px; }
+  body #services .services-heading { gap: 16px; margin-bottom: 20px; }
+  body #services .services-toolbar { flex-direction: column; align-items: stretch; gap: 8px; margin-bottom: 14px; }
+  body #services .services-toolbar > * { min-width: 0; }
+  body #services .service-tabs { width: 100%; max-width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  body #services .service-tabs::-webkit-scrollbar { display: none; }
+  /* Tab bar slides to the tapped tab (landing-usa-services.js); a fade marks the side with more tabs */
+  body #services .service-tabs { position: relative; scroll-padding-inline: 12px; }
+  body #services .service-tabs.has-more-right { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); }
+  body #services .service-tabs.has-more-left { -webkit-mask-image: linear-gradient(90deg, transparent, #000 44px); mask-image: linear-gradient(90deg, transparent, #000 44px); }
+  body #services .service-tabs.has-more-left.has-more-right { -webkit-mask-image: linear-gradient(90deg, transparent, #000 44px, #000 calc(100% - 44px), transparent); mask-image: linear-gradient(90deg, transparent, #000 44px, #000 calc(100% - 44px), transparent); }
+  body #services .service-tab { flex: none; min-height: 38px; padding: 8px 12px; font-size: 12.5px; white-space: nowrap; }
+  body #services .tab-arrow { display: none; }
+  body #services .service-tab-note { text-align: left; font-size: 11.5px; }
+  body #services .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }   /* 2 per row on phones; 1 per row under 480px (below) */
+  body #services .service { padding: 18px; border-radius: 16px; }
+  body #services .service p { margin-bottom: 12px; }
+  body #services .service a { font-size: 13.5px; }
+}
+
+@media (max-width: 479px) {
+  body #services .services-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ==========================================================================
+   RESPONSIVE: SERVICE POPUP (opens from any "Our expertise" card)
+   Two columns from 900px; below that one column with a short intro on top.
+   Phone: near full-screen, single-column fields, 16px inputs (no iOS zoom on focus).
+   ========================================================================== */
+@media (max-width: 1023px) {
+  .usa-inquiry { width: calc(100vw - 40px); max-height: calc(100dvh - 40px); border-radius: 22px; }
+  .usa-inquiry__intro { padding: 34px 28px; }
+  .usa-inquiry__intro h2 { font-size: 30px; margin-bottom: 16px; }
+  .usa-inquiry__intro ul { margin: 22px 0 26px; gap: 12px; }
+}
+@media (max-width: 899px) {
+  .usa-inquiry { width: min(640px, calc(100vw - 32px)); }
+  .usa-inquiry__layout { grid-template-columns: minmax(0, 1fr); }
+  .usa-inquiry__body { position: static; padding: 24px 24px 22px; }   /* close button pins to the popup corner */
+  .usa-inquiry__intro { padding: 26px 24px 22px; padding-right: 64px; }
+  .usa-inquiry__eyebrow { margin-bottom: 10px; }
+  .usa-inquiry__intro h2 { margin-bottom: 10px; font-size: 26px; }
+  .usa-inquiry__intro p { font-size: 14px; line-height: 1.6; }
+  .usa-inquiry__intro ul, .usa-inquiry__intro > a { display: none; }
+  .usa-inquiry__close { top: 14px; right: 14px; z-index: 2; }
+  .usa-inquiry__heading { margin-bottom: 18px; padding-right: 0; }
+}
+@media (max-width: 575px) {
+  .usa-inquiry { width: calc(100vw - 20px); max-height: calc(100dvh - 20px); border-radius: 18px; }
+  .usa-inquiry__intro { padding: 20px 16px 18px; padding-right: 58px; }
+  .usa-inquiry__intro h2 { font-size: 22px; }
+  .usa-inquiry__intro p { font-size: 13.5px; }
+  .usa-inquiry__body { padding: 20px 16px 18px; }
+  .usa-inquiry__heading h2 { font-size: 19px; }
+  .usa-inquiry form { gap: 12px; }
+  .usa-inquiry .form-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .usa-inquiry input:not([type=hidden]), .usa-inquiry select, .usa-inquiry textarea { font-size: 16px; min-height: 44px; }
+  .usa-inquiry .phone-field__code { width: 92px; flex-basis: 92px; font-size: 14px; }
+  .usa-inquiry .button-primary { min-height: 47px; font-size: 15.5px; }
+  .usa-inquiry__close { top: 10px; right: 10px; }
+}
+/* Popup on tablet/phone: the inside scrolls, so the close button stays visible in the corner. */
+@media (max-width: 899px) {
+  .usa-inquiry { overflow: hidden; }
+  .usa-inquiry__layout { max-height: calc(100dvh - 40px); overflow-y: auto; overscroll-behavior: contain; }
+}
+@media (max-width: 575px) {
+  .usa-inquiry__layout { max-height: calc(100dvh - 20px); }
+}
+
+/* ==========================================================================
+   FOR THE US ECOMMERCE MARKET (#us-market) — compact, same section padding as the
+   sections above (64 / 52 / 40px). Cards per row: 3 desktop, 2 tablet & phone, 1 under 480px.
+   ========================================================================== */
+body #us-market.us-ready { padding-top: 64px; padding-bottom: 64px; }
+body #us-market .us-grid-flex { gap: 28px; }
+body #us-market .us-title-col .eyebrow { margin-bottom: 14px; }
+body #us-market .us-title-col h2#us-title { margin-bottom: 16px; }
+body #us-market .us-feature-grid { gap: 14px; width: 100%; max-width: none; } /* shared styles.css caps this grid at 560px on phones */
+body #us-market .us-feature-grid .us-feature { padding: 26px 22px 24px; border-radius: 18px; }
+body #us-market .us-feature-grid .us-feature .ab-value__icon { width: 60px; height: 60px; }
+body #us-market .us-feature-grid .us-feature .ab-value__icon svg { width: 26px; height: 26px; }
+body #us-market .us-feature-grid .us-feature .ab-value__title { margin-top: 16px; }
+body #us-market .us-feature-grid .us-feature .ab-value__text { margin-top: 8px; }
+
+@media (max-width: 1023px) {
+  body #us-market.us-ready { padding: 52px 20px; }
+  body #us-market .us-grid-flex { gap: 24px; }
+  body #us-market .us-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  body #us-market.us-ready { padding: 40px 15px; }
+  body #us-market .us-grid-flex { gap: 20px; }
+  body #us-market .us-title-col .eyebrow { margin-bottom: 12px; }
+  body #us-market .us-title-col h2#us-title { margin-bottom: 12px; }
+  body #us-market .us-feature-grid { gap: 10px; }
+  body #us-market .us-feature-grid .us-feature { padding: 20px 16px 18px; border-radius: 16px; }
+  body #us-market .us-feature-grid .us-feature { display: block; text-align: center; }   /* keep icon on top (shared styles.css puts it on the left on phones) */
+  body #us-market .us-feature-grid .us-feature .ab-value__icon { margin: 0 auto; }
+  body #us-market .us-feature-grid .us-feature .ab-value__icon { width: 50px; height: 50px; }
+  body #us-market .us-feature-grid .us-feature .ab-value__icon svg { width: 22px; height: 22px; }
+  body #us-market .us-feature-grid .us-feature .ab-value__title { margin-top: 12px; }
+  body #us-market .us-feature-grid .us-feature .ab-value__text { margin-top: 6px; }
+}
+@media (max-width: 479px) {
+  body #us-market .us-feature-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ==========================================================================
+   CASE STUDIES (#usa-work-desktop) — compact, same section padding as the others (64 / 52 / 40px).
+   Cards per row: 3 desktop, 2 tablet & phone, 1 under 480px. Project popup works on every size.
+   ========================================================================== */
+body #usa-work-desktop { padding: 64px 0; }
+body #usa-work-desktop .lp-wrap { max-width: 1288px; } /* 1240px content, lined up with the other sections */
+body #usa-work-desktop .lp-head { margin-bottom: 28px; }
+body #usa-work-desktop .lp-cases { gap: 16px; }
+body #usa-work-desktop .lp-case__body { padding: 18px 18px 20px; }
+body #usa-work-desktop .lp-case__title { margin-top: 12px; font-size: 17px; }
+body #usa-work-desktop .lp-case__stats { padding-top: 16px; gap: 24px; }
+body #usa-work-desktop .lp-case__stats dd { font-size: 24px; }
+body #usa-work-desktop .lp-case__stats dt { margin-top: 4px; font-size: 13px; }
+
+@media (max-width: 1023px) {
+  body #usa-work-desktop { padding: 52px 0; }
+  body #usa-work-desktop .lp-wrap { padding: 0 20px; }
+  body #usa-work-desktop .lp-head { margin-bottom: 24px; }
+  body #usa-work-desktop .lp-cases { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+}
+@media (max-width: 767px) {
+  body #usa-work-desktop { padding: 40px 15px; }
+  body #usa-work-desktop .lp-wrap { padding: 0; }
+  body #usa-work-desktop .lp-head { margin-bottom: 20px; }
+  body #usa-work-desktop .lp-head h2 { margin-top: 10px; }
+  body #usa-work-desktop .lp-cases { gap: 10px; }
+  body #usa-work-desktop .lp-case { border-radius: 16px; }
+  body #usa-work-desktop .lp-case__body { padding: 14px 14px 16px; }
+  body #usa-work-desktop .lp-case__tag { padding: 5px 10px; font-size: 11.5px; }
+  body #usa-work-desktop .lp-case__title { margin-top: 10px; font-size: 15.5px; }
+  body #usa-work-desktop .lp-case__stats { padding-top: 12px; gap: 18px; }
+  body #usa-work-desktop .lp-case__stats dd { font-size: 21px; }
+  body #usa-work-desktop .lp-case__stats dt { font-size: 12px; }
+}
+@media (max-width: 479px) {
+  body #usa-work-desktop .lp-cases { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Case-study popup on tablet & phone: one column, image on top; the inside scrolls so the close
+   button stays in the corner. */
+@media (max-width: 899px) {
+  .usa-work-modal { width: min(640px, calc(100vw - 32px)); max-height: calc(100dvh - 40px); overflow: hidden; border-radius: 22px; }
+  .usa-work-modal__grid { grid-template-columns: minmax(0, 1fr); max-height: calc(100dvh - 40px); overflow-y: auto; overscroll-behavior: contain; }
+  .usa-work-modal .lp-modal__media { height: 220px; }
+  .usa-work-modal .lp-modal__body { padding: 24px 24px 22px; }
+  .usa-work-modal .lp-modal__title { font-size: 22px; }
+}
+@media (max-width: 575px) {
+  .usa-work-modal { width: calc(100vw - 20px); max-height: calc(100dvh - 20px); border-radius: 18px; }
+  .usa-work-modal__grid { max-height: calc(100dvh - 20px); }
+  .usa-work-modal .lp-modal__media { height: 180px; }
+  .usa-work-modal .lp-modal__body { padding: 20px 16px 18px; }
+  .usa-work-modal .lp-modal__title { margin-top: 12px; padding-right: 0; font-size: 19px; }
+  .usa-work-modal .lp-modal__stats { margin-top: 16px; padding: 14px 16px; gap: 22px; }
+  .usa-work-modal .lp-modal__stats dd { font-size: 24px; }
+  .usa-work-modal .lp-modal__facts { gap: 12px 16px; }
+  .usa-work-modal .lp-modal__facts dd { font-size: 13.5px; }
+  .usa-work-modal .button { align-self: stretch; justify-content: center; }
+  .usa-work-modal__close { top: 10px; right: 10px; width: 36px; height: 36px; }
+}
+
+/* ==========================================================================
+   REVIEWS ("What our clients say") — same slider on every screen size
+   (dots, auto-advance, swipe: assets/js/landing-usa-reviews.js). Sits right below the logo row.
+   Cards per view: 3 desktop, 2 tablet, 1 phone.
+   ========================================================================== */
+@media (max-width: 1023px) {
+  body #usa-reviews-desktop { padding: 32px 0 28px; }
+  body #usa-reviews-desktop .lp-wrap { padding: 0 20px; }
+  body #usa-reviews-desktop .lp-slider { --per-view: 2; --gap: 16px; padding: 0 20px; }
+  body #usa-reviews-desktop .lp-review { flex: 0 0 calc((100% - var(--gap)) / 2); }
+}
+@media (max-width: 767px) {
+  body #usa-reviews-desktop { padding: 28px 0 24px; }
+  body #usa-reviews-desktop .lp-wrap { padding: 0 15px; }
+  body #usa-reviews-desktop .lp-head { flex-direction: column; gap: 12px; margin-bottom: 16px; text-align: center; }
+  body #usa-reviews-desktop .lp-head h2 { font-size: 22px; }
+  body #usa-reviews-desktop .lp-rating-group .lp-rating { height: 42px; padding-right: 14px; font-size: 13px !important; }
+  body #usa-reviews-desktop .lp-rating .lp-gbadge { width: 32px; height: 32px; }
+  body #usa-reviews-desktop .lp-rating .lp-gbadge .lp-gicon { width: 22px; height: 22px; }
+  body #usa-reviews-desktop .lp-slider { --per-view: 1; --gap: 12px; padding: 0; }   /* the section already has 15px sides on phones */
+  body #usa-reviews-desktop .lp-review { flex: 0 0 100%; padding: 16px; border-radius: 16px; }
+  body #usa-reviews-desktop .lp-slider__controls { margin-top: 14px; }
+}
+
+/* ==========================================================================
+   CONTACT (#contact) — compact, same section padding as the others (64 / 52 / 40px).
+   Desktop: text left, form right. Tablet & phone: text on top, form below.
+   ========================================================================== */
+body #contact.contact-section { padding: 64px 24px; }
+body #contact .contact-copy h2 { margin: 14px 0 16px; }
+body #contact .contact-points { gap: 14px; margin-top: 24px; }
+body #contact .direct-email { margin-top: 26px; display: inline-block; }
+body #contact .form-card { padding: 30px; border-radius: 22px; }
+body #contact .form-head { margin-bottom: 20px; }
+body #contact .form-field { margin-bottom: 14px; }
+
+@media (max-width: 1023px) {
+  body #contact.contact-section { padding: 52px 20px; }
+  body #contact .contact-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; align-items: start; }
+  body #contact .contact-copy > p { max-width: 640px; }
+  body #contact .contact-points { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px 20px; }
+}
+@media (max-width: 767px) {
+  body #contact.contact-section { padding: 40px 15px; }
+  body #contact .contact-copy h2 { margin: 12px 0 12px; }
+  body #contact .contact-points { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 18px; }
+  body #contact .contact-points span { font-size: 13.5px; }
+  body #contact .direct-email { margin-top: 20px; font-size: 15px; }
+  body #contact .form-card { padding: 22px 18px; border-radius: 18px; box-shadow: 0 0 0 6px rgba(110,139,255,.08), 0 20px 50px -30px rgba(0,0,0,.6); }
+  body #contact .form-head { margin-bottom: 16px; }
+  body #contact .form-row { gap: 0 12px; }
+  body #contact .form-field { margin-bottom: 12px; }
+  body #contact .field, body #contact .phone-field__code { font-size: 16px; } /* no iOS zoom on focus */
+  body #contact .phone-field__code { width: 92px; flex-basis: 92px; font-size: 14px; }
+  body #contact .form-disclaimer { margin-top: 12px; }
+}
+@media (max-width: 575px) {
+  body #contact .form-row { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Phone form fields (contact form + service popup): typed text stays 16px so iPhones don't zoom in
+   on tap; placeholder hints and dropdown choices are smaller (14px) so the fields look lighter. */
+@media (max-width: 767px) {
+  body #contact .field::placeholder, .usa-inquiry input::placeholder, .usa-inquiry textarea::placeholder { font-size: 14px; }
+  body #contact select.field, body #contact .phone-field__code, .usa-inquiry select { font-size: 14px; }
+}
+
+/* ==========================================================================
+   FOOTER — shown on every screen size.
+   Columns: 3 desktop · 2 tablet (about text full width) · 1 phone.
+   Badges: 5 desktop · 3 tablet · 2 phone (last one spans the row).
+   ========================================================================== */
+@media (max-width: 1023px) {
+  body .usa-footer { padding: 44px 0 28px; }
+  body .usa-footer .lp-wrap { padding: 0 20px; }
+  body .usa-footer .lp-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; }
+  body .usa-footer .lp-footer__grid > div:first-child { grid-column: 1 / -1; }
+  body .usa-footer .lp-footer__grid > div:first-child p { max-width: 60ch; }
+  body .usa-footer .lp-badges { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 32px; }
+  body .usa-footer .lp-badge { min-height: 84px; padding: 14px 12px; }
+  body .usa-footer .lp-footer__bottom { margin-top: 28px; padding-top: 18px; }
+}
+@media (max-width: 767px) {
+  body .usa-footer { padding: 36px 15px 24px; font-size: 14.5px; }
+  body .usa-footer .lp-wrap { padding: 0; }
+  body .usa-footer .lp-footer__grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  body .usa-footer .lp-footer__logo { width: 132px; margin-bottom: 12px; }
+  body .usa-footer h4 { margin-bottom: 8px; font-size: 15px; }
+  body .usa-footer .lp-footer__item { align-items: flex-start; }
+  body .usa-footer .lp-footer__item svg { margin-top: 3px; }
+  body .usa-footer .lp-badges { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 26px; }
+  body .usa-footer .lp-badge { min-height: 76px; padding: 12px 10px; border-radius: 14px; }
+  body .usa-footer .lp-badge__plus { height: 26px; }
+  body .usa-footer .lp-badge__clutch img { height: 22px; }
+  body .usa-footer .lp-badge__tp { font-size: 19px; }
+  body .usa-footer .lp-badge__tp svg { width: 24px; height: 24px; }
+  body .usa-footer .lp-badge__shop { width: 38px; height: 38px; }
+  body .usa-footer .lp-badge__shop img { height: 22px; }
+  body .usa-footer .lp-badge__shop-text { font-size: 11.5px; }
+  body .usa-footer .lp-badge__upwork-img { max-width: 170px; }
+  body .usa-footer .lp-footer__bottom { margin-top: 24px; padding-top: 16px; font-size: 13px; }
+}
+
+/* Header logo: the text fallback stays hidden unless the logo image fails to load
+   (it used to show until the image finished loading and overlapped the logo). */
+.header .brand .brand-fallback { display: none; }
+.header .brand.brand--fallback .brand-fallback { display: inline-flex; }
+
+/* FOOTER BADGES — centered rows instead of a grid with a lopsided last row.
+   5 in a row from 1200px · 3 + 2 (centered) from 576px · 2 + 2 + 1 (centered) on phones. */
+body .usa-footer .lp-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+body .usa-footer .lp-badge { flex: 1 1 0; min-width: 0; }
+@media (max-width: 1199px) {
+  body .usa-footer .lp-badge { flex: 0 0 calc((100% - 28px) / 3); }
+}
+@media (max-width: 1023px) {
+  body .usa-footer .lp-badges { gap: 12px; }
+  body .usa-footer .lp-badge { flex-basis: calc((100% - 24px) / 3); min-height: 80px; }
+  body .usa-footer .lp-badge__upwork-img { max-width: 180px; }
+}
+@media (max-width: 767px) {
+  body .usa-footer { padding: 28px 15px 18px; font-size: 14px; }
+  body .usa-footer .lp-footer__grid { gap: 18px; }
+  body .usa-footer .lp-footer__logo { width: 120px; margin-bottom: 10px; }
+  body .usa-footer h4 { margin-bottom: 6px; font-size: 14.5px; }
+  body .usa-footer p { margin: 4px 0; line-height: 1.55; }
+  body .usa-footer .lp-badges { gap: 8px; margin-top: 20px; }
+  body .usa-footer .lp-badge { flex-basis: calc((100% - 8px) / 2); min-height: 62px; padding: 10px 8px; gap: 8px; border-radius: 12px; }
+  body .usa-footer .lp-badge__upwork-img { max-width: 140px; }
+  body .usa-footer .lp-badge__label { font-size: 8.5px; }
+  body .usa-footer .lp-badge__clutch img { height: 18px; }
+  body .usa-footer .lp-badge__clutch-rate { font-size: 9.5px; }
+  body .usa-footer .lp-badge__stars { font-size: 12px; }
+  body .usa-footer .lp-badge__plus { height: 22px; }
+  body .usa-footer .lp-badge__tp { font-size: 16px; }
+  body .usa-footer .lp-badge__tp svg { width: 20px; height: 20px; }
+  body .usa-footer .lp-badge__tp-rate { gap: 4px; font-size: 9px; }
+  body .usa-footer .lp-trust__tp-box { width: 11px; height: 11px; }
+  body .usa-footer .lp-badge__shop { width: 32px; height: 32px; }
+  body .usa-footer .lp-badge__shop img { height: 18px; }
+  body .usa-footer .lp-badge__shop-text { font-size: 10px; letter-spacing: .12em; }
+  body .usa-footer .lp-footer__bottom { margin-top: 18px; padding-top: 14px; font-size: 12.5px; }
+}
+@media (max-width: 359px) {
+  body .usa-footer .lp-badge__tp-rate { font-size: 8px; }
+  body .usa-footer .lp-badge__clutch-rate { font-size: 8.5px; }
+}
+/* Large phones / small tablets (576–767px): Contact + Office side by side, badges 3 + 2 */
+@media (min-width: 576px) and (max-width: 767px) {
+  body .usa-footer .lp-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 24px; }
+  body .usa-footer .lp-badge { flex-basis: calc((100% - 16px) / 3); }
+}
+
+/* Hero case cards use the sharp case-study screenshots (assets/images/hero-cases, 720px + 1280px WebP);
+   show the top of each store homepage, where its header and hero banner are. */
+.usa-case__bg { object-position: center top; }

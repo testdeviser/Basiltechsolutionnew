@@ -12,7 +12,7 @@
   let originalOverflow;
 
   function open(trigger) {
-    if (!desktop.matches) return;
+    if (!desktop.matches || dialog.open) return;
     opener = trigger;
     const card = trigger.closest('.service');
     const prefill = card?.querySelector('[data-prefill]')?.dataset.prefill;
@@ -29,6 +29,17 @@
     if (!card) return;
     event.preventDefault();
     open(event.target.closest('a') || card);
+  });
+  // Every "#contact" button/link on the page (header, hero, Why, menu, case popup…) opens
+  // this popup instead of scrolling down to the contact section.
+  // custom.js rewrites "#contact" into a full URL (…/page/#contact), so match by hash + path.
+  document.addEventListener('click', event => {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href]');
+    if (!link || link.hash !== '#contact' || link.pathname !== window.location.pathname || dialog.contains(link)) return;
+    event.preventDefault();
+    document.querySelector('.usa-work-modal[open]')?.close(); // case-study popup, if open
+    open(link);
   });
   section.addEventListener('keydown', event => {
     if (!desktop.matches || !event.target.matches('.service') || !['Enter', ' '].includes(event.key)) return;

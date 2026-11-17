@@ -1755,3 +1755,38 @@ body #usa-reviews-desktop .lp-review blockquote { margin: 10px 0 0; }
 /* Footer logo is now a link to the homepage */
 .lp-footer__logo-link { display: inline-block; line-height: 0; }
 @media (min-width: 992px) and (max-width: 1100px) { body .header-inner > .brand { width: 168px; } }
+
+/* US market cards: Slick slider on phones (below 768px), like the case studies slider:
+   one card at a time, the next one peeking in, dots below */
+@media (max-width: 767px) {
+  body #us-market .us-feature-grid.slick-initialized { display: block; margin: 0; padding: 0; }
+  body #us-market .us-feature-grid .slick-list { margin: 0 -6px; padding: 4px 0 !important; overflow: hidden; } /* edges = card edges; no peeking card */
+  body #us-market .us-feature-grid .slick-track { display: flex; }
+  body #us-market .us-feature-grid .slick-slide { height: auto; margin: 0 6px; }
+  body #us-market .us-feature-grid.slick-initialized .us-feature { display: block; }
+  body #us-market .us-feature-grid .slick-dots { position: static; display: flex; justify-content: center; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+  body #us-market .us-feature-grid .slick-dots li { width: auto; height: auto; margin: 0; }
+  body #us-market .us-feature-grid .slick-dots li button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 999px; font-size: 0; background: rgba(255,255,255,.28); cursor: pointer; transition: width .3s ease, background .3s ease; }
+  body #us-market .us-feature-grid .slick-dots li button::before { display: none; }
+  body #us-market .us-feature-grid .slick-dots li.slick-active button { width: 26px; background: #6e8bff; }
+}
+
+/* Why choose us: same phone slider as the US market cards (2 per view, 1 at 480px and below),
+   with "Let's talk about your goals" moved below the slider on phones */
+@media (max-width: 767px) {
+  body #why .why-layout { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  body #why .why-lead { display: contents; }
+  body #why .why-lead > .eyebrow { align-self: flex-start; }
+  body #why .why-grid { order: 1; margin-top: 2px; margin-bottom: 0; }
+  body #why .why-lead > .button { order: 2; align-self: center; margin-top: 24px; }
+
+  body #why .why-grid.slick-initialized { display: block; margin-left: 0; margin-right: 0; padding: 0; }
+  body #why .why-grid .slick-list { margin: 0 -6px; padding: 4px 0 !important; overflow: hidden; }
+  body #why .why-grid .slick-track { display: flex; }
+  body #why .why-grid .slick-slide { height: auto; margin: 0 6px; }
+  body #why .why-grid .slick-dots { position: static; display: flex; justify-content: center; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+  body #why .why-grid .slick-dots li { width: auto; height: auto; margin: 0; }
+  body #why .why-grid .slick-dots li button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 999px; font-size: 0; background: #D8D1C4; cursor: pointer; transition: width .3s ease, background .3s ease; }
+  body #why .why-grid .slick-dots li button::before { display: none; }
+  body #why .why-grid .slick-dots li.slick-active button { width: 26px; background: #2f49b8; }
+}

@@ -387,6 +387,18 @@
                 var sent = result.ok && result.text.indexOf('Message sent successfully') !== -1;
 
                 if (sent) {
+                    // Forms with data-thank-you="url" (e.g. the USA landing page) go to their own
+                    // thank-you page; the first name is handed over in sessionStorage, never the URL.
+                    var thanksUrl = form.getAttribute('data-thank-you');
+                    if (thanksUrl) {
+                        try {
+                            var fullName = form.elements.name ? form.elements.name.value.trim() : '';
+                            sessionStorage.setItem('basilThanksName', fullName.split(/\s+/)[0].slice(0, 40));
+                        } catch (err) { /* storage blocked: page still works without the name */ }
+                        window.location.href = thanksUrl;
+                        return;
+                    }
+
                     form.reset();
                     fields.forEach(function (field) { showError(field, ''); });
 

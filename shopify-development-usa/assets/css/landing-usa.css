@@ -521,7 +521,7 @@ img { display: block; max-width: 100%; }
 /* USA contact section — all screen sizes; shared site form behavior (compact + tablet/phone: "CONTACT" block at the end). */
 @media all {
   #contact.contact-section { position: relative; padding: 100px 0; background: radial-gradient(ellipse at 15% 20%, rgba(110,139,255,.15), transparent 55%), #08090b; color: #f2f4f7; }
-  #contact .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(48px, 5vw, 78px); align-items: center; }
+  #contact .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(48px, 5vw, 78px); align-items: flex-start; }
   #contact .contact-copy { min-width: 0; }
   #contact .eyebrow { display: flex; align-items: center; gap: 10px; color: #a9c6ff; font: 500 11.5px/1.5 var(--mono); letter-spacing: .14em; }
   #contact .spark { width: 7px; height: 7px; border-radius: 50%; background: #6e8bff; box-shadow: 0 0 0 4px rgba(110,139,255,.12); }

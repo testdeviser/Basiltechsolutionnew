@@ -7131,3 +7131,8 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 @media (max-width: 767px) { .ab-work { margin-top: 40px; } }
 /* /contact: form intro (SEO brief P-10) */
 .contact-form__intro { margin: -4px 0 16px; font-size: 13.5px; line-height: 1.55; color: var(--muted); }
+/* /industries: features block below the grid (SEO brief P-11) */
+.il-features { margin-top: 80px; margin-bottom: 0; }
+.il-links { margin-top: 18px; }
+.il-links span { margin: 0 8px; color: var(--muted); }
+@media (max-width: 767px) { .il-features { margin-top: 56px; } }

@@ -322,11 +322,11 @@ img { display: block; max-width: 100%; }
   .section-why-choose-lpusa .why-logo.google { gap: 0; }
   .section-why-choose-lpusa .upwork { gap: 6px; }
   .section-why-choose-lpusa .upwork small { max-width: 46px; color: #6b7084; font: 500 7px/1.3 var(--mono); white-space: normal; }
-  .section-why-choose-lpusa .button-primary { position: relative; isolation: isolate; padding: 18px 34px; min-height: 0; border: 0; gap: 10px; background: #6e8bff; color: #fff; font-size: 16.5px; font-weight: 700; box-shadow: 0 18px 40px -12px rgba(110,139,255,.75); }
-  .section-why-choose-lpusa .button-primary:hover { background: #6e8bff; transform: translateY(-2px); box-shadow: 0 14px 34px rgba(110,139,255,.35); }
-  .section-why-choose-lpusa .arr { display: inline-flex; width: 17px; height: 17px; align-items: center; justify-content: center; font-size: 0; }
-  .section-why-choose-lpusa .arr::before { content: '\2192'; font: 500 17px/1 var(--font); }
-  .section-why-choose-lpusa .button:hover .arr { transform: translateX(4px); }
+  :is(.section-why-choose-lpusa, .us-market-cta) .button-primary { position: relative; isolation: isolate; padding: 18px 34px; min-height: 0; border: 0; gap: 10px; background: #6e8bff; color: #fff; font-size: 16.5px; font-weight: 700; box-shadow: 0 18px 40px -12px rgba(110,139,255,.75); }
+  :is(.section-why-choose-lpusa, .us-market-cta) .button-primary:hover { background: #6e8bff; transform: translateY(-2px); box-shadow: 0 14px 34px rgba(110,139,255,.35); }
+  :is(.section-why-choose-lpusa, .us-market-cta) .arr { display: inline-flex; width: 17px; height: 17px; align-items: center; justify-content: center; font-size: 0; }
+  :is(.section-why-choose-lpusa, .us-market-cta) .arr::before { content: '\2192'; font: 500 17px/1 var(--font); }
+  :is(.section-why-choose-lpusa, .us-market-cta) .button:hover .arr { transform: translateX(4px); }
   .section-why-choose-lpusa .why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
   .section-why-choose-lpusa .why-tile { min-width: 0; min-height: 258px; padding: 28px; border: 1px solid #e1e5ec; border-radius: 22px; background: #f3f5f9; transition: transform .25s var(--ease), border-color .25s ease, box-shadow .25s ease; }
   .section-why-choose-lpusa .why-tile:hover { transform: translateY(-4px); border-color: #becbf4; box-shadow: 0 18px 38px -24px rgba(47,73,184,.3); }
@@ -338,17 +338,17 @@ img { display: block; max-width: 100%; }
   .section-why-choose-lpusa :focus-visible { outline-color: #2f49b8; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .section-why-choose-lpusa .why-tile, .section-why-choose-lpusa .button, .section-why-choose-lpusa .arr { transition: none; }
+  .section-why-choose-lpusa .why-tile, :is(.section-why-choose-lpusa, .us-market-cta) .button, :is(.section-why-choose-lpusa, .us-market-cta) .arr { transition: none; }
 }
 
 /* About-page CTA treatment for the Why Choose Us button (all screen sizes). */
 @media all {
-  .section-why-choose-lpusa .button-primary::before { content: ''; position: absolute; inset: -3px; z-index: 1; padding: 2px; border-radius: inherit; pointer-events: none; background: conic-gradient(from var(--usa-glow-angle), rgba(169,198,255,0) 0deg, rgba(169,198,255,0) 200deg, #a9c6ff 280deg, #fff 330deg, rgba(169,198,255,0) 360deg); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); animation: usa-glow-spin 3s linear infinite; }
-  .section-why-choose-lpusa .button-primary::after { content: ''; position: absolute; inset: -2px; z-index: -1; border-radius: inherit; pointer-events: none; box-shadow: 0 0 22px 3px rgba(110,139,255,.6); animation: usa-glow-pulse 2.4s ease-in-out infinite; }
-  .section-why-choose-lpusa .button-primary:hover::before { animation-duration: 1.4s; }
+  :is(.section-why-choose-lpusa, .us-market-cta) .button-primary::before { content: ''; position: absolute; inset: -3px; z-index: 1; padding: 2px; border-radius: inherit; pointer-events: none; background: conic-gradient(from var(--usa-glow-angle), rgba(169,198,255,0) 0deg, rgba(169,198,255,0) 200deg, #a9c6ff 280deg, #fff 330deg, rgba(169,198,255,0) 360deg); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); animation: usa-glow-spin 3s linear infinite; }
+  :is(.section-why-choose-lpusa, .us-market-cta) .button-primary::after { content: ''; position: absolute; inset: -2px; z-index: -1; border-radius: inherit; pointer-events: none; box-shadow: 0 0 22px 3px rgba(110,139,255,.6); animation: usa-glow-pulse 2.4s ease-in-out infinite; }
+  :is(.section-why-choose-lpusa, .us-market-cta) .button-primary:hover::before { animation-duration: 1.4s; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .section-why-choose-lpusa .button-primary::before, .section-why-choose-lpusa .button-primary::after { animation: none; }
+  :is(.section-why-choose-lpusa, .us-market-cta) .button-primary::before, :is(.section-why-choose-lpusa, .us-market-cta) .button-primary::after { animation: none; }
 }
 
 /* Our Expertise: section-scoped styles, adapted to the Basil design (all screen sizes; compact + tablet/phone: "OUR EXPERTISE" block at the end). */
@@ -990,7 +990,7 @@ body :is(#services, #why, #us-market, section) :is(.why-tile p, .service p, .us-
 body :is(#top, #contact, #services, #why, #us-market, #usa-work-desktop, main, section) :is(.eyebrow, .hero-kicker, .lp-eyebrow) { font-size: 11px; }
 
 /* Buttons (pill shape kept; size matches the main landing page's large button) */
-body :is(#top, #contact, #services, #why, main, section) :is(.hero-actions .button, .why-lead .button, .services-heading .button, .sd-work__more .btn, .form-card form .button) { min-height: 0; padding: 16px 28px; font-size: 16px; line-height: 1.2; font-weight: 700; }
+body :is(#top, #contact, #services, #why, main, section) :is(.hero-actions .button, .why-lead .button, .us-market-cta .button, .services-heading .button, .sd-work__more .btn, .form-card form .button) { min-height: 0; padding: 16px 28px; font-size: 16px; line-height: 1.2; font-weight: 700; }
 body :is(#services, section) :is(.services-heading a.button-outline, .sd-work__more a.btn--light) { padding: 15px 27px; } /* 1px border: same 51px height */
 
 @media (max-width: 1199px) {
@@ -1165,11 +1165,11 @@ body .section-why-choose-lpusa .why-tile p { line-height: 1.6; }
 @media (max-width: 767px) {
   body :is(#top, #contact, #services, #why, #us-market, #usa-work-desktop, main, section) :is(.eyebrow, .hero-kicker, .lp-eyebrow) { font-size: 10px; letter-spacing: .06em; }
   body :is(#contact, #services, #why, #us-market, #usa-work-desktop, section) :is(.ab-mission__lead, .why-lead .side-copy, .section-heading p, .us-title-col .lead, .contact-copy > p, #usa-work-desktop .lp-head p) { font-size: 15.5px; line-height: 1.55; }
-  body :is(#top, #contact, #services, #why, main, section) :is(.hero-actions .button, .why-lead .button, .services-heading .button, .sd-work__more .btn, .form-card form .button) { padding: 14px 22px; font-size: 15.5px; line-height: 1.2; }
+  body :is(#top, #contact, #services, #why, main, section) :is(.hero-actions .button, .why-lead .button, .us-market-cta .button, .services-heading .button, .sd-work__more .btn, .form-card form .button) { padding: 14px 22px; font-size: 15.5px; line-height: 1.2; }
   body :is(#services, section) :is(.services-heading a.button-outline, .sd-work__more a.btn--light) { padding: 13px 21px; } /* 1px border: same height */
 }
 @media (max-width: 359px) {
-  body :is(#top, #contact, #services, #why, main, section) :is(.hero-actions .button, .why-lead .button, .services-heading .button, .sd-work__more .btn, .form-card form .button) { padding: 13px 18px; font-size: 14px; }
+  body :is(#top, #contact, #services, #why, main, section) :is(.hero-actions .button, .why-lead .button, .us-market-cta .button, .services-heading .button, .sd-work__more .btn, .form-card form .button) { padding: 13px 18px; font-size: 14px; }
   body :is(#services, section) :is(.services-heading a.button-outline, .sd-work__more a.btn--light) { padding: 12px 17px; }
 }
 /* Services + contact-form buttons: 1px border and a bigger arrow — trim so they match the hero button height */
@@ -1819,3 +1819,7 @@ body #usa-reviews-desktop .lp-review blockquote { margin: 10px 0 0; }
   body #popupForm textarea.field { height: auto; min-height: 96px; }
   body #popupForm .phone-field .field, body #popupForm .phone-field__code { height: 42px; min-height: 42px; }
 }
+
+/* US market section: "Book Free Consultation" button under the boxes (opens the contact popup) */
+body #us-market .us-market-cta { display: flex; justify-content: center; margin-top: 40px; }
+@media (max-width: 767px) { body #us-market .us-market-cta { margin-top: 26px; } }

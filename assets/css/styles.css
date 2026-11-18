@@ -7129,3 +7129,5 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 .ab-pillar__text a:hover, .jr-text a:hover { color: var(--accent); }
 .ab-work { position: relative; z-index: 1; margin-top: 64px; }
 @media (max-width: 767px) { .ab-work { margin-top: 40px; } }
+/* /contact: form intro (SEO brief P-10) */
+.contact-form__intro { margin: -4px 0 16px; font-size: 13.5px; line-height: 1.55; color: var(--muted); }

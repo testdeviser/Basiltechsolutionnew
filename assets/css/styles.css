@@ -7096,3 +7096,20 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
   .sd-choose__opt ul { flex-direction: column; gap: 8px; }
   .sd-deliver__note { font-size: 13.5px; }
 }
+
+/* /shopify-design SEO brief P-03: light version of the card (redesign block above the process) + links */
+.sd-choose--light {
+  margin: 0 0 64px; background: var(--white); color: var(--ink);
+  border: 1px solid var(--ink-line); box-shadow: 0 24px 50px -36px rgba(20, 24, 43, .35);
+}
+.sd-choose--light .sd-choose__title { color: var(--ink); }
+.sd-choose--light .sd-choose__title em { color: var(--ink-accent); }
+.sd-choose--light .sd-choose__text p { color: var(--ink-body); }
+.sd-choose--light .sd-choose__opt--custom { background: #F3F6FF; border-color: rgba(47, 73, 184, .18); }
+.sd-choose--light .sd-choose__label { color: var(--ink-accent); }
+.sd-choose--light .sd-choose__opt ul { flex-direction: column; gap: 10px; }
+.sd-choose--light .sd-choose__opt li { color: var(--ink-text); }
+.sd-choose--light .sd-choose__tick { background: rgba(47, 73, 184, .12); color: var(--ink-accent); }
+.sd-flow__desc a { color: inherit; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(110, 139, 255, .7); text-underline-offset: 3px; }
+.sd-flow__desc a:hover { color: var(--accent); }
+@media (max-width: 767px) { .sd-choose--light { margin-bottom: 44px; } }

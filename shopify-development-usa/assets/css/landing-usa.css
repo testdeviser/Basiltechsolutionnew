@@ -1790,3 +1790,11 @@ body #usa-reviews-desktop .lp-review blockquote { margin: 10px 0 0; }
   body #why .why-grid .slick-dots li button::before { display: none; }
   body #why .why-grid .slick-dots li.slick-active button { width: 26px; background: #2f49b8; }
 }
+
+/* Client logos on phones: the Bombas logo (bee + word) fits its slot instead of
+   running into the next logo */
+@media (max-width: 767px) {
+  body .usa-client-mark { gap: 5px; }
+  body .usa-client-mark img, body .usa-client-item:hover .usa-client-mark img { height: 20px; }
+  body .usa-client-word { font-size: 18px; }
+}

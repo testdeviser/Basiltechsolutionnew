@@ -1798,3 +1798,24 @@ body #usa-reviews-desktop .lp-review blockquote { margin: 10px 0 0; }
   body .usa-client-mark img, body .usa-client-item:hover .usa-client-mark img { height: 20px; }
   body .usa-client-word { font-size: 18px; }
 }
+
+/* Inquiry popup on phones: smaller card with the website visible around it
+   (narrower, shorter, tighter padding, lighter backdrop). Desktop/tablet unchanged. */
+@media (max-width: 767px) {
+  body .usa-inquiry { width: calc(100vw - 40px); max-height: calc(100dvh - 96px); border-radius: 20px; box-shadow: 0 24px 60px -18px rgba(0,0,0,.55); }
+  body .usa-inquiry::backdrop { background: rgba(8,9,11,.5); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+  body .usa-inquiry__intro { padding: 18px 16px 16px; padding-right: 56px; }
+  body .usa-inquiry__eyebrow { margin-bottom: 6px; font-size: 10px; }
+  body .usa-inquiry__intro h2 { margin-bottom: 6px; font-size: 21px; }
+  body .usa-inquiry__intro p { font-size: 13px; line-height: 1.55; }
+  body .usa-inquiry__close { top: 12px; right: 12px; width: 34px; height: 34px; }
+  body .usa-inquiry__body { padding: 18px 16px 18px; }
+  body .usa-inquiry__heading { margin-bottom: 14px; }
+  body .usa-inquiry__heading h2 { margin-bottom: 4px; font-size: 18px; }
+  body .usa-inquiry__heading p { font-size: 12px; }
+  body #popupForm { row-gap: 14px; }
+  body #popupForm .form-field > label { margin-bottom: 5px; font-size: 13px; }
+  body #popupForm .field { height: 44px; min-height: 44px; padding-left: 14px; }
+  body #popupForm textarea.field { height: auto; min-height: 96px; }
+  body #popupForm .phone-field .field, body #popupForm .phone-field__code { height: 42px; min-height: 42px; }
+}

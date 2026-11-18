@@ -7113,3 +7113,7 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 .sd-flow__desc a { color: inherit; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(110, 139, 255, .7); text-underline-offset: 3px; }
 .sd-flow__desc a:hover { color: var(--accent); }
 @media (max-width: 767px) { .sd-choose--light { margin-bottom: 44px; } }
+
+/* /ecommerce-growth-marketing SEO brief P-07: links inside the service card text */
+.mc-card__desc a { color: var(--ink-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.mc-card__desc a:hover { color: var(--accent); }

@@ -7053,3 +7053,7 @@ html.ty-open { overflow: hidden; }
   .services__help { font-size: 14.5px; }
   .case__metrics-title { display: none; } /* the figures are hidden on phones too */
 }
+
+/* Blog featured article: arrow is an SVG so it sits exactly in the centre of its circle */
+.bl-featured__arrow svg { display: block; width: 20px; height: 20px; }
+@media (max-width: 767px) { .bl-featured__arrow svg { width: 18px; height: 18px; } }

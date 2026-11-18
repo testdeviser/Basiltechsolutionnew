@@ -409,7 +409,7 @@
                     if (closeBtn) { closeBtn.click(); delay = 380; }
 
                     setTimeout(function () {
-                        showThanks('Thank you!', 'Your message has been sent. Our team will review your details and get back to you shortly.');
+                        showThanks('Thank you!', form.getAttribute('data-thanks-text') || 'Your message has been sent. Our team will review your details and get back to you shortly.');
                     }, delay);
                 } else {
                     // Server-side validation messages are short plain text; anything else gets a generic message

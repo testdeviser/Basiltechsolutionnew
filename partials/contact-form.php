@@ -3,7 +3,7 @@
 $f = 'cf';
 $formId = 'contactForm';
 $formClass = 'contact-form';
-$formTitle = 'Start Your Shopify Growth Journey';
+$formTitle = $contactFormTitle ?? 'Start Your Shopify Growth Journey';
 $rows = '4';
 $submitAttr = ' data-submit-label';
 $msgId = 'formMessage';

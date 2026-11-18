@@ -21,11 +21,14 @@ $formBudgetOptions = $formBudgetOptions ?? '                <option value="">Sel
                 <option>₹1.5 Lakh–₹3 Lakh</option>
                 <option>₹3 Lakh+</option>
 '; ?>
-<form class="<?= $formClass ?>" action="/handlers/mail.php" method="POST" id="<?= $formId ?>" novalidate>
+<form class="<?= $formClass ?>" action="/handlers/mail.php" method="POST" id="<?= $formId ?>" novalidate<?php if (!empty($formThanks)): ?> data-thanks-text="<?= htmlspecialchars($formThanks, ENT_QUOTES) ?>"<?php endif; ?>>
           <div class="contact-form__head">
             <span class="contact-form__icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="2.5" y="13" width="4.5" height="6.5" rx="2"/><rect x="17" y="13" width="4.5" height="6.5" rx="2"/></svg></span>
             <h3 class="contact-form__title"><?= $formTitle ?></h3>
           </div>
+<?php if (!empty($formIntro)): ?>
+          <p class="contact-form__intro"><?= $formIntro ?></p>
+<?php endif; ?>
           <div class="field-row">
             <div class="field-col">
               <label class="field-label" for="<?= $f ?>-name">Full Name <span class="field-req" aria-hidden="true">*</span></label>

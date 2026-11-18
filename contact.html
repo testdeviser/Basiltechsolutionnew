@@ -10,9 +10,9 @@
 </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact Us — Basil Tech</title>
+  <title>Contact Basil Tech | Discuss Your Shopify Project</title>
   <link rel="canonical" href="https://basiltechsolutions.com/contact">
-  <meta name="description" content="Contact Basil Tech about your Shopify project: send us your brief, call or WhatsApp our team, or visit our office in Mohali, Punjab.">
+  <meta name="description" content="Talk to Basil Tech about Shopify development, store migration, Shopify Plus, app integrations or ecommerce marketing. Tell us about your project.">
   <meta name="theme-color" content="#08090B">
   <link rel="icon" href="uploads/favicon.ico?v=2" sizes="any">
   <link rel="icon" href="uploads/favicon-32.png?v=2" type="image/png" sizes="32x32">
@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="assets/css/styles.css?v=8.4" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=12.9" />
   <!-- Intro loader: switched on before first paint (skipped for reduced motion).
        main.js runs the timeline; the timeout is a safety net if it never loads. -->
   <script>
@@ -36,7 +36,7 @@
     })(document.documentElement);
   </script>
   <script src="assets/js/main.js?v=30" defer></script>
-  <script src="assets/js/custom.js?v=11" defer></script>
+  <script src="assets/js/custom.js?v=12" defer></script>
 </head>
 <body>
 
@@ -83,8 +83,8 @@
       <div class="sd-hero__inner ct-hero__inner">
         <div class="sd-hero__text">
           <nav class="sd-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">Contact Us</span></nav>
-          <h1 id="sd-title" class="sd-hero__title">Let&rsquo;s talk about <em>your Shopify project.</em></h1>
-          <p class="sd-hero__lead">Share your goals, current store URL and what you want to build or improve. We&rsquo;ll review the details and discuss the next steps. Whether you are launching a new store, migrating from another platform, redesigning what you already have or scaling on Shopify Plus, we can help.</p>
+          <h1 id="sd-title" class="sd-hero__title">Discuss Your Shopify Development <em>or Marketing Project</em></h1>
+          <p class="sd-hero__lead">Tell us what you want to build, improve or grow on Shopify. Share your current store, preferred service, budget range and timeline so our team can review the project and suggest practical next steps.</p>
           <ul class="ct-hero__checks">
             <li><span class="ct-tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>Senior Shopify team</li>
             <li><span class="ct-tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>Shopify Plus Partner</li>
@@ -97,7 +97,14 @@
           </figure>
         </div>
         <div class="ct-hero__form">
-            <?php include __DIR__ . '/partials/contact-form.php'; ?>
+            <?php
+            $contactFormTitle = 'Tell Us About Your Shopify Project';
+            $formIntro = 'Fields marked <span class="field-req">*</span> are required. If you are still exploring the scope or budget, choose &ldquo;Not sure yet&rdquo; where available.';
+            $formThanks = 'Thanks for sharing your project with Basil Tech. Your enquiry has been received. Our team will review your requirements and contact you using the details provided.';
+            include __DIR__ . '/partials/contact-form.php';
+            // Reset so the pop-up form further down keeps its own defaults
+            unset($formIntro, $formThanks);
+            ?>
         </div>
       </div>
     </section>
@@ -107,7 +114,7 @@
       <div class="inner">
         <div class="sd-head sd-head--ink" data-reveal>
           <div class="eyebrow eyebrow--ink">Get in touch</div>
-          <h2 id="ct-ways-title" class="title title--ink">Prefer to talk directly? <em>Reach us your way.</em></h2>
+          <h2 id="ct-ways-title" class="title title--ink">Other Ways to Contact <em>Our Shopify Team</em></h2>
         </div>
         <ul class="ct-cards" data-reveal>
           <li class="ct-card">
@@ -143,7 +150,7 @@
       <div class="inner">
         <div class="sd-head sd-head--ink" data-reveal>
           <div class="eyebrow eyebrow--ink">What happens next</div>
-          <h2 id="ct-next-title" class="title title--ink">From your message to <em>a clear plan.</em></h2>
+          <h2 id="ct-next-title" class="title title--ink">What Happens After You Submit <em>Your Project Brief</em></h2>
         </div>
         <ol class="ct-steps" data-reveal>
           <li class="ct-step">

@@ -7117,3 +7117,9 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 /* /ecommerce-growth-marketing SEO brief P-07: links inside the service card text */
 .mc-card__desc a { color: var(--ink-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .mc-card__desc a:hover { color: var(--accent); }
+
+/* /services SEO brief P-08: help line under the service grid */
+.sv-help { max-width: 760px; margin: 36px auto 0; text-align: center; font-size: 16px; line-height: 1.65; color: var(--ink-body); }
+.sv-help a { color: var(--ink-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.sv-help a:hover { color: var(--accent); }
+@media (max-width: 767px) { .sv-help { margin-top: 26px; font-size: 15px; } }

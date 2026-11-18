@@ -1,0 +1,36 @@
+#!/bin/sh
+# Git pre-commit hook (switched on with: git config core.hooksPath tools/githooks)
+#
+# When a commit ADDS a new blog post (a new blog/*.html file), re-date every post so the
+# newest one has today's date and the others follow every 12 days back
+# (see tools/redate-blogs.js). The updated files are added to the same commit.
+# Commits that don't add a new post are left alone.
+#
+# Skip once with:  SKIP_BLOG_DATES=1 git commit ...
+
+[ -n "$SKIP_BLOG_DATES" ] && exit 0
+
+new_posts=$(git diff --cached --name-only --diff-filter=A -- 'blog/*.html' | grep -v '^blog/index\.html$')
+[ -z "$new_posts" ] && exit 0
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "pre-commit: Node.js not found, so blog dates were NOT updated (run: node tools/redate-blogs.js)"
+  exit 0
+fi
+
+echo "pre-commit: new blog post(s) in this commit:"
+echo "$new_posts" | sed 's/^/  /'
+
+if ! out=$(node tools/redate-blogs.js 2>&1); then
+  echo "$out"
+  echo "pre-commit: updating blog dates failed, so the commit was stopped."
+  echo "            Fix the problem above, or commit with SKIP_BLOG_DATES=1 to skip this step."
+  exit 1
+fi
+
+echo "$out" | grep -v '^CHANGED ' | sed 's/^/  /'
+echo "$out" | sed -n 's/^CHANGED //p' | while IFS= read -r f; do
+  git add -- "$f"
+  echo "  updated: $f"
+done
+exit 0

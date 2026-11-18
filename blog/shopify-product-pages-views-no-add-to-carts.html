@@ -1,0 +1,1028 @@
+<?php $current = ['nav:/blog/']; require __DIR__ . '/../partials/_init.php'; ?>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNJPP9F7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Shopify Product Pages: Views but No Add to Carts?</title>
+  <meta
+    content="Shopify product pages getting views but no add to carts? Fix product images, pricing, trust, mobile UX, and tracking with this practical CRO guide."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/shopify-product-pages-views-no-add-to-carts" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="Shopify Product Pages Get Views but No Add to Carts? Here's What to Fix" property="og:title" />
+  <meta
+    content="Shopify product pages getting views but no add to carts? Fix product images, pricing, trust, mobile UX, and tracking with this practical CRO guide."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/shopify-product-pages-views-no-add-to-carts" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/shopify-product-pages-views-no-add-to-carts.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=12.0" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=30"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Shopify Product Pages Get Views but No Add to Carts? Here's What to Fix", "description": "Shopify product pages getting views but no add to carts? Fix product images, pricing, trust, mobile UX, and tracking with this practical CRO guide.", "image": "https://basiltechsolutions.com/uploads/shopify-product-pages-views-no-add-to-carts.jpg", "datePublished": "2026-11-17", "dateModified": "2026-11-17", "mainEntityOfPage": "https://basiltechsolutions.com/blog/shopify-product-pages-views-no-add-to-carts", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"},{"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"},{"@type": "ListItem", "position": 3, "name": "Shopify Product Pages Get Views but No Add to Carts? Here's What to Fix", "item": "https://basiltechsolutions.com/blog/shopify-product-pages-views-no-add-to-carts"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why are my Shopify product pages getting views but no add to carts?", "acceptedAnswer": {"@type": "Answer", "text": "The issue may involve unclear product information, weak buying signals, hidden purchase buttons, unexpected costs, confusing variants, technical errors, or unsuitable traffic. Start by reviewing product-level analytics and testing the complete mobile shopping experience before changing the page design."}},{"@type": "Question", "name": "What is a good Shopify add-to-cart rate?", "acceptedAnswer": {"@type": "Answer", "text": "There is no universal rate that applies to every Shopify business. Performance varies by industry, product price, traffic source, and customer intent. Compare your results with relevant historical performance and similar products rather than treating a single benchmark as a guaranteed target."}},{"@type": "Question", "name": "How do I increase add to carts on Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Improve product information, make the Add to Cart button easy to find, provide useful images, clarify shipping costs, display authentic reviews, and simplify variant selection. Additionally, verify that cart functionality works correctly and that visitors arriving from marketing campaigns have relevant purchase intent."}},{"@type": "Question", "name": "Can a Shopify theme affect add-to-cart performance?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Theme design and functionality can influence button visibility, product variants, mobile usability, loading performance, and shopping interactions. However, a custom theme is not automatically better than a premium theme. Implementation quality and customer requirements matter more than the theme category."}},{"@type": "Question", "name": "Should I use a sticky Add to Cart button?", "acceptedAnswer": {"@type": "Answer", "text": "A sticky Add to Cart button can help customers access the purchase action on longer product pages, especially on mobile devices. However, it should not hide essential content or interfere with variant selection. Test its effect on actual shopping behavior before applying it across the store."}},{"@type": "Question", "name": "Do product reviews help increase cart additions?", "acceptedAnswer": {"@type": "Answer", "text": "Authentic product reviews can help customers evaluate quality, suitability, and trustworthiness. However, their impact varies by product category and audience. Reviews work best when they are genuine, relevant, informative, and presented alongside accurate product descriptions."}},{"@type": "Question", "name": "Can product-page speed affect Shopify conversions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Slow loading and unresponsive controls can interrupt the shopping experience. Merchants should review image sizes, third-party scripts, mobile responsiveness, and Core Web Vitals. However, improving speed does not guarantee a specific conversion-rate increase."}},{"@type": "Question", "name": "How can I track add-to-cart events in Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Use Shopify Analytics to review storewide and product-level shopping performance. For additional analysis, configure and validate GA4 ecommerce events such as view_item and add_to_cart. Ensure event tracking is accurate and does not duplicate actions through multiple integrations."}},{"@type": "Question", "name": "Should I redesign my product pages if visitors aren't buying?", "acceptedAnswer": {"@type": "Answer", "text": "Not immediately. First, determine whether the issue involves product information, pricing, technical functionality, traffic quality, or customer trust. Targeted improvements may resolve the problem without a complete redesign. Consider a broader redesign when the existing theme creates persistent structural limitations."}},{"@type": "Question", "name": "How long does Shopify product page optimization take?", "acceptedAnswer": {"@type": "Answer", "text": "Simple changes, such as improving descriptions or correcting unclear labels, may be implemented relatively quickly. However, complex variant functionality, integrations, and theme modifications require additional development and testing. Measuring results also depends on the amount of relevant traffic and conversions available."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <?php include __DIR__ . '/../partials/header.php'; ?>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">Design &amp; CRO</span></nav>
+          <span class="ar-hero__cat">Design &amp; CRO</span>
+          <h1 class="ar-hero__title" id="ar-title">Shopify Product Pages Get Views but No Add to Carts? Here's What to Fix</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time datetime="2026-11-17">17 Nov 2026</time><span aria-hidden="true">·</span><span data-read-time>24 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#what-does-a-low-shopify-add-to-cart-rate-mean">What Does a Low Shopify Add-to-Cart Rate Mean?</a></li>
+                <li><a data-toc-link="" href="#how-to-identify-why-customers-arent-adding-products">How to Identify Why Customers Aren't Adding Products</a></li>
+                <li><a data-toc-link="" href="#12-reasons-shopify-product-pages-get-views-but-no-add-to-carts">12 Reasons Shopify Product Pages Get Views but No Add to Carts</a></li>
+                <li><a data-toc-link="" href="#shopify-product-page-optimization-before-vs-after">Shopify Product Page Optimization: Before vs. After</a></li>
+                <li><a data-toc-link="" href="#how-product-page-design-influences-shopify-conversions">How Product Page Design Influences Shopify Conversions</a></li>
+                <li><a data-toc-link="" href="#shopify-product-page-seo-why-search-visibility-alone-isnt-enough">Shopify Product Page SEO: Why Search Visibility Alone Isn't Enough</a></li>
+                <li><a data-toc-link="" href="#how-to-measure-shopify-product-page-performance-accurately">How to Measure Shopify Product Page Performance Accurately</a></li>
+                <li><a data-toc-link="" href="#practical-ecommerce-examples">Practical Ecommerce Examples</a></li>
+                <li><a data-toc-link="" href="#a-30-day-shopify-product-page-optimization-plan">A 30-Day Shopify Product Page Optimization Plan</a></li>
+                <li><a data-toc-link="" href="#common-shopify-product-page-optimization-mistakes">Common Shopify Product Page Optimization Mistakes</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+              <ol>
+                <li><a data-toc-link="" href="#what-does-a-low-shopify-add-to-cart-rate-mean">What Does a Low Shopify Add-to-Cart Rate Mean?</a></li>
+                <li><a data-toc-link="" href="#how-to-identify-why-customers-arent-adding-products">How to Identify Why Customers Aren't Adding Products</a></li>
+                <li><a data-toc-link="" href="#12-reasons-shopify-product-pages-get-views-but-no-add-to-carts">12 Reasons Shopify Product Pages Get Views but No Add to Carts</a></li>
+                <li><a data-toc-link="" href="#shopify-product-page-optimization-before-vs-after">Shopify Product Page Optimization: Before vs. After</a></li>
+                <li><a data-toc-link="" href="#how-product-page-design-influences-shopify-conversions">How Product Page Design Influences Shopify Conversions</a></li>
+                <li><a data-toc-link="" href="#shopify-product-page-seo-why-search-visibility-alone-isnt-enough">Shopify Product Page SEO: Why Search Visibility Alone Isn't Enough</a></li>
+                <li><a data-toc-link="" href="#how-to-measure-shopify-product-page-performance-accurately">How to Measure Shopify Product Page Performance Accurately</a></li>
+                <li><a data-toc-link="" href="#practical-ecommerce-examples">Practical Ecommerce Examples</a></li>
+                <li><a data-toc-link="" href="#a-30-day-shopify-product-page-optimization-plan">A 30-Day Shopify Product Page Optimization Plan</a></li>
+                <li><a data-toc-link="" href="#common-shopify-product-page-optimization-mistakes">Common Shopify Product Page Optimization Mistakes</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </details>
+            <img alt="Shopify product page getting views but no add to carts illustration with a product page and empty cart" class="blog-inner-img" src="../uploads/shopify-product-pages-views-no-add-to-carts.webp" width="1983" height="793" fetchpriority="high" decoding="async" />
+            <p>Your Shopify store is attracting visitors. Product pages are getting views, advertising campaigns are generating clicks, and customers are browsing your collections. Yet, despite this traffic, very few shoppers are adding products to their carts.</p>
+            <p>If your Shopify product pages get views but no add to carts, the problem may not be your products or the amount of traffic you're generating. Instead, potential customers may be encountering friction that prevents them from making a purchase decision.</p>
+            <p>Perhaps your product images don't answer important questions. Maybe shoppers cannot find sizing information, shipping costs, or return policies. Alternatively, your Add to Cart button might be difficult to use on mobile devices.</p>
+            <p>Sometimes, the issue is more technical: a product variant fails to update correctly, an application interferes with cart functionality, or analytics tracking fails to record successful additions.</p>
+            <p>According to the <a href="https://baymard.com/research-articles/current-state-ecommerce-product-page-ux" target="_blank" rel="noopener">Baymard Institute's product page UX research</a>, many ecommerce stores continue to make avoidable product-page usability mistakes that influence customer purchase decisions.</p>
+            <p>Therefore, increasing traffic is not always the solution. Improving the shopping experience for visitors already reaching your product pages may be more valuable.</p>
+            <p>In this guide, we'll explain how to diagnose a low Shopify add-to-cart rate, identify common conversion barriers, and implement practical improvements that help more visitors become potential customers.</p>
+            <h2 id="what-does-a-low-shopify-add-to-cart-rate-mean">What Does a Low Shopify Add-to-Cart Rate Mean?</h2>
+            <p>Your add-to-cart rate indicates how frequently shoppers add products to their carts during a shopping session.</p>
+            <p>It is an important ecommerce engagement metric because it helps reveal whether customers are progressing from product discovery toward purchasing.</p>
+            <p>However, an add-to-cart action is not the same as a completed order.</p>
+            <p>Customers may add items to their carts to compare prices, check delivery charges, or save products for later.</p>
+            <p>Therefore, add-to-cart performance should be evaluated alongside checkout progression, purchases, and revenue.</p>
+            <h3 id="how-to-calculate-shopify-add-to-cart-rate">How to Calculate Shopify Add-to-Cart Rate</h3>
+            <p>Shopify's standard storewide add-to-cart rate uses the following formula:</p>
+            <p>Add-to-Cart Rate = (Sessions With Cart Additions ÷ Total Online Store Sessions) × 100</p>
+            <p>For example, imagine your Shopify store records:</p>
+            <ul>
+              <li>10,000 online store sessions.</li>
+              <li>450 sessions with cart additions.</li>
+              <li>200 sessions reaching checkout.</li>
+              <li>120 sessions completing purchases.</li>
+            </ul>
+            <p>Your storewide add-to-cart rate would be:</p>
+            <p>450 ÷ 10,000 × 100 = 4.5%</p>
+            <p>Meanwhile, your storewide purchase conversion rate would be:</p>
+            <p>120 ÷ 10,000 × 100 = 1.2%</p>
+            <p>These numbers are hypothetical.</p>
+            <p>More importantly, the 4.5% figure does not tell you whether a specific product page is performing well.</p>
+            <p>To analyze individual products, compare sessions in which a specific product was viewed with sessions in which that same product was added to the cart.</p>
+            <p>Do not substitute total pageviews for product-view sessions without explaining the difference. One customer can view a product several times during a single session.</p>
+            <h3 id="where-to-find-add-to-cart-data-in-shopify">Where to Find Add-to-Cart Data in Shopify</h3>
+            <p>You can start with Shopify's built-in analytics.</p>
+            <p>Navigate to Shopify Admin &gt; Analytics &gt; Reports and locate the conversion rate breakdown or relevant product reports.</p>
+            <p>Depending on your reporting configuration, Shopify can show product views, add-to-cart activity, checkout progression, and completed purchases.</p>
+            <p>The <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/behaviour-reports" target="_blank" rel="noopener">official Shopify behavior reports documentation</a> explains how its conversion funnel measures shopping activity.</p>
+            <p>Additionally, Shopify updated its session measurement methodology in September 2026. Consequently, historical changes in session-based conversion metrics may partly reflect reporting changes rather than customer behavior.</p>
+            <p>Before diagnosing a conversion problem, verify that the tracking and reporting are consistent.</p>
+            <h2 id="how-to-identify-why-customers-arent-adding-products">How to Identify Why Customers Aren't Adding Products</h2>
+            <p>A low add-to-cart rate does not automatically mean your product page design is poor.</p>
+            <p>For example, a product may receive traffic from visitors researching future purchases rather than customers ready to buy.</p>
+            <p>Alternatively, an advertising campaign might target an audience whose requirements do not match the product.</p>
+            <p>Therefore, identify where the customer journey breaks down before making changes.</p>
+            <h3 id="use-the-product-page-conversion-funnel">Use the Product-Page Conversion Funnel</h3>
+            <p>A useful diagnostic funnel includes four stages:</p>
+            <ol>
+              <li>Product viewed.</li>
+              <li>Product added to cart.</li>
+              <li>Checkout started.</li>
+              <li>Purchase completed.</li>
+            </ol>
+            <p>Analyze where visitors stop progressing.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Customer Behavior</th>
+                    <th scope="col">Possible Problem</th>
+                    <th scope="col">Recommended Investigation</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>High product views, few cart additions</td>
+                    <td>Poor product information, price concerns, weak CTA, unsuitable traffic</td>
+                    <td>Review product page UX and traffic relevance</td>
+                  </tr>
+                  <tr>
+                    <td>Customers click Add to Cart but nothing happens</td>
+                    <td>Technical errors, variant issues, cart JavaScript failures</td>
+                    <td>Test theme and application functionality</td>
+                  </tr>
+                  <tr>
+                    <td>Strong cart additions, few checkouts</td>
+                    <td>Unexpected costs, delivery uncertainty, cart friction</td>
+                    <td>Review shipping and cart experience</td>
+                  </tr>
+                  <tr>
+                    <td>Strong checkout activity, few purchases</td>
+                    <td>Payment failures, delivery restrictions, checkout concerns</td>
+                    <td>Audit checkout and payment methods</td>
+                  </tr>
+                  <tr>
+                    <td>Low mobile cart additions</td>
+                    <td>Hidden CTA, slow performance, difficult variant selection</td>
+                    <td>Test real mobile devices</td>
+                  </tr>
+                  <tr>
+                    <td>Only one product performs poorly</td>
+                    <td>Product-specific price, availability, content, or demand issue</td>
+                    <td>Compare against similar products</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The objective is to find the actual source of friction rather than randomly changing website elements.</p>
+            <h2 id="12-reasons-shopify-product-pages-get-views-but-no-add-to-carts">12 Reasons Shopify Product Pages Get Views but No Add to Carts</h2>
+            <img alt="Reasons Shopify product pages get views but no add to carts illustration" class="blog-inner-img" src="../uploads/reasons-shopify-product-pages-no-add-to-carts.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>The following issues are worth investigating, starting with the problems most likely to interrupt the purchasing process.</p>
+            <h3 id="1-your-add-to-cart-button-is-difficult-to-find">1. Your Add to Cart Button Is Difficult to Find</h3>
+            <p>One of the most basic product-page mistakes is making the primary purchase action difficult to identify.</p>
+            <p>Customers should not need to search through several sections before finding the Add to Cart button.</p>
+            <p>However, some Shopify themes position the button beneath lengthy product descriptions, promotional sections, or unnecessary interface elements.</p>
+            <p>This becomes especially problematic on mobile devices.</p>
+            <h4 id="how-to-improve-the-add-to-cart-button">How to Improve the Add to Cart Button</h4>
+            <p>Start with visibility and functionality.</p>
+            <ul>
+              <li>Use a clearly identifiable primary button.</li>
+              <li>Maintain sufficient contrast between the button and background.</li>
+              <li>Place the purchase action close to the product price and variant selector.</li>
+              <li>Make the button easy to tap on mobile screens.</li>
+              <li>Display understandable loading and success states.</li>
+              <li>Ensure error messages explain what the customer needs to do.</li>
+              <li>Consider a sticky Add to Cart button for longer product pages.</li>
+            </ul>
+            <p>Importantly, a sticky button should never cover essential product information or interfere with accessibility.</p>
+            <p>In Shopify's <a href="https://www.shopify.com/blog/expert-advice-improve-product-pages" target="_blank" rel="noopener">2026 product page optimization guide</a>, Maria Bonello, Director of Strategy at SMAKK Studios, emphasizes that the purchase action should stand out from surrounding content.</p>
+            <p>The lesson is straightforward: remove unnecessary distractions around the primary buying action.</p>
+            <h3 id="2-your-product-images-dont-answer-customer-questions">2. Your Product Images Don't Answer Customer Questions</h3>
+            <p>High-quality product photography is essential for online shopping.</p>
+            <p>Because customers cannot physically examine products before purchasing, images must communicate details they would normally inspect in person.</p>
+            <p>For example, someone buying a handbag may want to understand its dimensions, compartments, strap length, material, and interior design.</p>
+            <p>A single attractive image might not provide enough information.</p>
+            <p>Similarly, clothing customers often need photographs showing fit, texture, and how a garment looks when worn.</p>
+            <h4 id="how-to-improve-product-images">How to Improve Product Images</h4>
+            <p>For important products, consider adding:</p>
+            <ul>
+              <li>Clear front, back, and side views.</li>
+              <li>Close-up photographs of relevant details.</li>
+              <li>Lifestyle images demonstrating product use.</li>
+              <li>Images showing product dimensions or scale.</li>
+              <li>Variant-specific photographs.</li>
+              <li>Short demonstrations where they improve understanding.</li>
+            </ul>
+            <p>For example, a Shopify store selling luggage might include photographs showing the suitcase beside a person, its interior compartments, and the available carrying options.</p>
+            <p>Furthermore, ensure images are compressed appropriately so they do not unnecessarily slow the page.</p>
+            <p>The goal is not to upload the largest possible gallery. Instead, provide useful visual information that helps customers make confident decisions.</p>
+            <h3 id="3-your-product-descriptions-are-too-generic">3. Your Product Descriptions Are Too Generic</h3>
+            <p>Many ecommerce stores use short descriptions that say little about the actual product.</p>
+            <p>For example:</p>
+            <blockquote class="ar-quote">
+              <p>"Premium quality jacket with stylish design. Perfect for everyday use."</p>
+            </blockquote>
+            <p>Although this description sounds positive, it doesn't explain what makes the jacket useful.</p>
+            <p>Customers may still wonder about the material, fit, washing instructions, weather resistance, or suitable occasions.</p>
+            <p>A better product description addresses those questions.</p>
+            <h4 id="example-of-an-improved-product-description">Example of an Improved Product Description</h4>
+            <p>Consider this hypothetical product:</p>
+            <p>Product: Women's Lightweight Travel Jacket</p>
+            <p>An improved description might explain:</p>
+            <blockquote class="ar-quote">
+              <p>"This lightweight travel jacket features a water-resistant outer fabric, adjustable hood, and two zippered pockets. Its relaxed fit makes it suitable for layering during everyday travel and mild outdoor activities."</p>
+            </blockquote>
+            <p>The description could then include exact material composition, size measurements, care instructions, and product limitations.</p>
+            <p>However, only publish features that are genuinely supported by the product.</p>
+            <p>A well-written description should explain benefits while providing the details customers need to evaluate suitability.</p>
+            <p>For established ecommerce stores, <a href="https://basiltechsolutions.com/shopify-dev">Shopify development services</a> can also help create reusable product-page templates that present structured specifications consistently.</p>
+            <h3 id="4-customers-cant-understand-the-total-purchase-cost">4. Customers Can't Understand the Total Purchase Cost</h3>
+            <p>Unexpected shipping costs are a major source of ecommerce friction.</p>
+            <p>Customers may like a product but hesitate to add it to their cart because they don't know how much they will eventually pay.</p>
+            <p>According to <a href="https://baymard.com/research-articles/show-shipping-costs-on-product-pages" target="_blank" rel="noopener">Baymard Institute's product page research</a>, 64% of participants in its usability testing looked for shipping costs while viewing product pages.</p>
+            <p>This finding highlights why delivery information matters before checkout.</p>
+            <h4 id="what-to-display-near-the-purchase-section">What to Display Near the Purchase Section</h4>
+            <p>Where accurate and applicable, display:</p>
+            <ul>
+              <li>Product price and selected variant price.</li>
+              <li>Shipping eligibility or delivery-cost estimate.</li>
+              <li>Free-shipping threshold.</li>
+              <li>Estimated delivery window.</li>
+              <li>Relevant taxes or duties information.</li>
+              <li>Available payment options.</li>
+            </ul>
+            <p>For example, consider a product priced at $75.</p>
+            <p>A message such as "Free shipping on orders over $100" helps customers understand that their current order might not qualify.</p>
+            <p>However, do not advertise a delivery promise or free-shipping threshold that does not apply to the customer's location.</p>
+            <p>Greater price transparency helps shoppers evaluate the true cost before deciding whether to proceed.</p>
+            <h3 id="5-your-return-and-exchange-policies-are-difficult-to-find">5. Your Return and Exchange Policies Are Difficult to Find</h3>
+            <p>Customers frequently hesitate when they are unsure what happens if a product does not meet expectations.</p>
+            <p>This concern is especially important for apparel, footwear, beauty accessories, and products where dimensions or compatibility matter.</p>
+            <p>The <a href="https://baymard.com/research-articles/current-state-ecommerce-product-page-ux" target="_blank" rel="noopener">Baymard Institute's 2026 product page UX research</a> reports that 60% of participants in its consideration and purchase behavior study looked for return policy information on product pages.</p>
+            <p>Therefore, hiding policy details exclusively in the website footer can create avoidable uncertainty.</p>
+            <h4 id="how-to-present-return-information">How to Present Return Information</h4>
+            <p>Add a concise policy summary near the purchasing section.</p>
+            <p>For example:</p>
+            <blockquote class="ar-quote">
+              <p>"Returns accepted within 30 days for eligible unused products. See our full return policy for exclusions and instructions."</p>
+            </blockquote>
+            <p>This wording is only an illustration; your actual policy must accurately reflect your business terms.</p>
+            <p>Additionally, include a clear link to the complete policy.</p>
+            <p>Avoid lengthy legal language in the product-page summary.</p>
+            <p>Instead, communicate the most important conditions clearly, then provide the full policy for customers who need additional information.</p>
+            <h3 id="6-product-variants-are-confusing-or-not-working-correctly">6. Product Variants Are Confusing or Not Working Correctly</h3>
+            <p>Variant selection is another frequent source of product-page friction.</p>
+            <p>A customer may be ready to purchase but cannot determine which size, color, or configuration is available.</p>
+            <p>Alternatively, changing a variant may update the image without updating the price, inventory, or correct product identifier.</p>
+            <p>These issues can reduce confidence and sometimes prevent products from being added to the cart.</p>
+            <h4 id="how-to-improve-variant-selection">How to Improve Variant Selection</h4>
+            <p>For products with multiple options:</p>
+            <ul>
+              <li>Use clear size, color, and configuration labels.</li>
+              <li>Display accurate stock availability.</li>
+              <li>Update product images when variants change.</li>
+              <li>Make unavailable combinations understandable.</li>
+              <li>Explain what customers must select before purchasing.</li>
+              <li>Provide relevant sizing or compatibility guides.</li>
+              <li>Test variant changes on mobile and desktop.</li>
+            </ul>
+            <p>For clothing, avoid relying only on generic labels such as Small, Medium, and Large.</p>
+            <p>Whenever appropriate, include measurement charts and fit descriptions.</p>
+            <p>Meanwhile, for technical products, explain compatibility requirements before the customer chooses an option.</p>
+            <p>Businesses with complex product selectors may benefit from <a href="https://basiltechsolutions.com/shopify-apps-integrations">custom Shopify app and integration development</a> rather than forcing specialized product workflows into unsuitable theme components.</p>
+            <h3 id="7-your-product-pages-lack-trust-signals">7. Your Product Pages Lack Trust Signals</h3>
+            <p>Before purchasing from an unfamiliar ecommerce brand, customers often look for evidence that the store is legitimate and reliable.</p>
+            <p>Product photography and descriptions may explain what an item does, but shoppers can still hesitate if they lack confidence in the business.</p>
+            <p>Therefore, authentic trust signals deserve attention.</p>
+            <h4 id="useful-trust-signals-for-shopify-stores">Useful Trust Signals for Shopify Stores</h4>
+            <p>Depending on your business, consider displaying:</p>
+            <ul>
+              <li>Genuine verified customer reviews.</li>
+              <li>Real customer photographs with appropriate permission.</li>
+              <li>Clear business contact information.</li>
+              <li>Transparent return and shipping policies.</li>
+              <li>Accurate product warranties.</li>
+              <li>Secure checkout information.</li>
+              <li>Authentic certifications or credentials.</li>
+            </ul>
+            <p>However, avoid adding fake review counts, unverified certifications, or misleading scarcity messages.</p>
+            <p>These tactics may create short-term pressure but can undermine long-term customer trust.</p>
+            <p>Additionally, reviews should be relevant to the specific product rather than copied across unrelated product pages.</p>
+            <h3 id="8-your-mobile-product-page-is-difficult-to-use">8. Your Mobile Product Page Is Difficult to Use</h3>
+            <p>Mobile customers often interact with ecommerce stores differently from desktop users.</p>
+            <p>They work with smaller screens, touch controls, and varying network conditions.</p>
+            <p>Consequently, a product page that looks impressive on desktop may still create significant mobile friction.</p>
+            <p>For example, a large image gallery might push product information far below the initial viewport.</p>
+            <p>Likewise, small variant buttons can make product selection frustrating.</p>
+            <h4 id="mobile-optimization-checklist">Mobile Optimization Checklist</h4>
+            <p>Review your product pages on actual mobile devices.</p>
+            <p>Check whether:</p>
+            <ul>
+              <li>The product title is immediately understandable.</li>
+              <li>Images load without unexpected layout movement.</li>
+              <li>Prices are clearly displayed.</li>
+              <li>Variant controls are easy to select.</li>
+              <li>Add to Cart buttons remain accessible.</li>
+              <li>Popups do not cover important controls.</li>
+              <li>Text is readable without zooming.</li>
+              <li>The cart confirmation is obvious after clicking.</li>
+            </ul>
+            <p>Moreover, test the complete purchase journey rather than only the appearance of the product page.</p>
+            <p>A beautiful layout is not enough if customers cannot interact with it reliably.</p>
+            <p>For brands considering major storefront changes, Basil Tech's guide to <a href="https://basiltechsolutions.com/blog/custom-shopify-theme-vs-premium-theme">custom Shopify themes versus premium themes</a> explains when targeted customization may be preferable to a complete redesign.</p>
+            <h3 id="9-your-shopify-product-pages-load-too-slowly">9. Your Shopify Product Pages Load Too Slowly</h3>
+            <p>Website performance can influence customer engagement and purchase decisions.</p>
+            <p>For instance, a slow-loading product gallery may prevent users from seeing important information quickly.</p>
+            <p>Similarly, JavaScript-heavy applications can make purchase controls temporarily unresponsive.</p>
+            <p>Therefore, performance optimization should focus on real customer interactions, not simply achieving a high score in a testing tool.</p>
+            <p>Google's <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener">Core Web Vitals documentation</a> identifies three important performance metrics.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Metric</th>
+                    <th scope="col">Good Performance Threshold</th>
+                    <th scope="col">Product-Page Relevance</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Largest Contentful Paint (LCP)</td>
+                    <td>2.5 seconds or less</td>
+                    <td>Main content loads promptly</td>
+                  </tr>
+                  <tr>
+                    <td>Interaction to Next Paint (INP)</td>
+                    <td>200 milliseconds or less</td>
+                    <td>Variant selection and buttons respond quickly</td>
+                  </tr>
+                  <tr>
+                    <td>Cumulative Layout Shift (CLS)</td>
+                    <td>0.1 or less</td>
+                    <td>Important content and controls remain stable</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These thresholds apply to the 75th percentile of real-user experiences.</p>
+            <h4 id="practical-shopify-speed-improvements">Practical Shopify Speed Improvements</h4>
+            <p>Start by reviewing:</p>
+            <ul>
+              <li>Oversized product photographs.</li>
+              <li>Unused applications and scripts.</li>
+              <li>Heavy third-party widgets.</li>
+              <li>Unnecessary animation effects.</li>
+              <li>Image loading priorities.</li>
+              <li>Font loading and layout stability.</li>
+              <li>Expensive JavaScript running during user interactions.</li>
+            </ul>
+            <p>However, do not blindly remove applications or delay scripts without checking their purpose.</p>
+            <p>A payment, search, or product-configuration integration may be essential to the customer journey.</p>
+            <p>Instead, review each component's actual performance impact.</p>
+            <h3 id="10-your-product-page-includes-too-many-distractions">10. Your Product Page Includes Too Many Distractions</h3>
+            <p>More features do not always create a better shopping experience.</p>
+            <p>Some stores add multiple promotional popups, countdown timers, recommendation carousels, social feeds, and floating widgets.</p>
+            <p>Although each element may have a marketing purpose, their combined effect can distract customers from the main purchase decision.</p>
+            <p>For example, a customer who wants to select a product size may encounter several competing promotional messages before reaching the Add to Cart button.</p>
+            <p>Therefore, product-page design should establish a clear visual hierarchy.</p>
+            <h4 id="recommended-product-page-hierarchy">Recommended Product-Page Hierarchy</h4>
+            <p>A straightforward page structure might follow this order:</p>
+            <ol>
+              <li>Product images.</li>
+              <li>Product title and essential identifiers.</li>
+              <li>Price and genuine promotional information.</li>
+              <li>Relevant rating or review summary.</li>
+              <li>Product variants and size guidance.</li>
+              <li>Primary Add to Cart action.</li>
+              <li>Delivery and return information.</li>
+              <li>Product benefits and specifications.</li>
+              <li>Detailed reviews and supporting content.</li>
+              <li>Relevant complementary products.</li>
+            </ol>
+            <p>The exact order may vary by product category and device.</p>
+            <p>However, the page should make the primary action clear while keeping essential buying information easy to access.</p>
+            <p>For a more tailored approach, <a href="https://basiltechsolutions.com/shopify-design">Shopify website design services</a> can help businesses organize product information around real customer decisions.</p>
+            <h3 id="11-your-promotional-messaging-creates-confusion">11. Your Promotional Messaging Creates Confusion</h3>
+            <p>Promotions can encourage purchases, but unclear discounts may create hesitation.</p>
+            <p>For example, a product page might display a 20% discount while the customer cannot determine whether the offer applies to their selected variant.</p>
+            <p>Alternatively, a discount code may appear on an advertisement but not be reflected clearly on the landing page.</p>
+            <p>This creates a mismatch between customer expectations and the actual offer.</p>
+            <h4 id="how-to-improve-promotional-clarity">How to Improve Promotional Clarity</h4>
+            <p>Ensure that:</p>
+            <ul>
+              <li>Discount conditions are understandable.</li>
+              <li>Promotional prices match the selected variant.</li>
+              <li>Applicable eligibility restrictions are visible.</li>
+              <li>Campaign landing pages accurately reflect advertisements.</li>
+              <li>Coupon requirements are communicated before checkout.</li>
+              <li>Inventory and availability information are current.</li>
+            </ul>
+            <p>Additionally, avoid displaying permanent countdown timers or fabricated urgency.</p>
+            <p>Instead, use accurate promotional information that helps customers understand the offer.</p>
+            <p>If you're generating traffic through Meta campaigns, Basil Tech's article on <a href="https://basiltechsolutions.com/blog/shopify-landing-page-for-meta-ads">Shopify landing pages for Meta Ads</a> provides related guidance on matching customer expectations with the landing-page experience.</p>
+            <h3 id="12-youre-attracting-the-wrong-visitors">12. You're Attracting the Wrong Visitors</h3>
+            <p>Sometimes, the product page is not the primary problem.</p>
+            <p>Your visitors may simply not be ready to buy.</p>
+            <p>For example, an informational blog post could generate substantial interest in a product category without attracting customers prepared to purchase immediately.</p>
+            <p>Similarly, an advertisement targeting a broad audience might produce many clicks from users who are unlikely to buy the featured product.</p>
+            <p>Therefore, review where your product-page traffic originates.</p>
+            <h4 id="evaluate-traffic-quality-by-channel">Evaluate Traffic Quality by Channel</h4>
+            <p>Compare performance across:</p>
+            <ul>
+              <li>Organic Google Search.</li>
+              <li>Google Shopping and paid search.</li>
+              <li>Meta advertising.</li>
+              <li>Email campaigns.</li>
+              <li>Direct traffic.</li>
+              <li>Influencer referrals.</li>
+              <li>Relevant AI-assisted discovery channels.</li>
+            </ul>
+            <p>A product page might perform well with visitors searching for a specific item but poorly with users arriving from a broad awareness campaign.</p>
+            <p>This does not automatically mean the page needs redesigning.</p>
+            <p>Instead, the advertising audience, campaign message, or landing-page selection may require adjustment.</p>
+            <p>For this reason, Shopify CRO should be connected with acquisition strategy. Basil Tech's <a href="https://basiltechsolutions.com/ecommerce-growth-marketing">ecommerce marketing and CRO services</a> address growth through the combined use of store optimization and marketing channels.</p>
+            <h2 id="shopify-product-page-optimization-before-vs-after">Shopify Product Page Optimization: Before vs. After</h2>
+            <img alt="Shopify product page optimization before and after comparison illustration" class="blog-inner-img" src="../uploads/shopify-product-page-optimization-before-after.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>The following comparison shows how common product-page problems can be addressed.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Product Page Element</th>
+                    <th scope="col">Common Problem</th>
+                    <th scope="col">Recommended Improvement</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Product title</td>
+                    <td>Generic or unclear</td>
+                    <td>Specific, descriptive product name</td>
+                  </tr>
+                  <tr>
+                    <td>Images</td>
+                    <td>One product photograph</td>
+                    <td>Multiple useful product views</td>
+                  </tr>
+                  <tr>
+                    <td>Description</td>
+                    <td>Promotional language without details</td>
+                    <td>Benefits supported by specifications</td>
+                  </tr>
+                  <tr>
+                    <td>Price</td>
+                    <td>Delivery costs unclear</td>
+                    <td>Transparent pricing and shipping guidance</td>
+                  </tr>
+                  <tr>
+                    <td>Size selector</td>
+                    <td>Confusing variant choices</td>
+                    <td>Clear options with sizing information</td>
+                  </tr>
+                  <tr>
+                    <td>Add to Cart button</td>
+                    <td>Difficult to find</td>
+                    <td>Prominent, accessible purchase action</td>
+                  </tr>
+                  <tr>
+                    <td>Reviews</td>
+                    <td>Missing or unrelated</td>
+                    <td>Genuine product-specific feedback</td>
+                  </tr>
+                  <tr>
+                    <td>Return policy</td>
+                    <td>Hidden in the footer</td>
+                    <td>Clear summary near purchasing controls</td>
+                  </tr>
+                  <tr>
+                    <td>Mobile layout</td>
+                    <td>Crowded and difficult to use</td>
+                    <td>Responsive, touch-friendly design</td>
+                  </tr>
+                  <tr>
+                    <td>Page performance</td>
+                    <td>Large images and unnecessary scripts</td>
+                    <td>Optimized assets and tested functionality</td>
+                  </tr>
+                  <tr>
+                    <td>Analytics</td>
+                    <td>Missing or inaccurate cart events</td>
+                    <td>Verified product-level ecommerce tracking</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The key lesson is that improving a Shopify product page involves reducing uncertainty throughout the shopping experience.</p>
+            <p>However, not every product requires the same changes.</p>
+            <p>For example, a technical equipment retailer may need detailed compatibility information, while a fashion retailer may benefit more from clearer sizing and fit guidance.</p>
+            <p>Therefore, prioritize improvements based on customer behavior and product requirements.</p>
+            <h2 id="how-product-page-design-influences-shopify-conversions">How Product Page Design Influences Shopify Conversions</h2>
+            <p>Product-page design is not only about appearance.</p>
+            <p>It also determines how easily customers understand your offer and complete buying actions.</p>
+            <h3 id="build-around-customer-questions">Build Around Customer Questions</h3>
+            <p>A useful product page should answer several questions quickly:</p>
+            <ul>
+              <li>Is this the right product for me?</li>
+              <li>What does it do?</li>
+              <li>Which option or size should I choose?</li>
+              <li>How much will I pay?</li>
+              <li>When will I receive it?</li>
+              <li>Can I return it?</li>
+              <li>Can I trust this business?</li>
+            </ul>
+            <p>If shoppers cannot find these answers, they may delay their purchase or leave the website.</p>
+            <p>Therefore, consider organizing your page around customer decision-making rather than simply following a generic design template.</p>
+            <h3 id="avoid-redesigning-everything-at-once">Avoid Redesigning Everything at Once</h3>
+            <p>When product pages receive substantial traffic but few cart additions, merchants sometimes assume a complete theme replacement is necessary.</p>
+            <p>However, a full redesign can introduce additional cost and technical risk.</p>
+            <p>Instead, begin with the most likely sources of friction.</p>
+            <p>For example, fixing a broken product selector or clarifying delivery charges may be more urgent than changing the entire page layout.</p>
+            <p>If the theme cannot support important requirements, targeted custom Shopify development may be appropriate.</p>
+            <p>However, if the existing architecture works correctly, incremental improvements are often easier to test and maintain.</p>
+            <h2 id="shopify-product-page-seo-why-search-visibility-alone-isnt-enough">Shopify Product Page SEO: Why Search Visibility Alone Isn't Enough</h2>
+            <p>SEO can bring potential customers to your product pages, but rankings alone do not guarantee cart additions.</p>
+            <p>A product page may attract substantial organic traffic because it ranks for broad informational searches.</p>
+            <p>However, those visitors may not have immediate purchase intent.</p>
+            <p>Therefore, product-page SEO should align with what customers are actually searching for.</p>
+            <h3 id="match-search-intent-with-the-product-offer">Match Search Intent with the Product Offer</h3>
+            <p>Consider two hypothetical searches:</p>
+            <blockquote class="ar-quote">
+              <p>"Best waterproof jackets for hiking"</p>
+            </blockquote>
+            <blockquote class="ar-quote">
+              <p>"Buy women's waterproof hiking jacket size medium"</p>
+            </blockquote>
+            <p>The first query may indicate product research.</p>
+            <p>The second is more directly connected to a purchase decision.</p>
+            <p>Although both can generate relevant visitors, they may produce different levels of cart engagement.</p>
+            <p>Consequently, merchants should use helpful product descriptions, accurate page titles, relevant specifications, and content that reflects the actual product.</p>
+            <h3 id="improve-product-structured-data">Improve Product Structured Data</h3>
+            <p>Google recommends using appropriate Product structured data to communicate product information.</p>
+            <p>When implemented correctly, this can help search engines understand details such as pricing, availability, and product attributes.</p>
+            <p>According to <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="noopener">Google Search Central's merchant listing documentation</a>, eligible product markup can support richer product appearances across Google Search.</p>
+            <p>However, structured data does not guarantee rankings or higher conversions.</p>
+            <p>Furthermore, the information in your structured data should match the actual product page.</p>
+            <p>Avoid displaying conflicting prices, unavailable variants, or fabricated review ratings.</p>
+            <h3 id="support-product-pages-with-useful-buying-guides">Support Product Pages with Useful Buying Guides</h3>
+            <p>Product pages often benefit from supporting informational content.</p>
+            <p>For instance, a beauty retailer can publish guides explaining how to select styling tools for different hair types.</p>
+            <p>Similarly, a fashion retailer might publish fit comparisons, material guides, or seasonal buying advice.</p>
+            <p>These resources can attract visitors earlier in their decision-making process and help them identify suitable products.</p>
+            <p>However, internal links should be relevant to the reader's needs rather than added solely for SEO.</p>
+            <p>As ecommerce search evolves, detailed and accurate product information can also support emerging AI-assisted shopping experiences. Basil Tech's article on <a href="https://basiltechsolutions.com/blog/ai-shopping-agents-shopify-store-ready">AI shopping agents and Shopify store readiness</a> discusses this broader shift in product discovery.</p>
+            <h2 id="how-to-measure-shopify-product-page-performance-accurately">How to Measure Shopify Product Page Performance Accurately</h2>
+            <img alt="Measuring Shopify product page performance with analytics dashboards illustration" class="blog-inner-img" src="../uploads/measure-shopify-product-page-performance.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Making design improvements without reliable measurement can lead to incorrect conclusions.</p>
+            <p>For example, a store might change its Add to Cart button color and observe an increase in cart additions.</p>
+            <p>However, if a major advertising campaign launched during the same period, the improvement might not be caused by the button change.</p>
+            <p>Therefore, establish a reliable measurement framework before making optimization decisions.</p>
+            <h3 id="track-the-right-ecommerce-events">Track the Right Ecommerce Events</h3>
+            <p>For product-level analysis, consider tracking:</p>
+            <ul>
+              <li>view_item: A product detail view.</li>
+              <li>add_to_cart: A product added to the cart.</li>
+              <li>begin_checkout: A customer beginning checkout.</li>
+              <li>purchase: A completed order.</li>
+            </ul>
+            <p>These are recommended GA4 ecommerce events.</p>
+            <p>According to <a href="https://developers.google.com/analytics/devguides/collection/ga4/ecommerce" target="_blank" rel="noopener">Google Analytics ecommerce documentation</a>, events can include item-level details to help businesses understand product interactions.</p>
+            <p>However, merchants should verify that each event contains the correct product identifier and relevant event parameters.</p>
+            <p>Additionally, avoid duplicating ecommerce events through overlapping Google Tag Manager, native Shopify integrations, or other tracking applications.</p>
+            <h3 id="measure-product-level-add-to-cart-performance">Measure Product-Level Add-to-Cart Performance</h3>
+            <p>Consider the following hypothetical comparison.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Metric</th>
+                    <th scope="col">Product A</th>
+                    <th scope="col">Product B</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Sessions viewing the product</td>
+                    <td>2,000</td>
+                    <td>2,000</td>
+                  </tr>
+                  <tr>
+                    <td>Sessions adding that product to cart</td>
+                    <td>80</td>
+                    <td>180</td>
+                  </tr>
+                  <tr>
+                    <td>Product-view-to-cart session rate</td>
+                    <td>4%</td>
+                    <td>9%</td>
+                  </tr>
+                  <tr>
+                    <td>Sessions purchasing the product</td>
+                    <td>20</td>
+                    <td>55</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Product B generates more cart additions and purchases from the same number of product-view sessions.</p>
+            <p>However, this does not prove that its product page design is better.</p>
+            <p>Pricing, traffic quality, product demand, and customer familiarity might explain the difference.</p>
+            <p>Therefore, compare products with similar characteristics where possible.</p>
+            <h3 id="segment-the-data-before-making-changes">Segment the Data Before Making Changes</h3>
+            <p>Analyze performance by:</p>
+            <ul>
+              <li>Mobile versus desktop.</li>
+              <li>New versus returning customers.</li>
+              <li>Traffic acquisition channel.</li>
+              <li>Product category.</li>
+              <li>Individual product.</li>
+              <li>Geographic market.</li>
+              <li>Paid versus organic traffic.</li>
+            </ul>
+            <p>For example, if the add-to-cart rate is relatively strong on desktop but weak on mobile, investigate the mobile shopping experience first.</p>
+            <p>Alternatively, if conversion performance is weak only for paid social visitors, review campaign targeting and messaging.</p>
+            <p>This approach makes your optimization decisions more precise.</p>
+            <h2 id="practical-ecommerce-examples">Practical Ecommerce Examples</h2>
+            <p>The following examples are hypothetical troubleshooting scenarios, not actual Basil Tech client results.</p>
+            <h3 id="example-1-a-fashion-store-with-high-product-views">Example 1: A Fashion Store with High Product Views</h3>
+            <p>A Shopify fashion retailer receives consistent traffic to a popular dress collection.</p>
+            <p>However, customers frequently leave individual product pages without adding anything to their carts.</p>
+            <p>The product pages use attractive photography but provide limited information about fit and fabric.</p>
+            <h4 id="recommended-improvements">Recommended Improvements</h4>
+            <p>The retailer could:</p>
+            <ul>
+              <li>Add model measurements and size information.</li>
+              <li>Include close-up material photographs.</li>
+              <li>Improve fit descriptions.</li>
+              <li>Display delivery and return information.</li>
+              <li>Test a clearer mobile Add to Cart layout.</li>
+            </ul>
+            <p>These changes would address common shopping questions.</p>
+            <p>However, the retailer should measure whether they actually improve cart additions, completed orders, and return rates.</p>
+            <h3 id="example-2-a-beauty-store-with-product-selection-issues">Example 2: A Beauty Store with Product Selection Issues</h3>
+            <p>A beauty retailer sells styling tools with multiple configurations.</p>
+            <p>Visitors browse product pages and interact with variant selectors, but cart additions remain low.</p>
+            <p>Testing reveals that some variants do not update the displayed price or availability correctly.</p>
+            <h4 id="recommended-improvements-2">Recommended Improvements</h4>
+            <p>The development team should first resolve the variant functionality.</p>
+            <p>Then, the retailer could improve product specifications and publish clear comparison information.</p>
+            <p>For example, customers may need to understand which barrel size or temperature setting is appropriate for a particular styling requirement.</p>
+            <p>If the business also sells recurring consumables, it may be useful to compare purchase models using the principles discussed in <a href="https://basiltechsolutions.com/blog/shopify-subscriptions-vs-one-time-purchases">Shopify subscriptions versus one-time purchases</a>.</p>
+            <p>The goal is to simplify product selection without overwhelming shoppers with unnecessary options.</p>
+            <h3 id="example-3-a-homeware-brand-with-unexpected-shipping-costs">Example 3: A Homeware Brand with Unexpected Shipping Costs</h3>
+            <p>A Shopify homeware retailer advertises decorative products through paid social campaigns.</p>
+            <p>Its product pages receive traffic, but customers rarely add products to their carts.</p>
+            <p>Further investigation suggests that shoppers cannot estimate shipping costs until they reach checkout.</p>
+            <h4 id="recommended-improvements-3">Recommended Improvements</h4>
+            <p>The business could introduce accurate delivery guidance near the price and purchase button.</p>
+            <p>Additionally, it could clarify free-shipping thresholds, delivery restrictions, and expected fulfillment times.</p>
+            <p>However, the retailer should test whether greater pricing transparency improves qualified cart additions and completed purchases.</p>
+            <p>A successful optimization should benefit the overall customer journey, not merely increase one intermediate metric.</p>
+            <h2 id="a-30-day-shopify-product-page-optimization-plan">A 30-Day Shopify Product Page Optimization Plan</h2>
+            <p>Improving every product page simultaneously can be expensive and difficult to measure.</p>
+            <p>Instead, start with a small group of commercially important products.</p>
+            <p>Choose products that receive meaningful traffic, represent important categories, or contribute substantially to sales.</p>
+            <p>Then follow a structured optimization process.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Timeline</th>
+                    <th scope="col">Recommended Work</th>
+                    <th scope="col">Expected Deliverable</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Week 1</td>
+                    <td>Review Shopify Analytics, GA4, traffic quality, and product-level performance</td>
+                    <td>Prioritized list of product-page problems</td>
+                  </tr>
+                  <tr>
+                    <td>Week 2</td>
+                    <td>Fix CTA, variant selectors, pricing clarity, and major technical errors</td>
+                    <td>Improved product-page functionality</td>
+                  </tr>
+                  <tr>
+                    <td>Week 3</td>
+                    <td>Upgrade product images, descriptions, sizing, reviews, and mobile UX</td>
+                    <td>More informative shopping experience</td>
+                  </tr>
+                  <tr>
+                    <td>Week 4</td>
+                    <td>Test changes, analyze performance, and document findings</td>
+                    <td>Evidence-based optimization recommendations</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 id="week-1-investigate-the-problem">Week 1: Investigate the Problem</h3>
+            <p>Start with analytics and manual testing.</p>
+            <p>Identify the product pages that receive substantial traffic but generate relatively few cart additions.</p>
+            <p>Next, review those pages on mobile and desktop devices.</p>
+            <p>Record whether customers encounter broken functionality, unclear product information, or distractions.</p>
+            <h3 id="week-2-fix-high-impact-friction">Week 2: Fix High-Impact Friction</h3>
+            <p>Prioritize functional and trust-related problems.</p>
+            <p>For example, a broken Add to Cart button should be addressed before experimenting with button colors.</p>
+            <p>Similarly, incorrect prices or misleading inventory information require immediate correction.</p>
+            <p>Once essential issues are resolved, document the changes and establish a reliable comparison period.</p>
+            <h3 id="week-3-improve-the-shopping-experience">Week 3: Improve the Shopping Experience</h3>
+            <p>Focus on the information customers need to make purchasing decisions.</p>
+            <p>Enhance product photography, descriptions, variant labels, delivery guidance, and return information.</p>
+            <p>Additionally, improve mobile layouts where testing identifies usability problems.</p>
+            <p>However, avoid introducing unnecessary applications simply to add more features.</p>
+            <h3 id="week-4-measure-and-refine">Week 4: Measure and Refine</h3>
+            <p>After deployment, examine product-level performance.</p>
+            <p>Compare add-to-cart activity, checkout progression, completed purchases, and customer engagement.</p>
+            <p>Where traffic volume permits, use properly designed A/B tests rather than relying exclusively on before-and-after comparisons.</p>
+            <p>Additionally, monitor whether the changes affect average order value, profitability, or return rates.</p>
+            <p>If the evidence supports an improvement, consider applying it to similar product pages.</p>
+            <h2 id="common-shopify-product-page-optimization-mistakes">Common Shopify Product Page Optimization Mistakes</h2>
+            <p>Even well-intentioned conversion optimization projects can create additional problems.</p>
+            <p>Avoid these common mistakes.</p>
+            <h3 id="changing-the-entire-theme-without-diagnosing-the-issue">Changing the Entire Theme Without Diagnosing the Issue</h3>
+            <p>A low add-to-cart rate does not automatically justify a full redesign.</p>
+            <p>First, identify whether the problem involves functionality, information, trust, price, or traffic quality.</p>
+            <h3 id="copying-competitor-product-pages">Copying Competitor Product Pages</h3>
+            <p>A competitor's layout may be effective for its products and audience.</p>
+            <p>However, that does not mean the same design will improve your results.</p>
+            <p>Instead, use competitor examples as research inputs and test them against your customers' actual needs.</p>
+            <h3 id="focusing-only-on-button-colors">Focusing Only on Button Colors</h3>
+            <p>Changing a CTA color may be easy, but larger sources of friction can exist elsewhere.</p>
+            <p>For example, unclear product sizing is unlikely to be solved by making the purchase button brighter.</p>
+            <h3 id="using-fake-reviews-and-urgency">Using Fake Reviews and Urgency</h3>
+            <p>Fabricated testimonials, deceptive scarcity messages, and unsupported claims can damage customer trust.</p>
+            <p>Use authentic information and transparent promotions.</p>
+            <h3 id="measuring-only-cart-additions">Measuring Only Cart Additions</h3>
+            <p>More cart additions do not necessarily mean more profitable sales.</p>
+            <p>Therefore, monitor checkout progression, purchases, revenue, and other commercial outcomes.</p>
+            <h3 id="ignoring-tracking-problems">Ignoring Tracking Problems</h3>
+            <p>If ecommerce events fire incorrectly, your reports may misrepresent customer behavior.</p>
+            <p>Validate tracking before relying on the results.</p>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>Why are my Shopify product pages getting views but no add to carts?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>The issue may involve unclear product information, weak buying signals, hidden purchase buttons, unexpected costs, confusing variants, technical errors, or unsuitable traffic. Start by reviewing product-level analytics and testing the complete mobile shopping experience before changing the page design.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>What is a good Shopify add-to-cart rate?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>There is no universal rate that applies to every Shopify business. Performance varies by industry, product price, traffic source, and customer intent. Compare your results with relevant historical performance and similar products rather than treating a single benchmark as a guaranteed target.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How do I increase add to carts on Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Improve product information, make the Add to Cart button easy to find, provide useful images, clarify shipping costs, display authentic reviews, and simplify variant selection. Additionally, verify that cart functionality works correctly and that visitors arriving from marketing campaigns have relevant purchase intent.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can a Shopify theme affect add-to-cart performance?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Theme design and functionality can influence button visibility, product variants, mobile usability, loading performance, and shopping interactions. However, a custom theme is not automatically better than a premium theme. Implementation quality and customer requirements matter more than the theme category.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Should I use a sticky Add to Cart button?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>A sticky Add to Cart button can help customers access the purchase action on longer product pages, especially on mobile devices. However, it should not hide essential content or interfere with variant selection. Test its effect on actual shopping behavior before applying it across the store.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Do product reviews help increase cart additions?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Authentic product reviews can help customers evaluate quality, suitability, and trustworthiness. However, their impact varies by product category and audience. Reviews work best when they are genuine, relevant, informative, and presented alongside accurate product descriptions.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can product-page speed affect Shopify conversions?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Slow loading and unresponsive controls can interrupt the shopping experience. Merchants should review image sizes, third-party scripts, mobile responsiveness, and Core Web Vitals. However, improving speed does not guarantee a specific conversion-rate increase.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How can I track add-to-cart events in Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Use Shopify Analytics to review storewide and product-level shopping performance. For additional analysis, configure and validate GA4 ecommerce events such as view_item and add_to_cart. Ensure event tracking is accurate and does not duplicate actions through multiple integrations.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Should I redesign my product pages if visitors aren't buying?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Not immediately. First, determine whether the issue involves product information, pricing, technical functionality, traffic quality, or customer trust. Targeted improvements may resolve the problem without a complete redesign. Consider a broader redesign when the existing theme creates persistent structural limitations.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How long does Shopify product page optimization take?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Simple changes, such as improving descriptions or correcting unclear labels, may be implemented relatively quickly. However, complex variant functionality, integrations, and theme modifications require additional development and testing. Measuring results also depends on the amount of relevant traffic and conversions available.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-traffic-but-no-sales">
+                <span class="post-title">Your Shopify Store Gets Traffic but No Sales</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/shopify-traffic-outer-new.png" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-design-mistakes">
+                <span class="post-title">12 Shopify design mistakes that hurt conversion rates</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/shopify-design-mistakes-outer-new.png" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <?php include __DIR__ . '/../partials/contact-form.php'; ?>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <?php include __DIR__ . '/../partials/footer.php'; ?>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <?php include __DIR__ . '/../partials/contact-launcher.php'; ?>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <?php include __DIR__ . '/../partials/popup.php'; ?>
+</body>
+
+</html>

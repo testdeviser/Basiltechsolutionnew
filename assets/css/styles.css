@@ -7036,3 +7036,20 @@ html.ty-open { overflow: hidden; }
 .mc-table--brands .mc-table__result > .mc-table__time { display: flex; width: fit-content; font-size: 12px; font-weight: 600; }
 .mc-table--brands .mc-table__result > .mc-table__chips + .mc-table__time { margin-top: 6px; }
 .mc-table--brands tbody td:nth-child(2) .mc-table__name.mc-table__name--alert { display: flex; align-items: flex-start; gap: 8px; }
+
+/* v10.1 (18 Nov 2026) - Homepage SEO brief P-01: hero supporting paragraph,
+   "Need help choosing" line under the service cards, links in copy,
+   case-study figures labelled as project targets */
+.hero__lede { max-width: 720px; margin: 22px auto 0; color: rgba(255,255,255,.72); font-size: 17px; line-height: 1.65; }
+.hero__lede a { color: #fff; text-decoration: underline; text-decoration-color: rgba(110,139,255,.7); text-underline-offset: 3px; }
+.hero__lede a:hover { color: var(--accent); }
+.services__help { margin: 22px 4px 0; font-size: 15px; line-height: 1.6; color: #4B5162; }
+.services__help a, .acc-item__body > p a, .migrate__lead a { color: var(--ink-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.migrate__lead a { color: #fff; text-decoration-color: rgba(110,139,255,.7); }
+.case__metrics-title { margin: 24px 0 0; padding-top: 20px; border-top: 1px solid #EDF0F6; font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-muted); }
+.case__metrics-title + .case__metrics { margin-top: 12px; padding-top: 0; border-top: 0; }
+@media (max-width: 767px) {
+  .hero__lede { margin-top: 16px; font-size: 15.5px; line-height: 1.6; }
+  .services__help { font-size: 14.5px; }
+  .case__metrics-title { display: none; } /* the figures are hidden on phones too */
+}

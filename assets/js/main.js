@@ -781,6 +781,18 @@ var HERO_WORD_DELAY = 2200;
      seamless. Clones are hidden from assistive tech.
      ------------------------------------------------------------------ */
   function initMarquees() {
+    // A track marked data-marquee-mirror is filled from the track before it, in reverse
+    // order, so each card exists only once in the HTML (no duplicate crawlable text).
+    $$('[data-marquee-mirror]').forEach(function (track) {
+      var source = track.previousElementSibling;
+      if (!source || track.children.length) return;
+      Array.prototype.slice.call(source.children).reverse().forEach(function (item) {
+        var copy = item.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        $$('a, button, input, [tabindex]', copy).forEach(function (el) { el.setAttribute('tabindex', '-1'); });
+        track.appendChild(copy);
+      });
+    });
     $$('[data-marquee]').forEach(function (track) {
       var items = Array.prototype.slice.call(track.children);
       items.forEach(function (item) {

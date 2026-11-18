@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="assets/css/styles.css?v=12.3" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=12.4" />
   <!-- Intro loader: switched on before first paint (skipped for reduced motion).
        main.js runs the timeline; the timeout is a safety net if it never loads. -->
   <script>
@@ -192,16 +192,31 @@
             </div>
           </li>
         </ol>
-      </div>
-    </section>
-
-    <!-- ============================== Custom vs premium theme ============================== -->
-    <section class="light-section section-pad sd-choose" aria-labelledby="sd-choose-title">
-      <div class="inner">
-        <div class="sd-head sd-head--ink" data-reveal>
-          <div class="eyebrow eyebrow--ink">Custom or premium theme</div>
-          <h2 id="sd-choose-title" class="title title--ink">Custom Shopify Theme or Premium Theme: <em>Which Is Right?</em></h2>
-          <p class="lead lead--ink">A premium Shopify theme can be suitable when speed and a defined budget are the priorities. Custom Shopify development is better when your store requires unique merchandising layouts, specialized functionality or complex integrations. We recommend the approach based on requirements rather than pushing every client toward a fully custom build.</p>
+        <!-- Custom vs premium theme (SEO brief P-02) -->
+        <div class="sd-choose" data-reveal>
+          <div class="sd-choose__text">
+            <div class="eyebrow">Custom or premium theme</div>
+            <h2 id="sd-choose-title" class="sd-choose__title">Custom Shopify Theme or Premium Theme: <em>Which Is Right?</em></h2>
+            <p>A premium Shopify theme can be suitable when speed and a defined budget are the priorities. Custom Shopify development is better when your store requires unique merchandising layouts, specialized functionality or complex integrations. We recommend the approach based on requirements rather than pushing every client toward a fully custom build.</p>
+            <a class="sd-choose__link" href="blog/custom-shopify-theme-vs-premium-theme">Read the full comparison <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <div class="sd-choose__options">
+            <div class="sd-choose__opt">
+              <span class="sd-choose__label">Premium theme</span>
+              <ul>
+                <li><span class="sd-choose__tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Faster launch</li>
+                <li><span class="sd-choose__tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Defined budget</li>
+              </ul>
+            </div>
+            <div class="sd-choose__opt sd-choose__opt--custom">
+              <span class="sd-choose__label">Custom development</span>
+              <ul>
+                <li><span class="sd-choose__tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Unique merchandising layouts</li>
+                <li><span class="sd-choose__tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Specialized functionality</li>
+                <li><span class="sd-choose__tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Complex integrations</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>

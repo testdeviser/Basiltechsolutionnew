@@ -7123,3 +7123,9 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 .sv-help a { color: var(--ink-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .sv-help a:hover { color: var(--accent); }
 @media (max-width: 767px) { .sv-help { margin-top: 26px; font-size: 15px; } }
+
+/* /about SEO brief P-09: links in the pillar and journey text, "How we work" card spacing */
+.ab-pillar__text a, .jr-text a { color: var(--ink-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.ab-pillar__text a:hover, .jr-text a:hover { color: var(--accent); }
+.ab-work { position: relative; z-index: 1; margin-top: 64px; }
+@media (max-width: 767px) { .ab-work { margin-top: 40px; } }

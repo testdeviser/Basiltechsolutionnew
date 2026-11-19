@@ -7139,3 +7139,8 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 /* /case-studies: target label on card figures (SEO brief P-12) */
 .csl-card__target { margin: auto 0 0; padding-top: 22px; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-muted); }
 .csl-card__target + .csl-card__stats { margin-top: 0; padding-top: 10px; }
+/* /blog/: service links in the CTA (SEO brief P-13) */
+.bl-ready__links { margin: 14px 0 0; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.bl-ready__links a { color: #fff; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(110,139,255,.7); text-underline-offset: 3px; }
+.bl-ready__links a:hover { color: var(--accent); }
+.bl-ready__links span { margin: 0 8px; }

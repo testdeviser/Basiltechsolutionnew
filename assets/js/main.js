@@ -480,7 +480,12 @@ var HERO_WORD_DELAY = 2200;
       if (featured) featured.hidden = current !== 'all' || q !== '' || page !== 1;
       if (count) count.textContent = shown;
       if (noun) noun.textContent = shown === 1 ? 'article' : 'articles';
-      if (empty) empty.hidden = shown !== 0;
+      if (empty) {
+        empty.hidden = shown !== 0;
+        // the message only exists in the page while it is shown
+        var emptyText = empty.querySelector('[data-blog-empty-text]');
+        if (emptyText) emptyText.textContent = shown === 0 ? 'No articles match your search yet.' : '';
+      }
       renderPager(pages);
       syncUrl();
     }
@@ -1116,6 +1121,17 @@ var HERO_WORD_DELAY = 2200;
      Blog article: highlight the "On this page" link for the section in view
      ------------------------------------------------------------------ */
   function initArticleToc() {
+    // The article has one table of contents in its markup; the mobile dropdown gets a copy of it
+    var mobileList = $('[data-toc-mobile]');
+    var deskList = $('[data-toc] .ar-toc__list');
+    if (mobileList && deskList && !mobileList.children.length) {
+      Array.prototype.forEach.call(deskList.children, function (li) {
+        var copy = li.cloneNode(true);
+        copy.querySelectorAll('[data-toc-link]').forEach(function (a) { a.removeAttribute('data-toc-link'); });
+        mobileList.appendChild(copy);
+      });
+    }
+    $$('.ar-toc-mobile a').forEach(function (a) { a.addEventListener('click', function () { a.closest('details').open = false; }); });
     var links = $$('[data-toc] [data-toc-link]');
     if (!links.length || !('IntersectionObserver' in window)) return;
     var byId = {};
@@ -1138,7 +1154,6 @@ var HERO_WORD_DELAY = 2200;
       heads.forEach(function (h) { if (h.getBoundingClientRect().top < 140) current = h; });
       if (current) setActive(current.id);
     }, { passive: true });
-    $$('.ar-toc-mobile a').forEach(function (a) { a.addEventListener('click', function () { a.closest('details').open = false; }); });
 
   }
 

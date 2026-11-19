@@ -7144,3 +7144,8 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 .bl-ready__links a { color: #fff; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(110,139,255,.7); text-underline-offset: 3px; }
 .bl-ready__links a:hover { color: var(--accent); }
 .bl-ready__links span { margin: 0 8px; }
+/* Industry pages: card links + key features block (SEO brief P-14) */
+.in-tile__link { position: relative; z-index: 1; display: inline-block; margin-top: 12px; font-size: 14px; font-weight: 600; color: #fff; text-decoration: underline; text-decoration-color: rgba(110,139,255,.7); text-underline-offset: 3px; }
+.in-tile__link:hover { color: var(--accent); }
+.in-features { margin-top: 80px; margin-bottom: 0; }
+@media (max-width: 767px) { .in-features { margin-top: 56px; } }

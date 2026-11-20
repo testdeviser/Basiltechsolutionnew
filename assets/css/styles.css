@@ -7149,3 +7149,6 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 .in-tile__link:hover { color: var(--accent); }
 .in-features { margin-top: 80px; margin-bottom: 0; }
 @media (max-width: 767px) { .in-features { margin-top: 56px; } }
+.in-features__links { margin: 16px 0 0; font-size: 15px; }
+.in-features__links a { color: #fff; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(110,139,255,.7); text-underline-offset: 3px; }
+.in-features__links a:hover { color: var(--accent); }

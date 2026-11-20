@@ -7152,3 +7152,10 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 .in-features__links { margin: 16px 0 0; font-size: 15px; }
 .in-features__links a { color: #fff; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(110,139,255,.7); text-underline-offset: 3px; }
 .in-features__links a:hover { color: var(--accent); }
+/* Industry pages: solution cards grow when the text plus link needs more room (fixed rows stay the minimum) */
+.in-tile { gap: 20px; }
+.in-bento { grid-auto-rows: minmax(290px, auto); }
+@media (max-width: 1199px) { .in-bento { grid-auto-rows: minmax(270px, auto); } }
+@media (max-width: 991px) { .in-bento { grid-auto-rows: minmax(250px, auto); } }
+@media (max-width: 767px) { .in-bento { grid-auto-rows: minmax(230px, auto); } }
+@media (max-width: 575px) { .in-bento { grid-auto-rows: auto; } }

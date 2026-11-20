@@ -39,7 +39,7 @@ gtag('js', new Date());
 		<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
 		<link rel="stylesheet" href="assets/css/slick.css?v=11.0">
 		<link rel="stylesheet" href="assets/css/slick-theme.css?v=11.0">
-		<link rel="stylesheet" href="assets/css/landing-usa.css?v=12.1">
+		<link rel="stylesheet" href="assets/css/landing-usa.css?v=12.2">
 		<link rel="stylesheet" href="../assets/css/styles.css?v=8.4">
 		
 	<script src="assets/js/jquery-3.7.1.min.js"></script>
@@ -53,7 +53,7 @@ gtag('js', new Date());
 <script src="assets/js/landing-usa-header.js" defer></script>
 	<script src="assets/js/landing-usa-inquiry.js?v=2" defer></script>
 		
-	<script src="../assets/js/custom.js?v=2" defer></script>
+	<script src="../assets/js/custom.js?v=3" defer></script>
 	</head>
 	
 	<body>
@@ -945,7 +945,7 @@ gtag('js', new Date());
         </div>
         <div class="form-card">
           <div class="form-head"><h3>Tell us about your project</h3><p>Tell us a little about your project. We’ll suggest the next practical step.</p></div>
-          <form id="contactForm" action="../handlers/mail.php" method="post" novalidate data-thank-you="/shopify-development-usa/thank-you">
+          <form id="contactForm" action="../handlers/mail.php" method="post" novalidate data-thank-you="/shopify-development-usa/thank-you" data-phone-format="us">
             <input type="hidden" id="attribution" name="attribution"><input type="hidden" name="page_url" id="usa-contact-page-url">
             <div class="form-row"><div class="form-field"><label for="name">Full Name <span class="usa-required" aria-hidden="true">*</span></label><input class="field" id="name" name="name" autocomplete="name" placeholder="Your full name" required minlength="2"><div class="field-error"></div></div><div class="form-field"><label for="email">Email Address <span class="usa-required" aria-hidden="true">*</span></label><input class="field" type="email" id="email" name="email" autocomplete="email" placeholder="Your email address" required><div class="field-error"></div></div></div>
             <div class="form-row"><div class="form-field"><label for="phone">Phone / WhatsApp <span class="usa-required" aria-hidden="true">*</span></label><div class="phone-field"><label class="visually-hidden" for="contact-country">Country code</label><select class="phone-field__code" id="contact-country" name="country" autocomplete="tel-country-code">
@@ -1190,7 +1190,7 @@ gtag('js', new Date());
         <div class="usa-inquiry__body">
           <button type="button" class="usa-inquiry__close project-modal__close" aria-label="Close inquiry form"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
           <div class="usa-inquiry__heading"><h2 id="usa-inquiry-title">Tell us about your project</h2><p>Tell us a little about your project. We’ll suggest the next practical step.</p></div>
-          <form id="popupForm" action="../handlers/mail.php" method="post" novalidate data-thank-you="/shopify-development-usa/thank-you">
+          <form id="popupForm" action="../handlers/mail.php" method="post" novalidate data-thank-you="/shopify-development-usa/thank-you" data-phone-format="us">
             <input type="hidden" id="usa-popup-attribution" name="attribution"><input type="hidden" name="page_url" id="usa-popup-usa-contact-page-url">
             <div class="form-row"><div class="form-field"><label for="usa-popup-name">Full Name <span class="usa-required" aria-hidden="true">*</span></label><input class="field" id="usa-popup-name" name="name" autocomplete="name" placeholder="Your full name" required minlength="2"><div class="field-error"></div></div><div class="form-field"><label for="usa-popup-email">Email Address <span class="usa-required" aria-hidden="true">*</span></label><input class="field" type="email" id="usa-popup-email" name="email" autocomplete="email" placeholder="Your email address" required><div class="field-error"></div></div></div>
             <div class="form-row"><div class="form-field"><label for="usa-popup-phone">Phone / WhatsApp <span class="usa-required" aria-hidden="true">*</span></label><div class="phone-field"><label class="visually-hidden" for="usa-popup-contact-country">Country code</label><select class="phone-field__code" id="usa-popup-contact-country" name="country" autocomplete="tel-country-code">

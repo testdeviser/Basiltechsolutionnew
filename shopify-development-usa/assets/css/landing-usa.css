@@ -1823,3 +1823,8 @@ body #usa-reviews-desktop .lp-review blockquote { margin: 10px 0 0; }
 /* US market section: "Book Free Consultation" button under the boxes (opens the contact popup) */
 body #us-market .us-market-cta { display: flex; justify-content: center; margin-top: 40px; }
 @media (max-width: 767px) { body #us-market .us-market-cta { margin-top: 26px; } }
+
+/* US phone format (212) 555-0123: give the phone column more room so the full number shows (two-column rows only) */
+@media (min-width: 576px) {
+  body :is(#contactForm, #popupForm) .form-row:has(.phone-field) { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+}

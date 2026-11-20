@@ -34,8 +34,17 @@
         return sel ? sel.value : '+91';
     }
 
-    function validPhone(value, code) {
+    /* Forms with data-phone-format="us" (the USA landing page) show +1 numbers in
+       US domestic format, (212) 555-0123: exactly 10 digits, area code and
+       exchange starting 2-9 (North American numbering plan). */
+    function usFormat(field) {
+        return phoneCode(field) === '+1' && !!field.form && field.form.getAttribute('data-phone-format') === 'us';
+    }
+    var US_PLACEHOLDER = '(212) 555-0123';
+
+    function validPhone(value, code, us) {
         var digits = value.replace(/\D/g, '');
+        if (us) return /^[2-9]\d{2}[2-9]\d{6}$/.test(digits);
         if (code === '+91') return /^[6-9]\d{9}$/.test(digits);
         return digits.length >= 6 && digits.length <= 14;
     }
@@ -77,7 +86,16 @@
         }
 
         var out;
-        if (phoneCode(field) === '+91') {
+        if (usFormat(field)) {
+            // A leading 1 (country code typed as 1 555...) is dropped; no area code starts with 1
+            var ones = digits.match(/^1*/)[0].length;
+            digits = digits.slice(ones); digitsBefore = Math.max(0, digitsBefore - ones);
+            digits = digits.slice(0, 10);
+            // Punctuation only appears once the next digit is typed, so Backspace always removes a digit
+            out = digits.length > 6 ? '(' + digits.slice(0, 3) + ') ' + digits.slice(3, 6) + '-' + digits.slice(6)
+                : digits.length > 3 ? '(' + digits.slice(0, 3) + ') ' + digits.slice(3)
+                : digits.length ? '(' + digits : '';
+        } else if (phoneCode(field) === '+91') {
             var zeros = digits.match(/^0*/)[0].length;
             digits = digits.slice(zeros); digitsBefore = Math.max(0, digitsBefore - zeros);
             if (digits.length > 10 && digits.indexOf('91') === 0) { digits = digits.slice(2); digitsBefore = Math.max(0, digitsBefore - 2); }
@@ -123,13 +141,14 @@
         sel.addEventListener('blur', compact);
         sel.addEventListener('change', function () {
             compact();
-            phone.placeholder = 'Your phone number';
+            phone.placeholder = usFormat(phone) ? US_PLACEHOLDER : 'Your phone number';
             if (phone.value) { tidyPhoneInput(phone); validateField(phone); }
         });
         form.addEventListener('reset', function () {
-            setTimeout(function () { compact(); phone.placeholder = 'Your phone number'; }, 0);
+            setTimeout(function () { compact(); phone.placeholder = usFormat(phone) ? US_PLACEHOLDER : 'Your phone number'; }, 0);
         });
         compact();
+        if (usFormat(phone)) phone.placeholder = US_PLACEHOLDER;
     }
 
     function errorFor(field) {
@@ -170,8 +189,9 @@
             return false;
         }
 
-        if (field.name === 'phone' && !(patterns.phone.test(value) && validPhone(value, phoneCode(field)))) {
+        if (field.name === 'phone' && !(patterns.phone.test(value) && validPhone(value, phoneCode(field), usFormat(field)))) {
             showError(field, value.charAt(0) === '+' ? 'Pick your country code from the list.'
+                : usFormat(field) ? 'Enter a 10-digit US phone number, e.g. (212) 555-0123.'
                 : phoneCode(field) === '+91' ? 'Enter a 10-digit mobile number.' : 'Enter a valid phone number.');
             return false;
         }

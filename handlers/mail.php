@@ -116,9 +116,15 @@ if (preg_match('/^\+\d{1,4}$/', $country)) {
         if (strlen($phoneDigits) === 12 && strpos($phoneDigits, '91') === 0) $phoneDigits = substr($phoneDigits, 2);
         $phoneOk = (bool) preg_match('/^[6-9]\d{9}$/', $phoneDigits);
     } else {
+        // +1 (US / Canada): a leading 1 typed in the box is the country code again
+        if ($country === '+1' && strlen($phoneDigits) === 11 && $phoneDigits[0] === '1') $phoneDigits = substr($phoneDigits, 1);
         $phoneOk = strlen($phoneDigits) >= 6 && strlen($phoneDigits) <= 14;
     }
     $phone = $country . ' ' . $phoneDigits;
+    // US domestic format in the email, e.g. +1 (212) 555-0123
+    if ($country === '+1' && strlen($phoneDigits) === 10) {
+        $phone = '+1 (' . substr($phoneDigits, 0, 3) . ') ' . substr($phoneDigits, 3, 3) . '-' . substr($phoneDigits, 6);
+    }
 } else {
     $phonePlus = substr(ltrim($phone), 0, 1) === '+';
     if ($phonePlus && strpos($phoneDigits, '91') === 0) {

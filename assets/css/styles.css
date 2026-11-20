@@ -7159,3 +7159,11 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 @media (max-width: 991px) { .in-bento { grid-auto-rows: minmax(250px, auto); } }
 @media (max-width: 767px) { .in-bento { grid-auto-rows: minmax(230px, auto); } }
 @media (max-width: 575px) { .in-bento { grid-auto-rows: auto; } }
+/* Case studies: concept labels (Part IV accuracy brief) */
+.cs-chart__note { margin: 12px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--ink-muted); text-align: center; }
+.cs-row__cap { position: absolute; left: 14px; top: 14px; z-index: 2; padding: 6px 12px; border-radius: 999px; background: rgba(11,13,18,.78); color: #fff; font-size: 12px; font-weight: 600; letter-spacing: .02em; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.cs-result--plan .cs-result__label { margin-top: 0; }
+.cs-result--plan .cs-result__text { margin-top: 12px; }
+/* Homepage case cards: target labels are longer, keep the figures in one row of equal columns */
+.case__metrics-title + .case__metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 20px 24px; }
+.case__metrics-title + .case__metrics .case__metric-label { font-size: 13.5px; line-height: 1.4; }

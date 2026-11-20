@@ -50,7 +50,7 @@
                   <svg class="mega-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M21 3l-7 7"/><path d="M8 21H3v-5"/><path d="M3 21l7-7"/></svg>
                   <span class="mega-item__text">
                     <span class="mega-item__title">Shopify Migration</span>
-                    <span class="mega-item__desc">Move from any platform with your data, SEO and rankings intact.</span>
+                    <span class="mega-item__desc">Move to Shopify with careful data migration, URL redirects and SEO safeguards.</span>
                   </span>
                 </a>
                 <a class="mega-item" href="/shopify-apps-integrations"<?= cur('nav:/shopify-apps-integrations') ?>>
@@ -146,7 +146,7 @@
           </a>
           <a class="mm-sub" href="/shopify-migration"<?= cur('mm:/shopify-migration') ?>>
             <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M21 3l-7 7"/><path d="M8 21H3v-5"/><path d="M3 21l7-7"/></svg>
-            <span class="mm-sub__text"><span class="mm-sub__title">Shopify Migration</span><span class="mm-sub__desc">Move from any platform with your data, SEO and rankings intact.</span></span>
+            <span class="mm-sub__text"><span class="mm-sub__title">Shopify Migration</span><span class="mm-sub__desc">Move to Shopify with careful data migration, URL redirects and SEO safeguards.</span></span>
           </a>
           <a class="mm-sub" href="/shopify-apps-integrations"<?= cur('mm:/shopify-apps-integrations') ?>>
             <svg class="mm-sub__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg>

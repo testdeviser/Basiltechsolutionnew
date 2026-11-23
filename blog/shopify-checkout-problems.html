@@ -1,0 +1,953 @@
+<?php $current = ['nav:/blog/']; require __DIR__ . '/../partials/_init.php'; ?>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNJPP9F7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>10 Shopify Checkout Problems That Cost You Sales</title>
+  <meta
+    content="Explore 10 Shopify checkout problems that cost sales, including hidden fees, failed payments, slow delivery, and practical fixes to reduce abandonment."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/shopify-checkout-problems" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="10 Shopify Checkout Problems That Could Be Costing You Sales" property="og:title" />
+  <meta
+    content="Explore 10 Shopify checkout problems that cost sales, including hidden fees, failed payments, slow delivery, and practical fixes to reduce abandonment."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/shopify-checkout-problems" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/shopify-checkout-problems.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=12.0" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=32"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "10 Shopify Checkout Problems That Could Be Costing You Sales", "description": "Explore 10 Shopify checkout problems that cost sales, including hidden fees, failed payments, slow delivery, and practical fixes to reduce abandonment.", "image": "https://basiltechsolutions.com/uploads/shopify-checkout-problems.jpg", "datePublished": "2026-11-23", "dateModified": "2026-11-23", "mainEntityOfPage": "https://basiltechsolutions.com/blog/shopify-checkout-problems", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"},{"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"},{"@type": "ListItem", "position": 3, "name": "10 Shopify Checkout Problems That Could Be Costing You Sales", "item": "https://basiltechsolutions.com/blog/shopify-checkout-problems"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my Shopify checkout not working?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify checkout may fail because of payment gateway issues, unavailable shipping rates, incorrect inventory settings, or technical problems with integrations. Start by checking Shopify's service status, reviewing payment settings, and completing a test checkout. If customers report specific errors, examine the relevant abandoned checkout timeline."}},{"@type": "Question", "name": "What are the most common Shopify checkout problems?", "acceptedAnswer": {"@type": "Answer", "text": "Common problems include unexpected shipping fees, slow delivery options, mandatory account sign-in, payment failures, complicated forms, invalid discount codes, mobile usability issues, unclear policies, unavailable shipping rates, and incompatible checkout applications. The most important issue for an individual store depends on its configuration and customer behavior."}},{"@type": "Question", "name": "How can I reduce Shopify checkout abandonment?", "acceptedAnswer": {"@type": "Answer", "text": "Start by reviewing checkout analytics and identifying where customers leave. Then prioritize payment reliability, transparent shipping costs, clear delivery information, and convenient account options. Test checkout on mobile devices and verify that promotional codes work. Measure results before assuming that an improvement has increased conversions."}},{"@type": "Question", "name": "Can I customize Shopify checkout without Shopify Plus?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Supported Shopify plans provide standard checkout configuration and branding options, along with eligible extensions for certain post-purchase pages. However, advanced checkout UI extensions affecting the information, shipping, and payment steps generally require Shopify Plus. Always verify the availability of specific customization features before planning development."}},{"@type": "Question", "name": "Does Shop Pay increase Shopify conversions?", "acceptedAnswer": {"@type": "Answer", "text": "Shop Pay can simplify purchasing for eligible customers by using saved contact, shipping, and payment information. This may reduce checkout friction. However, conversion improvements depend on customer eligibility, payment preferences, and store configuration. Shop Pay is not available to every merchant, so confirm eligibility before enabling it."}},{"@type": "Question", "name": "Why are shipping rates not showing in Shopify checkout?", "acceptedAnswer": {"@type": "Answer", "text": "Missing shipping rates can result from incorrect shipping zones, fulfillment locations, product weights, market settings, shipping profiles, or carrier configurations. Verify that the destination is supported and that applicable rates exist for the products in the customer's cart. Test with a new checkout after making changes."}},{"@type": "Question", "name": "How do I fix Shopify payment failed errors?", "acceptedAnswer": {"@type": "Answer", "text": "Review the abandoned checkout timeline and identify the payment error. Confirm that your gateway is active and not incorrectly left in test mode. If one payment method fails, investigate that provider. If all methods fail, check store-level settings and service incidents. Contact the payment provider or Shopify Support when necessary."}},{"@type": "Question", "name": "Is one-page checkout better than three-page checkout?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. Shopify supports both layouts. One-page checkout displays contact, shipping, and payment information together, while three-page checkout separates these stages. Each approach can work effectively depending on the customer experience. Test your configuration and evaluate checkout completion rather than assuming a universal winner."}},{"@type": "Question", "name": "Can Shopify checkout apps slow down my store?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Certain checkout extensions and integrations introduce JavaScript processing and additional functionality. The performance impact depends on implementation. Shopify Plus merchants using checkout UI extensions should review unnecessary or poorly performing extensions and measure the effect of any changes."}},{"@type": "Question", "name": "How do I test Shopify checkout before launching?", "acceptedAnswer": {"@type": "Answer", "text": "Use Shopify's supported test payment tools where appropriate. Verify product availability, discount codes, shipping options, taxes, payment processing, and order notifications. Repeat testing on mobile devices and with relevant customer scenarios. Make sure test mode is disabled before resuming live sales."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <?php include __DIR__ . '/../partials/header.php'; ?>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">Design &amp; CRO</span></nav>
+          <span class="ar-hero__cat">Design &amp; CRO</span>
+          <h1 class="ar-hero__title" id="ar-title">10 Shopify Checkout Problems That Could Be Costing You Sales</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time datetime="2026-11-23">23 Nov 2026</time><span aria-hidden="true">·</span><span data-read-time>23 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#why-shopify-checkout-problems-matter-for-ecommerce-sales">Why Shopify Checkout Problems Matter for Ecommerce Sales</a></li>
+                <li><a data-toc-link="" href="#quick-comparison-10-shopify-checkout-problems-and-their-solutions">Quick Comparison: 10 Shopify Checkout Problems and Their Solutions</a></li>
+                <li><a data-toc-link="" href="#1-unexpected-shipping-costs-and-additional-fees">1. Unexpected Shipping Costs and Additional Fees</a></li>
+                <li><a data-toc-link="" href="#2-unclear-or-slow-delivery-options">2. Unclear or Slow Delivery Options</a></li>
+                <li><a data-toc-link="" href="#3-forcing-customers-to-sign-in-before-checkout">3. Forcing Customers to Sign In Before Checkout</a></li>
+                <li><a data-toc-link="" href="#4-missing-payment-methods-or-failed-payments">4. Missing Payment Methods or Failed Payments</a></li>
+                <li><a data-toc-link="" href="#5-asking-customers-to-complete-too-many-checkout-fields">5. Asking Customers to Complete Too Many Checkout Fields</a></li>
+                <li><a data-toc-link="" href="#6-discount-codes-that-dont-work-at-checkout">6. Discount Codes That Don't Work at Checkout</a></li>
+                <li><a data-toc-link="" href="#7-a-poor-mobile-checkout-experience">7. A Poor Mobile Checkout Experience</a></li>
+                <li><a data-toc-link="" href="#8-missing-trust-signals-return-policies-and-contact-information">8. Missing Trust Signals, Return Policies, and Contact Information</a></li>
+                <li><a data-toc-link="" href="#9-incorrect-shipping-configuration-or-inventory-availability">9. Incorrect Shipping Configuration or Inventory Availability</a></li>
+                <li><a data-toc-link="" href="#10-too-many-checkout-apps-and-unnecessary-customizations">10. Too Many Checkout Apps and Unnecessary Customizations</a></li>
+                <li><a data-toc-link="" href="#how-to-identify-shopify-checkout-problems-using-analytics">How to Identify Shopify Checkout Problems Using Analytics</a></li>
+                <li><a data-toc-link="" href="#shopify-checkout-optimization-checklist">Shopify Checkout Optimization Checklist</a></li>
+                <li><a data-toc-link="" href="#real-world-examples-of-shopify-checkout-optimization">Real-World Examples of Shopify Checkout Optimization</a></li>
+                <li><a data-toc-link="" href="#how-to-prioritize-shopify-checkout-improvements">How to Prioritize Shopify Checkout Improvements</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+              <ol data-toc-mobile></ol>
+            </details>
+            <img alt="Shopify checkout problems that could be costing you sales illustration with a checkout page, shopping cart and payment warnings" class="blog-inner-img" src="../uploads/shopify-checkout-problems.webp" width="1983" height="793" fetchpriority="high" decoding="async" />
+            <p>Your Shopify store attracts visitors, customers browse your products, and some even add items to their carts. However, when it's time to complete the purchase, a surprising number leave without placing an order.</p>
+            <p>The problem might not be your products, pricing, or marketing. It could be your checkout experience.</p>
+            <p>Shopify checkout problems can quietly cost ecommerce businesses sales through unexpected shipping charges, payment failures, complicated forms, missing delivery information, and technical errors.</p>
+            <p>Imagine spending thousands of dollars on Google Ads or Meta Ads to attract potential customers, only to lose them during the final steps of purchasing. Even small checkout issues can undermine the value of that marketing investment.</p>
+            <p>According to <a href="https://baymard.com/lists/cart-abandonment-rate" target="_blank" rel="noopener">Baymard Institute's 2026 cart abandonment research</a>, the average documented cart abandonment rate across its collected studies is approximately 70.22%.</p>
+            <p>Although not every abandoned cart represents a lost sale, the research identifies several avoidable checkout problems that discourage shoppers from completing purchases.</p>
+            <p>Fortunately, many of these issues can be addressed through better Shopify configuration, clearer communication, and targeted technical improvements.</p>
+            <p>In this article, we'll explore 10 common Shopify checkout problems, explain why they happen, and show you how to fix them to create a smoother purchasing experience.</p>
+            <h2 id="why-shopify-checkout-problems-matter-for-ecommerce-sales">Why Shopify Checkout Problems Matter for Ecommerce Sales</h2>
+            <img alt="Why Shopify checkout problems matter for ecommerce sales illustration" class="blog-inner-img" src="../uploads/why-shopify-checkout-problems-matter.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Getting customers to your Shopify store is only the beginning of the buying journey.</p>
+            <p>Before making a purchase, shoppers must feel comfortable with the total price, available payment methods, delivery terms, and checkout process.</p>
+            <p>If any of these elements creates confusion or frustration, customers may decide not to continue.</p>
+            <p>Baymard Institute's 2026 research identifies the following reasons for cart and checkout abandonment among shoppers who reported reasons other than simply browsing.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Reason for Abandonment</th>
+                    <th scope="col">Percentage</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Extra costs were too high</td>
+                    <td>40%</td>
+                  </tr>
+                  <tr>
+                    <td>Delivery was too slow</td>
+                    <td>20%</td>
+                  </tr>
+                  <tr>
+                    <td>Didn't trust the site with credit card information</td>
+                    <td>19%</td>
+                  </tr>
+                  <tr>
+                    <td>Required account creation</td>
+                    <td>18%</td>
+                  </tr>
+                  <tr>
+                    <td>Checkout was too long or complicated</td>
+                    <td>17%</td>
+                  </tr>
+                  <tr>
+                    <td>Website errors or crashes</td>
+                    <td>17%</td>
+                  </tr>
+                  <tr>
+                    <td>Unsatisfactory returns policy</td>
+                    <td>13%</td>
+                  </tr>
+                  <tr>
+                    <td>Couldn't calculate total order cost upfront</td>
+                    <td>12%</td>
+                  </tr>
+                  <tr>
+                    <td>Credit card was declined</td>
+                    <td>10%</td>
+                  </tr>
+                  <tr>
+                    <td>Insufficient payment methods</td>
+                    <td>9%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Source: <a href="https://baymard.com/lists/cart-abandonment-rate" target="_blank" rel="noopener">Baymard Institute, Cart Abandonment Research (2026)</a>.</p>
+            <p>These percentages describe reasons reported in consumer research. They should not be interpreted as the individual abandonment rates of Shopify stores or added together.</p>
+            <p>Nevertheless, they demonstrate that checkout issues involve more than technical performance alone.</p>
+            <p>Price transparency, convenience, payment reliability, and customer confidence all matter.</p>
+            <h3 id="the-difference-between-cart-abandonment-and-checkout-abandonment">The Difference Between Cart Abandonment and Checkout Abandonment</h3>
+            <p>Cart abandonment occurs when a shopper adds products to a cart but does not complete a purchase.</p>
+            <p>Checkout abandonment refers more specifically to shoppers who begin checkout but do not finish the order.</p>
+            <p>These measurements help businesses investigate different problems.</p>
+            <p>For example, customers may abandon carts because they are comparing products or saving items for later.</p>
+            <p>However, a shopper who has already entered shipping information and selected a payment method has progressed much further into the purchasing process.</p>
+            <p>When drop-off increases at this stage, checkout configuration and usability deserve closer attention.</p>
+            <h2 id="quick-comparison-10-shopify-checkout-problems-and-their-solutions">Quick Comparison: 10 Shopify Checkout Problems and Their Solutions</h2>
+            <img alt="Quick comparison of 10 Shopify checkout problems and their solutions illustration" class="blog-inner-img" src="../uploads/shopify-checkout-problems-quick-comparison.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Checkout Problem</th>
+                    <th scope="col">Potential Impact</th>
+                    <th scope="col">Recommended Fix</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1. Unexpected shipping costs</td>
+                    <td>Customers reconsider the final price</td>
+                    <td>Show shipping information earlier</td>
+                  </tr>
+                  <tr>
+                    <td>2. Unclear delivery estimates</td>
+                    <td>Shoppers lose confidence in delivery timing</td>
+                    <td>Provide realistic delivery options</td>
+                  </tr>
+                  <tr>
+                    <td>3. Mandatory account sign-in</td>
+                    <td>Extra friction for new customers</td>
+                    <td>Allow guest checkout where appropriate</td>
+                  </tr>
+                  <tr>
+                    <td>4. Payment method or gateway failures</td>
+                    <td>Customers cannot complete payment</td>
+                    <td>Test payment providers and alternatives</td>
+                  </tr>
+                  <tr>
+                    <td>5. Complicated forms</td>
+                    <td>More effort and input errors</td>
+                    <td>Reduce unnecessary required fields</td>
+                  </tr>
+                  <tr>
+                    <td>6. Invalid discount codes</td>
+                    <td>Frustration and pricing confusion</td>
+                    <td>Audit discount rules and campaigns</td>
+                  </tr>
+                  <tr>
+                    <td>7. Poor mobile checkout</td>
+                    <td>Difficult navigation and payment</td>
+                    <td>Test mobile buying journeys</td>
+                  </tr>
+                  <tr>
+                    <td>8. Missing trust information</td>
+                    <td>Customers hesitate to purchase</td>
+                    <td>Display accurate policies and contact details</td>
+                  </tr>
+                  <tr>
+                    <td>9. Shipping or inventory errors</td>
+                    <td>Checkout becomes unavailable</td>
+                    <td>Correct fulfillment and shipping settings</td>
+                  </tr>
+                  <tr>
+                    <td>10. Excessive checkout customizations</td>
+                    <td>Conflicting or slow checkout features</td>
+                    <td>Audit extensions and integrations</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Let's examine each issue in detail.</p>
+            <h2 id="1-unexpected-shipping-costs-and-additional-fees">1. Unexpected Shipping Costs and Additional Fees</h2>
+            <p>One of the most frustrating checkout experiences occurs when customers discover that their total payment is significantly higher than expected.</p>
+            <p>Imagine a customer selecting a product priced at $50.</p>
+            <p>They add it to the cart, begin checkout, and discover an additional $15 shipping charge.</p>
+            <p>The total is now $65, excluding any other applicable charges.</p>
+            <p>Although the original product price seemed reasonable, the final amount may no longer match the customer's budget.</p>
+            <p>This type of surprise can contribute to Shopify checkout abandonment.</p>
+            <h3 id="why-unexpected-costs-cause-checkout-abandonment">Why Unexpected Costs Cause Checkout Abandonment</h3>
+            <p>Customers usually form an expectation about how much they will spend before reaching checkout.</p>
+            <p>Additional shipping charges, taxes, duties, or handling fees can change that expectation.</p>
+            <p>The problem is particularly noticeable when a business promotes attractive product prices but provides little information about shipping until the final purchase stage.</p>
+            <p>For international customers, import duties and other destination-specific charges may create additional uncertainty.</p>
+            <h3 id="how-to-fix-unexpected-checkout-charges">How to Fix Unexpected Checkout Charges</h3>
+            <p>Start by reviewing the complete purchase journey.</p>
+            <p>Provide clear shipping information on relevant product pages or the cart.</p>
+            <p>If you offer free shipping above a minimum order value, explain the conditions accurately.</p>
+            <p>For example, a store could display a message stating that free standard shipping is available for qualifying domestic orders above $75.</p>
+            <p>However, ensure that the message matches your actual checkout settings.</p>
+            <p>In Shopify, shipping configurations are managed through Settings &gt; Shipping and delivery, with the available interface depending on your store's configuration.</p>
+            <p>Review your shipping zones, rate conditions, fulfillment locations, and any applicable market-specific options.</p>
+            <p>Shopify's <a href="https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates" target="_blank" rel="noopener">shipping rates documentation</a> explains how rates are calculated and displayed during checkout.</p>
+            <h4 id="shopify-checkout-optimization-tip">Shopify Checkout Optimization Tip</h4>
+            <p>Test shipping charges using multiple cart values, product combinations, and destinations.</p>
+            <p>A free-shipping message should never promise a benefit that the customer cannot actually receive.</p>
+            <p>For international storefronts, communicate how duties and taxes will be handled rather than allowing customers to discover unexpected obligations after purchasing.</p>
+            <h2 id="2-unclear-or-slow-delivery-options">2. Unclear or Slow Delivery Options</h2>
+            <p>Customers increasingly expect accurate information about when their orders will arrive.</p>
+            <p>A shopper purchasing a birthday gift, replacement item, or time-sensitive product may have a specific delivery deadline.</p>
+            <p>If your Shopify checkout provides vague delivery information, customers may hesitate.</p>
+            <p>For example, "Standard Shipping" does not necessarily tell the customer whether delivery will take three days or two weeks.</p>
+            <p>Similarly, a delivery estimate that appears only after entering an address may come too late to influence the customer's initial decision.</p>
+            <h3 id="how-delivery-uncertainty-affects-sales">How Delivery Uncertainty Affects Sales</h3>
+            <p>Delivery speed influences purchasing decisions.</p>
+            <p>However, transparency is also important.</p>
+            <p>A customer may accept a longer delivery time if the estimate is clear and reliable.</p>
+            <p>Conversely, a store that promises extremely fast delivery but regularly misses its estimates can damage customer trust.</p>
+            <p>For ecommerce businesses shipping internationally, delivery times may also depend on customs processing, fulfillment location, and carrier availability.</p>
+            <h3 id="how-to-improve-shopify-delivery-information">How to Improve Shopify Delivery Information</h3>
+            <p>Begin by defining realistic processing and transit times.</p>
+            <p>Then communicate appropriate delivery expectations before customers reach the final payment step.</p>
+            <p>Where supported, configure shipping transit times and delivery date information in Shopify.</p>
+            <p>Consider providing:</p>
+            <ul>
+              <li>Standard and express delivery options.</li>
+              <li>Estimated delivery windows.</li>
+              <li>Order processing information.</li>
+              <li>Regional shipping restrictions.</li>
+              <li>Clear explanations for international shipping.</li>
+            </ul>
+            <p>Use <a href="https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates" target="_blank" rel="noopener">Shopify's shipping and delivery settings</a> to configure available rates and relevant delivery information.</p>
+            <p>Importantly, carrier transit times do not always include the time your business needs to prepare an order.</p>
+            <h3 id="what-should-you-test">What Should You Test?</h3>
+            <p>Try purchasing from different regions your business serves.</p>
+            <p>Check whether the available delivery methods are understandable and accurately priced.</p>
+            <p>If you advertise two-day delivery, confirm that the complete fulfillment process supports that promise.</p>
+            <p>Clear delivery information can reduce uncertainty and help customers make informed purchasing decisions.</p>
+            <h2 id="3-forcing-customers-to-sign-in-before-checkout">3. Forcing Customers to Sign In Before Checkout</h2>
+            <p>Requiring account sign-in before purchasing can introduce unnecessary friction for first-time shoppers.</p>
+            <p>Some customers want to create an account, save their preferences, and manage future purchases.</p>
+            <p>Others simply want to purchase a product without going through an additional authentication process.</p>
+            <p>If your Shopify store requires sign-in, customers must complete that step before proceeding.</p>
+            <p>This can interrupt the purchasing journey.</p>
+            <h3 id="why-mandatory-sign-in-can-reduce-conversions">Why Mandatory Sign-In Can Reduce Conversions</h3>
+            <p>A customer may be comfortable sharing their email and delivery information to complete an order but unwilling to create or access an account.</p>
+            <p>Even a passwordless sign-in process involves additional interaction.</p>
+            <p>Furthermore, customers who encounter difficulties receiving verification codes may abandon the purchase entirely.</p>
+            <p>For many direct-to-consumer stores, guest checkout can create a more convenient first-purchase experience.</p>
+            <h3 id="how-to-allow-guest-checkout-on-shopify">How to Allow Guest Checkout on Shopify</h3>
+            <p>Shopify allows merchants to configure whether customers must sign in before checkout.</p>
+            <p>To review the setting:</p>
+            <ol>
+              <li>Open Shopify Admin.</li>
+              <li>Navigate to Settings &gt; Checkout.</li>
+              <li>Find the Customer contact method section.</li>
+              <li>Review the option requiring account sign-in before checkout.</li>
+              <li>Disable mandatory sign-in if guest checkout is appropriate for your business.</li>
+              <li>Save your changes and test the buying journey.</li>
+            </ol>
+            <p>Shopify's <a href="https://help.shopify.com/en/manual/checkout-settings/checkout-form-options" target="_blank" rel="noopener">checkout form options documentation</a> explains this setting.</p>
+            <p>Additionally, requiring sign-in can prevent certain accelerated checkout buttons from appearing in the online store cart.</p>
+            <p>Therefore, merchants should evaluate both account requirements and express payment availability.</p>
+            <h4 id="when-should-account-sign-in-be-required">When Should Account Sign-In Be Required?</h4>
+            <p>Some B2B, wholesale, or restricted-access businesses have legitimate reasons to require authentication.</p>
+            <p>The correct approach depends on the business model.</p>
+            <p>For many consumer ecommerce stores, allowing customers to purchase without mandatory sign-in can remove an unnecessary step.</p>
+            <h2 id="4-missing-payment-methods-or-failed-payments">4. Missing Payment Methods or Failed Payments</h2>
+            <p>Payment-related Shopify checkout problems can directly prevent customers from completing orders.</p>
+            <p>For example, a customer reaches the payment stage but cannot find a suitable payment method.</p>
+            <p>Another enters card information and receives a payment decline.</p>
+            <p>In some cases, a payment gateway may return the shopper to the payment page without clearly explaining what happened.</p>
+            <p>These experiences create frustration precisely when the customer is ready to purchase.</p>
+            <h3 id="common-shopify-payment-problems">Common Shopify Payment Problems</h3>
+            <p>Payment issues can involve:</p>
+            <ul>
+              <li>Unsupported customer payment methods.</li>
+              <li>Incorrect payment gateway configuration.</li>
+              <li>Restrictions on the payment provider account.</li>
+              <li>Card declines or authentication failures.</li>
+              <li>Failed external payment redirects.</li>
+              <li>Expired checkout sessions.</li>
+              <li>Network errors.</li>
+              <li>Store-level payment configuration problems.</li>
+            </ul>
+            <p>Not every declined payment is caused by Shopify.</p>
+            <p>A customer's bank or payment provider may reject a transaction for legitimate security or authorization reasons.</p>
+            <h3 id="how-to-fix-shopify-payment-failures">How to Fix Shopify Payment Failures</h3>
+            <p>Start by opening Shopify Admin &gt; Settings &gt; Payments.</p>
+            <p>Check that your intended payment providers are active and properly configured.</p>
+            <p>Next, review the payment methods actually available to customers in your target markets.</p>
+            <p>Depending on merchant country, payment provider eligibility, and customer location, relevant options may include cards, digital wallets, or local payment methods.</p>
+            <p>For example, an Indian ecommerce store may need to evaluate support for UPI and other locally preferred methods through an eligible payment provider.</p>
+            <p>An international brand may need different payment options for customers in the United States or Europe.</p>
+            <h3 id="troubleshooting-failed-payments">Troubleshooting Failed Payments</h3>
+            <p>If customers report an error, check Shopify's abandoned checkout timeline for available payment-attempt information.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/checkout-settings/troubleshooting-checkout-payments" target="_blank" rel="noopener">Shopify's checkout payment troubleshooting guide</a>, merchants should investigate whether failures relate to the customer, payment provider, or store configuration.</p>
+            <p>If all payments fail, verify the primary gateway, test-mode settings, account status, and relevant service incidents.</p>
+            <p>If only one method fails, investigate that provider.</p>
+            <p>For offsite gateways, confirm that the payment confirmation and return process work correctly.</p>
+            <h4 id="should-you-enable-shop-pay">Should You Enable Shop Pay?</h4>
+            <p><a href="https://help.shopify.com/en/manual/payments/shop-pay" target="_blank" rel="noopener">Shop Pay</a> can reduce repeated data entry for eligible customers by using saved payment and delivery information.</p>
+            <p>However, Shop Pay availability depends on merchant eligibility and Shopify Payments requirements.</p>
+            <p>Businesses operating in unsupported countries should use the payment solutions available to their markets rather than assuming Shop Pay can always be activated.</p>
+            <h2 id="5-asking-customers-to-complete-too-many-checkout-fields">5. Asking Customers to Complete Too Many Checkout Fields</h2>
+            <p>A lengthy checkout form can make a simple purchase feel unnecessarily complicated.</p>
+            <p>Customers may be asked for information they do not understand, do not have available, or do not believe should be necessary.</p>
+            <p>This is especially frustrating on mobile devices.</p>
+            <p>For example, requiring an apartment number from someone who lives in a house may prevent them from progressing.</p>
+            <p>Similarly, asking for a phone number when it is not required for the order can introduce extra effort.</p>
+            <h3 id="how-form-complexity-hurts-the-shopping-experience">How Form Complexity Hurts the Shopping Experience</h3>
+            <img alt="How checkout form complexity hurts the shopping experience illustration with a long Shopify checkout form" class="blog-inner-img" src="../uploads/shopify-checkout-form-complexity.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Every additional required field increases the amount of information a customer must provide.</p>
+            <p>Complicated forms also create more opportunities for typing mistakes.</p>
+            <p>For mobile shoppers, repeatedly switching between keyboard types and correcting address information can be inconvenient.</p>
+            <p>Benjamin Sehl, cofounder of apparel brand Kotn, described this challenge in a statement featured in <a href="https://www.shopify.com/enterprise/blog/site-performance-page-speed-ecommerce" target="_blank" rel="noopener">Shopify's website performance guidance</a>:</p>
+            <blockquote class="ar-quote">
+              <p>"if they have to fill out a form, we’ve lost them"</p>
+            </blockquote>
+            <p>The statement illustrates why reducing unnecessary input matters to mobile-first shopping experiences.</p>
+            <h3 id="how-to-simplify-shopify-checkout-forms">How to Simplify Shopify Checkout Forms</h3>
+            <p>Shopify allows certain checkout fields to be configured as required, optional, or omitted.</p>
+            <p>Review the customer information settings under Settings &gt; Checkout.</p>
+            <p>Consider whether optional fields are necessary for your business.</p>
+            <p>For example, an apartment or unit field does not need to be required for every customer.</p>
+            <p>However, some information may be essential for delivery, tax compliance, or payment processing.</p>
+            <p>Do not remove required information merely to shorten the form.</p>
+            <h3 id="use-address-autocompletion-where-available">Use Address Autocompletion Where Available</h3>
+            <p>Shopify provides address autocompletion for supported countries, including India, the United States, the United Kingdom, Canada, and several other markets.</p>
+            <p>This feature can help customers enter addresses more efficiently.</p>
+            <p>You can review its configuration through Shopify's checkout and accounts editor.</p>
+            <p>For additional details, refer to <a href="https://help.shopify.com/en/manual/checkout-settings/address-collection-preferences" target="_blank" rel="noopener">Shopify's address collection preferences</a>.</p>
+            <p>The objective is to collect accurate information with as little unnecessary effort as possible.</p>
+            <h2 id="6-discount-codes-that-dont-work-at-checkout">6. Discount Codes That Don't Work at Checkout</h2>
+            <p>Promotional discounts can attract customers and encourage purchases.</p>
+            <p>However, an invalid or unexpected discount result can quickly create frustration.</p>
+            <p>Imagine a customer clicking an advertisement offering 15% off.</p>
+            <p>They visit your Shopify store, add qualifying-looking products, and enter the promotional code.</p>
+            <p>Instead of receiving the advertised discount, they encounter an error.</p>
+            <p>The customer may feel misled or decide to leave.</p>
+            <h3 id="why-shopify-discount-codes-fail">Why Shopify Discount Codes Fail</h3>
+            <p>Discount errors may occur because:</p>
+            <ul>
+              <li>The promotion has expired.</li>
+              <li>The code is not yet active.</li>
+              <li>The customer's cart does not meet the minimum value.</li>
+              <li>Certain products are excluded.</li>
+              <li>The customer has reached a usage limit.</li>
+              <li>The promotion applies only to selected customers.</li>
+              <li>Multiple discounts are not compatible.</li>
+              <li>A third-party discount application affects eligibility.</li>
+            </ul>
+            <p>According to <a href="https://help.shopify.com/en/manual/discounts/discount-combinations" target="_blank" rel="noopener">Shopify's discount combination documentation</a>, discounts can have specific combination rules and eligibility limitations.</p>
+            <p>Therefore, merchants should not assume that every automatic promotion can be combined with every discount code.</p>
+            <h3 id="how-to-fix-shopify-discount-problems">How to Fix Shopify Discount Problems</h3>
+            <p>Before launching a promotion, test the exact customer experience.</p>
+            <p>Create a cart containing eligible products and apply the code.</p>
+            <p>Then repeat the test with excluded products, different cart values, and other active promotions.</p>
+            <p>Confirm that the discount works under the intended conditions.</p>
+            <p>Also review the start and end dates.</p>
+            <p>If a discount is advertised through email, social media, or paid advertising, ensure the message clearly explains relevant limitations.</p>
+            <h4 id="avoid-confusing-discount-messages">Avoid Confusing Discount Messages</h4>
+            <p>Do not advertise a discount as storewide if important categories are excluded.</p>
+            <p>Similarly, avoid creating the impression that customers can combine promotions when the checkout configuration prevents it.</p>
+            <p>Accurate promotional messaging helps maintain trust throughout the buying journey.</p>
+            <h2 id="7-a-poor-mobile-checkout-experience">7. A Poor Mobile Checkout Experience</h2>
+            <p>Mobile shopping is a major part of modern ecommerce.</p>
+            <p>However, a Shopify store that looks attractive on desktop may still provide a frustrating mobile experience.</p>
+            <p>Customers may encounter buttons that are difficult to tap, unexpected scrolling, slow-loading elements, or distracting promotional overlays.</p>
+            <p>Some of these issues originate in the storefront before checkout, while others relate to checkout extensions, payment flows, or third-party integrations.</p>
+            <h3 id="common-mobile-checkout-problems">Common Mobile Checkout Problems</h3>
+            <p>Potential issues include:</p>
+            <ul>
+              <li>Slow-loading checkout extensions.</li>
+              <li>Payment controls that do not respond promptly.</li>
+              <li>Difficult-to-read information.</li>
+              <li>Unclear error messages.</li>
+              <li>Unnecessary interruptions.</li>
+              <li>Poorly implemented custom features.</li>
+              <li>Confusing transitions to external payment providers.</li>
+            </ul>
+            <p>For example, a shopper may successfully select a product on mobile but encounter difficulty completing a payment verification process.</p>
+            <h3 id="how-to-improve-mobile-shopify-checkout">How to Improve Mobile Shopify Checkout</h3>
+            <p>Test the complete purchasing journey on real mobile devices.</p>
+            <p>Do not evaluate only the homepage or product pages.</p>
+            <p>Start from a product page, add an item to the cart, enter checkout, provide delivery details, and complete a test payment.</p>
+            <p>Use different browsers and representative devices.</p>
+            <p>In addition, review important pages using <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener">Google PageSpeed Insights</a>.</p>
+            <p>For Shopify Plus merchants using checkout UI extensions, evaluate whether those extensions introduce unnecessary JavaScript or delays.</p>
+            <p>Shopify's <a href="https://shopify.dev/docs/storefronts/themes/best-practices/performance/optimize-checkout-extensions" target="_blank" rel="noopener">checkout extension performance documentation</a> explains how to investigate extension loading and responsiveness.</p>
+            <h3 id="consider-accelerated-checkout-options">Consider Accelerated Checkout Options</h3>
+            <p>Accelerated payment methods can make purchases more convenient for eligible customers.</p>
+            <p>Shopify supports options such as Shop Pay and other available express payment methods, depending on the merchant and payment provider.</p>
+            <p>However, faster checkout features should be tested rather than assumed to improve every business's conversion rate.</p>
+            <p>Different customer groups may prefer different payment experiences.</p>
+            <h2 id="8-missing-trust-signals-return-policies-and-contact-information">8. Missing Trust Signals, Return Policies, and Contact Information</h2>
+            <p>Customers are often cautious when purchasing from unfamiliar ecommerce stores.</p>
+            <p>Before entering payment information, they may want reassurance that the business is legitimate and that their order will be handled responsibly.</p>
+            <p>A website that provides little information about returns, delivery, or customer support can create uncertainty.</p>
+            <p>This is especially important for new D2C brands with limited customer recognition.</p>
+            <h3 id="why-trust-matters-during-checkout">Why Trust Matters During Checkout</h3>
+            <p>Customers want to know what happens if their order arrives damaged, a product does not fit, or they receive the wrong item.</p>
+            <p>If the return policy is difficult to find, they may hesitate.</p>
+            <p>Similarly, unclear contact information can make a store appear less accountable.</p>
+            <p>A well-designed Shopify checkout should give customers access to accurate policies without distracting them from completing the purchase.</p>
+            <h3 id="how-to-improve-customer-confidence">How to Improve Customer Confidence</h3>
+            <p>Make important business information easy to locate.</p>
+            <p>This includes:</p>
+            <ul>
+              <li>Return and refund policy.</li>
+              <li>Shipping policy.</li>
+              <li>Privacy policy.</li>
+              <li>Customer support contact information.</li>
+              <li>Accurate business information.</li>
+              <li>Relevant product reviews.</li>
+              <li>Secure, supported payment methods.</li>
+            </ul>
+            <p>Shopify allows merchants to configure store policies in Settings &gt; Policies.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/checkout-settings/refund-privacy-tos" target="_blank" rel="noopener">Shopify's store policy documentation</a>, policy links can appear within checkout and other supported storefront locations.</p>
+            <h3 id="avoid-misleading-trust-badges">Avoid Misleading Trust Badges</h3>
+            <p>Displaying a security badge does not automatically make a store more trustworthy.</p>
+            <p>Customers benefit more from genuine business transparency, functional payment systems, and clear policies.</p>
+            <p>Avoid displaying certifications, endorsements, or security claims that your business cannot verify.</p>
+            <p>For stores selling internationally, ensure policies accurately reflect the relevant markets and consumer requirements.</p>
+            <h2 id="9-incorrect-shipping-configuration-or-inventory-availability">9. Incorrect Shipping Configuration or Inventory Availability</h2>
+            <img alt="Incorrect Shopify shipping configuration or inventory availability illustration" class="blog-inner-img" src="../uploads/shopify-shipping-configuration-inventory.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Some Shopify checkout problems prevent purchases entirely.</p>
+            <p>For example, a customer enters a valid shipping address but receives a message that the order cannot be delivered.</p>
+            <p>Another shopper reaches checkout only to discover that the selected product is no longer available.</p>
+            <p>These situations are different from ordinary cart abandonment because the customer may be unable to complete the transaction.</p>
+            <h3 id="why-shopify-shipping-rates-may-not-appear">Why Shopify Shipping Rates May Not Appear</h3>
+            <p>Shopify calculates shipping options using several settings.</p>
+            <p>These can include product attributes, inventory locations, shipping zones, market configuration, carrier services, and shipping profiles.</p>
+            <p>An incorrect configuration can cause unexpected results.</p>
+            <p>For example, a merchant may create shipping rates for one country but forget to include a region where customers are trying to purchase.</p>
+            <p>Alternatively, a product may be assigned to a shipping profile without an applicable rate for the customer's address.</p>
+            <p>Shopify's <a href="https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates/troubleshooting" target="_blank" rel="noopener">shipping troubleshooting documentation</a> explains how these settings affect checkout eligibility.</p>
+            <h3 id="how-to-fix-missing-shipping-rates">How to Fix Missing Shipping Rates</h3>
+            <p>Review the following:</p>
+            <ul>
+              <li>Supported destination countries and regions.</li>
+              <li>Active Shopify markets.</li>
+              <li>Shipping zones and applicable rates.</li>
+              <li>Fulfillment locations.</li>
+              <li>Product shipping profiles.</li>
+              <li>Product weights and shipping requirements.</li>
+              <li>Carrier-calculated shipping settings.</li>
+              <li>Third-party fulfillment integrations.</li>
+            </ul>
+            <p>Also verify that physical products are configured as requiring shipping.</p>
+            <p>Shopify has been transitioning eligible stores toward shipping options managed by market, so the exact interface may vary by account.</p>
+            <h3 id="inventory-problems-at-checkout">Inventory Problems at Checkout</h3>
+            <p>Shopify checks inventory availability as customers progress through checkout.</p>
+            <p>However, inventory is not generally reserved merely because a shopper added an item to their cart.</p>
+            <p>As a result, a product may become unavailable before the customer completes payment.</p>
+            <p>This situation is especially relevant during high-demand launches or limited-stock promotions.</p>
+            <h4 id="how-to-reduce-inventory-related-checkout-failures">How to Reduce Inventory-Related Checkout Failures</h4>
+            <p>Maintain accurate stock information across fulfillment locations.</p>
+            <p>Test inventory synchronization when using external systems.</p>
+            <p>For popular product launches, review whether existing inventory and selling rules align with expected demand.</p>
+            <p>If an item becomes unavailable, offer clear messaging rather than leaving customers with an unexplained error.</p>
+            <h2 id="10-too-many-checkout-apps-and-unnecessary-customizations">10. Too Many Checkout Apps and Unnecessary Customizations</h2>
+            <p>Shopify apps provide useful ecommerce functionality.</p>
+            <p>However, installing multiple applications that modify checkout-related experiences can create complexity.</p>
+            <p>For example, a business might use separate tools for promotional messages, upselling, discounts, subscriptions, shipping, and order tracking.</p>
+            <p>Each application may solve a legitimate problem.</p>
+            <p>Nevertheless, some integrations may overlap or introduce unnecessary processing.</p>
+            <h3 id="how-checkout-apps-can-affect-performance">How Checkout Apps Can Affect Performance</h3>
+            <p>Certain applications add scripts, additional interfaces, or custom workflows.</p>
+            <p>If these integrations are poorly implemented, customers may experience delays or unexpected behavior.</p>
+            <p>Shopify's developer guidance notes that checkout UI extensions can introduce JavaScript processing overhead.</p>
+            <p>For Shopify Plus stores using checkout UI extensions, even extensions that are installed but not visibly assigned can consume loading resources.</p>
+            <p>Therefore, merchants should review their checkout extensions rather than assuming that unused features have no performance impact.</p>
+            <h3 id="how-to-audit-shopify-checkout-apps">How to Audit Shopify Checkout Apps</h3>
+            <p>First, review every application involved in the purchasing process.</p>
+            <p>Identify which features are essential and which overlap.</p>
+            <p>Next, examine the checkout and accounts editor to see which compatible extensions are configured.</p>
+            <p>Then test the checkout with representative customer scenarios.</p>
+            <p>For example, verify that subscriptions, discount applications, shipping rates, and payment methods work together.</p>
+            <p>If the store uses Shopify Plus, evaluate whether advanced extensions introduce unnecessary complexity.</p>
+            <h3 id="understand-shopify-checkout-customization-limits">Understand Shopify Checkout Customization Limits</h3>
+            <p>Not every checkout feature is available on every Shopify plan.</p>
+            <p>Standard checkout configuration and selected Thank you and Order status page customizations are available on supported plans.</p>
+            <p>However, apps that add custom interface elements to the information, shipping, and payment stages generally require Shopify Plus.</p>
+            <p>Shopify's <a href="https://help.shopify.com/en/manual/checkout-settings/customize-checkout-configurations" target="_blank" rel="noopener">checkout customization documentation</a> explains these differences.</p>
+            <p>Therefore, avoid solutions that rely on unsupported checkout modifications.</p>
+            <p>For businesses requiring complex functionality, professional <a href="https://basiltechsolutions.com/">Shopify development support from Basil Tech Solutions</a> can help assess the appropriate technical approach.</p>
+            <h2 id="how-to-identify-shopify-checkout-problems-using-analytics">How to Identify Shopify Checkout Problems Using Analytics</h2>
+            <p>Fixing checkout problems begins with identifying where customers are leaving.</p>
+            <p>Although customer feedback provides useful information, analytics can help reveal patterns.</p>
+            <h3 id="review-shopifys-conversion-funnel">Review Shopify's Conversion Funnel</h3>
+            <p>Shopify Analytics includes reporting fields covering sessions, cart additions, checkout activity, and completed checkouts.</p>
+            <p>Start by comparing the number of sessions that reach checkout with the number of sessions that complete it.</p>
+            <p>For example, if many sessions begin checkout but relatively few finish, investigate the final purchase journey.</p>
+            <p>However, remember that not every checkout abandonment is caused by a website problem.</p>
+            <p>Some shoppers are still comparing prices or evaluating their options.</p>
+            <h3 id="calculate-your-checkout-completion-rate">Calculate Your Checkout Completion Rate</h3>
+            <p>A simplified session-based checkout completion rate can be calculated as:</p>
+            <p>Checkout Completion Rate = (Sessions That Completed Checkout ÷ Sessions That Reached Checkout) × 100</p>
+            <p>Consider a hypothetical Shopify store with 1,000 sessions reaching checkout and 450 sessions completing a purchase.</p>
+            <p>Its checkout completion rate would be 45%.</p>
+            <p>This is an illustrative example, not an industry benchmark.</p>
+            <p>Use consistent data definitions and reporting periods when calculating the metric.</p>
+            <h3 id="investigate-changes-in-checkout-performance">Investigate Changes in Checkout Performance</h3>
+            <p>If completion rates decline suddenly, review recent changes.</p>
+            <p>Potential causes include:</p>
+            <ul>
+              <li>New shipping configurations.</li>
+              <li>Updated payment providers.</li>
+              <li>Recently installed applications.</li>
+              <li>Changes to account requirements.</li>
+              <li>Discount campaign launches.</li>
+              <li>Inventory synchronization problems.</li>
+              <li>Storefront or checkout customizations.</li>
+            </ul>
+            <p>Compare the timing of the decline with relevant technical and operational changes.</p>
+            <p>For additional insight, merchants can use GA4 ecommerce events such as begin_checkout and purchase.</p>
+            <p>However, GA4 and Shopify may report different figures because of measurement definitions, privacy settings, and event collection limitations.</p>
+            <p>Do not assume that discrepancies automatically indicate a broken checkout.</p>
+            <h2 id="shopify-checkout-optimization-checklist">Shopify Checkout Optimization Checklist</h2>
+            <p>Use this checklist when reviewing a store that receives traffic and cart activity but struggles to convert shoppers into customers.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Checkout Audit Item</th>
+                    <th scope="col">What to Check</th>
+                    <th scope="col">Priority</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Shipping Charges</td>
+                    <td>Accurate and transparent costs</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Payment Gateway</td>
+                    <td>Active, functional payment provider</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Payment Methods</td>
+                    <td>Relevant options for target markets</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Shipping Availability</td>
+                    <td>Rates available for supported locations</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Guest Checkout</td>
+                    <td>No unnecessary sign-in requirement</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Mobile Usability</td>
+                    <td>Forms and controls work on mobile</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Inventory</td>
+                    <td>Accurate product availability</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Discount Codes</td>
+                    <td>Valid offers and combination settings</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Delivery Estimates</td>
+                    <td>Clear and realistic information</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Store Policies</td>
+                    <td>Accessible and accurate terms</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Checkout Extensions</td>
+                    <td>Necessary and compatible applications</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Analytics</td>
+                    <td>Correct funnel and purchase tracking</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Post-Change Testing</td>
+                    <td>Representative test orders completed</td>
+                    <td>High</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 id="how-to-test-shopify-checkout-safely">How to Test Shopify Checkout Safely</h3>
+            <p>Shopify recommends placing test orders when setting up a store or changing payment settings.</p>
+            <p>Depending on your payment configuration, you may be able to use Shopify's test payment gateway or Shopify Payments test mode.</p>
+            <p>A complete test should verify payment processing, shipping charges, taxes, inventory behavior, and order notifications.</p>
+            <p>Follow <a href="https://help.shopify.com/en/manual/checkout-settings/test-orders" target="_blank" rel="noopener">Shopify's official test order instructions</a>.</p>
+            <p>Be aware that activating test mode can prevent customers from placing live orders while it remains enabled.</p>
+            <p>Therefore, plan testing carefully on active stores.</p>
+            <p>For complex changes, use a suitable development or staging approach wherever supported.</p>
+            <h2 id="real-world-examples-of-shopify-checkout-optimization">Real-World Examples of Shopify Checkout Optimization</h2>
+            <p>Understanding checkout problems becomes easier when considering how changes affect real shopping journeys.</p>
+            <h3 id="example-1-stellar-eats-and-a-simplified-checkout">Example 1: Stellar Eats and a Simplified Checkout</h3>
+            <p>Stellar Eats is a Canadian food brand that used Shopify to improve its ecommerce purchasing experience.</p>
+            <p>According to <a href="https://www.shopify.com/blog/checkout-process-optimization" target="_blank" rel="noopener">Shopify's July 2026 checkout optimization guide</a>, the company adopted Shopify's one-page checkout and recorded a reported 3.5% conversion improvement.</p>
+            <p>This example highlights the potential value of simplifying the final purchasing journey.</p>
+            <p>However, one-page checkout is not automatically superior for every business.</p>
+            <p>Shopify supports both one-page and three-page layouts, and the best configuration depends on usability and customer behavior.</p>
+            <p>The important lesson is to test purchasing experiences and evaluate actual results rather than assuming that one layout always performs better.</p>
+            <h3 id="example-2-a-fashion-store-with-unexpected-shipping-fees">Example 2: A Fashion Store With Unexpected Shipping Fees</h3>
+            <p>Consider a hypothetical fashion retailer selling internationally.</p>
+            <p>Customers regularly add products to their carts, but many abandon their purchases after viewing the final shipping charges.</p>
+            <p>A checkout audit reveals that the website displays product prices prominently but provides little shipping information before checkout.</p>
+            <p>The business could improve communication by adding accurate shipping explanations to product and cart pages.</p>
+            <p>It could also review whether its regional shipping configuration matches the expectations communicated in marketing campaigns.</p>
+            <p>The brand would then measure changes in checkout completion and customer feedback.</p>
+            <p>This is an illustrative scenario, not a verified client result.</p>
+            <h3 id="example-3-a-beauty-brand-with-payment-failures">Example 3: A Beauty Brand With Payment Failures</h3>
+            <p>Imagine a skincare retailer receiving strong traffic through Meta Ads.</p>
+            <p>The marketing team notices that customers are beginning checkout but not completing orders.</p>
+            <p>Investigation reveals repeated payment failures associated with a particular payment provider.</p>
+            <p>The merchant reviews its gateway settings and available provider logs, then tests supported alternative payment methods.</p>
+            <p>After correcting the technical issue, it monitors payment success and checkout completion.</p>
+            <p>In this scenario, improving checkout reliability is more important than increasing advertising spend.</p>
+            <h2 id="how-to-prioritize-shopify-checkout-improvements">How to Prioritize Shopify Checkout Improvements</h2>
+            <p>Not every Shopify store has the same problems.</p>
+            <p>A business with a broken payment gateway should not prioritize cosmetic design changes before restoring payment functionality.</p>
+            <p>Similarly, a store with functioning payments but unclear shipping fees may benefit more from improving pricing transparency.</p>
+            <h3 id="start-with-issues-that-prevent-orders">Start With Issues That Prevent Orders</h3>
+            <p>Prioritize payment failures, missing shipping rates, and inventory configuration problems.</p>
+            <p>These issues can prevent customers from purchasing even when they are ready.</p>
+            <h3 id="address-common-customer-friction">Address Common Customer Friction</h3>
+            <p>Next, review unnecessary account requirements, complicated forms, unclear delivery information, and discount errors.</p>
+            <p>These issues may not make checkout technically impossible, but they can discourage customers from continuing.</p>
+            <h3 id="improve-trust-and-convenience">Improve Trust and Convenience</h3>
+            <p>Finally, evaluate mobile usability, policies, supported payment options, and other features that influence customer confidence.</p>
+            <p>Consider whether accelerated checkout is appropriate for your market.</p>
+            <h3 id="measure-the-results">Measure the Results</h3>
+            <p>After each meaningful change, compare checkout performance with a suitable baseline.</p>
+            <p>Consider the impact of traffic quality, pricing, promotions, and seasonality.</p>
+            <p>An improvement in checkout completion should also be evaluated alongside revenue, refunds, and overall customer experience.</p>
+            <p>The objective is to solve specific problems rather than make changes simply because they are popular ecommerce recommendations.</p>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>Why is my Shopify checkout not working?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify checkout may fail because of payment gateway issues, unavailable shipping rates, incorrect inventory settings, or technical problems with integrations. Start by checking Shopify's service status, reviewing payment settings, and completing a test checkout. If customers report specific errors, examine the relevant abandoned checkout timeline.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>What are the most common Shopify checkout problems?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Common problems include unexpected shipping fees, slow delivery options, mandatory account sign-in, payment failures, complicated forms, invalid discount codes, mobile usability issues, unclear policies, unavailable shipping rates, and incompatible checkout applications. The most important issue for an individual store depends on its configuration and customer behavior.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How can I reduce Shopify checkout abandonment?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Start by reviewing checkout analytics and identifying where customers leave. Then prioritize payment reliability, transparent shipping costs, clear delivery information, and convenient account options. Test checkout on mobile devices and verify that promotional codes work. Measure results before assuming that an improvement has increased conversions.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can I customize Shopify checkout without Shopify Plus?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Supported Shopify plans provide standard checkout configuration and branding options, along with eligible extensions for certain post-purchase pages. However, advanced checkout UI extensions affecting the information, shipping, and payment steps generally require Shopify Plus. Always verify the availability of specific customization features before planning development.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Does Shop Pay increase Shopify conversions?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shop Pay can simplify purchasing for eligible customers by using saved contact, shipping, and payment information. This may reduce checkout friction. However, conversion improvements depend on customer eligibility, payment preferences, and store configuration. Shop Pay is not available to every merchant, so confirm eligibility before enabling it.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Why are shipping rates not showing in Shopify checkout?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Missing shipping rates can result from incorrect shipping zones, fulfillment locations, product weights, market settings, shipping profiles, or carrier configurations. Verify that the destination is supported and that applicable rates exist for the products in the customer's cart. Test with a new checkout after making changes.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How do I fix Shopify payment failed errors?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Review the abandoned checkout timeline and identify the payment error. Confirm that your gateway is active and not incorrectly left in test mode. If one payment method fails, investigate that provider. If all methods fail, check store-level settings and service incidents. Contact the payment provider or Shopify Support when necessary.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Is one-page checkout better than three-page checkout?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Not necessarily. Shopify supports both layouts. One-page checkout displays contact, shipping, and payment information together, while three-page checkout separates these stages. Each approach can work effectively depending on the customer experience. Test your configuration and evaluate checkout completion rather than assuming a universal winner.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can Shopify checkout apps slow down my store?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Certain checkout extensions and integrations introduce JavaScript processing and additional functionality. The performance impact depends on implementation. Shopify Plus merchants using checkout UI extensions should review unnecessary or poorly performing extensions and measure the effect of any changes.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How do I test Shopify checkout before launching?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Use Shopify's supported test payment tools where appropriate. Verify product availability, discount codes, shipping options, taxes, payment processing, and order notifications. Repeat testing on mobile devices and with relevant customer scenarios. Make sure test mode is disabled before resuming live sales.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-product-pages-views-no-add-to-carts">
+                <span class="post-title">Shopify Product Pages Get Views but No Add to Carts? Here&#39;s What to Fix</span>
+                <span aria-hidden="true" class="post-img"><img alt="Shopify product page getting views but no add to carts illustration with a product page and empty cart" loading="lazy"
+                    src="../uploads/shopify-product-pages-views-no-add-to-carts.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-traffic-but-no-sales">
+                <span class="post-title">Your Shopify Store Gets Traffic but No Sales</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/shopify-traffic-outer-new.png" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <?php include __DIR__ . '/../partials/contact-form.php'; ?>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <?php include __DIR__ . '/../partials/footer.php'; ?>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <?php include __DIR__ . '/../partials/contact-launcher.php'; ?>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <?php include __DIR__ . '/../partials/popup.php'; ?>
+</body>
+
+</html>

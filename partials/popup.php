@@ -12,7 +12,7 @@
       <ul class="project-modal__points">
         <li>250+ Shopify stores delivered</li>
         <li>Strategy, design &amp; development in one team</li>
-        <li>Migrations that keep your SEO</li>
+        <li>SEO-conscious Shopify migrations</li>
       </ul>
       <div class="project-modal__contact">
         <a href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>

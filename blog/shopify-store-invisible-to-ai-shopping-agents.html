@@ -1,0 +1,996 @@
+<?php $current = ['nav:/blog/']; require __DIR__ . '/../partials/_init.php'; ?>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNJPP9F7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Shopify Store Invisible to AI Shopping Agents?</title>
+  <meta
+    content="Is your Shopify store invisible to AI shopping agents? Learn how to improve product data, AI discoverability, structured data, and agentic commerce readiness."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/shopify-store-invisible-to-ai-shopping-agents" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="Is Your Shopify Store Built for Humans but Invisible to AI Shopping Agents?" property="og:title" />
+  <meta
+    content="Is your Shopify store invisible to AI shopping agents? Learn how to improve product data, AI discoverability, structured data, and agentic commerce readiness."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/shopify-store-invisible-to-ai-shopping-agents" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/shopify-store-invisible-to-ai-shopping-agents.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=12.0" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=32"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is Your Shopify Store Built for Humans but Invisible to AI Shopping Agents?", "description": "Is your Shopify store invisible to AI shopping agents? Learn how to improve product data, AI discoverability, structured data, and agentic commerce readiness.", "image": "https://basiltechsolutions.com/uploads/shopify-store-invisible-to-ai-shopping-agents.jpg", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "mainEntityOfPage": "https://basiltechsolutions.com/blog/shopify-store-invisible-to-ai-shopping-agents", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Is Your Shopify Store Built for Humans but Invisible to AI Shopping Agents?", "item": "https://basiltechsolutions.com/blog/shopify-store-invisible-to-ai-shopping-agents"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can AI shopping agents find products from my Shopify store?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Eligible Shopify products can be discovered through supported AI shopping channels using Shopify Catalog, Google Merchant Center and other available discovery methods. However, individual products must meet relevant eligibility requirements. Being eligible does not guarantee appearance in every AI recommendation."}}, {"@type": "Question", "name": "Why isn't my Shopify store appearing in ChatGPT shopping results?", "acceptedAnswer": {"@type": "Answer", "text": "Possible reasons include incomplete product information, Shopify Catalog eligibility restrictions, unavailable products, channel requirements or a mismatch with the customer's search. Even eligible products may not be selected. Start by reviewing your Agentic settings, product data and Shopify Catalog status."}}, {"@type": "Question", "name": "Do Shopify merchants need a separate AI shopping app?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. Shopify already provides Agentic Storefronts and Catalog functionality for eligible merchants. Depending on the channel, additional configuration may involve product feeds or sales channel integrations. Advanced custom shopping experiences may require development, but merchants should verify their existing capabilities first."}}, {"@type": "Question", "name": "What is Shopify Agentic Commerce?", "acceptedAnswer": {"@type": "Answer", "text": "Agentic commerce refers to shopping experiences where AI systems help customers discover, compare and potentially purchase products using supported commerce tools. Shopify provides catalog and checkout infrastructure for participating AI channels. The specific actions available depend on the platform, customer permissions and merchant eligibility."}}, {"@type": "Question", "name": "How do I optimize Shopify product pages for AI search?", "acceptedAnswer": {"@type": "Answer", "text": "Use descriptive product titles, accurate specifications, clear variant information and useful product descriptions. Maintain current prices and availability. Also, review product structured data, catalog eligibility, store policies and search accessibility. These improvements can support discoverability but do not guarantee rankings."}}, {"@type": "Question", "name": "Does Shopify automatically send products to ChatGPT?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify Catalog makes eligible products available to supported AI channels, including ChatGPT. Individual merchants generally do not need to build a separate product feed solely for this integration. However, eligibility, channel configuration and merchant requirements still apply."}}, {"@type": "Question", "name": "Is Shopify structured data important for AI shopping?", "acceptedAnswer": {"@type": "Answer", "text": "Structured data helps search engines interpret product information and can support certain shopping search features. However, Shopify Catalog and other AI channels may obtain structured information through separate integrations. Product schema is useful, but it is not a universal requirement for every AI shopping platform."}}, {"@type": "Question", "name": "Can AI shopping agents complete Shopify purchases?", "acceptedAnswer": {"@type": "Answer", "text": "Some supported AI shopping experiences can facilitate purchases through agentic commerce tools or connected Shopify checkout functionality. Others direct customers to the merchant's website. Availability depends on the channel, country, product eligibility and checkout configuration."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <?php include __DIR__ . '/../partials/header.php'; ?>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">SEO &amp; AI</span></nav>
+          <span class="ar-hero__cat">SEO &amp; AI</span>
+          <h1 class="ar-hero__title" id="ar-title">Is Your Shopify Store Built for Humans but Invisible to AI Shopping Agents?</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time datetime="2026-12-04">4 Dec 2026</time><span aria-hidden="true">·</span><span data-read-time>22 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#why-a-beautiful-shopify-store-may-be-difficult-for-ai-agents-to-discover">Why a Beautiful Shopify Store May Be Difficult for AI Agents to Discover</a></li>
+                <li><a data-toc-link="" href="#how-ai-shopping-agents-find-shopify-products">How AI Shopping Agents Find Shopify Products</a></li>
+                <li><a data-toc-link="" href="#human-friendly-shopify-store-vs-ai-ready-shopify-store">Human-Friendly Shopify Store vs. AI-Ready Shopify Store</a></li>
+                <li><a data-toc-link="" href="#10-reasons-your-shopify-store-may-be-invisible-to-ai-shopping-agents">10 Reasons Your Shopify Store May Be Invisible to AI Shopping Agents</a></li>
+                <li><a data-toc-link="" href="#how-shopify-agentic-storefronts-work-in-2026">How Shopify Agentic Storefronts Work in 2026</a></li>
+                <li><a data-toc-link="" href="#shopify-ai-shopping-visibility-audit-a-practical-checklist">Shopify AI Shopping Visibility Audit: A Practical Checklist</a></li>
+                <li><a data-toc-link="" href="#real-world-examples-what-ai-ready-product-information-looks-like">Real-World Examples: What AI-Ready Product Information Looks Like</a></li>
+                <li><a data-toc-link="" href="#how-to-measure-shopify-ai-shopping-visibility-and-sales">How to Measure Shopify AI Shopping Visibility and Sales</a></li>
+                <li><a data-toc-link="" href="#a-practical-30-day-shopify-ai-shopping-readiness-plan">A Practical 30-Day Shopify AI Shopping Readiness Plan</a></li>
+                <li><a data-toc-link="" href="#common-shopify-ai-optimization-mistakes-to-avoid">Common Shopify AI Optimization Mistakes to Avoid</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+              <ol data-toc-mobile></ol>
+            </details>
+            <img alt="Shopify store visible to human shoppers but not discoverable by AI shopping agents illustration with a laptop storefront and an AI robot holding a magnifying glass" class="blog-inner-img" src="../uploads/shopify-store-invisible-to-ai-shopping-agents.webp" width="1983" height="793" fetchpriority="high" decoding="async" />
+            <p>Your Shopify store looks beautiful. Product images are professional, navigation is simple and the checkout experience is designed to help customers purchase with confidence. However, there's a new type of shopper your website may not be reaching effectively: AI shopping agents.</p>
+            <p>Instead of browsing multiple websites, customers can now ask ChatGPT, Google Gemini and other AI assistants to find products that match their requirements. These systems can compare prices, specifications, availability and other product details before recommending suitable options. Consequently, a Shopify store with incomplete or unclear product data may miss relevant discovery opportunities, even when its design is excellent.</p>
+            <p>According to <a href="https://www.shopify.com/blog/agentic-shopping" target="_blank" rel="noopener">Shopify's November 2026 agentic commerce research</a>, visits to Shopify stores from AI chatbots increased 197% year over year in Q2 2026. However, becoming visible to AI shopping agents requires more than an attractive storefront. Product eligibility, accurate data, accessible information and properly configured sales channels all matter.</p>
+            <p>In this guide, we'll explore why some Shopify products fail to appear in AI shopping experiences, how AI agents discover ecommerce products and what businesses can do to improve their visibility without sacrificing the human shopping experience.</p>
+            <h2 id="why-a-beautiful-shopify-store-may-be-difficult-for-ai-agents-to-discover">Why a Beautiful Shopify Store May Be Difficult for AI Agents to Discover</h2>
+            <p>Traditional ecommerce design focuses primarily on how human visitors interact with a website.</p>
+            <p>Businesses invest in attractive banners, high-quality photography, animations, product carousels and carefully designed navigation menus.</p>
+            <p>These elements can create an excellent shopping experience.</p>
+            <p>However, AI shopping systems also need accurate, accessible information that helps them understand what products are available and whether those products match a customer's requirements.</p>
+            <p>For example, imagine two Shopify stores selling waterproof backpacks.</p>
+            <p>The first store has beautiful product photographs and a product named "Adventure Pro."</p>
+            <p>The second describes its product as "30L Waterproof Travel Backpack with Laptop Compartment and Adjustable Shoulder Straps."</p>
+            <p>Both stores might sell excellent backpacks.</p>
+            <p>However, the second title provides more explicit information about the product type, capacity, features and intended use.</p>
+            <p>If a customer asks an AI assistant to find a waterproof travel backpack with laptop storage, those details can help the system evaluate the product.</p>
+            <p>Nevertheless, AI systems can also use images, external information and other sources. A descriptive title is useful, but it does not guarantee inclusion in recommendations.</p>
+            <h3 id="ai-shopping-introduces-a-new-discovery-challenge">AI Shopping Introduces a New Discovery Challenge</h3>
+            <p>Traditional ecommerce discovery often begins with a search query or social media advertisement.</p>
+            <p>Customers visit a website and evaluate products themselves.</p>
+            <p>In AI-assisted shopping, an assistant may perform part of that evaluation before the customer visits the store.</p>
+            <p>For example, someone might ask:</p>
+            <blockquote class="ar-quote">
+              <p>"Find a lightweight waterproof backpack under $100 with a laptop compartment and delivery to New York."</p>
+            </blockquote>
+            <p>The AI shopping system may search available product catalogs, feeds, APIs and indexed pages.</p>
+            <p>It can then compare products against the customer's requirements.</p>
+            <p>If your store provides insufficient product information, the system may have less evidence that your item is relevant.</p>
+            <p>Therefore, Shopify merchants should think about both human usability and machine-readable product information.</p>
+            <h3 id="invisible-does-not-always-mean-unindexed">Invisible Does Not Always Mean Unindexed</h3>
+            <p>A product can be available in Shopify Catalog without being selected for a particular recommendation.</p>
+            <p>Similarly, a product may appear in Google Search but not in a specific AI-generated shopping result.</p>
+            <p>These are different situations.</p>
+            <p>AI visibility depends on multiple stages:</p>
+            <ul>
+              <li>Whether the product is eligible and available to the channel.</li>
+              <li>Whether the system can retrieve and understand the product information.</li>
+              <li>Whether the product matches the shopper's request.</li>
+              <li>Whether the AI platform chooses to recommend it.</li>
+            </ul>
+            <p>According to <a href="https://help.shopify.com/en/manual/shopify-catalog" target="_blank" rel="noopener">Shopify's Catalog documentation</a>, being included in Shopify Catalog does not guarantee that a product will appear in every AI shopping result.</p>
+            <p>Understanding this distinction helps businesses identify what they can realistically optimize.</p>
+            <h2 id="how-ai-shopping-agents-find-shopify-products">How AI Shopping Agents Find Shopify Products</h2>
+            <p>AI shopping agents can use different methods to discover ecommerce products.</p>
+            <p>Some systems use structured product catalogs.</p>
+            <p>Others retrieve information through merchant feeds, search indexes, websites or commerce APIs.</p>
+            <p>The sources available depend on the AI platform and its integrations.</p>
+            <h3 id="1-shopify-catalog">1. Shopify Catalog</h3>
+            <p>Shopify Catalog organizes product information from eligible Shopify merchants.</p>
+            <p>This information can include product titles, descriptions, images, pricing, availability and variants.</p>
+            <p>Supported AI platforms can use the catalog to understand available products.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts" target="_blank" rel="noopener">Shopify's official Agentic Storefronts documentation</a>, eligible products can be discovered through participating channels such as ChatGPT and Microsoft Copilot.</p>
+            <p>Shopify also provides tools for managing agentic storefront settings within the Shopify admin.</p>
+            <h3 id="2-google-merchant-center">2. Google Merchant Center</h3>
+            <p>Google's shopping ecosystem uses product information provided through Merchant Center and other supported sources.</p>
+            <p>For Shopify merchants, the Google &amp; YouTube sales channel can help synchronize product information.</p>
+            <p>This is particularly important for Google AI shopping experiences, including eligible experiences in Google AI Mode and Gemini.</p>
+            <p>Product data must comply with applicable Merchant Center requirements.</p>
+            <p>Therefore, businesses should maintain accurate product identifiers, prices, availability, shipping information and other required attributes.</p>
+            <h3 id="3-website-crawling-and-search-indexes">3. Website Crawling and Search Indexes</h3>
+            <p>AI systems may also use information available on public websites.</p>
+            <p>For example, search-driven AI experiences can reference indexed pages and product information.</p>
+            <p>This means traditional SEO remains relevant.</p>
+            <p>Search engines still need to access important pages, interpret their content and identify relationships between products.</p>
+            <p>However, ranking in traditional Google Search does not guarantee that an AI shopping agent will recommend the same product.</p>
+            <h3 id="4-commerce-apis-and-agentic-checkout-tools">4. Commerce APIs and Agentic Checkout Tools</h3>
+            <p>Some AI agents can connect directly with commerce systems.</p>
+            <p>Shopify supports agentic commerce infrastructure, including the Universal Commerce Protocol (UCP).</p>
+            <p>Developed with Google, UCP provides a framework for AI-assisted commerce interactions.</p>
+            <p>Shopify also provides catalog interfaces that allow supported agents to retrieve product information in structured formats.</p>
+            <p>In addition, Shopify has introduced WebMCP capabilities for supported storefront and browser experiences.</p>
+            <p>These tools can help agents perform activities such as product searching, cart management and navigating toward checkout.</p>
+            <p>However, availability and functionality vary across AI channels, browsers and merchant configurations.</p>
+            <h2 id="human-friendly-shopify-store-vs-ai-ready-shopify-store">Human-Friendly Shopify Store vs. AI-Ready Shopify Store</h2>
+            <img alt="Human-friendly Shopify store vs AI-ready Shopify store comparison illustration with two storefronts, a shopper and an AI assistant" class="blog-inner-img" src="../uploads/human-friendly-vs-ai-ready-shopify-store.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>A successful Shopify store should serve both customers and the systems helping customers discover products.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Feature</th>
+                    <th scope="col">Human-Friendly Store</th>
+                    <th scope="col">AI-Ready Store</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Product Presentation</td>
+                    <td>Attractive images and descriptions</td>
+                    <td>Accurate images and structured product attributes</td>
+                  </tr>
+                  <tr>
+                    <td>Product Navigation</td>
+                    <td>Menus, collections and filters</td>
+                    <td>Accessible catalog data and identifiable products</td>
+                  </tr>
+                  <tr>
+                    <td>Product Titles</td>
+                    <td>Branding and visual appeal</td>
+                    <td>Clear product type, features and relevant details</td>
+                  </tr>
+                  <tr>
+                    <td>Pricing</td>
+                    <td>Visible on product pages</td>
+                    <td>Accurate pricing in relevant catalog feeds</td>
+                  </tr>
+                  <tr>
+                    <td>Product Variants</td>
+                    <td>Customer-facing selectors</td>
+                    <td>Correctly defined sizes, colors and identifiers</td>
+                  </tr>
+                  <tr>
+                    <td>Availability</td>
+                    <td>Stock information on the website</td>
+                    <td>Current inventory in connected product sources</td>
+                  </tr>
+                  <tr>
+                    <td>Store Policies</td>
+                    <td>Accessible policy pages</td>
+                    <td>Complete policies available to supported AI channels</td>
+                  </tr>
+                  <tr>
+                    <td>SEO</td>
+                    <td>Crawlable, relevant website pages</td>
+                    <td>SEO foundations plus reliable product data</td>
+                  </tr>
+                  <tr>
+                    <td>Checkout</td>
+                    <td>Convenient human purchasing experience</td>
+                    <td>Supported agentic purchasing workflows</td>
+                  </tr>
+                  <tr>
+                    <td>Analytics</td>
+                    <td>Sessions, conversions and sales</td>
+                    <td>AI-channel discovery, referrals, orders and sales</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The objective is not to create one store for humans and another for AI.</p>
+            <p>Instead, businesses should maintain one reliable commerce foundation that can provide useful information to different shopping channels.</p>
+            <h2 id="10-reasons-your-shopify-store-may-be-invisible-to-ai-shopping-agents">10 Reasons Your Shopify Store May Be Invisible to AI Shopping Agents</h2>
+            <h3 id="1-your-products-dont-meet-shopify-catalog-eligibility-requirements">1. Your Products Don't Meet Shopify Catalog Eligibility Requirements</h3>
+            <p>Before improving product descriptions, confirm that your products are eligible for Shopify Catalog.</p>
+            <p>A beautifully designed Shopify store may still have products that are not eligible for distribution through participating AI channels.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/shopify-catalog/requirements" target="_blank" rel="noopener">Shopify's Catalog eligibility requirements</a>, qualifying products generally need:</p>
+            <ul>
+              <li>A product title.</li>
+              <li>At least one product image.</li>
+              <li>A price greater than zero.</li>
+              <li>Publication to an eligible storefront channel.</li>
+              <li>An identifiable product URL.</li>
+              <li>Appropriate product visibility settings.</li>
+              <li>Compliance with applicable platform policies.</li>
+            </ul>
+            <p>Store eligibility also depends on subscription plans, account standing and other requirements.</p>
+            <p>Certain product categories may be excluded.</p>
+            <h4 id="how-to-check-your-eligibility">How to Check Your Eligibility</h4>
+            <p>Open Shopify Admin and navigate to Sales channels &gt; Agentic.</p>
+            <p>Review the available channel information and Shopify Catalog status.</p>
+            <p>If products are not eligible, investigate the reasons provided.</p>
+            <p>Correcting an eligibility problem may be more valuable than investing in additional AI optimization tools.</p>
+            <p>However, eligibility alone does not guarantee recommendations.</p>
+            <h3 id="2-your-product-titles-are-too-generic">2. Your Product Titles Are Too Generic</h3>
+            <p>Product titles help shopping systems identify what a merchant is selling.</p>
+            <p>A name such as "Essential Collection 04" may work within a highly recognizable brand.</p>
+            <p>However, it provides little information about the actual product.</p>
+            <p>A descriptive title gives both customers and product discovery systems additional context.</p>
+            <h4 id="example-of-better-product-naming">Example of Better Product Naming</h4>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Generic Product Title</th>
+                    <th scope="col">More Informative Alternative</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Everyday Essential</td>
+                    <td>Women's Organic Cotton Crew-Neck T-Shirt</td>
+                  </tr>
+                  <tr>
+                    <td>Glow Formula</td>
+                    <td>Lightweight Hyaluronic Acid Face Serum – 30 ml</td>
+                  </tr>
+                  <tr>
+                    <td>Travel Pro</td>
+                    <td>25L Carry-On Travel Backpack with Laptop Sleeve</td>
+                  </tr>
+                  <tr>
+                    <td>Classic Comfort</td>
+                    <td>Men's Memory Foam Walking Shoes</td>
+                  </tr>
+                  <tr>
+                    <td>Home Collection 02</td>
+                    <td>Ceramic Table Lamp with Linen Shade</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These examples are illustrative. Actual titles should describe genuine product characteristics.</p>
+            <p>Avoid inserting features that a product does not have simply because they appear in popular search queries.</p>
+            <p>Likewise, don't force every possible keyword into the product title.</p>
+            <p>The objective is clarity and accuracy.</p>
+            <h3 id="3-your-product-descriptions-lack-important-details">3. Your Product Descriptions Lack Important Details</h3>
+            <p>A product description containing only promotional language may not adequately explain what the product offers.</p>
+            <p>Consider the following example:</p>
+            <blockquote class="ar-quote">
+              <p>"Experience ultimate comfort and premium quality with our amazing new jacket."</p>
+            </blockquote>
+            <p>This sounds appealing but does not explain the material, fit, weather protection or important product features.</p>
+            <p>A more informative description might explain that the jacket has a polyester outer shell, adjustable hood, water-resistant finish and two zippered pockets, provided those statements are true.</p>
+            <p>For AI shopping agents, explicit product information can help match an item to detailed customer requests.</p>
+            <h4 id="what-information-should-product-descriptions-include">What Information Should Product Descriptions Include?</h4>
+            <p>Depending on the product category, useful details may include:</p>
+            <ul>
+              <li>Materials and composition.</li>
+              <li>Dimensions and weight.</li>
+              <li>Product compatibility.</li>
+              <li>Intended use.</li>
+              <li>Color and available options.</li>
+              <li>Care instructions.</li>
+              <li>Relevant technical specifications.</li>
+              <li>Limitations or important warnings.</li>
+            </ul>
+            <p>Shopify's <a href="https://help.shopify.com/en/manual/shopify-catalog/optimizing-products" target="_blank" rel="noopener">product optimization guidance for AI platforms</a> specifically recommends accurate and descriptive product information.</p>
+            <p>Therefore, improving descriptions is a practical starting point for AI shopping readiness.</p>
+            <p>For additional guidance on creating useful product pages, read Basil Tech's article on <a href="https://basiltechsolutions.com/blog/shopify-product-pages-views-no-add-to-carts">Shopify product pages that receive views but no add-to-cart actions</a>.</p>
+            <h3 id="4-product-attributes-and-variants-are-incomplete">4. Product Attributes and Variants Are Incomplete</h3>
+            <p>Many ecommerce products have multiple variations.</p>
+            <p>A fashion brand may sell shirts in different sizes and colors.</p>
+            <p>A beauty company may offer several foundation shades.</p>
+            <p>An electronics retailer may sell products with different storage capacities or compatibility requirements.</p>
+            <p>These attributes matter when customers make specific shopping requests.</p>
+            <p>For example:</p>
+            <blockquote class="ar-quote">
+              <p>"Find a black oversized hoodie in size large for less than $60."</p>
+            </blockquote>
+            <p>If the merchant's product data does not accurately define size, color and availability, the AI system may have difficulty establishing whether the item meets the request.</p>
+            <h4 id="how-to-improve-shopify-variant-data">How to Improve Shopify Variant Data</h4>
+            <p>Review product options and variants in Shopify.</p>
+            <p>Ensure that relevant colors, sizes, quantities and other options are correctly identified.</p>
+            <p>Use consistent terminology across the product catalog.</p>
+            <p>Where appropriate, maintain valid SKUs and recognized product identifiers.</p>
+            <p>Shopify's Catalog optimization guidance also identifies barcodes, product organization details and variant option names as useful data.</p>
+            <p>However, do not invent GTINs or other identifiers for products that do not have them.</p>
+            <p>Consistent, authentic product attributes improve both internal catalog management and external discovery.</p>
+            <h3 id="5-your-google-merchant-center-data-is-outdated">5. Your Google Merchant Center Data Is Outdated</h3>
+            <p>AI shopping visibility is not determined by Shopify Catalog alone.</p>
+            <p>For Google-based shopping experiences, Merchant Center data is an important source of product information.</p>
+            <p>For example, a product may be available on your Shopify website but missing or disapproved in Merchant Center.</p>
+            <p>Alternatively, its reported price may no longer match the actual storefront price.</p>
+            <p>These discrepancies can create problems for product eligibility and customer confidence.</p>
+            <h4 id="how-to-review-product-data">How to Review Product Data</h4>
+            <p>Open Google Merchant Center and inspect product status.</p>
+            <p>Look for missing attributes, disapproved products and synchronization errors.</p>
+            <p>Check whether important products have correct titles, identifiers, availability, prices and landing-page URLs.</p>
+            <p>If you use Shopify's Google &amp; YouTube channel, confirm that the intended products are being synchronized.</p>
+            <p>Google's <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="noopener">merchant listing structured data documentation</a> also explains how product information can support shopping-related search appearances.</p>
+            <p>Importantly, Merchant Center eligibility and AI recommendation selection are separate decisions.</p>
+            <h3 id="6-your-shipping-and-return-policies-are-difficult-to-understand">6. Your Shipping and Return Policies Are Difficult to Understand</h3>
+            <p>Shopping agents do more than compare product names.</p>
+            <p>Customers may ask questions such as:</p>
+            <blockquote class="ar-quote">
+              <p>"Can this product be delivered before Friday?"</p>
+            </blockquote>
+            <blockquote class="ar-quote">
+              <p>"Does this store accept returns?"</p>
+            </blockquote>
+            <blockquote class="ar-quote">
+              <p>"Can I exchange the item if the size is wrong?"</p>
+            </blockquote>
+            <p>A merchant should make accurate answers available.</p>
+            <p>Shopify requires participating agentic storefronts to have relevant store policies completed.</p>
+            <p>These include terms of service, privacy policy and return and refund policy.</p>
+            <p>Additionally, Shopify provides a knowledge base for information that is not tied to one specific product.</p>
+            <h4 id="improve-your-store-information">Improve Your Store Information</h4>
+            <p>Ensure that your business clearly explains:</p>
+            <ul>
+              <li>Shipping destinations.</li>
+              <li>Delivery timelines.</li>
+              <li>Return eligibility.</li>
+              <li>Refund procedures.</li>
+              <li>Customer support options.</li>
+              <li>Relevant payment or order conditions.</li>
+            </ul>
+            <p>When supported, Shopify's Agentic knowledge base can help make this information available to participating agents.</p>
+            <p>However, do not publish unrealistic delivery promises or return conditions merely to improve AI visibility.</p>
+            <p>Accurate policies help customers make informed decisions and reduce post-purchase confusion.</p>
+            <h3 id="7-your-product-structured-data-is-missing-or-incorrect">7. Your Product Structured Data Is Missing or Incorrect</h3>
+            <img alt="Shopify product structured data illustration comparing incorrect or missing product schema with correct product structured data" class="blog-inner-img" src="../uploads/shopify-product-structured-data.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Structured data helps search engines understand the entities and information represented on a webpage.</p>
+            <p>For ecommerce stores, Product and Offer structured data can describe characteristics such as product names, prices and availability.</p>
+            <p>Google supports this information through its merchant listing and product rich result systems.</p>
+            <p>For example, a product page may include structured information identifying the product name, brand, image and current offer.</p>
+            <p>However, the markup must accurately reflect the visible product information.</p>
+            <h4 id="what-should-you-check">What Should You Check?</h4>
+            <p>Review whether product pages contain valid, relevant structured data.</p>
+            <p>Then verify that the information matches the actual product.</p>
+            <p>Important considerations include:</p>
+            <ul>
+              <li>Correct product and offer information.</li>
+              <li>Accurate prices and currencies.</li>
+              <li>Valid product availability.</li>
+              <li>Appropriate variant relationships.</li>
+              <li>Consistent product identifiers.</li>
+              <li>Correct product page URLs.</li>
+            </ul>
+            <p>Google provides a <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a> to help identify certain structured data issues.</p>
+            <p>For complex product catalogs, the <a href="https://developers.google.com/search/docs/appearance/structured-data/product-variants" target="_blank" rel="noopener">Google ProductGroup documentation</a> explains how supported product variants can be represented.</p>
+            <p>Nevertheless, structured data does not guarantee AI shopping visibility.</p>
+            <p>Google also states that no special AI-only structured data is required for inclusion in AI Overviews or AI Mode.</p>
+            <p>The purpose of structured data is to communicate accurate information, not manipulate recommendations.</p>
+            <h3 id="8-search-crawlers-cannot-reliably-access-important-product-information">8. Search Crawlers Cannot Reliably Access Important Product Information</h3>
+            <p>Some Shopify websites depend heavily on JavaScript, interactive components and third-party applications.</p>
+            <p>These technologies can create sophisticated customer experiences.</p>
+            <p>However, important product information should also remain accessible to the systems that need to retrieve it.</p>
+            <p>For example, a product specification may appear only after a complex interactive component loads.</p>
+            <p>If a particular crawler or integration cannot retrieve that information, the product may be harder to evaluate.</p>
+            <p>Similarly, incorrect indexing settings or access restrictions can interfere with conventional search discovery.</p>
+            <h4 id="how-to-check-technical-accessibility">How to Check Technical Accessibility</h4>
+            <p>Review important product URLs using Google Search Console.</p>
+            <p>Check whether the relevant pages are indexable.</p>
+            <p>Verify that robots.txt and other access controls are configured intentionally.</p>
+            <p>Also, review whether essential product information is available in meaningful text rather than existing exclusively inside promotional images.</p>
+            <p>According to <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">Google's AI search guidance</a>, existing SEO fundamentals remain important for AI experiences.</p>
+            <p>These include allowing appropriate crawling, maintaining internal links and making important content accessible.</p>
+            <p>However, robots.txt settings do not control every AI discovery pathway.</p>
+            <p>For example, Shopify Catalog distribution and ordinary website crawling are different mechanisms.</p>
+            <p>Therefore, avoid changing crawler settings without understanding their effects.</p>
+            <h3 id="9-your-product-pricing-and-inventory-are-inconsistent">9. Your Product Pricing and Inventory Are Inconsistent</h3>
+            <p>Imagine an AI assistant recommending a product for $80.</p>
+            <p>However, when the customer reaches the Shopify checkout, the item costs $95.</p>
+            <p>Alternatively, the assistant recommends a particular size that is already out of stock.</p>
+            <p>These inconsistencies can damage the shopping experience.</p>
+            <p>Some delay between product updates and external displays may occur, even when integrations are working correctly.</p>
+            <p>Nevertheless, merchants should maintain accurate source information.</p>
+            <h4 id="how-to-improve-product-data-reliability">How to Improve Product Data Reliability</h4>
+            <p>Ensure that Shopify is the correct source of truth for the applicable product information.</p>
+            <p>Review external feed synchronization and inventory integrations.</p>
+            <p>Check whether product availability is updated correctly across relevant channels.</p>
+            <p>For international merchants, verify currency, market-specific pricing and delivery eligibility.</p>
+            <p>Additionally, make sure promotional prices and product variant information are consistent.</p>
+            <p>AI shopping agents need reliable product information to evaluate current offers.</p>
+            <h3 id="10-youre-not-testing-whether-ai-shopping-systems-can-find-your-products">10. You're Not Testing Whether AI Shopping Systems Can Find Your Products</h3>
+            <p>Many ecommerce brands test their websites regularly.</p>
+            <p>They check page speed, checkout functionality, SEO rankings and advertising conversion rates.</p>
+            <p>However, fewer businesses systematically test how their products appear in AI-assisted shopping experiences.</p>
+            <p>Without testing, merchants may not know whether their products are eligible, understandable or competitive within supported product discovery systems.</p>
+            <h4 id="start-with-shopifys-agentic-search-preview">Start With Shopify's Agentic Search Preview</h4>
+            <p>Shopify provides a search preview tool within its Agentic area.</p>
+            <p>This allows eligible merchants to test how products may perform in Shopify Catalog search.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/agentic-home" target="_blank" rel="noopener">Shopify's Agentic Storefronts management documentation</a>, merchants can review Catalog search outputs and identify opportunities to improve product discovery.</p>
+            <p>For example, a retailer might test product searches relating to:</p>
+            <ul>
+              <li>Lightweight travel backpacks.</li>
+              <li>Fragrance-free facial moisturizers.</li>
+              <li>Women's waterproof jackets.</li>
+              <li>Noise-canceling headphones.</li>
+              <li>Ergonomic office accessories.</li>
+            </ul>
+            <p>The results can help reveal missing attributes or relevance problems.</p>
+            <p>However, Shopify Catalog search previews are not guaranteed representations of the final recommendations shown to every customer in ChatGPT, Gemini or other AI systems.</p>
+            <p>Use them as diagnostic information rather than definitive ranking reports.</p>
+            <h2 id="how-shopify-agentic-storefronts-work-in-2026">How Shopify Agentic Storefronts Work in 2026</h2>
+            <p>Shopify has introduced infrastructure intended to help eligible merchants sell through AI-assisted shopping experiences.</p>
+            <p>Its Agentic Storefronts functionality provides a central location for managing supported AI channels.</p>
+            <p>Shopify also supports structured catalog access and commerce tools for participating agents.</p>
+            <h3 id="ai-shopping-channels-and-discovery-sources">AI Shopping Channels and Discovery Sources</h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">AI Shopping Channel</th>
+                    <th scope="col">Important Product Discovery Source</th>
+                    <th scope="col">Merchant Consideration</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>ChatGPT</td>
+                    <td>Shopify Catalog and other available sources</td>
+                    <td>Catalog eligibility, product information and channel settings</td>
+                  </tr>
+                  <tr>
+                    <td>Microsoft Copilot</td>
+                    <td>Shopify Catalog</td>
+                    <td>Supported merchant eligibility and checkout configuration</td>
+                  </tr>
+                  <tr>
+                    <td>Google AI Mode and Gemini</td>
+                    <td>Google Merchant Center and supported Google integrations</td>
+                    <td>Accurate product feeds and channel eligibility</td>
+                  </tr>
+                  <tr>
+                    <td>Meta AI Shopping Experiences</td>
+                    <td>Shopify Catalog and supported Meta integrations</td>
+                    <td>Market eligibility, product data and connected selling tools</td>
+                  </tr>
+                  <tr>
+                    <td>Shop and Connected Personal Agents</td>
+                    <td>Shopify Catalog</td>
+                    <td>Product availability and supported Shop experiences</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The exact discovery and purchasing experience varies by platform and market.</p>
+            <p>Some channels support checkout within an AI-assisted workflow, while others direct customers to the merchant's website.</p>
+            <p>For example, Shopify's current documentation explains that eligible ChatGPT experiences may support purchases through agentic tools or connected Shop experiences.</p>
+            <p>Other purchases may continue through the retailer's Shopify checkout.</p>
+            <p>Therefore, merchants should review their current channel settings rather than assume every AI platform uses the same checkout process.</p>
+            <h3 id="why-universal-commerce-protocol-matters">Why Universal Commerce Protocol Matters</h3>
+            <p>The Universal Commerce Protocol provides a common framework for supported commerce interactions between AI agents and merchants.</p>
+            <p>According to <a href="https://www.shopify.com/news/spring-26-edition-dev" target="_blank" rel="noopener">Shopify's June 2026 developer announcement</a>, UCP is designed to support agentic commerce activities involving discovery, carts and checkout.</p>
+            <p>The important benefit for merchants is reduced dependence on separately engineered integrations for every future shopping interface.</p>
+            <p>However, merchants should not assume that implementing a separate UCP application is necessary merely to participate.</p>
+            <p>For many eligible Shopify stores, relevant infrastructure is already available through supported Shopify capabilities.</p>
+            <h3 id="what-industry-experts-say-about-ai-shopping">What Industry Experts Say About AI Shopping</h3>
+            <p>In Shopify's March 2026 announcement, Neel Ajjarapu, Commerce Product Lead at OpenAI, emphasized:</p>
+            <blockquote class="ar-quote">
+              <p>"Shopping in ChatGPT begins with discovery"</p>
+            </blockquote>
+            <p>This distinction is important.</p>
+            <p>Before an AI agent can support a purchase, it needs to identify products relevant to the customer's request.</p>
+            <p>Consequently, product discoverability should be considered alongside checkout functionality.</p>
+            <p>A checkout integration cannot compensate for incorrect catalog information or ineligible products.</p>
+            <h2 id="shopify-ai-shopping-visibility-audit-a-practical-checklist">Shopify AI Shopping Visibility Audit: A Practical Checklist</h2>
+            <p>A structured audit can help businesses identify which parts of their ecommerce setup need attention.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Audit Area</th>
+                    <th scope="col">What to Verify</th>
+                    <th scope="col">Priority</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Shopify Catalog Eligibility</td>
+                    <td>Store and products meet relevant requirements</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Agentic Channel Settings</td>
+                    <td>Intended channels are enabled and eligible</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Product Titles</td>
+                    <td>Clear product type and accurate characteristics</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Product Descriptions</td>
+                    <td>Sufficient factual details for comparison</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Variants and Attributes</td>
+                    <td>Correct sizes, colors, identifiers and options</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Product Availability</td>
+                    <td>Accurate stock information</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Pricing</td>
+                    <td>Correct price, currency and relevant offers</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Merchant Center</td>
+                    <td>Eligible products synchronized correctly</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Store Policies</td>
+                    <td>Complete and accurate policy information</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Product Structured Data</td>
+                    <td>Valid markup matching visible information</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Search Accessibility</td>
+                    <td>Important pages are crawlable and indexable where intended</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Agentic Knowledge Base</td>
+                    <td>Accurate non-product business information</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Catalog Search Preview</td>
+                    <td>Relevant products appear in diagnostic searches</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>AI Sales Reporting</td>
+                    <td>Channel-specific traffic, orders and revenue monitored</td>
+                    <td>Medium</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 id="how-to-prioritize-fixes">How to Prioritize Fixes</h3>
+            <p>Start with problems that prevent product eligibility or distribution.</p>
+            <p>For example, correcting unpublished products or missing required information should take priority over rewriting a minor piece of promotional copy.</p>
+            <p>Next, address data quality issues involving product attributes, availability and pricing.</p>
+            <p>Finally, improve descriptions, structured data and supporting information that help customers compare available products.</p>
+            <p>This approach prioritizes essential functionality before more advanced optimization.</p>
+            <h2 id="real-world-examples-what-ai-ready-product-information-looks-like">Real-World Examples: What AI-Ready Product Information Looks Like</h2>
+            <img alt="AI-ready product information example illustration comparing incomplete product details with complete brand, material, colour and availability attributes" class="blog-inner-img" src="../uploads/ai-ready-product-information-examples.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>The following examples illustrate how businesses can improve product clarity.</p>
+            <p>They are hypothetical scenarios rather than measured customer results.</p>
+            <h3 id="example-1-a-fashion-brand-selling-waterproof-jackets">Example 1: A Fashion Brand Selling Waterproof Jackets</h3>
+            <p>Imagine a fashion retailer with an attractive Shopify storefront.</p>
+            <p>Its product title is "Storm Collection Jacket."</p>
+            <p>The product photographs are excellent, but the description contains little information about fabric, weather protection or fit.</p>
+            <p>A customer asks an AI assistant:</p>
+            <blockquote class="ar-quote">
+              <p>"Find a lightweight waterproof jacket with a hood for women under $150."</p>
+            </blockquote>
+            <p>The retailer's existing product information may not clearly establish whether the jacket meets those requirements.</p>
+            <h4 id="better-product-information">Better Product Information</h4>
+            <p>The brand could use a more specific title, such as:</p>
+            <blockquote class="ar-quote">
+              <p>"Women's Lightweight Waterproof Jacket with Adjustable Hood."</p>
+            </blockquote>
+            <p>The product page could then include verified details about fabric, fit, available sizes, care instructions and weather-related features.</p>
+            <p>This information also helps human shoppers compare products.</p>
+            <h3 id="example-2-a-beauty-brand-selling-face-serums">Example 2: A Beauty Brand Selling Face Serums</h3>
+            <p>Consider a skincare company selling several serums.</p>
+            <p>Its product names emphasize collection branding but provide little information about formulation.</p>
+            <p>A customer asks an AI assistant to find a fragrance-free hyaluronic acid serum in a 30 ml bottle.</p>
+            <p>The merchant could improve its product data by clearly identifying ingredients, fragrance information, quantity and instructions.</p>
+            <p>However, any suitability or performance claims should remain appropriately substantiated.</p>
+            <p>This is particularly important for beauty products sold in markets with specific cosmetic labeling requirements.</p>
+            <h3 id="example-3-an-electronics-brand-selling-accessories">Example 3: An Electronics Brand Selling Accessories</h3>
+            <p>Imagine an electronics retailer offering charging cables and adapters.</p>
+            <p>A product is listed as "Premium Fast Charger."</p>
+            <p>However, the page doesn't clearly state the connector type, charging standard, supported wattage or compatible devices.</p>
+            <p>An AI shopping agent evaluating a customer request involving a specific device may need these details.</p>
+            <p>The retailer could improve its product descriptions and technical specifications.</p>
+            <p>As a result, both human shoppers and supported product discovery systems would receive more complete information.</p>
+            <h2 id="how-to-measure-shopify-ai-shopping-visibility-and-sales">How to Measure Shopify AI Shopping Visibility and Sales</h2>
+            <p>Optimizing products for AI discovery is useful only when businesses understand what happens afterward.</p>
+            <p>However, AI shopping measurement differs from traditional website analytics.</p>
+            <p>Some customers arrive at a Shopify website from an AI recommendation.</p>
+            <p>Others may complete supported purchases through agentic checkout experiences without following the same website session path.</p>
+            <p>Therefore, relying exclusively on conventional referral traffic may provide an incomplete picture.</p>
+            <h3 id="use-shopify-agentic-storefront-reports">Use Shopify Agentic Storefront Reports</h3>
+            <p>Shopify provides reporting capabilities for supported agentic channels.</p>
+            <p>According to its documentation, available metrics include:</p>
+            <ul>
+              <li>Sales.</li>
+              <li>Orders.</li>
+              <li>Online store sessions.</li>
+              <li>Online store conversion rates.</li>
+            </ul>
+            <p>Merchants can review relevant reports within Shopify Admin &gt; Sales channels &gt; Agentic.</p>
+            <p>This information can help businesses evaluate channel-specific activity.</p>
+            <p>However, report availability may depend on the storefront architecture and supported integrations.</p>
+            <p>For example, certain agentic storefront analytics are not yet available for headless stores.</p>
+            <h3 id="compare-relevant-customer-behavior">Compare Relevant Customer Behavior</h3>
+            <p>Useful measurements may include:</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Metric</th>
+                    <th scope="col">Why It Matters</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Eligible Catalog Products</td>
+                    <td>Indicates how much of the catalog can participate</td>
+                  </tr>
+                  <tr>
+                    <td>Agentic Channel Sales</td>
+                    <td>Measures revenue reported for supported AI channels</td>
+                  </tr>
+                  <tr>
+                    <td>Agentic Orders</td>
+                    <td>Tracks purchases associated with the channels</td>
+                  </tr>
+                  <tr>
+                    <td>AI-Referred Sessions</td>
+                    <td>Identifies measurable traffic reaching the store</td>
+                  </tr>
+                  <tr>
+                    <td>AI-Referred Conversion Rate</td>
+                    <td>Helps evaluate shopping behavior after referral</td>
+                  </tr>
+                  <tr>
+                    <td>Catalog Search Preview Results</td>
+                    <td>Supports product discovery diagnostics</td>
+                  </tr>
+                  <tr>
+                    <td>Feed Errors and Disapprovals</td>
+                    <td>Reveals potential product availability issues</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 id="dont-confuse-product-visibility-with-revenue-growth">Don't Confuse Product Visibility With Revenue Growth</h3>
+            <p>An increase in catalog eligibility does not automatically create additional sales.</p>
+            <p>Similarly, appearing in an AI shopping result does not guarantee that a customer will select the product.</p>
+            <p>Businesses should evaluate visibility, customer engagement and actual transactions separately.</p>
+            <p>Additionally, Shopify's reported AI traffic growth should not be interpreted as a guaranteed growth rate for an individual store.</p>
+            <p>The objective is to create reliable product information and improve discovery opportunities while continuing to measure business outcomes.</p>
+            <h2 id="a-practical-30-day-shopify-ai-shopping-readiness-plan">A Practical 30-Day Shopify AI Shopping Readiness Plan</h2>
+            <p>The following roadmap provides a suggested order for reviewing and improving an existing Shopify store.</p>
+            <p>It is a planning framework rather than a guaranteed implementation timeline.</p>
+            <h3 id="week-1-review-eligibility-and-channel-configuration">Week 1: Review Eligibility and Channel Configuration</h3>
+            <p>Begin by checking Shopify Catalog eligibility.</p>
+            <p>Review the Agentic section in Shopify admin.</p>
+            <p>Identify whether your products are available to the intended AI channels.</p>
+            <p>Check current policies, publication status and relevant market eligibility.</p>
+            <p>Also, review Google Merchant Center and other required product feed integrations.</p>
+            <h3 id="week-2-improve-product-data-quality">Week 2: Improve Product Data Quality</h3>
+            <p>Prioritize your most important products.</p>
+            <p>Review titles, descriptions, variants, images and attributes.</p>
+            <p>Correct missing specifications and inconsistent information.</p>
+            <p>For example, a fashion retailer could prioritize best-selling products with incomplete sizing information.</p>
+            <p>A beauty brand might focus on accurate ingredients, quantities and product characteristics.</p>
+            <h3 id="week-3-check-technical-discoverability">Week 3: Check Technical Discoverability</h3>
+            <p>Review important product pages in Google Search Console.</p>
+            <p>Validate relevant structured data and identify indexing issues.</p>
+            <p>Check whether product information is accessible in text.</p>
+            <p>Also, investigate incorrect canonical tags, unavailable URLs or outdated feeds.</p>
+            <p>If your business uses a custom Shopify theme, make sure important product information remains accessible and accurately synchronized.</p>
+            <p>Businesses with specialized requirements can explore <a href="https://basiltechsolutions.com/shopify-dev">Basil Tech's Shopify development services</a> for technical storefront improvement options.</p>
+            <h3 id="week-4-test-discovery-and-establish-reporting">Week 4: Test Discovery and Establish Reporting</h3>
+            <p>Use Shopify's supported Catalog search preview functionality.</p>
+            <p>Test representative product searches.</p>
+            <p>Review whether relevant items have complete and accurate data.</p>
+            <p>Then establish reporting for supported AI channels.</p>
+            <p>Document the baseline and monitor changes over time.</p>
+            <p>Continue improving the catalog based on observed data and evolving platform requirements.</p>
+            <h2 id="common-shopify-ai-optimization-mistakes-to-avoid">Common Shopify AI Optimization Mistakes to Avoid</h2>
+            <h3 id="treating-ai-optimization-as-keyword-stuffing">Treating AI Optimization as Keyword Stuffing</h3>
+            <p>Adding repetitive phrases such as "best AI recommended Shopify product" does not make a listing more relevant.</p>
+            <p>Instead, describe the actual product clearly.</p>
+            <p>Use accurate attributes that help a customer understand its purpose and features.</p>
+            <h3 id="creating-fake-reviews-or-product-claims">Creating Fake Reviews or Product Claims</h3>
+            <p>AI discovery should not encourage merchants to invent customer feedback or exaggerate product benefits.</p>
+            <p>Use genuine reviews and appropriately supported product statements.</p>
+            <p>Trustworthy information is important for both customers and shopping platforms.</p>
+            <h3 id="assuming-structured-data-guarantees-visibility">Assuming Structured Data Guarantees Visibility</h3>
+            <p>Structured data helps supported systems interpret product information.</p>
+            <p>However, neither Shopify nor Google guarantees that valid markup will result in a particular AI recommendation.</p>
+            <p>Eligibility and selection remain separate.</p>
+            <h3 id="installing-unnecessary-ai-optimization-apps">Installing Unnecessary AI Optimization Apps</h3>
+            <p>Some merchants may assume they need an additional application to make products available to ChatGPT or other supported channels.</p>
+            <p>However, Shopify already provides Agentic Storefronts and Catalog capabilities for eligible stores.</p>
+            <p>Before adding a third-party tool, verify whether the required functionality is already available.</p>
+            <h3 id="ignoring-existing-seo">Ignoring Existing SEO</h3>
+            <p>AI shopping readiness should complement traditional SEO.</p>
+            <p>Maintain clear product architecture, internal links, useful content and accessible pages.</p>
+            <p>Google's documentation specifically explains that established SEO fundamentals remain relevant for its AI search features.</p>
+            <p>For an introduction to the wider opportunity, read Basil Tech's guide on <a href="https://basiltechsolutions.com/blog/ai-shopping-agents-shopify-store-ready">how AI shopping agents are changing ecommerce</a>.</p>
+            <h3 id="neglecting-the-human-shopping-experience">Neglecting the Human Shopping Experience</h3>
+            <p>Even when an AI system recommends a product, customers may still want to visit the website.</p>
+            <p>Some supported shopping experiences also direct customers to the merchant's own checkout.</p>
+            <p>Therefore, a fast, trustworthy and convenient storefront remains valuable.</p>
+            <p>Businesses should not sacrifice usability or brand presentation while pursuing AI discoverability.</p>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>Can AI shopping agents find products from my Shopify store?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Eligible Shopify products can be discovered through supported AI shopping channels using Shopify Catalog, Google Merchant Center and other available discovery methods. However, individual products must meet relevant eligibility requirements. Being eligible does not guarantee appearance in every AI recommendation.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Why isn't my Shopify store appearing in ChatGPT shopping results?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Possible reasons include incomplete product information, Shopify Catalog eligibility restrictions, unavailable products, channel requirements or a mismatch with the customer's search. Even eligible products may not be selected. Start by reviewing your Agentic settings, product data and Shopify Catalog status.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Do Shopify merchants need a separate AI shopping app?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Not necessarily. Shopify already provides Agentic Storefronts and Catalog functionality for eligible merchants. Depending on the channel, additional configuration may involve product feeds or sales channel integrations. Advanced custom shopping experiences may require development, but merchants should verify their existing capabilities first.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>What is Shopify Agentic Commerce?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Agentic commerce refers to shopping experiences where AI systems help customers discover, compare and potentially purchase products using supported commerce tools. Shopify provides catalog and checkout infrastructure for participating AI channels. The specific actions available depend on the platform, customer permissions and merchant eligibility.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How do I optimize Shopify product pages for AI search?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Use descriptive product titles, accurate specifications, clear variant information and useful product descriptions. Maintain current prices and availability. Also, review product structured data, catalog eligibility, store policies and search accessibility. These improvements can support discoverability but do not guarantee rankings.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Does Shopify automatically send products to ChatGPT?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify Catalog makes eligible products available to supported AI channels, including ChatGPT. Individual merchants generally do not need to build a separate product feed solely for this integration. However, eligibility, channel configuration and merchant requirements still apply.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Is Shopify structured data important for AI shopping?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Structured data helps search engines interpret product information and can support certain shopping search features. However, Shopify Catalog and other AI channels may obtain structured information through separate integrations. Product schema is useful, but it is not a universal requirement for every AI shopping platform.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can AI shopping agents complete Shopify purchases?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Some supported AI shopping experiences can facilitate purchases through agentic commerce tools or connected Shopify checkout functionality. Others direct customers to the merchant's website. Availability depends on the channel, country, product eligibility and checkout configuration.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/ai-shopping-agents-shopify-store-ready">
+                <span class="post-title">AI Shopping Agents Are Changing Ecommerce: Is Your Shopify Store Ready?</span>
+                <span aria-hidden="true" class="post-img"><img alt="AI shopping agents and Shopify illustration with an AI assistant recommending products, a Shopify storefront and a discover, recommend, checkout flow" loading="lazy"
+                    src="../uploads/ai-shopping-agents-shopify-store-ready.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-google-ai-search">
+                <span class="post-title">How to optimize your Shopify store for Google and AI search</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/google-ai-search-outer-new.png" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <?php include __DIR__ . '/../partials/contact-form.php'; ?>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <?php include __DIR__ . '/../partials/footer.php'; ?>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <?php include __DIR__ . '/../partials/contact-launcher.php'; ?>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <?php include __DIR__ . '/../partials/popup.php'; ?>
+</body>
+
+</html>

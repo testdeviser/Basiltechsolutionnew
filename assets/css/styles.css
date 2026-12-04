@@ -7167,3 +7167,14 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 /* Homepage case cards: target labels are longer, keep the figures in one row of equal columns */
 .case__metrics-title + .case__metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 20px 24px; }
 .case__metrics-title + .case__metrics .case__metric-label { font-size: 13.5px; line-height: 1.4; }
+
+/* v13.8 featured banner: show the illustration side of the wide banner in full
+   (the headline is already printed beside it), instead of cropping it at the right.
+   Phones keep the whole banner (see v12.1). */
+.bl-featured--banner .bl-featured__media img { object-position: 96% center; }
+@media (max-width: 1199px) {
+  .bl-featured--banner .bl-featured__media img { object-position: 85% center; }
+}
+@media (max-width: 767px) {
+  .bl-featured--banner .bl-featured__media img { object-position: center; }
+}

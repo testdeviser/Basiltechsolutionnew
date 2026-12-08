@@ -1,0 +1,1112 @@
+<?php $current = ['nav:/blog/']; require __DIR__ . '/../partials/_init.php'; ?>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNJPP9F7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Is Your Shopify Store Ready for Global Customers?</title>
+  <meta
+    content="Is your Shopify store ready to sell globally? Discover 12 essential checks for international payments, shipping, taxes and checkout."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/shopify-store-ready-for-international-customers" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="Is Your Shopify Store Ready for International Customers?" property="og:title" />
+  <meta
+    content="Is your Shopify store ready to sell globally? Discover 12 essential checks for international payments, shipping, taxes and checkout."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/shopify-store-ready-for-international-customers" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/shopify-store-ready-for-international-customers.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=12.0" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=32"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is Your Shopify Store Ready for International Customers?", "description": "Is your Shopify store ready to sell globally? Discover 12 essential checks for international payments, shipping, taxes and checkout.", "image": "https://basiltechsolutions.com/uploads/shopify-store-ready-for-international-customers.jpg", "datePublished": "2026-11-26", "dateModified": "2026-11-26", "mainEntityOfPage": "https://basiltechsolutions.com/blog/shopify-store-ready-for-international-customers", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Is Your Shopify Store Ready for International Customers?", "item": "https://basiltechsolutions.com/blog/shopify-store-ready-for-international-customers"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I sell internationally using Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Shopify supports international selling through Markets and related ecommerce tools. Merchants can configure supported countries, product catalogs, currencies, languages, shipping options, and other market settings. However, payment eligibility, taxes, customs, product regulations, and logistics still require appropriate configuration."}}, {"@type": "Question", "name": "What is Shopify Markets?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify Markets allows merchants to manage shopping experiences for different countries, regions, and customer groups. It supports market-specific customizations involving products, pricing, currency, domains, languages, and other settings. Available features vary by subscription plan and payment configuration."}}, {"@type": "Question", "name": "Can Shopify automatically convert currencies?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify supports currency conversion and market-specific pricing. However, local-currency checkout depends on eligible payment providers, such as Shopify Payments or Adyen. With other providers, customers may view converted prices but pay in the store's default currency. Merchants should verify their setup before advertising local-currency checkout."}}, {"@type": "Question", "name": "Can Indian Shopify stores sell to customers in the United States?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. India-based merchants can sell to US customers using suitable international payment and shipping arrangements. However, the business must review applicable customs rules, product restrictions, taxes, duties, and fulfillment requirements. Shopify Payments is not currently listed as available for India-based businesses."}}, {"@type": "Question", "name": "Do I need Shopify Plus to sell internationally?", "acceptedAnswer": {"@type": "Answer", "text": "No. Shopify Markets provides core international selling capabilities on standard Shopify plans. Shopify Plus becomes relevant when advanced technical, operational, B2B, or checkout requirements justify the upgrade. Many smaller ecommerce businesses can start international selling without Plus."}}, {"@type": "Question", "name": "How do I add multiple languages to my Shopify store?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify provides multilingual storefront functionality and supports tools such as Translate & Adapt. Merchants can translate product descriptions, collections, pages, and other content. After publishing supported languages, Shopify can provide language-specific URLs and appropriate search engine signals."}}, {"@type": "Question", "name": "How can I improve international SEO on Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Start by creating relevant localized experiences for your target markets. Use appropriate regional URLs, accurate translations, meaningful product descriptions, and correct hreflang configurations. Also, check canonical tags, internal links, sitemaps, and indexing in Google Search Console. Rankings depend on competition, content relevance, and other search factors."}}, {"@type": "Question", "name": "Does Shopify calculate international duties and taxes automatically?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify offers duty and import tax calculation and collection features for eligible configurations. However, merchants must provide appropriate customs information and meet relevant requirements. Tax obligations and responsibilities vary by country, and not every merchant or shipping arrangement supports the same features."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <?php include __DIR__ . '/../partials/header.php'; ?>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">International Ecommerce</span></nav>
+          <span class="ar-hero__cat">International Ecommerce</span>
+          <h1 class="ar-hero__title" id="ar-title">Is Your Shopify Store Ready for International Customers?</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time datetime="2026-11-26">26 Nov 2026</time><span aria-hidden="true">·</span><span data-read-time>22 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#what-does-it-mean-to-have-an-international-ready-shopify-store">What Does It Mean to Have an International-Ready Shopify Store?</a></li>
+                <li><a data-toc-link="" href="#why-international-customers-may-leave-your-shopify-store-without-buying">Why International Customers May Leave Your Shopify Store Without Buying</a></li>
+                <li><a data-toc-link="" href="#12-essential-checks-to-make-your-shopify-store-ready-for-international-customers">12 Essential Checks to Make Your Shopify Store Ready for International Customers</a></li>
+                <li><a data-toc-link="" href="#how-shopify-markets-helps-businesses-sell-internationally">How Shopify Markets Helps Businesses Sell Internationally</a></li>
+                <li><a data-toc-link="" href="#shopify-markets-vs-managed-markets-whats-the-difference">Shopify Markets vs. Managed Markets: What's the Difference?</a></li>
+                <li><a data-toc-link="" href="#international-ecommerce-readiness-quick-comparison">International Ecommerce Readiness: Quick Comparison</a></li>
+                <li><a data-toc-link="" href="#common-mistakes-businesses-make-when-selling-internationally-on-shopify">Common Mistakes Businesses Make When Selling Internationally on Shopify</a></li>
+                <li><a data-toc-link="" href="#practical-examples-of-shopify-international-expansion">Practical Examples of Shopify International Expansion</a></li>
+                <li><a data-toc-link="" href="#how-to-audit-your-shopify-store-for-international-customers">How to Audit Your Shopify Store for International Customers</a></li>
+                <li><a data-toc-link="" href="#how-to-measure-international-shopify-growth">How to Measure International Shopify Growth</a></li>
+                <li><a data-toc-link="" href="#when-should-you-consider-shopify-plus-for-international-ecommerce">When Should You Consider Shopify Plus for International Ecommerce?</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+              <ol data-toc-mobile></ol>
+            </details>
+            <img alt="Shopify store ready for international customers illustration with a country and currency selector on a laptop, a globe, currency icons and an international shipping label" class="blog-inner-img" src="../uploads/shopify-store-ready-for-international-customers.webp" width="1983" height="793" fetchpriority="high" decoding="async" />
+            <p>Your Shopify store is attracting visitors from the United States, United Kingdom, Australia, and other countries. Customers are exploring your products, but international orders remain limited. So, what's preventing those visitors from purchasing?</p>
+            <p>The problem may not be your products. Your store might display unfamiliar currencies, offer limited payment options, provide unclear shipping information, or lack localized content. As a result, international shoppers may leave even when they're interested in buying. Shopify offers powerful tools for global ecommerce, but simply enabling worldwide shipping doesn't create an international-ready shopping experience. In this guide, we'll explore 12 essential improvements that can help your Shopify store serve international customers, reduce cross-border purchasing friction, and build a more effective global ecommerce strategy.</p>
+            <h2 id="what-does-it-mean-to-have-an-international-ready-shopify-store">What Does It Mean to Have an International-Ready Shopify Store?</h2>
+            <p>An international-ready Shopify store is an ecommerce website configured to help customers from different countries discover products, understand prices, complete purchases, and receive orders with minimal unnecessary friction.</p>
+            <p>However, making products available worldwide is only one part of international ecommerce.</p>
+            <p>Customers in different regions may have different expectations regarding currencies, payment methods, shipping timelines, languages, taxes, and customer support.</p>
+            <p>For example, someone shopping from the United Kingdom may prefer prices in British pounds and clear information about VAT.</p>
+            <p>Meanwhile, a customer in the United States may expect prices in US dollars, familiar payment methods, and straightforward shipping estimates.</p>
+            <p>A shopper in France may appreciate French product descriptions, localized return policies, and prices displayed appropriately for the French market.</p>
+            <p>Although these customers may be purchasing identical products, their shopping expectations can differ.</p>
+            <h3 id="international-selling-vs-international-shopping-experience">International Selling vs. International Shopping Experience</h3>
+            <p>There is an important distinction between allowing international orders and creating a localized ecommerce experience.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Basic International Store</th>
+                    <th scope="col">International-Ready Shopify Store</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Accepts orders from selected foreign countries</td>
+                    <td>Configures relevant market-specific experiences</td>
+                  </tr>
+                  <tr>
+                    <td>Displays prices primarily in one currency</td>
+                    <td>Offers appropriate currency presentation and eligible local-currency checkout</td>
+                  </tr>
+                  <tr>
+                    <td>Uses one set of product descriptions</td>
+                    <td>Provides accurate translated or localized information</td>
+                  </tr>
+                  <tr>
+                    <td>Uses broad international shipping rules</td>
+                    <td>Configures shipping by supported destination</td>
+                  </tr>
+                  <tr>
+                    <td>Provides limited customs information</td>
+                    <td>Explains duties, taxes, and delivery responsibilities</td>
+                  </tr>
+                  <tr>
+                    <td>Uses a single generic storefront experience</td>
+                    <td>Adapts appropriate content and product availability</td>
+                  </tr>
+                  <tr>
+                    <td>Measures overall website sales</td>
+                    <td>Analyzes relevant performance by country and market</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>International readiness should focus on creating a reliable experience rather than implementing every advanced Shopify feature.</p>
+            <p>For many businesses, the right approach is to begin with a few carefully selected countries and expand gradually.</p>
+            <h2 id="why-international-customers-may-leave-your-shopify-store-without-buying">Why International Customers May Leave Your Shopify Store Without Buying</h2>
+            <p>An international visitor may be interested in your products but uncertain about the purchasing process.</p>
+            <p>Consider a customer in Germany who discovers a fashion brand through Google.</p>
+            <p>The shopper likes the collection, selects a product, and reaches checkout.</p>
+            <p>However, the store displays prices in an unfamiliar currency, provides no clear delivery estimate, and doesn't explain whether import charges will apply.</p>
+            <p>The visitor may decide to purchase from another retailer offering more predictable delivery and pricing.</p>
+            <p>This scenario demonstrates how cross-border shopping uncertainty can affect the buying journey.</p>
+            <h3 id="common-international-ecommerce-barriers">Common International Ecommerce Barriers</h3>
+            <p>International shoppers may encounter problems involving:</p>
+            <ul>
+              <li>Unfamiliar or inconsistent currencies.</li>
+              <li>Unsupported payment methods.</li>
+              <li>Unexpected shipping charges.</li>
+              <li>Unclear delivery timelines.</li>
+              <li>Import duties and taxes.</li>
+              <li>Unavailable product variants.</li>
+              <li>Language barriers.</li>
+              <li>Difficult international returns.</li>
+              <li>Region-specific product restrictions.</li>
+              <li>Poor mobile experiences.</li>
+            </ul>
+            <p>Additionally, some stores attract international organic traffic without configuring the relevant countries as active Shopify Markets.</p>
+            <p>In that situation, visitors may be able to browse the store but cannot necessarily complete a purchase.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/markets/getting-started/requirements-and-considerations" target="_blank" rel="noopener">Shopify's Markets documentation</a>, checkout availability depends on countries being included in active markets and having appropriate shipping configurations.</p>
+            <p>Therefore, businesses should investigate the entire international purchasing journey rather than assuming global traffic automatically represents a sales opportunity.</p>
+            <h2 id="12-essential-checks-to-make-your-shopify-store-ready-for-international-customers">12 Essential Checks to Make Your Shopify Store Ready for International Customers</h2>
+            <h3 id="1-configure-shopify-markets-for-your-target-countries">1. Configure Shopify Markets for Your Target Countries</h3>
+            <p>The first step in preparing a Shopify store for global customers is identifying the markets where you intend to sell.</p>
+            <p>Shopify Markets provides tools for tailoring ecommerce experiences to different customer groups and geographic regions.</p>
+            <p>For example, a fashion business operating from India could create regional markets for customers in the United States, United Kingdom, and Australia.</p>
+            <p>Depending on its configuration and eligibility, the store could offer market-specific product availability, pricing, languages, and other experiences.</p>
+            <p>However, creating a market does not automatically solve shipping, payment, or regulatory requirements.</p>
+            <h4 id="how-to-review-shopify-markets">How to Review Shopify Markets</h4>
+            <p>Open Shopify Admin and navigate to Markets.</p>
+            <p>Review your existing domestic and international market configurations.</p>
+            <p>Next, check which countries are included in each active market.</p>
+            <p>Confirm that relevant shipping rates are available and that customers can purchase the intended products.</p>
+            <p>Shopify's regional market functionality is available across its main subscription plans, although some advanced customization features are plan-dependent.</p>
+            <p>For example, market-specific theme customization is available on the Grow, Advanced, and Plus plans, while Basic has more limited theme customization options.</p>
+            <p>You can review these differences in <a href="https://help.shopify.com/en/manual/markets/getting-started/requirements-and-considerations" target="_blank" rel="noopener">Shopify's Markets requirements</a>.</p>
+            <h4 id="international-selling-tip">International Selling Tip</h4>
+            <p>Don't activate dozens of countries without understanding your ability to serve them.</p>
+            <p>Start with destinations where you have realistic demand, suitable logistics, and a reliable payment process.</p>
+            <p>This allows your team to manage international operations more effectively.</p>
+            <h3 id="2-make-currency-display-and-checkout-payments-consistent">2. Make Currency Display and Checkout Payments Consistent</h3>
+            <p>Imagine visiting an ecommerce website that displays a product for $80.</p>
+            <p>After proceeding to checkout, you discover that payment will be processed in another currency.</p>
+            <p>Although the product is still available, the unexpected change may create confusion.</p>
+            <p>For global ecommerce, customers should understand which currency they will ultimately pay in.</p>
+            <p>Shopify Markets supports currency customization and international pricing capabilities.</p>
+            <p>However, the payment provider matters.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/international/payments" target="_blank" rel="noopener">Shopify's international payment documentation</a>, processing payments in multiple currencies generally requires Shopify Payments or an eligible Adyen integration.</p>
+            <p>If a merchant uses another primary gateway, international prices may be displayed in a selected currency while checkout payment is processed in the store's default currency.</p>
+            <h4 id="what-indian-shopify-merchants-should-know">What Indian Shopify Merchants Should Know</h4>
+            <p>As of December 2026, India is not listed among the countries supported by Shopify Payments.</p>
+            <p>Therefore, India-based Shopify businesses should review the international payment capabilities of their eligible third-party providers before promising customers local-currency checkout.</p>
+            <p>Displaying USD, GBP, or EUR prices does not necessarily mean the customer can complete payment in that currency.</p>
+            <p>Check <a href="https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries" target="_blank" rel="noopener">Shopify's supported payment countries</a> and confirm the payment options available to your business.</p>
+            <h4 id="how-to-improve-currency-transparency">How to Improve Currency Transparency</h4>
+            <p>Review how prices appear on product pages, cart pages, and checkout.</p>
+            <p>Check whether supported payment methods maintain the selected currency.</p>
+            <p>Also, consider currency conversion fees and customer bank charges.</p>
+            <p>A consistent currency experience can reduce confusion and make international purchasing easier to understand.</p>
+            <h3 id="3-offer-payment-methods-international-customers-can-use">3. Offer Payment Methods International Customers Can Use</h3>
+            <p>Customers in different countries may prefer different payment methods.</p>
+            <p>However, one payment setup may not support every market equally.</p>
+            <p>For example, a payment gateway suitable for Indian customers may not provide the same experience for international customers.</p>
+            <p>Similarly, some buyers may prefer digital wallets or regional payment services.</p>
+            <p>The exact methods available depend on the merchant's location, payment provider, customer country, and platform eligibility.</p>
+            <h4 id="how-to-check-payment-readiness">How to Check Payment Readiness</h4>
+            <p>Start with Shopify Admin &gt; Settings &gt; Payments.</p>
+            <p>Review the active payment gateways.</p>
+            <p>Then investigate which destinations and currencies each gateway supports.</p>
+            <p>Test payment scenarios involving your intended international markets.</p>
+            <p>Important considerations include:</p>
+            <ul>
+              <li>International card acceptance.</li>
+              <li>Supported transaction currencies.</li>
+              <li>Payment authentication.</li>
+              <li>Payment processing fees.</li>
+              <li>Refund functionality.</li>
+              <li>Gateway restrictions.</li>
+              <li>Failed payment handling.</li>
+            </ul>
+            <p>If your store uses eligible Shopify Payments features, certain local payment methods may be available through market settings.</p>
+            <p>However, don't assume every locally popular payment method can be activated for every merchant.</p>
+            <h4 id="avoid-unnecessary-payment-friction">Avoid Unnecessary Payment Friction</h4>
+            <p>Keep checkout information accurate and easy to understand.</p>
+            <p>If a payment method is unavailable in a particular country, customers should not discover that problem after completing several unnecessary steps.</p>
+            <p>Reliable payment processing is more important than displaying a large number of unsupported payment options.</p>
+            <h3 id="4-create-market-specific-product-pricing">4. Create Market-Specific Product Pricing</h3>
+            <p>Selling internationally involves different commercial costs.</p>
+            <p>A product that is profitable in one country may require different pricing in another.</p>
+            <p>For example, shipping, currency conversion, duties, fulfillment, and customer acquisition costs can vary considerably between markets.</p>
+            <p>Therefore, directly converting domestic prices into another currency may not always produce a sustainable international selling price.</p>
+            <p>Shopify Markets supports product catalogs and pricing customizations.</p>
+            <p>Depending on your configuration, merchants can manage products and pricing across selected markets.</p>
+            <h4 id="example-of-international-pricing-differences">Example of International Pricing Differences</h4>
+            <p>Consider a hypothetical product with a base selling price equivalent to $50.</p>
+            <p>The business may need to account for the following expenses.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Pricing Component</th>
+                    <th scope="col">Illustrative Amount</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Base product selling price</td>
+                    <td>$50</td>
+                  </tr>
+                  <tr>
+                    <td>Additional international fulfillment cost</td>
+                    <td>$8</td>
+                  </tr>
+                  <tr>
+                    <td>Additional payment or conversion cost</td>
+                    <td>$2</td>
+                  </tr>
+                  <tr>
+                    <td>Total before other applicable charges</td>
+                    <td>$60</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>This is a simplified illustration, not a recommended pricing formula or a statement that shipping and payment fees are always passed to customers.</p>
+            <p>Actual pricing should consider product costs, margins, customer demand, competitors, taxes, and other relevant business expenses.</p>
+            <h4 id="how-to-develop-sustainable-pricing">How to Develop Sustainable Pricing</h4>
+            <p>Review your contribution margin for each target market.</p>
+            <p>Calculate the expected cost of fulfilling an order.</p>
+            <p>Consider the effects of exchange-rate movements and currency conversion fees.</p>
+            <p>Then evaluate whether your proposed prices are appropriate for the local market.</p>
+            <p>Rather than assuming every customer should pay the same converted amount, make deliberate pricing decisions.</p>
+            <h3 id="5-translate-and-localize-your-shopify-content">5. Translate and Localize Your Shopify Content</h3>
+            <p>Language is an important part of international ecommerce.</p>
+            <p>Although English is widely used online, not every international customer prefers shopping in English.</p>
+            <p>For example, a business targeting France, Germany, and Spain may benefit from offering product information in the relevant languages.</p>
+            <p>However, localization involves more than translating individual words.</p>
+            <p>Customers may use different terms for the same products.</p>
+            <p>For example, American shoppers commonly search for "sneakers," while British shoppers may search for "trainers."</p>
+            <p>Likewise, clothing sizes, measurements, and product terminology can differ between regions.</p>
+            <h4 id="shopify-translation-options">Shopify Translation Options</h4>
+            <p>Shopify supports multilingual storefronts through its language and localization features.</p>
+            <p>Merchants can use the <a href="https://help.shopify.com/en/manual/international/languages/translate-adapt-app" target="_blank" rel="noopener">Shopify Translate &amp; Adapt app</a> to translate and adapt store content.</p>
+            <p>This can include:</p>
+            <ul>
+              <li>Product descriptions.</li>
+              <li>Collection information.</li>
+              <li>Store pages.</li>
+              <li>Blog articles.</li>
+              <li>Policies.</li>
+              <li>Relevant customer-facing content.</li>
+            </ul>
+            <p>Shopify also supports AI-assisted translation for eligible content.</p>
+            <p>However, automated translations should be reviewed for accuracy.</p>
+            <p>This is particularly important for legal information, product ingredients, technical specifications, and safety instructions.</p>
+            <h4 id="translation-vs-localization">Translation vs. Localization</h4>
+            <p>Translation changes content from one language to another.</p>
+            <p>Localization adapts the shopping experience to regional expectations.</p>
+            <p>For example, a clothing store targeting both the United States and United Kingdom might use English in both markets.</p>
+            <p>However, the store may still need different size guidance, spelling conventions, delivery information, and currency presentation.</p>
+            <p>Consequently, effective international ecommerce should consider the complete local shopping experience.</p>
+            <h3 id="6-configure-international-shipping-and-delivery-properly">6. Configure International Shipping and Delivery Properly</h3>
+            <p>International customers need reliable delivery information before placing an order.</p>
+            <p>If your Shopify store accepts payments but cannot fulfill orders to the customer's destination, the shopping experience breaks down.</p>
+            <p>Similarly, unclear delivery estimates can discourage customers from purchasing.</p>
+            <p>Shopify allows merchants to configure shipping rates and relevant fulfillment settings.</p>
+            <p>However, international shipping depends on the countries you serve, product types, fulfillment locations, and shipping providers.</p>
+            <h4 id="review-your-shipping-zones">Review Your Shipping Zones</h4>
+            <p>Open Shopify Admin and navigate to Settings &gt; Shipping and delivery.</p>
+            <p>Review the destinations supported by your shipping profiles.</p>
+            <p>Ensure appropriate shipping rates are available for the countries included in active markets.</p>
+            <p>Also, check how different products and fulfillment locations affect the available rates.</p>
+            <p>For example, a furniture retailer may need different international shipping arrangements from a business selling lightweight clothing.</p>
+            <h4 id="what-should-your-shipping-policy-explain">What Should Your Shipping Policy Explain?</h4>
+            <p>International shipping information should clarify:</p>
+            <ul>
+              <li>Countries served.</li>
+              <li>Available delivery methods.</li>
+              <li>Estimated processing time.</li>
+              <li>Expected transit time.</li>
+              <li>Shipping costs.</li>
+              <li>Tracking availability.</li>
+              <li>Customs responsibilities.</li>
+              <li>Relevant delivery restrictions.</li>
+            </ul>
+            <p>Don't promise delivery dates your fulfillment process cannot reliably support.</p>
+            <p>Additionally, remember that carrier transit times may not include order processing or customs clearance.</p>
+            <p>Shopify's <a href="https://help.shopify.com/en/manual/international/shipping/international-considerations" target="_blank" rel="noopener">international shipping guidance</a> explains important destination-specific considerations.</p>
+            <h3 id="7-explain-import-duties-taxes-and-customs-charges">7. Explain Import Duties, Taxes, and Customs Charges</h3>
+            <img alt="Import duties, taxes and customs charges illustration with a parcel cleared through customs, a checkout summary showing duties and taxes, and a globe" class="blog-inner-img" src="../uploads/shopify-import-duties-taxes-customs.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>One of the most important differences between domestic and international ecommerce is the treatment of import duties and taxes.</p>
+            <p>When products cross borders, customs authorities may apply additional charges based on the destination, product classification, country of origin, and other factors.</p>
+            <p>If customers aren't informed about these charges, they may encounter unexpected payments during delivery.</p>
+            <p>This can create a poor post-purchase experience.</p>
+            <h4 id="understanding-ddp-and-dap">Understanding DDP and DAP</h4>
+            <p>Two common shipping arrangements are:</p>
+            <p>Delivered Duty Paid (DDP): The seller arranges delivery under terms that include responsibility for applicable import duties and taxes.</p>
+            <p>Delivered at Place (DAP): The buyer is generally responsible for import clearance duties and taxes, according to the applicable shipping agreement.</p>
+            <p>The exact contractual obligations depend on the Incoterms used and the shipment arrangements.</p>
+            <p>Shopify supports estimated duty and import tax collection at checkout for eligible configurations.</p>
+            <p>However, requirements and limitations apply.</p>
+            <p>For example, accurate product classification and country-of-origin information are important.</p>
+            <h4 id="why-hs-codes-matter">Why HS Codes Matter</h4>
+            <p>Harmonized System (HS) codes identify products for customs classification.</p>
+            <p>Shopify's <a href="https://help.shopify.com/en/manual/international/duties-and-import-taxes" target="_blank" rel="noopener">duties and import taxes documentation</a> explains how this information helps determine applicable charges.</p>
+            <p>Businesses should maintain accurate HS codes and product origin details.</p>
+            <p>Additionally, if duties are collected at checkout, the shipping arrangements must appropriately support DDP where required.</p>
+            <p>Otherwise, customers could face further charges upon delivery.</p>
+            <h4 id="international-selling-tip-2">International Selling Tip</h4>
+            <p>Don't assume low-value international shipments are automatically exempt from duties.</p>
+            <p>Import rules can change, and different countries apply different thresholds.</p>
+            <p>Review current requirements for each destination and consult qualified tax or customs professionals when necessary.</p>
+            <h3 id="8-make-international-returns-and-exchanges-clear">8. Make International Returns and Exchanges Clear</h3>
+            <p>Returns can be more complicated when orders cross national borders.</p>
+            <p>For example, an international customer may need to pay for return shipping or follow a particular customs process.</p>
+            <p>A store that offers domestic returns may not automatically be able to provide the same service internationally.</p>
+            <p>Therefore, return policies should explain what international customers can expect.</p>
+            <h4 id="questions-your-international-return-policy-should-answer">Questions Your International Return Policy Should Answer</h4>
+            <p>Can international customers return products?</p>
+            <p>How long do they have to request a return?</p>
+            <p>Who pays for return shipping?</p>
+            <p>Are exchanges available?</p>
+            <p>How are refunds processed?</p>
+            <p>What happens to duties and taxes?</p>
+            <p>How long might the refund take?</p>
+            <p>The answers should reflect your actual operational capabilities and applicable consumer laws.</p>
+            <p>For example, some countries provide statutory cancellation or return rights that businesses must respect.</p>
+            <p>Additionally, return policies should clearly explain any restrictions involving personalized, hygiene-sensitive, or other special product categories, where legally permitted.</p>
+            <p>A transparent return experience can help customers evaluate the risk of purchasing from an overseas retailer.</p>
+            <h3 id="9-optimize-your-shopify-store-for-international-seo">9. Optimize Your Shopify Store for International SEO</h3>
+            <img alt="International SEO for Shopify illustration with a laptop showing search results, a globe, a magnifying glass and US, UK and French language versions" class="blog-inner-img" src="../uploads/shopify-international-seo.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>International customers need to discover your products through relevant search results.</p>
+            <p>However, a Shopify website optimized for one market may not automatically perform equally well across other countries.</p>
+            <p>Search terminology, competition, language, and shopping behavior can vary.</p>
+            <p>For example, customers in the United Kingdom may search for different product terms than shoppers in the United States.</p>
+            <p>Similarly, an English-only collection page may not be the most relevant result for a shopper searching in French.</p>
+            <p>This makes international SEO an important part of global Shopify development.</p>
+            <h4 id="choose-an-appropriate-international-url-structure">Choose an Appropriate International URL Structure</h4>
+            <p>Shopify Markets supports several URL approaches.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">URL Structure</th>
+                    <th scope="col">Example</th>
+                    <th scope="col">Typical Use</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Subfolder</td>
+                    <td>example.com/fr/</td>
+                    <td>Localized content within one primary domain</td>
+                  </tr>
+                  <tr>
+                    <td>Subdomain</td>
+                    <td>fr.example.com</td>
+                    <td>Separate regional or language storefront structures</td>
+                  </tr>
+                  <tr>
+                    <td>Country-specific domain</td>
+                    <td>example.fr</td>
+                    <td>Dedicated country presence</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Shopify generally recommends subfolders for many merchants because they're simpler to manage.</p>
+            <p>However, the appropriate structure depends on your existing website, target countries, and long-term strategy.</p>
+            <h4 id="understand-hreflang-tags">Understand Hreflang Tags</h4>
+            <p>Hreflang annotations help search engines understand which language or regional version of a page is appropriate for a particular audience.</p>
+            <p>Google Search Central recommends:</p>
+            <blockquote class="ar-quote">
+              <p>"If you have multiple versions of a page for different languages or regions, tell Google about these different variations."</p>
+            </blockquote>
+            <p>Source: <a href="https://developers.google.com/search/docs/specialty/international/localized-versions" target="_blank" rel="noopener">Google's documentation on localized pages</a>.</p>
+            <p>Shopify can automatically generate hreflang annotations for properly configured market-specific URLs.</p>
+            <p>However, merchants should verify that important product pages have correct canonical and hreflang signals.</p>
+            <p>Additionally, avoid introducing duplicate hreflang implementations through themes and third-party apps.</p>
+            <h4 id="international-seo-best-practices">International SEO Best Practices</h4>
+            <p>Use appropriate regional URLs.</p>
+            <p>Translate important content accurately.</p>
+            <p>Optimize product and collection pages for relevant local search terms.</p>
+            <p>Maintain correct internal links.</p>
+            <p>Check indexing through Google Search Console.</p>
+            <p>Additionally, ensure that region-specific product pages reflect actual product availability.</p>
+            <p>Google does not guarantee international rankings merely because a store uses translated content or hreflang tags.</p>
+            <p>Nevertheless, these technical foundations help search engines discover and understand localized pages.</p>
+            <h3 id="10-check-product-availability-and-legal-requirements-by-market">10. Check Product Availability and Legal Requirements by Market</h3>
+            <p>Not every product can be sold in every country.</p>
+            <p>Certain categories may face import restrictions, labeling requirements, certification rules, or other regulatory obligations.</p>
+            <p>For example, cosmetics, electronics, food products, supplements, and children's products may require particular information or approvals in some markets.</p>
+            <p>Therefore, international selling should begin with product eligibility checks.</p>
+            <h4 id="use-market-specific-product-catalogs">Use Market-Specific Product Catalogs</h4>
+            <p>Shopify Markets supports catalog customization, allowing businesses to manage which products are available in relevant markets.</p>
+            <p>For example, a merchant may decide to offer a particular product collection in the United States but exclude certain products from another market.</p>
+            <p>This can be useful when inventory, product compliance, or distribution agreements differ by country.</p>
+            <p>However, catalog configuration does not replace legal compliance.</p>
+            <h4 id="review-country-specific-obligations">Review Country-Specific Obligations</h4>
+            <p>Before selling in a new destination, investigate:</p>
+            <ul>
+              <li>Product import restrictions.</li>
+              <li>Required labeling.</li>
+              <li>Safety and certification standards.</li>
+              <li>Tax registration obligations.</li>
+              <li>Consumer protection requirements.</li>
+              <li>Privacy and marketing rules.</li>
+              <li>Packaging responsibilities.</li>
+              <li>Product-specific restrictions.</li>
+            </ul>
+            <p>Shopify provides configuration tools, but merchants generally remain responsible for applicable legal compliance unless an eligible arrangement assigns specific responsibilities to another party.</p>
+            <h3 id="11-optimize-the-storefront-experience-for-international-shoppers">11. Optimize the Storefront Experience for International Shoppers</h3>
+            <p>A professional Shopify store should make purchasing convenient for customers in every supported market.</p>
+            <p>However, good localization involves more than changing the displayed currency.</p>
+            <p>Customers may also need relevant sizing information, familiar measurement units, accurate addresses, and accessible support.</p>
+            <h4 id="small-details-that-improve-international-shopping">Small Details That Improve International Shopping</h4>
+            <p>For example, a fashion retailer could provide regional size comparisons.</p>
+            <p>A furniture store could display measurements in centimeters and inches.</p>
+            <p>An electronics business might clearly explain product compatibility and applicable plugs or voltage requirements.</p>
+            <p>Additionally, a global retailer could provide customer support information that acknowledges different time zones.</p>
+            <p>These details can reduce confusion and make products easier to evaluate.</p>
+            <h4 id="country-and-language-selectors">Country and Language Selectors</h4>
+            <p>Shopify supports localization through geographic detection and market-specific settings.</p>
+            <p>However, automatic country detection is not always accurate.</p>
+            <p>Customers using VPNs or traveling abroad may be assigned to the wrong market.</p>
+            <p>Therefore, Shopify recommends providing country and language selectors so visitors can adjust their experience manually.</p>
+            <p>You can review this functionality through <a href="https://help.shopify.com/en/manual/markets/getting-started/localization" target="_blank" rel="noopener">Shopify's market localization documentation</a>.</p>
+            <p>Also, test mobile usability across your localized storefronts.</p>
+            <p>Longer translated phrases, different currency formats, and additional policy information can affect layouts.</p>
+            <h3 id="12-track-international-customer-behavior-and-profitability">12. Track International Customer Behavior and Profitability</h3>
+            <p>Launching international markets is only the beginning.</p>
+            <p>Businesses also need to understand whether customers in those markets are discovering products, completing purchases, and generating sustainable revenue.</p>
+            <p>For example, an ecommerce brand might receive substantial traffic from the United States but have a higher checkout completion rate in the United Kingdom.</p>
+            <p>That difference could reflect traffic quality, pricing, payment availability, shipping costs, or other factors.</p>
+            <p>Therefore, performance should be analyzed by market.</p>
+            <h4 id="important-international-shopify-metrics">Important International Shopify Metrics</h4>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Metric</th>
+                    <th scope="col">Why It Matters</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Sessions by Country</td>
+                    <td>Identifies where visitors originate</td>
+                  </tr>
+                  <tr>
+                    <td>Conversion Rate by Market</td>
+                    <td>Helps evaluate purchasing effectiveness</td>
+                  </tr>
+                  <tr>
+                    <td>Orders by Destination</td>
+                    <td>Shows actual international demand</td>
+                  </tr>
+                  <tr>
+                    <td>Revenue by Market</td>
+                    <td>Measures sales contribution</td>
+                  </tr>
+                  <tr>
+                    <td>Average Order Value</td>
+                    <td>Helps compare purchasing patterns</td>
+                  </tr>
+                  <tr>
+                    <td>Checkout Completion Rate</td>
+                    <td>Identifies potential purchasing friction</td>
+                  </tr>
+                  <tr>
+                    <td>Shipping Cost per Order</td>
+                    <td>Supports profitability analysis</td>
+                  </tr>
+                  <tr>
+                    <td>Return Rate by Country</td>
+                    <td>Reveals market-specific challenges</td>
+                  </tr>
+                  <tr>
+                    <td>Customer Acquisition Cost</td>
+                    <td>Helps assess marketing efficiency</td>
+                  </tr>
+                  <tr>
+                    <td>Contribution Margin</td>
+                    <td>Evaluates actual commercial sustainability</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Use Shopify Analytics and appropriately configured measurement tools to investigate these figures.</p>
+            <p>However, remember that store sessions and advertising platform attribution can use different measurement definitions.</p>
+            <p>Avoid treating differences between Shopify, GA4, and Meta reports as proof of technical failure without further investigation.</p>
+            <p>For businesses expanding internationally, <a href="https://basiltechsolutions.com/ecommerce-growth-marketing">Basil Tech's ecommerce growth and marketing services</a> provide a starting point for discussing market-level measurement, SEO, and customer acquisition requirements.</p>
+            <h2 id="how-shopify-markets-helps-businesses-sell-internationally">How Shopify Markets Helps Businesses Sell Internationally</h2>
+            <p>Shopify Markets provides a central system for managing different ecommerce experiences.</p>
+            <p>Instead of creating a completely separate website for every country, merchants can configure multiple regional markets within a Shopify store.</p>
+            <p>Depending on plan and merchant eligibility, these configurations can include product availability, pricing, languages, domains, duties, taxes, and supported storefront customizations.</p>
+            <h3 id="example-of-a-multi-market-shopify-store">Example of a Multi-Market Shopify Store</h3>
+            <p>Consider a hypothetical fashion brand based in India.</p>
+            <p>The company wants to sell to customers in India, the United States, United Kingdom, and Australia.</p>
+            <p>Its market planning might look like this:</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Market</th>
+                    <th scope="col">Currency to Evaluate</th>
+                    <th scope="col">Main Localization Considerations</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>India</td>
+                    <td>INR</td>
+                    <td>Domestic payments, GST, local shipping</td>
+                  </tr>
+                  <tr>
+                    <td>United States</td>
+                    <td>USD</td>
+                    <td>Payment support, US shipping, import duties</td>
+                  </tr>
+                  <tr>
+                    <td>United Kingdom</td>
+                    <td>GBP</td>
+                    <td>UK sizing, VAT obligations, delivery policies</td>
+                  </tr>
+                  <tr>
+                    <td>Australia</td>
+                    <td>AUD</td>
+                    <td>Regional sizing, GST obligations, shipping costs</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These are planning considerations rather than complete legal or technical requirements.</p>
+            <p>Currency display and local-currency payment capabilities depend on the payment provider and store configuration.</p>
+            <p>Likewise, tax requirements vary according to the business structure, products, transaction values, and applicable laws.</p>
+            <p>The merchant should evaluate every market before activating sales.</p>
+            <h2 id="shopify-markets-vs-managed-markets-whats-the-difference">Shopify Markets vs. Managed Markets: What's the Difference?</h2>
+            <img alt="Shopify Markets vs Managed Markets comparison illustration with two world map dashboards, one managed by the merchant and one by a partner" class="blog-inner-img" src="../uploads/shopify-markets-vs-managed-markets.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Shopify Markets and Managed Markets are related but different capabilities.</p>
+            <p>Shopify Markets provides tools for configuring international shopping experiences.</p>
+            <p>Managed Markets adds services involving cross-border operations through an arrangement with Global-e.</p>
+            <p>However, Managed Markets has additional eligibility requirements.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Feature</th>
+                    <th scope="col">Shopify Markets</th>
+                    <th scope="col">Managed Markets</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Regional Storefront Configuration</td>
+                    <td>Supported</td>
+                    <td>Supported</td>
+                  </tr>
+                  <tr>
+                    <td>Market-Specific Pricing</td>
+                    <td>Supported</td>
+                    <td>Supported</td>
+                  </tr>
+                  <tr>
+                    <td>Localized Content</td>
+                    <td>Supported</td>
+                    <td>Supported</td>
+                  </tr>
+                  <tr>
+                    <td>International Product Catalogs</td>
+                    <td>Supported</td>
+                    <td>Supported</td>
+                  </tr>
+                  <tr>
+                    <td>Duty and Tax Configuration</td>
+                    <td>Merchant configuration and responsibility</td>
+                    <td>Additional managed capabilities</td>
+                  </tr>
+                  <tr>
+                    <td>Merchant of Record</td>
+                    <td>Usually the merchant</td>
+                    <td>Global-e for eligible orders</td>
+                  </tr>
+                  <tr>
+                    <td>Availability</td>
+                    <td>Broadly available across Shopify plans</td>
+                    <td>Limited by merchant location and other requirements</td>
+                  </tr>
+                  <tr>
+                    <td>Operational Responsibilities</td>
+                    <td>Primarily managed by the merchant</td>
+                    <td>Selected responsibilities managed through the service</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>According to <a href="https://help.shopify.com/en/manual/international/managed-markets/overview" target="_blank" rel="noopener">Shopify's Managed Markets documentation</a>, the service is available to eligible businesses in the continental United States and certain businesses in Canada and the United Kingdom.</p>
+            <p>Consequently, an India-based Shopify merchant should not assume Managed Markets is available simply because it can use Shopify Markets.</p>
+            <p>For larger retailers requiring advanced operations, multi-market architecture, and B2B workflows, <a href="https://basiltechsolutions.com/shopify-plus">Basil Tech's Shopify Plus development services</a> cover enterprise ecommerce requirements.</p>
+            <h2 id="international-ecommerce-readiness-quick-comparison">International Ecommerce Readiness: Quick Comparison</h2>
+            <p>Before launching in a new country, evaluate whether the most important systems are ready.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Area</th>
+                    <th scope="col">Not Ready</th>
+                    <th scope="col">International-Ready Approach</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Country Availability</td>
+                    <td>Market inactive or unsupported</td>
+                    <td>Target country enabled with valid shipping</td>
+                  </tr>
+                  <tr>
+                    <td>Currency</td>
+                    <td>Unclear or inconsistent payment currency</td>
+                    <td>Accurate display and supported checkout currency</td>
+                  </tr>
+                  <tr>
+                    <td>Payments</td>
+                    <td>Unverified international payment acceptance</td>
+                    <td>Tested payment options</td>
+                  </tr>
+                  <tr>
+                    <td>Product Pricing</td>
+                    <td>Domestic prices copied without analysis</td>
+                    <td>Market-level pricing based on costs and demand</td>
+                  </tr>
+                  <tr>
+                    <td>Language</td>
+                    <td>Incomplete or misleading translations</td>
+                    <td>Accurate localized information</td>
+                  </tr>
+                  <tr>
+                    <td>Shipping</td>
+                    <td>Unclear costs and delivery times</td>
+                    <td>Reliable rates and realistic estimates</td>
+                  </tr>
+                  <tr>
+                    <td>Customs</td>
+                    <td>Missing classification or origin details</td>
+                    <td>Correct customs data and responsibilities</td>
+                  </tr>
+                  <tr>
+                    <td>Returns</td>
+                    <td>Domestic-only information</td>
+                    <td>Clear international return conditions</td>
+                  </tr>
+                  <tr>
+                    <td>SEO</td>
+                    <td>No distinct international search strategy</td>
+                    <td>Appropriate localized URLs and technical signals</td>
+                  </tr>
+                  <tr>
+                    <td>Compliance</td>
+                    <td>Restrictions not reviewed</td>
+                    <td>Product and legal requirements evaluated</td>
+                  </tr>
+                  <tr>
+                    <td>Customer Experience</td>
+                    <td>Generic information for every country</td>
+                    <td>Relevant regional buying guidance</td>
+                  </tr>
+                  <tr>
+                    <td>Analytics</td>
+                    <td>No market-level reporting</td>
+                    <td>Country and market performance monitoring</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>This checklist is a practical assessment tool, not a guarantee that a store satisfies every legal requirement.</p>
+            <h2 id="common-mistakes-businesses-make-when-selling-internationally-on-shopify">Common Mistakes Businesses Make When Selling Internationally on Shopify</h2>
+            <h3 id="activating-every-country-immediately">Activating Every Country Immediately</h3>
+            <p>Opening worldwide shipping without validating operations can create unexpected problems.</p>
+            <p>Instead, begin with markets your business can serve reliably.</p>
+            <h3 id="assuming-currency-conversion-is-enough">Assuming Currency Conversion Is Enough</h3>
+            <p>Displaying prices in different currencies does not automatically mean your payment gateway can charge those currencies.</p>
+            <p>Always test the complete checkout process.</p>
+            <h3 id="ignoring-duties-and-taxes">Ignoring Duties and Taxes</h3>
+            <p>Unexpected import charges can create customer dissatisfaction and delivery complications.</p>
+            <p>Clearly communicate how duties and taxes are handled.</p>
+            <h3 id="using-automatic-translations-without-reviewing-them">Using Automatic Translations Without Reviewing Them</h3>
+            <p>Machine translation can be useful, but incorrect product or policy information may mislead customers.</p>
+            <p>Review important translations before publishing.</p>
+            <h3 id="creating-duplicate-international-seo-pages">Creating Duplicate International SEO Pages</h3>
+            <p>Publishing numerous country-specific pages without a coherent URL and localization strategy can complicate search indexing.</p>
+            <p>Use appropriate canonical and hreflang configurations.</p>
+            <h3 id="forgetting-international-returns">Forgetting International Returns</h3>
+            <p>A store that accepts international orders should also explain how eligible returns will be handled.</p>
+            <p>Consider the operational and financial costs before entering new markets.</p>
+            <h3 id="assuming-shopify-plus-is-required-for-every-international-store">Assuming Shopify Plus Is Required for Every International Store</h3>
+            <p>Shopify Markets provides international selling tools on standard Shopify plans.</p>
+            <p>Plus becomes relevant when specific advanced capabilities justify the additional investment.</p>
+            <p>Choose the plan based on actual requirements.</p>
+            <h2 id="practical-examples-of-shopify-international-expansion">Practical Examples of Shopify International Expansion</h2>
+            <p>The following scenarios illustrate how different ecommerce businesses can prepare for global customers.</p>
+            <p>They are hypothetical examples, not verified client results.</p>
+            <h3 id="example-1-an-indian-fashion-brand-entering-the-uk-market">Example 1: An Indian Fashion Brand Entering the UK Market</h3>
+            <p>Imagine an Indian clothing brand receiving regular traffic from the United Kingdom.</p>
+            <p>The company wants to start selling directly to UK customers.</p>
+            <p>However, its website currently displays INR prices and provides limited international delivery information.</p>
+            <h4 id="recommended-improvements">Recommended Improvements</h4>
+            <p>The brand should review UK market activation and international payment capabilities.</p>
+            <p>Next, it could add relevant size conversion information and clearly explain shipping costs.</p>
+            <p>It should also evaluate UK import, VAT, and consumer requirements.</p>
+            <p>Finally, the company could build a UK-focused SEO strategy around relevant product categories.</p>
+            <p>The objective would be to create a purchasing experience appropriate for UK customers rather than simply opening worldwide shipping.</p>
+            <h3 id="example-2-a-beauty-brand-selling-across-multiple-countries">Example 2: A Beauty Brand Selling Across Multiple Countries</h3>
+            <p>Consider a skincare business planning to expand into several international markets.</p>
+            <p>Its products include cleansers, moisturizers, and serums.</p>
+            <p>However, different destinations may have specific cosmetic labeling and import requirements.</p>
+            <h4 id="recommended-improvements-2">Recommended Improvements</h4>
+            <p>The brand should verify product eligibility for each market.</p>
+            <p>It should maintain accurate ingredient information, supported product claims, and required labeling.</p>
+            <p>Additionally, it could translate relevant product information and configure market-specific catalogs.</p>
+            <p>Shipping and return conditions should also be reviewed.</p>
+            <p>This approach helps ensure that international growth planning includes both customer experience and regulatory considerations.</p>
+            <h3 id="example-3-a-home-decor-store-expanding-to-australia">Example 3: A Home Decor Store Expanding to Australia</h3>
+            <p>Imagine a furniture and home accessories business receiving interest from Australian shoppers.</p>
+            <p>Its product pages look professional, but dimensions are incomplete and international shipping charges remain unclear.</p>
+            <h4 id="recommended-improvements-2-2">Recommended Improvements</h4>
+            <p>The retailer could provide accurate product measurements and clear delivery information.</p>
+            <p>It should evaluate shipping costs based on product dimensions, weight, and destination.</p>
+            <p>The company could also review local payment availability and Australian tax requirements.</p>
+            <p>These improvements would help shoppers understand the total purchasing experience before placing an order.</p>
+            <h2 id="how-to-audit-your-shopify-store-for-international-customers">How to Audit Your Shopify Store for International Customers</h2>
+            <p>An international ecommerce audit should evaluate both technical functionality and customer experience.</p>
+            <p>Use the following process before expanding into new markets.</p>
+            <h3 id="step-1-select-your-priority-countries">Step 1: Select Your Priority Countries</h3>
+            <p>Begin with countries showing relevant demand.</p>
+            <p>Review existing traffic, customer inquiries, product suitability, and logistical feasibility.</p>
+            <p>Don't select markets solely because they have large populations.</p>
+            <h3 id="step-2-review-shopify-markets">Step 2: Review Shopify Markets</h3>
+            <p>Check that the intended countries are included in active markets.</p>
+            <p>Verify product availability, regional pricing, and shipping configuration.</p>
+            <h3 id="step-3-test-currency-and-payments">Step 3: Test Currency and Payments</h3>
+            <p>Check how prices appear throughout the shopping journey.</p>
+            <p>Then verify which currencies the payment provider can actually process.</p>
+            <p>Test eligible international payment methods.</p>
+            <h3 id="step-4-inspect-international-shipping">Step 4: Inspect International Shipping</h3>
+            <p>Review destination coverage, shipping rates, delivery estimates, and fulfillment arrangements.</p>
+            <p>Check how orders will be tracked and handled if delays occur.</p>
+            <h3 id="step-5-review-duties-and-tax-configuration">Step 5: Review Duties and Tax Configuration</h3>
+            <p>Confirm product classification information and country-of-origin details.</p>
+            <p>Determine who is responsible for applicable import charges.</p>
+            <p>Consult qualified advisers where needed.</p>
+            <h3 id="step-6-evaluate-localization">Step 6: Evaluate Localization</h3>
+            <p>Review the target market's product descriptions, navigation, sizing information, measurements, and policies.</p>
+            <p>Ensure that translations are accurate.</p>
+            <h3 id="step-7-validate-international-seo">Step 7: Validate International SEO</h3>
+            <p>Check market-specific URLs, hreflang annotations, canonical tags, internal links, and indexing.</p>
+            <p>Verify that important pages are accessible to search engines.</p>
+            <h3 id="step-8-test-the-entire-shopping-journey">Step 8: Test the Entire Shopping Journey</h3>
+            <p>Complete representative test purchases using appropriate testing methods.</p>
+            <p>Verify the cart, payment methods, shipping availability, taxes, discounts, and order confirmations.</p>
+            <p>Repeat testing for each priority market.</p>
+            <h3 id="step-9-establish-market-level-reporting">Step 9: Establish Market-Level Reporting</h3>
+            <p>Create a consistent baseline for sessions, orders, conversion rates, revenue, and fulfillment expenses.</p>
+            <p>Then monitor performance as the business expands.</p>
+            <p>For stores requiring a more complex technical implementation, <a href="https://basiltechsolutions.com/shopify-dev">Basil Tech's custom Shopify development services</a> cover storefront customization, integrations, and performance requirements.</p>
+            <h2 id="how-to-measure-international-shopify-growth">How to Measure International Shopify Growth</h2>
+            <p>International expansion should be evaluated using business results rather than traffic alone.</p>
+            <p>For example, a country generating substantial website sessions may produce relatively few completed orders.</p>
+            <p>Another country may attract less traffic but generate stronger contribution margins.</p>
+            <p>Therefore, market-level analysis should compare both purchasing behavior and commercial performance.</p>
+            <h3 id="example-of-international-conversion-reporting">Example of International Conversion Reporting</h3>
+            <p>Consider a hypothetical Shopify business.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Market</th>
+                    <th scope="col">Monthly Sessions</th>
+                    <th scope="col">Purchasing Sessions</th>
+                    <th scope="col">Conversion Rate</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>United States</td>
+                    <td>8,000</td>
+                    <td>160</td>
+                    <td>2.0%</td>
+                  </tr>
+                  <tr>
+                    <td>United Kingdom</td>
+                    <td>4,000</td>
+                    <td>100</td>
+                    <td>2.5%</td>
+                  </tr>
+                  <tr>
+                    <td>Australia</td>
+                    <td>2,000</td>
+                    <td>30</td>
+                    <td>1.5%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These figures are illustrative and do not represent actual industry benchmarks.</p>
+            <p>The United Kingdom has the highest conversion rate in this example.</p>
+            <p>However, that doesn't automatically mean the company should prioritize it over other markets.</p>
+            <p>Customer acquisition costs, shipping expenses, returns, and profit margins must also be considered.</p>
+            <h3 id="revenue-is-not-the-same-as-international-profitability">Revenue Is Not the Same as International Profitability</h3>
+            <p>A market may generate strong revenue but also incur significant fulfillment and return expenses.</p>
+            <p>Therefore, businesses should evaluate contribution margin after relevant variable costs.</p>
+            <p>Additionally, conversion performance may change as marketing campaigns, customer segments, and product assortments evolve.</p>
+            <p>Use consistent measurement periods and avoid making expansion decisions based on a small number of orders.</p>
+            <h2 id="when-should-you-consider-shopify-plus-for-international-ecommerce">When Should You Consider Shopify Plus for International Ecommerce?</h2>
+            <p>Standard Shopify plans can support many international selling requirements.</p>
+            <p>However, larger businesses may need additional capabilities.</p>
+            <p>For example, a retailer operating through multiple entities may require more advanced market configuration.</p>
+            <p>Another business might need complex wholesale purchasing workflows, advanced checkout customization, or deeper enterprise integrations.</p>
+            <p>Shopify Plus can be relevant in these situations.</p>
+            <h3 id="situations-where-shopify-plus-may-be-worth-evaluating">Situations Where Shopify Plus May Be Worth Evaluating</h3>
+            <ul>
+              <li>Complex multi-market commerce operations.</li>
+              <li>Multiple business entities.</li>
+              <li>Advanced B2B requirements.</li>
+              <li>Expanded checkout customization.</li>
+              <li>Enterprise integration requirements.</li>
+              <li>More advanced operational workflows.</li>
+            </ul>
+            <p>However, moving to Shopify Plus should not be treated as a prerequisite for international selling.</p>
+            <p>The decision should be based on functional requirements, expected business value, and total costs.</p>
+            <p>Merchants migrating from another platform should also plan the transition carefully.</p>
+            <p>For example, moving from Magento or WooCommerce to Shopify may require product migration, redirect mapping, integrations, and international SEO safeguards.</p>
+            <p>Basil Tech's <a href="https://basiltechsolutions.com/shopify-migration">Shopify migration services</a> provide more information about the technical considerations involved in moving existing ecommerce operations.</p>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>Can I sell internationally using Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Shopify supports international selling through Markets and related ecommerce tools. Merchants can configure supported countries, product catalogs, currencies, languages, shipping options, and other market settings. However, payment eligibility, taxes, customs, product regulations, and logistics still require appropriate configuration.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>What is Shopify Markets?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify Markets allows merchants to manage shopping experiences for different countries, regions, and customer groups. It supports market-specific customizations involving products, pricing, currency, domains, languages, and other settings. Available features vary by subscription plan and payment configuration.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can Shopify automatically convert currencies?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify supports currency conversion and market-specific pricing. However, local-currency checkout depends on eligible payment providers, such as Shopify Payments or Adyen. With other providers, customers may view converted prices but pay in the store's default currency. Merchants should verify their setup before advertising local-currency checkout.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can Indian Shopify stores sell to customers in the United States?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. India-based merchants can sell to US customers using suitable international payment and shipping arrangements. However, the business must review applicable customs rules, product restrictions, taxes, duties, and fulfillment requirements. Shopify Payments is not currently listed as available for India-based businesses.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Do I need Shopify Plus to sell internationally?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>No. Shopify Markets provides core international selling capabilities on standard Shopify plans. Shopify Plus becomes relevant when advanced technical, operational, B2B, or checkout requirements justify the upgrade. Many smaller ecommerce businesses can start international selling without Plus.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How do I add multiple languages to my Shopify store?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify provides multilingual storefront functionality and supports tools such as Translate &amp; Adapt. Merchants can translate product descriptions, collections, pages, and other content. After publishing supported languages, Shopify can provide language-specific URLs and appropriate search engine signals.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How can I improve international SEO on Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Start by creating relevant localized experiences for your target markets. Use appropriate regional URLs, accurate translations, meaningful product descriptions, and correct hreflang configurations. Also, check canonical tags, internal links, sitemaps, and indexing in Google Search Console. Rankings depend on competition, content relevance, and other search factors.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Does Shopify calculate international duties and taxes automatically?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify offers duty and import tax calculation and collection features for eligible configurations. However, merchants must provide appropriate customs information and meet relevant requirements. Tax obligations and responsibilities vary by country, and not every merchant or shipping arrangement supports the same features.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-plus-vs-shopify">
+                <span class="post-title">Shopify Plus vs Shopify: When Should Your Business Upgrade?</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/ShopifyPlusvsShopify_WhenShouldYourBusinessUpgrade.png" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-checkout-problems">
+                <span class="post-title">10 Shopify Checkout Problems That Could Be Costing You Sales</span>
+                <span aria-hidden="true" class="post-img"><img alt="Shopify checkout problems that could be costing you sales illustration with a checkout page, shopping cart and payment warnings" loading="lazy"
+                    src="../uploads/shopify-checkout-problems.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <?php include __DIR__ . '/../partials/contact-form.php'; ?>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <?php include __DIR__ . '/../partials/footer.php'; ?>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <?php include __DIR__ . '/../partials/contact-launcher.php'; ?>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <?php include __DIR__ . '/../partials/popup.php'; ?>
+</body>
+
+</html>

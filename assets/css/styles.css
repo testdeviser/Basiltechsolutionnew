@@ -7178,3 +7178,11 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 @media (max-width: 767px) {
   .bl-featured--banner .bl-featured__media img { object-position: center; }
 }
+
+/* v13.9 featured article with its own 3:2 illustration (no headline on it):
+   the art is centred with safe margins, so nothing is cut at any width */
+.bl-featured--art .bl-featured__media { background: #dce8fd; }
+.bl-featured--art .bl-featured__media img { object-position: center; }
+@media (max-width: 767px) {
+  .bl-featured--art .bl-featured__media { aspect-ratio: 3 / 2; }
+}

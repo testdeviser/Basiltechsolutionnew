@@ -1,0 +1,1380 @@
+<?php $current = ['nav:/blog/']; require __DIR__ . '/../partials/_init.php'; ?>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNJPP9F7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Magento to Shopify Migration: SEO &amp; Data Checklist</title>
+  <meta
+    content="Learn how wholesale businesses can sell online with B2B ecommerce, bulk pricing, payment terms and Shopify wholesale features."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/magento-to-shopify-migration-checklist" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="Magento to Shopify Migration: A Complete Checklist for SEO, Products and Orders" property="og:title" />
+  <meta
+    content="Learn how wholesale businesses can sell online with B2B ecommerce, bulk pricing, payment terms and Shopify wholesale features."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/magento-to-shopify-migration-checklist" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/magento-to-shopify-migration-checklist.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=14.0" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=32"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Magento to Shopify Migration: A Complete Checklist for SEO, Products and Orders", "description": "Moving from Magento to Shopify? Follow our checklist for products, customers, orders, 301 redirects, SEO and a safer ecommerce launch.", "image": "https://basiltechsolutions.com/uploads/magento-to-shopify-migration-checklist.jpg", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "mainEntityOfPage": "https://basiltechsolutions.com/blog/magento-to-shopify-migration-checklist", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Magento to Shopify Migration: A Complete Checklist for SEO, Products and Orders", "item": "https://basiltechsolutions.com/blog/magento-to-shopify-migration-checklist"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I migrate my Magento store to Shopify without losing SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, you can migrate while preserving important SEO signals through appropriate URL mapping, permanent redirects, consistent content, technical SEO verification and post-launch monitoring. However, temporary ranking fluctuations may occur, and unchanged organic traffic cannot be guaranteed."}}, {"@type": "Question", "name": "How do I migrate Magento products to Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Start by exporting your Magento product data. Then map product attributes, variants, images and categories into Shopify's supported data structure. You can use CSV imports, compatible migration apps or API-based solutions. Test a sample containing complex products before importing the complete catalog."}}, {"@type": "Question", "name": "Can Magento configurable products be migrated to Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Magento configurable products can often be represented through Shopify products and variants. However, Shopify supports a maximum of three options and 2,048 variants per product. More complex configurations may require a different implementation. Theme and app compatibility should also be reviewed."}}, {"@type": "Question", "name": "Can Magento customer passwords be transferred to Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Existing Magento passwords cannot be migrated through Shopify's standard customer CSV import. Shopify's current customer accounts use passwordless email verification. Merchants should review their account configuration and communicate changes clearly to customers."}}, {"@type": "Question", "name": "Can I migrate historical Magento orders to Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Historical orders can be transferred using compatible migration solutions or supported Shopify APIs. The process should preserve relevant customer relationships, order information and fulfillment records. Standard customer CSV imports do not transfer historical orders."}}, {"@type": "Question", "name": "How long does Magento to Shopify migration take?", "acceptedAnswer": {"@type": "Answer", "text": "The duration depends on catalog size, product complexity, custom functionality, integrations and testing requirements. A smaller standard store requires less work than an enterprise Adobe Commerce migration. Ask for a project-specific schedule with defined milestones rather than relying on a universal estimate."}}, {"@type": "Question", "name": "Will my existing Magento URLs work after switching to Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "They can continue directing visitors to relevant pages when appropriate redirects are configured. However, Magento and Shopify use different URL structures. Create an old-to-new URL map and verify that the redirect solution supports your actual paths, including special cases involving .html URLs and query parameters."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <?php include __DIR__ . '/../partials/header.php'; ?>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">Shopify Migration</span></nav>
+          <span class="ar-hero__cat">Shopify Migration</span>
+          <h1 class="ar-hero__title" id="ar-title">Magento to Shopify Migration: A Complete Checklist for SEO, Products and Orders</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time datetime="2026-12-14">14 Dec 2026</time><span aria-hidden="true">·</span><span data-read-time>26 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#what-is-magento-to-shopify-migration">What Is Magento to Shopify Migration?</a></li>
+                <li><a data-toc-link="" href="#why-are-ecommerce-businesses-moving-from-magento-to-shopify">Why Are Ecommerce Businesses Moving From Magento to Shopify?</a></li>
+                <li><a data-toc-link="" href="#magento-vs-shopify-key-differences-before-migration">Magento vs. Shopify: Key Differences Before Migration</a></li>
+                <li><a data-toc-link="" href="#what-data-can-you-migrate-from-magento-to-shopify">What Data Can You Migrate From Magento to Shopify?</a></li>
+                <li><a data-toc-link="" href="#magento-to-shopify-migration-a-14-step-checklist">Magento to Shopify Migration: A 14-Step Checklist</a></li>
+                <li><a data-toc-link="" href="#how-to-preserve-seo-during-magento-to-shopify-migration">How to Preserve SEO During Magento to Shopify Migration</a></li>
+                <li><a data-toc-link="" href="#common-magento-to-shopify-migration-problems-and-solutions">Common Magento to Shopify Migration Problems and Solutions</a></li>
+                <li><a data-toc-link="" href="#real-world-examples-of-magento-to-shopify-migration">Real-World Examples of Magento to Shopify Migration</a></li>
+                <li><a data-toc-link="" href="#how-much-does-magento-to-shopify-migration-cost">How Much Does Magento to Shopify Migration Cost?</a></li>
+                <li><a data-toc-link="" href="#post-migration-seo-monitoring-plan">Post-Migration SEO Monitoring Plan</a></li>
+                <li><a data-toc-link="" href="#complete-magento-to-shopify-migration-checklist">Complete Magento to Shopify Migration Checklist</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+              <ol data-toc-mobile></ol>
+            </details>
+            <img alt="Magento to Shopify migration checklist illustration with products, customers and orders moving from a Magento store to a Shopify store, 301 redirects and an SEO checklist" class="blog-inner-img" src="../uploads/magento-to-shopify-migration-checklist.webp" width="1983" height="793" fetchpriority="high" decoding="async" />
+            <p>Moving your ecommerce business from Magento to Shopify can be an important step toward simplifying store management, improving customer experiences and preparing your business for future growth. However, a successful migration involves much more than exporting products and uploading them to a new platform.</p>
+            <p>Your existing Magento store may contain thousands of products, customer accounts, historical orders, custom attributes, category pages, SEO rankings and integrations that support daily operations.</p>
+            <h3 id="what-happens-to-all-this-information-when-you-switch-to-shopify">What happens to all this information when you switch to Shopify?</h3>
+            <p>Will your existing product URLs continue working? Can customers access their order history? What happens to Magento's configurable products, customer groups and custom extensions? Most importantly, can you migrate without losing the organic search visibility your business has spent years developing?</p>
+            <p>These questions matter because an incorrectly managed migration can create broken links, inaccurate inventory, incomplete customer records and unexpected checkout problems.</p>
+            <p>According to <a href="https://www.shopify.com/enterprise/blog/magento-to-shopify-migration" target="_blank" rel="noopener">Shopify's 2026 Magento migration guide</a>, moving from Magento or Adobe Commerce requires careful planning around data migration, search visibility, payment configuration and launch sequencing.</p>
+            <p>The good news is that businesses can reduce many of these risks by following a structured migration process. In this guide, we'll explain how to migrate Magento to Shopify, preserve important ecommerce data, manage 301 redirects, protect technical SEO foundations and test your new Shopify store before launch.</p>
+            <h2 id="what-is-magento-to-shopify-migration">What Is Magento to Shopify Migration?</h2>
+            <p>Magento to Shopify migration is the process of transferring an existing ecommerce business from Magento Open Source or Adobe Commerce to Shopify.</p>
+            <p>This process can include moving product information, customer records, order history, website content and selected operational configurations.</p>
+            <p>However, the two platforms use different technologies and data structures.</p>
+            <p>Magento provides extensive control over ecommerce architecture, custom modules, hosting and business workflows.</p>
+            <p>Shopify operates as a hosted ecommerce platform with its own product management, checkout, APIs, themes and application ecosystem.</p>
+            <p>Therefore, migration involves translating existing business requirements into a different platform rather than copying the original website exactly.</p>
+            <h3 id="what-does-a-complete-migration-include">What Does a Complete Migration Include?</h3>
+            <p>A comprehensive migration project generally involves four connected areas.</p>
+            <p><strong>Data migration:</strong> Transferring products, variants, customers, historical orders and other relevant business information.</p>
+            <p><strong>Storefront migration:</strong> Rebuilding the website's design, navigation, product pages and customer-facing functionality.</p>
+            <p><strong>Technical integration:</strong> Connecting payments, shipping, inventory, ERP systems, CRM platforms and other business applications.</p>
+            <p><strong>SEO migration:</strong> Preserving important content, mapping URLs, implementing redirects and monitoring search visibility.</p>
+            <p>A project can succeed in one area while failing in another.</p>
+            <p>For example, a store may import its complete product catalog but lose organic traffic because important Magento category URLs no longer work.</p>
+            <p>Therefore, each area requires its own preparation and testing.</p>
+            <h2 id="why-are-ecommerce-businesses-moving-from-magento-to-shopify">Why Are Ecommerce Businesses Moving From Magento to Shopify?</h2>
+            <p>Magento remains a powerful ecommerce platform, especially for businesses requiring extensive customization.</p>
+            <p>However, some merchants eventually reconsider whether maintaining their existing technical infrastructure is the best use of their resources.</p>
+            <p>For these businesses, Shopify may offer a more manageable approach to running ecommerce operations.</p>
+            <h3 id="1-reduce-infrastructure-management">1. Reduce Infrastructure Management</h3>
+            <p>Magento Open Source merchants generally need to manage hosting, security updates, technical maintenance and supporting infrastructure directly or through external providers.</p>
+            <p>Adobe Commerce offers additional managed deployment options, but businesses still need to consider application maintenance and implementation requirements.</p>
+            <p>Shopify includes managed hosting and core commerce infrastructure within its platform.</p>
+            <p>This can reduce certain infrastructure responsibilities.</p>
+            <p>However, merchants still need to maintain themes, apps, integrations and their own business configurations.</p>
+            <h3 id="2-simplify-everyday-store-management">2. Simplify Everyday Store Management</h3>
+            <p>For some businesses, routine catalog updates or merchandising changes become unnecessarily dependent on developer assistance.</p>
+            <p>Shopify provides administrative tools for managing products, collections, orders, discounts and other ecommerce functions.</p>
+            <p>This can make selected tasks more accessible to internal teams.</p>
+            <p>However, the actual improvement depends on how the Shopify store is designed and how much custom functionality the business requires.</p>
+            <h3 id="3-improve-storefront-flexibility">3. Improve Storefront Flexibility</h3>
+            <p>Shopify supports customizable themes, reusable sections, metafields and a broad application ecosystem.</p>
+            <p>Businesses can use these capabilities to build storefront experiences without developing every feature from scratch.</p>
+            <p>For example, a fashion business may need custom collection layouts, product variant selectors and merchandising components.</p>
+            <p>A beauty retailer may prioritize ingredient information, subscriptions and product recommendations.</p>
+            <p>The most effective implementation depends on the brand's requirements.</p>
+            <h3 id="4-support-enterprise-commerce-requirements">4. Support Enterprise Commerce Requirements</h3>
+            <p>Larger businesses may consider Shopify Plus for advanced B2B operations, checkout customization and enterprise integrations.</p>
+            <p>However, not every business needs Shopify Plus.</p>
+            <p>The decision should be based on specific requirements and total operating costs.</p>
+            <p>For an overview of enterprise capabilities, see <a href="https://basiltechsolutions.com/shopify-plus">Basil Tech's Shopify Plus development services</a>.</p>
+            <h3 id="5-reevaluate-total-cost-of-ownership">5. Reevaluate Total Cost of Ownership</h3>
+            <p>When comparing Magento and Shopify, businesses should examine their complete technology expenses.</p>
+            <p>These may include platform fees, infrastructure, developers, maintenance, extensions, integrations and operational support.</p>
+            <p>Moving to Shopify can reduce certain expenses, but migration itself also requires investment.</p>
+            <p>A realistic financial comparison should consider the existing architecture and future business requirements rather than assume Shopify is automatically cheaper.</p>
+            <h2 id="magento-vs-shopify-key-differences-before-migration">Magento vs. Shopify: Key Differences Before Migration</h2>
+            <p>Understanding platform differences helps businesses identify which features will need to be rebuilt or reconfigured.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Feature</th>
+                    <th scope="col">Magento / Adobe Commerce</th>
+                    <th scope="col">Shopify</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Hosting</td>
+                    <td>Self-managed or available through managed commerce offerings</td>
+                    <td>Platform-managed hosting</td>
+                  </tr>
+                  <tr>
+                    <td>Storefront Development</td>
+                    <td>Magento themes and custom modules</td>
+                    <td>Shopify themes, Liquid and supported extensions</td>
+                  </tr>
+                  <tr>
+                    <td>Product Architecture</td>
+                    <td>Simple, configurable, grouped, bundle and other product types</td>
+                    <td>Products, variants, bundles and supported integrations</td>
+                  </tr>
+                  <tr>
+                    <td>Product Attributes</td>
+                    <td>Attribute sets and EAV-based product data</td>
+                    <td>Product attributes, metafields and metaobjects</td>
+                  </tr>
+                  <tr>
+                    <td>Customer Accounts</td>
+                    <td>Magento customer account system</td>
+                    <td>Shopify customer accounts</td>
+                  </tr>
+                  <tr>
+                    <td>Checkout</td>
+                    <td>Extensive platform-level customization</td>
+                    <td>Supported checkout configurations and extensions</td>
+                  </tr>
+                  <tr>
+                    <td>SEO URLs</td>
+                    <td>Highly configurable URL rewrites</td>
+                    <td>Defined Shopify storefront route structures</td>
+                  </tr>
+                  <tr>
+                    <td>Extensions</td>
+                    <td>Magento modules and integrations</td>
+                    <td>Shopify apps and APIs</td>
+                  </tr>
+                  <tr>
+                    <td>Maintenance</td>
+                    <td>Depends on deployment and custom implementation</td>
+                    <td>Shopify infrastructure with merchant-managed applications</td>
+                  </tr>
+                  <tr>
+                    <td>Enterprise Operations</td>
+                    <td>Adobe Commerce enterprise features</td>
+                    <td>Shopify Plus and supported integrations</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The largest technical difference is that Magento custom modules and themes cannot simply be transferred into Shopify.</p>
+            <p>Equivalent functionality must be recreated through Shopify's supported capabilities, compatible apps or custom development.</p>
+            <h2 id="what-data-can-you-migrate-from-magento-to-shopify">What Data Can You Migrate From Magento to Shopify?</h2>
+            <img alt="Magento to Shopify data migration illustration with products, variants, customers, orders and images moving between two stores" class="blog-inner-img" src="../uploads/magento-to-shopify-data-migration.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Before beginning a migration, create a complete inventory of the information currently stored in Magento.</p>
+            <p>Not every data type uses the same import method.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/migrating-to-shopify" target="_blank" rel="noopener">Shopify's migration documentation</a>, different assets may require CSV imports, migration apps or API-based solutions.</p>
+            <h3 id="magento-to-shopify-data-migration-comparison">Magento to Shopify Data Migration Comparison</h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Magento Data</th>
+                    <th scope="col">Shopify Destination</th>
+                    <th scope="col">Typical Migration Approach</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Products</td>
+                    <td>Shopify Products</td>
+                    <td>CSV, migration app or API</td>
+                  </tr>
+                  <tr>
+                    <td>Product Variations</td>
+                    <td>Shopify Variants</td>
+                    <td>Data transformation and import</td>
+                  </tr>
+                  <tr>
+                    <td>Categories</td>
+                    <td>Shopify Collections</td>
+                    <td>Category mapping and collection creation</td>
+                  </tr>
+                  <tr>
+                    <td>Product Attributes</td>
+                    <td>Metafields, metaobjects or product options</td>
+                    <td>Attribute mapping</td>
+                  </tr>
+                  <tr>
+                    <td>Product Images</td>
+                    <td>Shopify product media</td>
+                    <td>Import and image verification</td>
+                  </tr>
+                  <tr>
+                    <td>Customer Records</td>
+                    <td>Shopify Customers</td>
+                    <td>CSV, migration app or API</td>
+                  </tr>
+                  <tr>
+                    <td>Historical Orders</td>
+                    <td>Shopify Orders</td>
+                    <td>Compatible migration app or APIs</td>
+                  </tr>
+                  <tr>
+                    <td>Customer Groups</td>
+                    <td>B2B companies, segments or custom attributes</td>
+                    <td>Business-rule mapping</td>
+                  </tr>
+                  <tr>
+                    <td>Gift Cards</td>
+                    <td>Shopify gift cards</td>
+                    <td>Supported migration solution or API</td>
+                  </tr>
+                  <tr>
+                    <td>Reviews</td>
+                    <td>Compatible review system</td>
+                    <td>Review app or specialized import</td>
+                  </tr>
+                  <tr>
+                    <td>CMS Pages</td>
+                    <td>Shopify Pages</td>
+                    <td>Content migration</td>
+                  </tr>
+                  <tr>
+                    <td>Blog Articles</td>
+                    <td>Shopify Blog</td>
+                    <td>Migration app, API or content transfer</td>
+                  </tr>
+                  <tr>
+                    <td>URL Rewrites</td>
+                    <td>Shopify URL redirects</td>
+                    <td>Redirect mapping and implementation</td>
+                  </tr>
+                  <tr>
+                    <td>Custom Modules</td>
+                    <td>Shopify apps or equivalent functionality</td>
+                    <td>Reimplementation</td>
+                  </tr>
+                  <tr>
+                    <td>ERP Integrations</td>
+                    <td>Shopify integrations</td>
+                    <td>Connector or custom API development</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Customer passwords, custom Magento code and stored payment credentials do not transfer through ordinary product or customer CSV imports.</p>
+            <p>These require separate planning.</p>
+            <h2 id="magento-to-shopify-migration-a-14-step-checklist">Magento to Shopify Migration: A 14-Step Checklist</h2>
+            <p>A successful migration should follow a controlled process rather than attempting to transfer the entire store in one operation without testing.</p>
+            <p>The following steps provide a practical framework.</p>
+            <h3 id="step-1-conduct-a-complete-magento-store-audit">Step 1: Conduct a Complete Magento Store Audit</h3>
+            <p>Start by reviewing your existing Magento environment.</p>
+            <p>This audit establishes what your store contains, which systems it depends on and what must continue functioning after migration.</p>
+            <p>Document important information including:</p>
+            <ul>
+              <li>Product count and SKU structure.</li>
+              <li>Configurable and bundled products.</li>
+              <li>Product attribute sets.</li>
+              <li>Category hierarchy.</li>
+              <li>Customer groups.</li>
+              <li>Historical orders.</li>
+              <li>Payment and shipping configurations.</li>
+              <li>Tax settings.</li>
+              <li>Magento extensions.</li>
+              <li>ERP and CRM integrations.</li>
+              <li>Website languages and store views.</li>
+            </ul>
+            <h4 id="identify-business-critical-functionality">Identify Business-Critical Functionality</h4>
+            <p>Not every Magento feature needs to be recreated.</p>
+            <p>For example, an old promotional extension may no longer serve a purpose.</p>
+            <p>However, an integration that synchronizes inventory with your warehouse may be essential.</p>
+            <p>Classify each feature as required, optional, replaceable or no longer needed.</p>
+            <p>This helps prevent unnecessary development costs during migration.</p>
+            <h3 id="step-2-complete-an-seo-audit-before-making-changes">Step 2: Complete an SEO Audit Before Making Changes</h3>
+            <p>An SEO audit should happen before products and pages are moved.</p>
+            <p>Your Magento website may already rank for valuable commercial keywords.</p>
+            <p>For example, a retailer might have category pages ranking for searches such as "women's winter jackets" or "professional skincare products."</p>
+            <p>Changing those pages without understanding their existing search performance introduces unnecessary risk.</p>
+            <h4 id="export-your-seo-baseline">Export Your SEO Baseline</h4>
+            <p>Use Google Search Console, analytics and a website crawler to document:</p>
+            <ul>
+              <li>High-traffic product and category URLs.</li>
+              <li>Organic clicks and impressions.</li>
+              <li>Important ranking queries.</li>
+              <li>Indexed pages.</li>
+              <li>Existing canonical tags.</li>
+              <li>Meta titles and descriptions.</li>
+              <li>Internal links.</li>
+              <li>Pages receiving backlinks.</li>
+              <li>XML sitemap URLs.</li>
+              <li>Important image URLs.</li>
+            </ul>
+            <p>Save the information in a migration audit spreadsheet.</p>
+            <p>For seasonal businesses, compare suitable year-over-year periods as well as recent performance.</p>
+            <p>This provides context when evaluating changes after launch.</p>
+            <h3 id="step-3-back-up-magento-and-establish-a-data-freeze-plan">Step 3: Back Up Magento and Establish a Data Freeze Plan</h3>
+            <p>Before exporting or modifying data, create reliable backups of the Magento environment.</p>
+            <p>Depending on your deployment, this may include database backups, media assets, configuration files, custom modules and operational records.</p>
+            <p>Verify that backups can actually be restored.</p>
+            <p>Also, determine how data changes will be handled during the migration.</p>
+            <h4 id="why-a-data-freeze-matters">Why a Data Freeze Matters</h4>
+            <p>Imagine importing 10,000 products into Shopify on Monday.</p>
+            <p>By Friday, Magento has received new orders, inventory updates and product changes.</p>
+            <p>If these changes are not synchronized, the new Shopify store may launch with outdated information.</p>
+            <p>Therefore, establish a controlled cutover plan.</p>
+            <p>This might involve an initial full migration followed by a final transfer of changed records shortly before launch.</p>
+            <p>The exact approach depends on order volumes, integrations and the migration tools being used.</p>
+            <h3 id="step-4-map-magento-product-types-to-shopify">Step 4: Map Magento Product Types to Shopify</h3>
+            <p>Magento and Shopify organize products differently.</p>
+            <p>This makes product mapping one of the most important technical tasks.</p>
+            <p>Magento supports simple, configurable, grouped and bundle products.</p>
+            <p>Shopify uses products and variants, with additional functionality available for bundles and more complex configurations.</p>
+            <h4 id="magento-product-types-vs-shopify">Magento Product Types vs. Shopify</h4>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Magento Product Type</th>
+                    <th scope="col">Potential Shopify Approach</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Simple Product</td>
+                    <td>Standard Shopify product</td>
+                  </tr>
+                  <tr>
+                    <td>Configurable Product</td>
+                    <td>Product with variants</td>
+                  </tr>
+                  <tr>
+                    <td>Grouped Product</td>
+                    <td>Related products, bundle or custom grouping</td>
+                  </tr>
+                  <tr>
+                    <td>Bundle Product</td>
+                    <td>Shopify Bundles or compatible solution</td>
+                  </tr>
+                  <tr>
+                    <td>Virtual Product</td>
+                    <td>Non-physical product configuration</td>
+                  </tr>
+                  <tr>
+                    <td>Downloadable Product</td>
+                    <td>Digital delivery application</td>
+                  </tr>
+                  <tr>
+                    <td>Custom Options</td>
+                    <td>Variants, line item properties or custom configuration</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The exact mapping depends on the original purchasing experience.</p>
+            <p>For example, Magento's configurable products often connect a parent product to multiple child SKUs.</p>
+            <p>Those relationships need to be reconstructed appropriately in Shopify.</p>
+            <p>Adobe's <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/examples/data-transfer-configurable-products" target="_blank" rel="noopener">configurable product documentation</a> explains how these product relationships are represented in Magento exports.</p>
+            <h4 id="important-shopify-variant-limits">Important Shopify Variant Limits</h4>
+            <p>As of December 2026, Shopify supports up to 2,048 variants and three options per product.</p>
+            <p>For example, a product could use size, color and material as its three options.</p>
+            <p>However, some themes and applications may not fully support products containing more than 100 variants.</p>
+            <p>Products requiring more complex configurations may need alternative implementations.</p>
+            <p>Therefore, check your Magento catalog for products that exceed Shopify's supported structure before importing.</p>
+            <p>See <a href="https://help.shopify.com/en/manual/products/variants/add-variants" target="_blank" rel="noopener">Shopify's official variant documentation</a>.</p>
+            <h3 id="step-5-migrate-products-collections-and-images">Step 5: Migrate Products, Collections and Images</h3>
+            <p>Once the product mapping is complete, perform a test import using representative products.</p>
+            <p>Choose a sample that includes ordinary products and more complex configurations.</p>
+            <p>For example, include a configurable product, a bundled product, an item with multiple images and a product containing custom attributes.</p>
+            <p>Then verify that the Shopify version contains the expected information.</p>
+            <h4 id="product-migration-checklist">Product Migration Checklist</h4>
+            <p>Confirm the following:</p>
+            <ul>
+              <li>Product titles and descriptions are correct.</li>
+              <li>SKUs match the source.</li>
+              <li>Prices are accurate.</li>
+              <li>Variants are associated correctly.</li>
+              <li>Images load properly.</li>
+              <li>Inventory quantities are correct.</li>
+              <li>Product specifications are preserved.</li>
+              <li>Collections contain the intended products.</li>
+              <li>Products are published to appropriate sales channels.</li>
+            </ul>
+            <p>Shopify supports CSV product imports, but Magento's original export format is not automatically identical to Shopify's import format.</p>
+            <p>The data must be transformed appropriately.</p>
+            <p>For larger catalogs, a migration app or API-based process may be more suitable.</p>
+            <h4 id="magento-categories-vs-shopify-collections">Magento Categories vs. Shopify Collections</h4>
+            <p>Magento category hierarchies may include multiple levels.</p>
+            <p>For example:</p>
+            <p>Clothing → Women → Dresses → Evening Dresses</p>
+            <p>Shopify collections use a different organizational model.</p>
+            <p>Therefore, you may need to recreate important category relationships using navigation menus, collections and internal links.</p>
+            <p>Do not assume every Magento category should become an independent Shopify collection.</p>
+            <p>Review the SEO value and commercial purpose of each category.</p>
+            <h3 id="step-6-migrate-customer-accounts-carefully">Step 6: Migrate Customer Accounts Carefully</h3>
+            <p>Customer data is a valuable business asset.</p>
+            <p>However, Magento and Shopify use different customer authentication systems.</p>
+            <p>You can transfer supported customer information, but existing Magento passwords cannot be migrated directly through Shopify's standard customer CSV import.</p>
+            <p>This creates an important communication requirement.</p>
+            <h4 id="how-customer-sign-in-changes">How Customer Sign-In Changes</h4>
+            <p>Shopify's current customer accounts support passwordless authentication using an email verification code.</p>
+            <p>Therefore, customers may be able to access their new accounts without recreating their previous Magento passwords.</p>
+            <p>However, the experience depends on the configured customer account system.</p>
+            <p>Review <a href="https://help.shopify.com/en/manual/customers/customer-accounts" target="_blank" rel="noopener">Shopify's customer account documentation</a> before preparing customer communications.</p>
+            <h4 id="what-should-be-verified">What Should Be Verified?</h4>
+            <p>Check customer names, email addresses, addresses, business account details and relevant marketing consent records.</p>
+            <p>Do not assume marketing permissions can be transferred without considering legal and platform requirements.</p>
+            <p>Additionally, handle customer information securely throughout the migration.</p>
+            <p>Avoid storing sensitive customer exports in unsecured shared folders.</p>
+            <h3 id="step-7-migrate-historical-orders-and-transaction-records">Step 7: Migrate Historical Orders and Transaction Records</h3>
+            <p>Historical orders are particularly important for established ecommerce businesses.</p>
+            <p>They may contain purchase dates, product details, fulfillment status, payment information and customer relationships.</p>
+            <p>However, historical orders cannot be imported through a standard Shopify customer CSV.</p>
+            <p>According to Shopify, historical order migration generally requires compatible migration apps or supported APIs.</p>
+            <h4 id="why-historical-orders-matter">Why Historical Orders Matter</h4>
+            <p>Existing order data can support:</p>
+            <ul>
+              <li>Customer service inquiries.</li>
+              <li>Return and exchange requests.</li>
+              <li>Purchase history.</li>
+              <li>Reporting continuity.</li>
+              <li>Operational records.</li>
+              <li>Reordering experiences.</li>
+            </ul>
+            <p>For example, a customer who purchased a product two weeks before migration may need to request a return after the new Shopify store launches.</p>
+            <p>If the relevant order is unavailable, the support team may have difficulty processing the request.</p>
+            <p>Shopify's Plus launch guidance recommends migrating at least the orders that remain within the business's return window, with broader history considered where useful.</p>
+            <h4 id="important-order-validation-checks">Important Order Validation Checks</h4>
+            <p>Verify original order references, customer associations, order dates, purchased SKUs, quantities, currencies, payment states and fulfillment information.</p>
+            <p>Be especially careful with refunds, partially fulfilled orders and canceled transactions.</p>
+            <p>Imported historical orders should not unintentionally trigger new fulfillment actions, customer notifications or duplicate financial processing.</p>
+            <p>The appropriate safeguards depend on the migration solution.</p>
+            <h3 id="step-8-rebuild-magento-b2b-and-customer-specific-pricing">Step 8: Rebuild Magento B2B and Customer-Specific Pricing</h3>
+            <p>Magento and Adobe Commerce businesses may use custom customer groups, tiered prices, company accounts or negotiated B2B purchasing conditions.</p>
+            <p>These capabilities should be documented before migration.</p>
+            <p>For example, one wholesale customer may receive a different price from another.</p>
+            <p>A business may also require purchase order numbers, payment terms or minimum quantities.</p>
+            <p>Shopify provides native B2B functionality, but feature availability differs by plan.</p>
+            <h4 id="what-needs-mapping">What Needs Mapping?</h4>
+            <p>Review:</p>
+            <ul>
+              <li>Customer groups.</li>
+              <li>Wholesale price lists.</li>
+              <li>Volume discounts.</li>
+              <li>Company accounts.</li>
+              <li>Purchasing permissions.</li>
+              <li>Payment terms.</li>
+              <li>Tax treatment.</li>
+              <li>Minimum order quantities.</li>
+            </ul>
+            <p>Some functionality can be implemented through native Shopify B2B features.</p>
+            <p>More complex configurations may require Shopify Plus or additional development.</p>
+            <p>For advanced B2B requirements, explore <a href="https://basiltechsolutions.com/shopify-plus">Basil Tech's Shopify Plus solutions</a>.</p>
+            <h3 id="step-9-replace-magento-extensions-and-reconnect-integrations">Step 9: Replace Magento Extensions and Reconnect Integrations</h3>
+            <p>Magento extensions cannot be copied directly into Shopify.</p>
+            <p>Each important extension needs an equivalent solution.</p>
+            <p>For example, a Magento store may use extensions for advanced product filtering, ERP synchronization, loyalty programs or custom shipping calculations.</p>
+            <p>Shopify may already provide some of these features natively.</p>
+            <p>Other requirements may need apps or custom integrations.</p>
+            <h4 id="create-an-extension-replacement-matrix">Create an Extension Replacement Matrix</h4>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Existing Magento Function</th>
+                    <th scope="col">Potential Shopify Solution</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Advanced Product Filtering</td>
+                    <td>Shopify Search &amp; Discovery or compatible app</td>
+                  </tr>
+                  <tr>
+                    <td>ERP Integration</td>
+                    <td>Shopify API connector or middleware</td>
+                  </tr>
+                  <tr>
+                    <td>Customer Reviews</td>
+                    <td>Compatible reviews application</td>
+                  </tr>
+                  <tr>
+                    <td>Loyalty Program</td>
+                    <td>Shopify loyalty integration</td>
+                  </tr>
+                  <tr>
+                    <td>Marketing Automation</td>
+                    <td>Shopify-compatible marketing tools</td>
+                  </tr>
+                  <tr>
+                    <td>Inventory Synchronization</td>
+                    <td>Inventory integration</td>
+                  </tr>
+                  <tr>
+                    <td>Subscription Management</td>
+                    <td>Shopify subscription solution</td>
+                  </tr>
+                  <tr>
+                    <td>Custom Discounts</td>
+                    <td>Supported Shopify Functions or other configuration</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Evaluate each solution based on functionality, recurring cost, performance and long-term maintenance.</p>
+            <p>Avoid installing numerous apps before determining whether they are necessary.</p>
+            <p>For specialized integration requirements, see <a href="https://basiltechsolutions.com/shopify-apps-integrations">Basil Tech's Shopify app development and integration services</a>.</p>
+            <h3 id="step-10-rebuild-the-shopify-storefront-and-customer-experience">Step 10: Rebuild the Shopify Storefront and Customer Experience</h3>
+            <p>A Magento theme cannot be transferred directly into Shopify.</p>
+            <p>The storefront must be implemented using Shopify's theme architecture or another supported storefront approach.</p>
+            <p>However, migration does not necessarily require changing your visual identity.</p>
+            <p>You can preserve important design patterns while improving usability where appropriate.</p>
+            <h4 id="important-storefront-components">Important Storefront Components</h4>
+            <p>Review the homepage, navigation, collection pages, product pages, cart, customer accounts and checkout.</p>
+            <p>Also, evaluate mobile responsiveness.</p>
+            <p>For example, a fashion retailer may need size guides and visual product variants.</p>
+            <p>An electronics business may require technical specifications and compatibility information.</p>
+            <p>A B2B distributor may prioritize quick ordering and customer-specific catalogs.</p>
+            <h4 id="avoid-changing-everything-at-once">Avoid Changing Everything at Once</h4>
+            <p>A migration is already a significant technical change.</p>
+            <p>Combining it with a complete redesign, new domain, rewritten content and substantially different navigation can make problems harder to diagnose.</p>
+            <p>Where possible, preserve effective structures during the initial migration.</p>
+            <p>Then introduce larger improvements after the new platform is stable.</p>
+            <h3 id="step-11-create-a-complete-magento-to-shopify-seo-redirect-map">Step 11: Create a Complete Magento to Shopify SEO Redirect Map</h3>
+            <img alt="Magento to Shopify 301 redirect map illustration with old .html URLs pointing to new Shopify product and collection URLs" class="blog-inner-img" src="../uploads/magento-to-shopify-301-redirect-map.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>This is one of the most important stages of migration.</p>
+            <p>Magento and Shopify typically use different URL structures.</p>
+            <p>For example, a Magento product may exist at:</p>
+            <p><code>https://example.com/womens-linen-jacket.html</code></p>
+            <p>The equivalent Shopify product might use:</p>
+            <p><code>https://example.com/products/womens-linen-jacket</code></p>
+            <p>Although the domain is unchanged, the page URL has changed.</p>
+            <p>Google must understand that the original page has moved to the new destination.</p>
+            <h4 id="magento-to-shopify-url-mapping-examples">Magento to Shopify URL Mapping Examples</h4>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Old Magento URL</th>
+                    <th scope="col">New Shopify URL</th>
+                    <th scope="col">Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>/womens-linen-jacket.html</td>
+                    <td>/products/womens-linen-jacket</td>
+                    <td>Permanent redirect</td>
+                  </tr>
+                  <tr>
+                    <td>/women/dresses.html</td>
+                    <td>/collections/womens-dresses</td>
+                    <td>Permanent redirect</td>
+                  </tr>
+                  <tr>
+                    <td>/skincare/serums.html</td>
+                    <td>/collections/face-serums</td>
+                    <td>Permanent redirect</td>
+                  </tr>
+                  <tr>
+                    <td>/about-us</td>
+                    <td>/pages/about-us</td>
+                    <td>Redirect if path changes</td>
+                  </tr>
+                  <tr>
+                    <td>/blog/how-to-choose-a-serum</td>
+                    <td>/blogs/guides/how-to-choose-a-serum</td>
+                    <td>Permanent redirect</td>
+                  </tr>
+                  <tr>
+                    <td>/old-product.html</td>
+                    <td>Relevant replacement product</td>
+                    <td>Redirect if equivalent exists</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These are examples. Actual Magento URLs depend on the existing store configuration.</p>
+            <h4 id="redirect-to-relevant-destinations">Redirect to Relevant Destinations</h4>
+            <p>A product should generally redirect to its equivalent product.</p>
+            <p>A category should point to the most relevant replacement collection.</p>
+            <p>Avoid redirecting every removed URL to the homepage.</p>
+            <p>Google explains that irrelevant redirects can be interpreted as soft 404 errors.</p>
+            <p>If a discontinued page has no suitable replacement, an appropriate 404 or 410 response may be preferable.</p>
+            <h4 id="shopify-redirect-limitations">Shopify Redirect Limitations</h4>
+            <p>Shopify provides URL redirect management, including CSV import and export.</p>
+            <p>However, its redirect functionality has restrictions involving reserved paths, valid existing URLs, some query strings and certain .html URL behaviors.</p>
+            <p>Magento's URL rewrites can therefore require special attention.</p>
+            <p>For complex legacy URL patterns, plan the redirect strategy before the domain cutover. Where Shopify's native redirects cannot handle a required pattern, an appropriately configured external redirect layer or other supported infrastructure may be necessary.</p>
+            <p>Review <a href="https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect" target="_blank" rel="noopener">Shopify's URL redirect documentation</a> before finalizing the approach.</p>
+            <h3 id="step-12-preserve-seo-content-canonicals-and-structured-data">Step 12: Preserve SEO Content, Canonicals and Structured Data</h3>
+            <p>URL redirects are essential, but they are not the only SEO consideration.</p>
+            <p>Important product descriptions, category content and informational articles should also be preserved.</p>
+            <p>For example, a Magento category may rank because it includes useful product information, relevant internal links and descriptive content.</p>
+            <p>Replacing that content with a generic collection grid could change the page's relevance.</p>
+            <h4 id="seo-elements-to-preserve">SEO Elements to Preserve</h4>
+            <p>Review:</p>
+            <ul>
+              <li>Meta titles.</li>
+              <li>Meta descriptions.</li>
+              <li>H1 headings.</li>
+              <li>Product descriptions.</li>
+              <li>Collection introductions.</li>
+              <li>Blog articles.</li>
+              <li>Internal links.</li>
+              <li>Canonical tags.</li>
+              <li>Structured data.</li>
+              <li>Image alternative text.</li>
+              <li>Hreflang annotations, where relevant.</li>
+            </ul>
+            <h4 id="shopify-canonical-tags">Shopify Canonical Tags</h4>
+            <p>Shopify themes generally support canonical metadata.</p>
+            <p>However, custom development and third-party apps can introduce incorrect or conflicting tags.</p>
+            <p>For indexable replacement pages, confirm the intended canonical URLs.</p>
+            <p>Also, check how filters and pagination behave.</p>
+            <p>Your SEO strategy should preserve important page relationships rather than simply copying Magento's technical implementation.</p>
+            <h4 id="structured-product-data">Structured Product Data</h4>
+            <p>Google's product structured data guidance supports information including product identity, price, availability and other relevant merchant information.</p>
+            <p>After migration, confirm that the Shopify theme outputs accurate information consistent with visible product data.</p>
+            <p>Do not migrate outdated Magento structured data into the new theme without reviewing it.</p>
+            <h3 id="step-13-configure-payments-shipping-taxes-and-analytics">Step 13: Configure Payments, Shipping, Taxes and Analytics</h3>
+            <p>Before launching, verify that Shopify can process real customer orders correctly.</p>
+            <p>This stage should involve both the development team and business operations.</p>
+            <h4 id="payment-configuration">Payment Configuration</h4>
+            <p>Review your eligible payment providers and supported markets.</p>
+            <p>Test successful and failed payment scenarios.</p>
+            <p>Confirm that payment captures, refunds and other relevant payment workflows behave correctly.</p>
+            <h4 id="shipping-configuration">Shipping Configuration</h4>
+            <p>Check shipping profiles, fulfillment locations, supported destinations and applicable shipping rates.</p>
+            <p>For international stores, review market-specific shipping and duties.</p>
+            <h4 id="tax-configuration">Tax Configuration</h4>
+            <p>Verify relevant tax settings and product tax classifications.</p>
+            <p>Do not assume Magento's existing tax rules will map directly into Shopify.</p>
+            <p>Consult qualified advisers for country-specific obligations.</p>
+            <h4 id="analytics-and-advertising-tracking">Analytics and Advertising Tracking</h4>
+            <p>Reconfigure and test GA4, Google Ads and Meta tracking where relevant.</p>
+            <p>Verify that purchase events use correct values, transaction identifiers and currencies.</p>
+            <p>Avoid duplicate tracking caused by overlapping integrations.</p>
+            <p>For more information, read <a href="https://basiltechsolutions.com/blog/shopify-conversion-tracking-ga4-meta-ads">Basil Tech's Shopify conversion tracking guide</a>.</p>
+            <h3 id="step-14-conduct-a-full-pre-launch-test-and-controlled-cutover">Step 14: Conduct a Full Pre-Launch Test and Controlled Cutover</h3>
+            <p>Never assume that imported products and a working homepage mean the store is ready.</p>
+            <p>A complete test should cover customer-facing functionality, business operations and technical SEO.</p>
+            <h4 id="pre-launch-testing-scenarios">Pre-Launch Testing Scenarios</h4>
+            <p>Test product search, filtering, variant selection, cart behavior, discounts, shipping rates, checkout and order confirmation.</p>
+            <p>Also test customer sign-in, account history and relevant B2B workflows.</p>
+            <p>For technical SEO, inspect important redirects, canonical tags, internal links, structured data and robots instructions.</p>
+            <h4 id="plan-the-final-data-synchronization">Plan the Final Data Synchronization</h4>
+            <p>Before switching the live domain, determine how Magento orders and inventory changes will be synchronized with Shopify.</p>
+            <p>For example, an order placed during the cutover window must not be lost or imported twice.</p>
+            <p>Assign responsibility for the final data transfer and verification.</p>
+            <h4 id="prepare-a-rollback-and-incident-plan">Prepare a Rollback and Incident Plan</h4>
+            <p>Document who will respond if critical problems occur.</p>
+            <p>Determine the steps needed to restore the previous purchasing experience where feasible.</p>
+            <p>Also, establish escalation procedures for payment failures, inventory mismatches and unexpected SEO access problems.</p>
+            <p>Large enterprise projects may require a more detailed deployment and contingency plan.</p>
+            <h2 id="how-to-preserve-seo-during-magento-to-shopify-migration">How to Preserve SEO During Magento to Shopify Migration</h2>
+            <p>A Magento migration should not be considered complete until important search visibility signals have been reviewed.</p>
+            <p>According to <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" target="_blank" rel="noopener">Google Search Central's site migration documentation</a>, website owners should prepare old-to-new URL mappings, implement appropriate permanent redirects and monitor the results after migration.</p>
+            <h3 id="what-an-seo-safe-migration-should-prioritize">What an SEO-Safe Migration Should Prioritize</h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">SEO Element</th>
+                    <th scope="col">Before Migration</th>
+                    <th scope="col">After Migration</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>URLs</td>
+                    <td>Export important Magento URLs</td>
+                    <td>Confirm redirects to Shopify</td>
+                  </tr>
+                  <tr>
+                    <td>Metadata</td>
+                    <td>Save existing titles and descriptions</td>
+                    <td>Verify migrated metadata</td>
+                  </tr>
+                  <tr>
+                    <td>Content</td>
+                    <td>Record important product and category content</td>
+                    <td>Check equivalent Shopify pages</td>
+                  </tr>
+                  <tr>
+                    <td>Canonicals</td>
+                    <td>Document current preferred URLs</td>
+                    <td>Confirm correct new canonicals</td>
+                  </tr>
+                  <tr>
+                    <td>Internal Links</td>
+                    <td>Crawl existing navigation and links</td>
+                    <td>Update to final Shopify URLs</td>
+                  </tr>
+                  <tr>
+                    <td>Images</td>
+                    <td>Inventory important media URLs</td>
+                    <td>Confirm images load correctly</td>
+                  </tr>
+                  <tr>
+                    <td>Structured Data</td>
+                    <td>Audit existing markup</td>
+                    <td>Validate Shopify product markup</td>
+                  </tr>
+                  <tr>
+                    <td>Hreflang</td>
+                    <td>Document international variants</td>
+                    <td>Update to new URLs</td>
+                  </tr>
+                  <tr>
+                    <td>Sitemap</td>
+                    <td>Export existing sitemap</td>
+                    <td>Submit Shopify sitemap</td>
+                  </tr>
+                  <tr>
+                    <td>Search Console</td>
+                    <td>Record SEO baseline</td>
+                    <td>Monitor indexing and search traffic</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 id="what-seo-experts-say-about-platform-migration">What SEO Experts Say About Platform Migration</h3>
+            <p>Kyle Risley, Senior Lead of SEO at Shopify, explains in <a href="https://www.shopify.com/blog/shopify-seo-migration" target="_blank" rel="noopener">Shopify's December 2026 SEO migration guide</a>:</p>
+            <blockquote class="ar-quote">
+              <p>"Any time you change URLs, there will be some impact on SEO traffic."</p>
+            </blockquote>
+            <p>This is an important consideration for established Magento businesses.</p>
+            <p>A carefully managed migration can preserve important SEO signals, but identical rankings and uninterrupted traffic cannot be guaranteed.</p>
+            <p>Google may need time to process the updated URL structure.</p>
+            <p>Therefore, focus on reducing avoidable technical mistakes rather than promising zero ranking fluctuations.</p>
+            <h3 id="should-you-change-your-domain-during-migration">Should You Change Your Domain During Migration?</h3>
+            <p>Not necessarily.</p>
+            <p>Businesses can migrate their ecommerce platform while keeping the existing domain.</p>
+            <p>However, product, collection and blog URL paths may still change.</p>
+            <p>If the domain remains the same, you generally do not need Google's Change of Address tool.</p>
+            <p>That tool is intended for eligible domain or subdomain moves.</p>
+            <p>For same-domain migrations, redirects, canonical signals, internal links and sitemap updates remain important.</p>
+            <h3 id="how-long-should-301-redirects-stay-active">How Long Should 301 Redirects Stay Active?</h3>
+            <p>Google recommends keeping permanent redirects for at least one year.</p>
+            <p>Where possible, businesses may benefit from retaining them indefinitely because external websites, bookmarks and old marketing materials may continue referencing original URLs.</p>
+            <p>Also, avoid redirect chains.</p>
+            <p>An old Magento URL should ideally point directly to its final Shopify destination.</p>
+            <h2 id="common-magento-to-shopify-migration-problems-and-solutions">Common Magento to Shopify Migration Problems and Solutions</h2>
+            <p>Several issues frequently arise when moving complex ecommerce catalogs.</p>
+            <h3 id="problem-1-configurable-products-import-incorrectly">Problem 1: Configurable Products Import Incorrectly</h3>
+            <p><strong>Cause:</strong> Magento's parent-child product structure is not mapped correctly to Shopify variants.</p>
+            <p><strong>Solution:</strong> Validate configurable products before bulk import. Check option names, SKUs, variant combinations and availability.</p>
+            <h3 id="problem-2-product-images-are-missing">Problem 2: Product Images Are Missing</h3>
+            <p><strong>Cause:</strong> Image URLs are inaccessible, incorrectly mapped or no longer available during import.</p>
+            <p><strong>Solution:</strong> Keep necessary source assets available, verify file references and review imported product media.</p>
+            <h3 id="problem-3-customer-passwords-dont-work">Problem 3: Customer Passwords Don't Work</h3>
+            <p><strong>Cause:</strong> Existing Magento password data cannot be transferred through standard Shopify customer imports.</p>
+            <p><strong>Solution:</strong> Plan the correct customer authentication experience and provide clear communication about signing in to the new store.</p>
+            <h3 id="problem-4-historical-orders-are-missing">Problem 4: Historical Orders Are Missing</h3>
+            <p><strong>Cause:</strong> Customer data is imported without an appropriate order migration process.</p>
+            <p><strong>Solution:</strong> Use a supported order migration method and validate order-to-customer relationships.</p>
+            <h3 id="problem-5-search-rankings-decline-after-launch">Problem 5: Search Rankings Decline After Launch</h3>
+            <p><strong>Cause:</strong> Potential issues include missing redirects, changed content, broken internal links and indexing problems.</p>
+            <p><strong>Solution:</strong> Compare affected URLs against the pre-migration audit. Prioritize high-value pages and investigate specific technical causes.</p>
+            <h3 id="problem-6-inventory-doesnt-match-magento">Problem 6: Inventory Doesn't Match Magento</h3>
+            <p><strong>Cause:</strong> Stock changes during migration or incorrect fulfillment-location mapping.</p>
+            <p><strong>Solution:</strong> Implement a controlled final synchronization and validate inventory by SKU and location.</p>
+            <h3 id="problem-7-important-magento-features-disappear">Problem 7: Important Magento Features Disappear</h3>
+            <p><strong>Cause:</strong> Custom Magento modules were not included in the replacement-functionality plan.</p>
+            <p><strong>Solution:</strong> Audit extensions before development and document the Shopify equivalent for every essential business workflow.</p>
+            <h3 id="problem-8-shopify-checkout-cannot-support-a-required-workflow">Problem 8: Shopify Checkout Cannot Support a Required Workflow</h3>
+            <p><strong>Cause:</strong> The original Magento checkout includes custom behavior unavailable through the selected Shopify plan or implementation.</p>
+            <p><strong>Solution:</strong> Review checkout requirements early and identify supported configurations, eligible extensions or alternative workflows.</p>
+            <h2 id="real-world-examples-of-magento-to-shopify-migration">Real-World Examples of Magento to Shopify Migration</h2>
+            <p>Real ecommerce businesses demonstrate why companies consider platform migration.</p>
+            <p>However, every migration has different technical and commercial requirements.</p>
+            <h3 id="example-1-bombas-moving-from-magento-to-shopify-plus">Example 1: Bombas — Moving From Magento to Shopify Plus</h3>
+            <p>Bombas, the apparel and accessories brand, experienced significant ecommerce infrastructure challenges before migrating to Shopify Plus.</p>
+            <p>According to <a href="https://www.shopify.com/it/case-studies/bombas" target="_blank" rel="noopener">Shopify's Bombas case study</a>, website outages created serious problems during periods of increased customer demand.</p>
+            <p>After moving to Shopify Plus, the company reported:</p>
+            <ul>
+              <li>$108,000 in first-year platform cost savings.</li>
+              <li>$17.2 million in sales during its first full year after migration.</li>
+              <li>300% year-over-year growth during the reported period.</li>
+            </ul>
+            <p>These are company-specific historical results, not outcomes that every merchant should expect.</p>
+            <p>Adam Weinstock, Bombas' CTO, described how the transition allowed its technical team to focus more effectively on the business rather than constantly managing infrastructure.</p>
+            <p>The lesson for other merchants is the importance of evaluating long-term operational stability alongside development costs.</p>
+            <h3 id="example-2-lakor-reducing-technical-complexity">Example 2: LAKOR — Reducing Technical Complexity</h3>
+            <p>LAKOR, a Danish apparel and wholesale brand, migrated from Magento to Shopify after experiencing difficulties maintaining its previous ecommerce architecture.</p>
+            <p>According to <a href="https://www.shopify.com/case-studies/lakor" target="_blank" rel="noopener">Shopify's LAKOR case study</a>, the company's original platform required substantial developer involvement in routine operations.</p>
+            <p>After migrating, LAKOR expanded its international market operations and integrated its retail locations through Shopify POS.</p>
+            <p>The case study also reports improved site performance and ongoing business growth.</p>
+            <p>However, these results reflect the company's broader operational decisions and should not be attributed to migration alone.</p>
+            <p>The example demonstrates how platform selection can influence the efficiency of internal ecommerce operations.</p>
+            <h3 id="example-3-a-hypothetical-magento-store-with-5000-products">Example 3: A Hypothetical Magento Store With 5,000 Products</h3>
+            <p>Consider a retailer operating a Magento store with:</p>
+            <ul>
+              <li>5,000 products.</li>
+              <li>180 categories.</li>
+              <li>15,000 customer records.</li>
+              <li>Three years of order history.</li>
+              <li>Several custom product extensions.</li>
+              <li>Existing organic search traffic.</li>
+            </ul>
+            <p>The company decides to move to Shopify.</p>
+            <h4 id="main-migration-risks">Main Migration Risks</h4>
+            <p>The product catalog contains configurable items and custom attributes.</p>
+            <p>The category structure generates numerous URLs.</p>
+            <p>Several extensions handle shipping, promotional pricing and inventory synchronization.</p>
+            <p>Additionally, the store receives organic traffic from product and category pages.</p>
+            <h4 id="recommended-migration-approach">Recommended Migration Approach</h4>
+            <p>The business should first create a complete data and SEO inventory.</p>
+            <p>Next, it should map Magento product attributes and verify Shopify's product structure using a pilot import.</p>
+            <p>It should also create a URL redirect map, develop replacement functionality for critical extensions and migrate historical customer and order information.</p>
+            <p>Finally, the team should test checkout, payments, integrations and SEO before switching the live website.</p>
+            <p>This example is illustrative, not a verified Basil Tech client project.</p>
+            <h2 id="how-much-does-magento-to-shopify-migration-cost">How Much Does Magento to Shopify Migration Cost?</h2>
+            <p>Magento to Shopify migration costs vary considerably according to project scope.</p>
+            <p>A smaller store with standard products and limited integrations may require much less development work than an enterprise Adobe Commerce implementation.</p>
+            <h3 id="main-factors-that-affect-migration-cost">Main Factors That Affect Migration Cost</h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Cost Factor</th>
+                    <th scope="col">Why It Matters</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Product Catalog Size</td>
+                    <td>More products and variants require additional data validation</td>
+                  </tr>
+                  <tr>
+                    <td>Magento Product Complexity</td>
+                    <td>Configurable and bundled products need careful mapping</td>
+                  </tr>
+                  <tr>
+                    <td>Customer Records</td>
+                    <td>Account migration and data verification</td>
+                  </tr>
+                  <tr>
+                    <td>Historical Orders</td>
+                    <td>Specialized import and reconciliation</td>
+                  </tr>
+                  <tr>
+                    <td>SEO Migration</td>
+                    <td>URL mapping, metadata and redirect testing</td>
+                  </tr>
+                  <tr>
+                    <td>Custom Theme Development</td>
+                    <td>Rebuilding the customer-facing storefront</td>
+                  </tr>
+                  <tr>
+                    <td>Magento Extensions</td>
+                    <td>Replacing essential functionality</td>
+                  </tr>
+                  <tr>
+                    <td>Enterprise Integrations</td>
+                    <td>ERP, CRM, OMS and warehouse connections</td>
+                  </tr>
+                  <tr>
+                    <td>International Markets</td>
+                    <td>Pricing, languages, shipping and tax configurations</td>
+                  </tr>
+                  <tr>
+                    <td>Testing</td>
+                    <td>Functional, technical and operational quality assurance</td>
+                  </tr>
+                  <tr>
+                    <td>Ongoing Support</td>
+                    <td>Monitoring and post-launch improvements</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 id="common-migration-approaches">Common Migration Approaches</h3>
+            <p><strong>Basic migration:</strong> Suitable for smaller stores with straightforward products and limited customization.</p>
+            <p><strong>Customized migration:</strong> Suitable for businesses needing custom themes, SEO preservation, data transformation and selected integrations.</p>
+            <p><strong>Enterprise migration:</strong> Appropriate for larger Magento or Adobe Commerce businesses with complex catalogs, B2B functionality, multiple systems and advanced workflows.</p>
+            <p>Before approving a proposal, request a detailed scope identifying which data and features will be migrated.</p>
+            <p>Also, clarify which functionality will be recreated, replaced or discontinued.</p>
+            <p>A realistic estimate should account for testing and post-launch support rather than development alone.</p>
+            <h2 id="post-migration-seo-monitoring-plan">Post-Migration SEO Monitoring Plan</h2>
+            <img alt="Post-migration SEO monitoring illustration with a Search Console style dashboard, indexing status and organic traffic chart after moving to Shopify" class="blog-inner-img" src="../uploads/magento-to-shopify-post-migration-seo-monitoring.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Launching the new Shopify store is not the final step.</p>
+            <p>Google needs time to discover and process changed URLs.</p>
+            <p>Meanwhile, customers need reliable access to products, accounts and checkout.</p>
+            <p>Use a structured monitoring process.</p>
+            <h3 id="first-72-hours-validate-critical-functionality">First 72 Hours: Validate Critical Functionality</h3>
+            <p>Immediately check important product and collection URLs.</p>
+            <p>Verify 301 redirects, canonical tags, robots rules and sitemap availability.</p>
+            <p>Also, test checkout, payment processing, shipping rates and conversion tracking.</p>
+            <p>Investigate critical errors before focusing on less urgent improvements.</p>
+            <h3 id="days-414-monitor-search-console-and-orders">Days 4–14: Monitor Search Console and Orders</h3>
+            <p>Review Google Search Console for unexpected indexing exclusions and crawl errors.</p>
+            <p>Compare important landing pages with their pre-migration baseline.</p>
+            <p>Also, monitor order processing, payment errors and inventory synchronization.</p>
+            <h3 id="days-1530-evaluate-organic-search-performance">Days 15–30: Evaluate Organic Search Performance</h3>
+            <p>Analyze organic clicks, impressions, ranking queries and relevant landing pages.</p>
+            <p>Identify whether changes affect the entire website or specific page groups.</p>
+            <p>For example, a decline concentrated on collection pages could suggest problems with category mapping, redirects or internal links.</p>
+            <h3 id="days-3190-stabilize-and-optimize">Days 31–90: Stabilize and Optimize</h3>
+            <p>Continue monitoring indexing and search performance.</p>
+            <p>Once the migration has stabilized, prioritize improvements involving product content, navigation, performance and conversion optimization.</p>
+            <p>However, avoid assuming every traffic change results from the migration itself.</p>
+            <p>Seasonality, competition and marketing activity may also influence results.</p>
+            <h3 id="example-post-migration-monitoring-table">Example Post-Migration Monitoring Table</h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Metric</th>
+                    <th scope="col">Pre-Migration Baseline</th>
+                    <th scope="col">Post-Migration Review</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Indexed Priority Pages</td>
+                    <td>Recorded before launch</td>
+                    <td>Compare intended indexed pages</td>
+                  </tr>
+                  <tr>
+                    <td>Organic Clicks</td>
+                    <td>Previous comparable period</td>
+                    <td>Monitor changes by page group</td>
+                  </tr>
+                  <tr>
+                    <td>Organic Impressions</td>
+                    <td>Previous comparable period</td>
+                    <td>Review visibility trends</td>
+                  </tr>
+                  <tr>
+                    <td>Organic Revenue</td>
+                    <td>Pre-launch reporting</td>
+                    <td>Compare with actual transactions</td>
+                  </tr>
+                  <tr>
+                    <td>404 Errors</td>
+                    <td>Existing baseline</td>
+                    <td>Investigate new errors</td>
+                  </tr>
+                  <tr>
+                    <td>Redirect Success</td>
+                    <td>Redirect map established</td>
+                    <td>Validate actual responses</td>
+                  </tr>
+                  <tr>
+                    <td>Conversion Rate</td>
+                    <td>Original store baseline</td>
+                    <td>Monitor the new shopping experience</td>
+                  </tr>
+                  <tr>
+                    <td>Payment Success</td>
+                    <td>Previous payment performance</td>
+                    <td>Check processing reliability</td>
+                  </tr>
+                  <tr>
+                    <td>Inventory Accuracy</td>
+                    <td>Magento stock records</td>
+                    <td>Reconcile Shopify quantities</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These measures provide useful diagnostic information.</p>
+            <p>However, results should be interpreted in context rather than treated as guaranteed performance targets.</p>
+            <h2 id="complete-magento-to-shopify-migration-checklist">Complete Magento to Shopify Migration Checklist</h2>
+            <p>Use this checklist to track the main migration requirements.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Migration Phase</th>
+                    <th scope="col">Checklist Item</th>
+                    <th scope="col">Priority</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Discovery</td>
+                    <td>Audit Magento products and attributes</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Discovery</td>
+                    <td>Document custom extensions and integrations</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>SEO Planning</td>
+                    <td>Export important URLs and metadata</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>SEO Planning</td>
+                    <td>Record organic traffic and ranking baseline</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Data Protection</td>
+                    <td>Create and verify Magento backups</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Product Migration</td>
+                    <td>Map configurable and bundled products</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Product Migration</td>
+                    <td>Validate SKUs, variants and inventory</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Collections</td>
+                    <td>Recreate important categories</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Customer Migration</td>
+                    <td>Transfer customer information securely</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Customer Migration</td>
+                    <td>Plan customer account access</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Order Migration</td>
+                    <td>Import and reconcile historical orders</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Integrations</td>
+                    <td>Reconnect ERP, CRM and fulfillment systems</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>SEO Migration</td>
+                    <td>Create and test 301 redirect mappings</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>SEO Migration</td>
+                    <td>Preserve key content and canonical tags</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Technical SEO</td>
+                    <td>Validate structured data and sitemap</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Storefront</td>
+                    <td>Test desktop and mobile shopping journeys</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Checkout</td>
+                    <td>Verify payments, shipping and taxes</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Analytics</td>
+                    <td>Test GA4 and advertising events</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Launch</td>
+                    <td>Complete final data synchronization</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Launch</td>
+                    <td>Execute controlled cutover</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Post-Launch</td>
+                    <td>Monitor 404 errors and indexing</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Post-Launch</td>
+                    <td>Review organic traffic and revenue</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Support</td>
+                    <td>Document issue resolution and ownership</td>
+                    <td>Medium</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>This checklist should be adapted to the complexity of the original Magento store.</p>
+            <p>For example, businesses with multiple warehouses, subscriptions or B2B customer accounts may need additional technical tests.</p>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>Can I migrate my Magento store to Shopify without losing SEO?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes, you can migrate while preserving important SEO signals through appropriate URL mapping, permanent redirects, consistent content, technical SEO verification and post-launch monitoring. However, temporary ranking fluctuations may occur, and unchanged organic traffic cannot be guaranteed.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How do I migrate Magento products to Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Start by exporting your Magento product data. Then map product attributes, variants, images and categories into Shopify's supported data structure. You can use CSV imports, compatible migration apps or API-based solutions. Test a sample containing complex products before importing the complete catalog.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can Magento configurable products be migrated to Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Magento configurable products can often be represented through Shopify products and variants. However, Shopify supports a maximum of three options and 2,048 variants per product. More complex configurations may require a different implementation. Theme and app compatibility should also be reviewed.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can Magento customer passwords be transferred to Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Existing Magento passwords cannot be migrated through Shopify's standard customer CSV import. Shopify's current customer accounts use passwordless email verification. Merchants should review their account configuration and communicate changes clearly to customers.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can I migrate historical Magento orders to Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Historical orders can be transferred using compatible migration solutions or supported Shopify APIs. The process should preserve relevant customer relationships, order information and fulfillment records. Standard customer CSV imports do not transfer historical orders.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How long does Magento to Shopify migration take?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>The duration depends on catalog size, product complexity, custom functionality, integrations and testing requirements. A smaller standard store requires less work than an enterprise Adobe Commerce migration. Ask for a project-specific schedule with defined milestones rather than relying on a universal estimate.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Will my existing Magento URLs work after switching to Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>They can continue directing visitors to relevant pages when appropriate redirects are configured. However, Magento and Shopify use different URL structures. Create an old-to-new URL map and verify that the redirect solution supports your actual paths, including special cases involving .html URLs and query parameters.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/woocommerce-to-shopify-migration-without-losing-seo">
+                <span class="post-title">WooCommerce to Shopify Migration: How to Move Without Losing SEO</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/WooCommercetoShopifyMigration_HowtoMoveWithoutLosingSEO.png" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-plus-vs-shopify">
+                <span class="post-title">Shopify Plus vs Shopify: When Should Your Business Upgrade?</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/ShopifyPlusvsShopify_WhenShouldYourBusinessUpgrade.png" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <?php include __DIR__ . '/../partials/contact-form.php'; ?>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <?php include __DIR__ . '/../partials/footer.php'; ?>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <?php include __DIR__ . '/../partials/contact-launcher.php'; ?>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <?php include __DIR__ . '/../partials/popup.php'; ?>
+</body>
+
+</html>

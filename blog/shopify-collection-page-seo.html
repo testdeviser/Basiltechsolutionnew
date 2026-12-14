@@ -1,0 +1,1213 @@
+<?php $current = ['nav:/blog/']; require __DIR__ . '/../partials/_init.php'; ?>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNJPP9F7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Shopify Collection Page SEO: Filters &amp; Indexing Fixes</title>
+  <meta
+    content="Learn how wholesale businesses can sell online with B2B ecommerce, bulk pricing, payment terms and Shopify wholesale features."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/shopify-collection-page-seo" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="Shopify Collection Page SEO: How to Fix Filters, Duplicate URLs and Indexing Issues" property="og:title" />
+  <meta
+    content="Learn how wholesale businesses can sell online with B2B ecommerce, bulk pricing, payment terms and Shopify wholesale features."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/shopify-collection-page-seo" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/shopify-collection-page-seo.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=14.0" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=32"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Shopify Collection Page SEO: How to Fix Filters, Duplicate URLs and Indexing Issues", "description": "Learn how to optimize Shopify collection pages, fix duplicate URLs, manage filters, improve canonical tags and resolve Google indexing issues.", "image": "https://basiltechsolutions.com/uploads/shopify-collection-page-seo.jpg", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "mainEntityOfPage": "https://basiltechsolutions.com/blog/shopify-collection-page-seo", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Shopify Collection Page SEO: How to Fix Filters, Duplicate URLs and Indexing Issues", "item": "https://basiltechsolutions.com/blog/shopify-collection-page-seo"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I optimize Shopify collection pages for SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Start by identifying the main product categories customers search for. Use descriptive collection titles, relevant descriptions and clear URLs. Then review canonical tags, internal linking, filters, pagination and indexing settings. Monitor important collections in Google Search Console and fix technical issues before expanding into more advanced optimization."}}, {"@type": "Question", "name": "Do Shopify collection pages rank on Google?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Shopify collection pages can appear in Google Search for relevant product-category queries. Their visibility depends on relevance, technical accessibility, content quality, competition and other ranking factors. Being included in an XML sitemap does not guarantee indexing or a particular ranking position."}}, {"@type": "Question", "name": "Do Shopify filters create duplicate content?", "acceptedAnswer": {"@type": "Answer", "text": "Filters can generate multiple URLs displaying overlapping or similar product listings. However, duplicate URLs are not automatically a Google spam violation. Problems arise when excessive variations complicate crawling, indexing or canonicalization. A suitable strategy may use canonical tags, crawling controls or dedicated collections for valuable search categories."}}, {"@type": "Question", "name": "Should Shopify filtered collection pages be indexed?", "acceptedAnswer": {"@type": "Answer", "text": "Most temporary filter combinations do not need independent indexing. However, certain product groups may represent meaningful search demand. For those cases, a dedicated Shopify collection with relevant content and a stable URL is often easier to optimize than a temporary parameterized filter page."}}, {"@type": "Question", "name": "How do I fix duplicate collection URLs in Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Identify which URLs contain substantially similar content. Review canonical tags and any filter or sorting parameters. Determine which pages should remain indexable. If duplicate collections serve the same purpose, consider consolidation and appropriate redirects. Avoid using broad indexing rules before understanding the cause."}}, {"@type": "Question", "name": "Why are my Shopify collection pages not indexed by Google?", "acceptedAnswer": {"@type": "Answer", "text": "Possible causes include crawling restrictions, noindex instructions, canonical conflicts, limited internal linking, duplicate content or Google's indexing decisions. Use Google Search Console's Page Indexing and URL Inspection tools to investigate individual URLs. Different exclusion reasons require different solutions."}}, {"@type": "Question", "name": "Does Shopify automatically generate canonical tags?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify provides the Liquid canonical_url object, and properly implemented themes generally include canonical metadata. However, custom development and SEO applications can introduce errors or conflicting tags. Inspect important product, collection, filter and paginated URLs rather than assuming every implementation is correct."}}, {"@type": "Question", "name": "How should I handle Shopify collection pagination for SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Make sure subsequent pages have discoverable URLs and crawlable links. Google recommends unique URLs and self-referencing canonical tags for distinct pages in a paginated sequence. If your collection uses infinite scrolling, evaluate whether products beyond the initial page remain discoverable."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <?php include __DIR__ . '/../partials/header.php'; ?>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">SEO &amp; AI</span></nav>
+          <span class="ar-hero__cat">SEO &amp; AI</span>
+          <h1 class="ar-hero__title" id="ar-title">Shopify Collection Page SEO: How to Fix Filters, Duplicate URLs and Indexing Issues</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time datetime="2026-12-02">2 Dec 2026</time><span aria-hidden="true">·</span><span data-read-time>26 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#what-is-shopify-collection-page-seo">What Is Shopify Collection Page SEO?</a></li>
+                <li><a data-toc-link="" href="#why-shopify-collection-pages-matter-for-organic-traffic">Why Shopify Collection Pages Matter for Organic Traffic</a></li>
+                <li><a data-toc-link="" href="#how-shopify-filters-create-duplicate-urls">How Shopify Filters Create Duplicate URLs</a></li>
+                <li><a data-toc-link="" href="#common-shopify-collection-page-seo-problems">Common Shopify Collection Page SEO Problems</a></li>
+                <li><a data-toc-link="" href="#how-to-fix-shopify-collection-page-seo-issues">How to Fix Shopify Collection Page SEO Issues</a></li>
+                <li><a data-toc-link="" href="#should-shopify-filter-pages-be-indexed">Should Shopify Filter Pages Be Indexed?</a></li>
+                <li><a data-toc-link="" href="#practical-examples-of-shopify-collection-seo-problems">Practical Examples of Shopify Collection SEO Problems</a></li>
+                <li><a data-toc-link="" href="#how-to-audit-shopify-collection-pages-using-google-search-console">How to Audit Shopify Collection Pages Using Google Search Console</a></li>
+                <li><a data-toc-link="" href="#shopify-collection-page-seo-checklist">Shopify Collection Page SEO Checklist</a></li>
+                <li><a data-toc-link="" href="#how-to-measure-shopify-collection-page-seo-improvements">How to Measure Shopify Collection Page SEO Improvements</a></li>
+                <li><a data-toc-link="" href="#common-shopify-collection-seo-mistakes-to-avoid">Common Shopify Collection SEO Mistakes to Avoid</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+              <ol data-toc-mobile></ol>
+            </details>
+            <img alt="Shopify collection page SEO illustration with a collection grid, product filters, duplicate filter URLs merging into one canonical URL and a search result" class="blog-inner-img" src="../uploads/shopify-collection-page-seo.webp" width="1983" height="793" fetchpriority="high" decoding="async" />
+            <p>Your Shopify store has hundreds of products, beautifully designed collection pages and useful filters that help customers find exactly what they need. However, when you check Google Search Console, you discover something unexpected. Some of your important collection pages aren't indexed. Others appear under duplicate URL reports, while Google spends time discovering filtered and sorted versions of the same collections.</p>
+            <p>As a result, your Shopify store may be missing opportunities to attract customers searching for relevant product categories. The problem isn't necessarily your products or website design. It could be how your Shopify collection pages are organized, linked and presented to search engines.</p>
+            <p><strong>Shopify collection page SEO</strong> involves more than adding keywords to category titles. It also requires managing filtered URLs, canonical tags, pagination, crawling rules, internal links and indexable content. According to <a href="https://developers.google.com/crawling/docs/faceted-navigation" target="_blank" rel="noopener">Google Search Central's faceted navigation guidance</a>, poorly managed filtering systems can generate large numbers of URLs, creating unnecessary crawling activity and potentially delaying the discovery of important pages.</p>
+            <p>For ecommerce businesses with extensive catalogs, this can become a significant technical SEO challenge. Fortunately, Shopify provides many of the foundations needed for search-friendly collection pages. However, themes, filtering applications, custom development and catalog structures can introduce additional complexities.</p>
+            <h2 id="what-is-shopify-collection-page-seo">What Is Shopify Collection Page SEO?</h2>
+            <p>Shopify collection page SEO is the process of optimizing product category pages so that search engines can discover, understand and evaluate them for relevant search queries.</p>
+            <p>Collections group related products and help customers explore a Shopify store.</p>
+            <p>For example, a fashion retailer might have collections for women's dresses, men's jackets, casual footwear and accessories.</p>
+            <p>A beauty brand could organize products into cleansers, moisturizers, serums and makeup.</p>
+            <p>These collections serve two important purposes.</p>
+            <p>First, they make product discovery easier for customers.</p>
+            <p>Second, they create category-level landing pages that may match commercial search queries.</p>
+            <p>For example, someone searching Google for "women's linen dresses" may prefer a category page displaying several suitable dresses rather than an individual product page.</p>
+            <p>Therefore, well-organized Shopify collections can play an important role in attracting organic traffic from customers who are actively shopping.</p>
+            <h3 id="product-pages-vs-collection-pages">Product Pages vs. Collection Pages</h3>
+            <p>Although both are important for ecommerce SEO, product and collection pages generally serve different search intentions.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Feature</th>
+                    <th scope="col">Shopify Product Page</th>
+                    <th scope="col">Shopify Collection Page</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Main Purpose</td>
+                    <td>Present an individual product</td>
+                    <td>Display a related group of products</td>
+                  </tr>
+                  <tr>
+                    <td>Search Intent</td>
+                    <td>Product-specific</td>
+                    <td>Category or product-type shopping</td>
+                  </tr>
+                  <tr>
+                    <td>Example Keyword</td>
+                    <td>Black Linen Midi Dress</td>
+                    <td>Women's Linen Dresses</td>
+                  </tr>
+                  <tr>
+                    <td>Content Focus</td>
+                    <td>Features, price, variants and availability</td>
+                    <td>Category relevance, product choices and navigation</td>
+                  </tr>
+                  <tr>
+                    <td>SEO Opportunity</td>
+                    <td>Specific product searches</td>
+                    <td>Broader commercial product searches</td>
+                  </tr>
+                  <tr>
+                    <td>Internal Linking</td>
+                    <td>Related products and collections</td>
+                    <td>Product pages and related collections</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>A strong Shopify SEO strategy should connect both page types.</p>
+            <p>For example, a collection targeting "women's running leggings" can link customers to individual leggings with relevant sizes, materials and product features.</p>
+            <p>Meanwhile, product pages can link back to appropriate parent collections.</p>
+            <p>This creates a clearer structure for both customers and search engines.</p>
+            <h2 id="why-shopify-collection-pages-matter-for-organic-traffic">Why Shopify Collection Pages Matter for Organic Traffic</h2>
+            <p>Many ecommerce businesses focus heavily on optimizing individual products.</p>
+            <p>However, customers frequently search using broader product categories.</p>
+            <p>Consider the following searches:</p>
+            <ul>
+              <li>Men's waterproof jackets.</li>
+              <li>Organic skincare products.</li>
+              <li>Modern pendant lights.</li>
+              <li>Women's leather handbags.</li>
+              <li>Professional hair styling tools.</li>
+            </ul>
+            <p>These queries indicate interest in a category of products rather than one specific item.</p>
+            <p>A relevant Shopify collection page can help customers compare multiple options within that category.</p>
+            <h3 id="collection-pages-support-commercial-search-intent">Collection Pages Support Commercial Search Intent</h3>
+            <p>A customer searching for a product category may already be considering a purchase.</p>
+            <p>For example, someone searching for "black running shoes for women" is likely evaluating available products.</p>
+            <p>A Shopify collection containing relevant footwear can provide a useful starting point.</p>
+            <p>However, the page must clearly communicate what it offers.</p>
+            <p>An unrelated collection or a page containing mostly unsuitable products may not satisfy the customer's needs.</p>
+            <p>Therefore, collection relevance matters as much as keyword selection.</p>
+            <h3 id="collection-pages-connect-your-store-architecture">Collection Pages Connect Your Store Architecture</h3>
+            <p>A well-organized collection structure helps customers move between related categories.</p>
+            <p>For example:</p>
+            <p>Homepage → Women's Clothing → Dresses → Individual Products</p>
+            <p>This structure also creates opportunities for descriptive internal links.</p>
+            <p>Search engines use links to discover pages and understand relationships between them.</p>
+            <p>Consequently, important collections should be accessible through meaningful navigation and contextual links rather than depending entirely on site search.</p>
+            <h3 id="why-technical-collection-issues-can-limit-visibility">Why Technical Collection Issues Can Limit Visibility</h3>
+            <p>A collection may contain useful products but still encounter technical SEO problems.</p>
+            <p>For example, Google may discover multiple versions of the same collection generated by color filters, sorting options or tracking parameters.</p>
+            <p>Alternatively, an important collection may have an incorrect canonical tag or be unintentionally blocked from crawling.</p>
+            <p>These situations require technical investigation.</p>
+            <p>Simply rewriting the collection description will not resolve an incorrectly configured indexing rule.</p>
+            <p>For a broader introduction to ecommerce search optimization, see Basil Tech's guide on <a href="https://basiltechsolutions.com/blog/shopify-google-ai-search">How to Optimize Your Shopify Store for Google and AI Search</a>.</p>
+            <h2 id="how-shopify-filters-create-duplicate-urls">How Shopify Filters Create Duplicate URLs</h2>
+            <img alt="Shopify filters creating duplicate URLs illustration with size, color and price filters branching into many similar collection URLs" class="blog-inner-img" src="../uploads/shopify-filters-duplicate-urls.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Product filters are useful for customers.</p>
+            <p>They allow shoppers to narrow large collections based on attributes such as size, color, price, material and availability.</p>
+            <p>For example, a customer browsing women's dresses may select the color black and size medium.</p>
+            <p>Shopify then displays products matching those selections.</p>
+            <p>However, depending on the filtering system, the resulting selection may also have its own URL.</p>
+            <p>This is known as faceted navigation.</p>
+            <h3 id="what-is-faceted-navigation">What Is Faceted Navigation?</h3>
+            <p>Faceted navigation allows customers to refine a collection using multiple product attributes.</p>
+            <p>For example, a footwear collection might offer filters for:</p>
+            <ul>
+              <li>Brand.</li>
+              <li>Size.</li>
+              <li>Color.</li>
+              <li>Material.</li>
+              <li>Price.</li>
+              <li>Availability.</li>
+            </ul>
+            <p>These filters improve shopping convenience.</p>
+            <p>However, combinations of attributes can produce numerous URL variations.</p>
+            <p>Consider an illustrative collection:</p>
+            <p><code>https://store.example/collections/running-shoes</code></p>
+            <p>A visitor might filter products by type:</p>
+            <p><code>https://store.example/collections/running-shoes?filter.p.product_type=Shoes</code></p>
+            <p>Then another filter could be added:</p>
+            <p><code>https://store.example/collections/running-shoes?filter.p.product_type=Shoes&amp;filter.v.option.size=9</code></p>
+            <p>The precise URL structure depends on the filtering implementation.</p>
+            <p>Although these URLs represent different product selections, they still belong to the same broader collection.</p>
+            <p>For search engines, unrestricted faceted navigation can create a large number of pages to discover and evaluate.</p>
+            <h3 id="shopify-updated-filter-urls-in-march-2026">Shopify Updated Filter URLs in March 2026</h3>
+            <p>An important technical change occurred on March 16, 2026.</p>
+            <p>According to the <a href="https://changelog.shopify.com/posts/storefront-filter-urls-now-use-stable-identifiers-instead-of-text-values" target="_blank" rel="noopener">Shopify Changelog</a>, Shopify began using stable identifiers for filter-group values instead of relying exclusively on text labels.</p>
+            <p>For example, an older filtered URL might have used:</p>
+            <p><code>?filter.v.option.color=Blue</code></p>
+            <p>A newer filter-group URL may contain an identifier resembling:</p>
+            <p><code>?filter.v.option.color=gid://shopify/FilterSettingGroup/123</code></p>
+            <p>The actual identifier depends on the store.</p>
+            <p>Shopify introduced this change to make filter URLs more reliable when labels are renamed or translated.</p>
+            <p>Older filter URLs are expected to continue functioning.</p>
+            <h4 id="why-this-matters-for-seo">Why This Matters for SEO</h4>
+            <p>SEO audits should not assume every Shopify filter URL uses plain-text values.</p>
+            <p>Similarly, merchants should avoid writing indexing or blocking rules based only on one historic filter format.</p>
+            <p>Instead, inspect the actual URLs produced by your published theme and filtering application.</p>
+            <p>This is especially important when implementing custom robots.txt rules or reviewing indexed URLs.</p>
+            <h3 id="how-many-urls-can-filters-generate">How Many URLs Can Filters Generate?</h3>
+            <p>Consider a hypothetical fashion collection with:</p>
+            <ul>
+              <li>6 size options.</li>
+              <li>8 colors.</li>
+              <li>5 materials.</li>
+              <li>4 price ranges.</li>
+            </ul>
+            <p>If the store allows every combination, these attributes alone could produce 960 combinations.</p>
+            <p>Additional sorting options and other filters could create even more URL variations.</p>
+            <p>This does not mean Google will discover or index all those URLs.</p>
+            <p>It illustrates how a relatively simple shopping interface can create a much larger potential URL space.</p>
+            <p>For large Shopify catalogs, this can complicate crawling and indexing management.</p>
+            <h2 id="common-shopify-collection-page-seo-problems">Common Shopify Collection Page SEO Problems</h2>
+            <p>Before implementing changes, understand the issues that frequently appear in ecommerce collection audits.</p>
+            <h3 id="1-duplicate-urls-generated-by-filters">1. Duplicate URLs Generated by Filters</h3>
+            <p>Filtered collection URLs may display overlapping sets of products.</p>
+            <p>For example, a collection filtered by color may contain many of the same products as another closely related filter combination.</p>
+            <p>If those URLs are accessible to crawlers, search engines may encounter numerous similar pages.</p>
+            <p>Google generally attempts to consolidate duplicate or near-duplicate content.</p>
+            <p>However, poorly managed URL variations can increase crawling work and complicate reporting.</p>
+            <h3 id="2-sorting-parameters-creating-additional-urls">2. Sorting Parameters Creating Additional URLs</h3>
+            <p>Shopify collection pages commonly support sorting options such as price, popularity or product title.</p>
+            <p>For example:</p>
+            <p><code>/collections/shoes?sort_by=price-ascending</code></p>
+            <p>This URL changes the display order rather than creating a fundamentally new product category.</p>
+            <p>Therefore, it usually does not need to compete independently in organic search.</p>
+            <p>Shopify's default robots.txt includes a rule designed to restrict crawling of certain sorted collection URLs.</p>
+            <p>Nevertheless, themes and customized configurations should still be reviewed.</p>
+            <h3 id="3-incorrect-canonical-tags">3. Incorrect Canonical Tags</h3>
+            <p>A canonical tag identifies the preferred URL for duplicate or substantially similar content.</p>
+            <p>For example, a filtered version of a collection may need to indicate the main collection as its preferred canonical URL.</p>
+            <p>However, an incorrect canonical implementation can cause problems.</p>
+            <p>A theme customization might accidentally assign an unrelated canonical target.</p>
+            <p>Alternatively, a custom SEO app could output a second canonical tag.</p>
+            <p>Search engines may then receive conflicting signals.</p>
+            <h3 id="4-important-collections-not-indexed">4. Important Collections Not Indexed</h3>
+            <p>Some Shopify merchants discover that commercially important collection pages are missing from Google's index.</p>
+            <p>Possible causes include:</p>
+            <ul>
+              <li>Incorrect indexing instructions.</li>
+              <li>Crawl restrictions.</li>
+              <li>Canonical signals pointing elsewhere.</li>
+              <li>Limited internal linking.</li>
+              <li>Thin or duplicated content.</li>
+              <li>URL redirects.</li>
+              <li>Google selecting another canonical page.</li>
+            </ul>
+            <p>However, an unindexed page does not necessarily indicate a technical error.</p>
+            <p>Google may choose not to index a URL when it considers another page more useful or representative.</p>
+            <p>Therefore, investigate the reason before applying a fix.</p>
+            <h3 id="5-duplicate-collection-structures">5. Duplicate Collection Structures</h3>
+            <p>A Shopify store may create multiple collections targeting nearly identical shopping needs.</p>
+            <p>For example:</p>
+            <ul>
+              <li>Women's Running Leggings.</li>
+              <li>Running Leggings for Women.</li>
+              <li>Ladies' Running Tights.</li>
+            </ul>
+            <p>If these collections contain nearly the same products and serve the same search intent, maintaining separate pages may not provide much value.</p>
+            <p>In this situation, the issue is not necessarily the filtering system.</p>
+            <p>It is the overall collection architecture.</p>
+            <h3 id="6-pagination-and-product-discovery-issues">6. Pagination and Product Discovery Issues</h3>
+            <p>Large collections often contain more products than can be displayed on one page.</p>
+            <p>Pagination divides those products across multiple URLs.</p>
+            <p>For example:</p>
+            <p><code>/collections/dresses?page=2</code></p>
+            <p>If the store does not provide crawlable links to subsequent pages, search engines may have difficulty discovering some products.</p>
+            <p>Similarly, poorly implemented infinite scrolling can create accessibility and crawling problems.</p>
+            <p>Google recommends giving paginated pages discoverable URLs and appropriate links.</p>
+            <h2 id="how-to-fix-shopify-collection-page-seo-issues">How to Fix Shopify Collection Page SEO Issues</h2>
+            <p>A successful collection SEO strategy should address technical problems without damaging the shopping experience.</p>
+            <p>The following process can help merchants identify and prioritize improvements.</p>
+            <h3 id="step-1-audit-your-existing-collection-urls">Step 1: Audit Your Existing Collection URLs</h3>
+            <p>Begin by identifying all important Shopify collections.</p>
+            <p>Open Shopify Admin &gt; Products &gt; Collections.</p>
+            <p>Review the collections currently available in your store.</p>
+            <p>Next, create a list of the collection URLs you want to attract organic traffic.</p>
+            <p>For example:</p>
+            <p><code>/collections/womens-dresses</code></p>
+            <p><code>/collections/mens-jackets</code></p>
+            <p><code>/collections/face-serums</code></p>
+            <p><code>/collections/office-chairs</code></p>
+            <p>Then review the additional URL variations generated by filters, sorting and pagination.</p>
+            <h4 id="what-should-the-audit-include">What Should the Audit Include?</h4>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">URL Type</th>
+                    <th scope="col">Example</th>
+                    <th scope="col">Main SEO Question</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Main Collection</td>
+                    <td>/collections/dresses</td>
+                    <td>Should this page be indexed?</td>
+                  </tr>
+                  <tr>
+                    <td>Filtered Collection</td>
+                    <td>/collections/dresses?filter.v.option.color=...</td>
+                    <td>Is this variation necessary in search results?</td>
+                  </tr>
+                  <tr>
+                    <td>Sorted Collection</td>
+                    <td>/collections/dresses?sort_by=price-ascending</td>
+                    <td>Does this page provide unique search value?</td>
+                  </tr>
+                  <tr>
+                    <td>Paginated Collection</td>
+                    <td>/collections/dresses?page=2</td>
+                    <td>Can search engines discover the remaining products?</td>
+                  </tr>
+                  <tr>
+                    <td>Similar Collection</td>
+                    <td>/collections/ladies-dresses</td>
+                    <td>Does this duplicate another category's purpose?</td>
+                  </tr>
+                  <tr>
+                    <td>Unavailable Collection</td>
+                    <td>/collections/old-season</td>
+                    <td>Should it remain, redirect or be removed?</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Do not assume every parameterized URL represents a problem.</p>
+            <p>First, determine its purpose and whether it should be accessible to customers, search engines or both.</p>
+            <h3 id="step-2-decide-which-collection-pages-should-be-indexed">Step 2: Decide Which Collection Pages Should Be Indexed</h3>
+            <p>Not every URL generated by your Shopify store needs to appear in Google.</p>
+            <p>For most merchants, important product categories should be the primary focus.</p>
+            <p>For example, a fashion retailer may want Google to index a dedicated collection for women's linen dresses.</p>
+            <p>However, it may not need Google to index every possible combination of size, price and sorting preference.</p>
+            <p>A useful indexation strategy distinguishes between primary commercial landing pages and temporary browsing states.</p>
+            <h4 id="which-collection-pages-deserve-organic-visibility">Which Collection Pages Deserve Organic Visibility?</h4>
+            <p>A collection is a stronger candidate for indexing when it has:</p>
+            <ul>
+              <li>A clear and distinct search intent.</li>
+              <li>Relevant products.</li>
+              <li>Useful descriptive content.</li>
+              <li>A stable URL.</li>
+              <li>Meaningful internal links.</li>
+              <li>Sufficient commercial relevance.</li>
+            </ul>
+            <p>For example, a collection dedicated to "black evening dresses" may serve a recognizable shopping need.</p>
+            <p>By contrast, a filtered URL showing black dresses sorted from low to high price usually does not require a separate search listing.</p>
+            <h3 id="step-3-review-your-shopify-filter-configuration">Step 3: Review Your Shopify Filter Configuration</h3>
+            <p>Shopify Search &amp; Discovery allows compatible storefronts to display filters using product attributes.</p>
+            <p>These may include availability, price, product type, product options, metafields and other supported data.</p>
+            <p>However, the usefulness of filters depends on accurate catalog information.</p>
+            <p>For example, if clothing sizes are inconsistently labeled, shoppers may see confusing filter values.</p>
+            <h4 id="improve-filter-data-quality">Improve Filter Data Quality</h4>
+            <p>Review how your store identifies relevant product attributes.</p>
+            <p>Use consistent terminology.</p>
+            <p>For example, avoid using "Navy," "Navy Blue" and "Dark Navy" as unrelated filter values when they should belong to a clear grouping.</p>
+            <p>Shopify Search &amp; Discovery supports filter value grouping and other configuration options.</p>
+            <p>This helps create a more consistent shopping experience.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-filters" target="_blank" rel="noopener">Shopify's filtering documentation</a>, collections containing more than 5,000 products don't display standard filters.</p>
+            <p>Large catalogs may therefore benefit from more focused collections or alternative product discovery solutions.</p>
+            <p>Importantly, an effective filtering system should serve customers first.</p>
+            <p>SEO controls should manage unnecessary URL crawling without removing useful shopping functionality.</p>
+            <h3 id="step-4-implement-correct-canonical-tags">Step 4: Implement Correct Canonical Tags</h3>
+            <p>Canonical tags are one of the most important elements of technical ecommerce SEO.</p>
+            <p>They help search engines identify the preferred version of duplicate or substantially similar pages.</p>
+            <p>Shopify provides the Liquid canonical_url object, which developers can use when generating canonical metadata.</p>
+            <p>For example, a normal collection page may include a canonical tag referencing its main URL.</p>
+            <h4 id="example-main-collection-and-filtered-url">Example: Main Collection and Filtered URL</h4>
+            <p>Primary collection:</p>
+            <p><code>https://store.example/collections/womens-dresses</code></p>
+            <p>Filtered variation:</p>
+            <p><code>https://store.example/collections/womens-dresses?filter.v.option.size=M</code></p>
+            <p>If the filtered page is not intended to be an independent search landing page, a canonical referencing the primary collection may be appropriate.</p>
+            <p>However, do not assume every theme or application handles this automatically in the same way.</p>
+            <p>Inspect the rendered HTML.</p>
+            <p>Also, check whether an SEO app or custom code has introduced additional canonical tags.</p>
+            <h4 id="important-canonical-considerations">Important Canonical Considerations</h4>
+            <p>A canonical tag is a signal, not an absolute instruction.</p>
+            <p>Google may choose a different canonical URL when other signals indicate that another page is more representative.</p>
+            <p>For example, internal links, redirects and sitemap entries can influence canonical selection.</p>
+            <p>Additionally, avoid pointing genuinely distinct collection pages to one generic category without considering their content and purpose.</p>
+            <p>Google's <a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" target="_blank" rel="noopener">canonicalization documentation</a> explains how duplicate URL signals are evaluated.</p>
+            <h3 id="step-5-understand-shopify-robotstxt-rules">Step 5: Understand Shopify Robots.txt Rules</h3>
+            <p>Shopify automatically generates a robots.txt file for online stores.</p>
+            <p>Its default configuration is designed to reduce unnecessary crawler access to selected areas.</p>
+            <p>For example, Shopify's current default guidance includes rules for certain sorted and legacy-style filtered collection paths.</p>
+            <p>However, Shopify's filtering URLs and crawler access rules can vary across implementations.</p>
+            <p>Therefore, merchants should inspect the actual robots.txt file rather than assume every filtered URL is blocked.</p>
+            <p>You can usually review it at:</p>
+            <p><code>https://yourstore.com/robots.txt</code></p>
+            <h4 id="should-you-customize-shopify-robotstxt">Should You Customize Shopify Robots.txt?</h4>
+            <p>Shopify allows advanced customization through robots.txt.liquid.</p>
+            <p>However, editing these rules incorrectly can prevent search engines from crawling important pages.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/promoting-marketing/seo/editing-robots-txt" target="_blank" rel="noopener">Shopify's robots.txt documentation</a>, the default configuration is suitable for most merchants.</p>
+            <p>Therefore, custom robots.txt changes should be made only after identifying a genuine crawling problem.</p>
+            <p>For example, a large store experiencing unnecessary crawling of thousands of filter combinations may require additional controls.</p>
+            <p>A small Shopify store with limited collections may not need any customization.</p>
+            <p><strong>Important:</strong> Don't block your primary product or collection pages merely to reduce the number of URLs visible in Search Console.</p>
+            <h3 id="step-6-understand-the-difference-between-canonical-noindex-and-robotstxt">Step 6: Understand the Difference Between Canonical, Noindex and Robots.txt</h3>
+            <img alt="Canonical tag vs noindex vs robots.txt illustration with three cards showing a link to the main page, a hidden page and a blocked crawler" class="blog-inner-img" src="../uploads/shopify-canonical-noindex-robots-txt.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>These three mechanisms are frequently confused.</p>
+            <p>However, they serve different purposes.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Method</th>
+                    <th scope="col">Main Purpose</th>
+                    <th scope="col">Important Limitation</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Canonical Tag</td>
+                    <td>Indicates a preferred version of similar content</td>
+                    <td>Google may select a different canonical</td>
+                  </tr>
+                  <tr>
+                    <td>Noindex</td>
+                    <td>Instructs compliant search engines not to index a page</td>
+                    <td>The crawler must access the page to see the instruction</td>
+                  </tr>
+                  <tr>
+                    <td>Robots.txt Disallow</td>
+                    <td>Restricts crawler access to matching URLs</td>
+                    <td>Does not reliably prevent a URL from appearing in search results</td>
+                  </tr>
+                  <tr>
+                    <td>301 Redirect</td>
+                    <td>Permanently directs visitors and crawlers to another URL</td>
+                    <td>Not suitable when the original filtered view must remain usable</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>For example, a merchant might want customers to use color filters but prevent unnecessary filtered results from appearing independently in search.</p>
+            <p>That does not automatically mean the merchant should redirect every filtered URL to its parent collection.</p>
+            <p>Doing so could break normal shopping behavior.</p>
+            <p>Instead, choose an indexing strategy that preserves the required functionality.</p>
+            <h4 id="why-robotstxt-and-noindex-can-conflict">Why Robots.txt and Noindex Can Conflict</h4>
+            <p>Google must be able to crawl a page to detect its noindex instruction.</p>
+            <p>If robots.txt blocks that URL, Google may never see the instruction.</p>
+            <p>Therefore, adding noindex to a robots-blocked page is not a reliable way to remove it from search results.</p>
+            <p>Google explains this distinction in its <a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" target="_blank" rel="noopener">noindex documentation</a>.</p>
+            <p>The correct approach depends on whether your primary objective is reducing crawling or removing a URL from the search index.</p>
+            <h3 id="step-7-optimize-shopify-collection-pagination">Step 7: Optimize Shopify Collection Pagination</h3>
+            <p>Pagination allows large collections to display products across multiple pages.</p>
+            <p>For example:</p>
+            <p><code>/collections/shoes</code></p>
+            <p><code>/collections/shoes?page=2</code></p>
+            <p><code>/collections/shoes?page=3</code></p>
+            <p>These pages may contain different products.</p>
+            <p>Therefore, treating every paginated URL as a duplicate of page one can create crawling and discovery problems.</p>
+            <p>Google's <a href="https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading" target="_blank" rel="noopener">ecommerce pagination guidance</a> recommends giving each page a unique URL and using self-referencing canonical URLs for pages in a paginated sequence.</p>
+            <h4 id="pagination-best-practices">Pagination Best Practices</h4>
+            <p>Ensure that subsequent pages have discoverable links.</p>
+            <p>Use actual links rather than relying exclusively on JavaScript click handlers.</p>
+            <p>Review whether pagination URLs are accessible.</p>
+            <p>Inspect canonical tags on pages beyond the first page.</p>
+            <p>Additionally, verify that products appearing on later pages can still be discovered through other relevant internal links.</p>
+            <p>If your theme uses infinite scrolling, consider how search engines will discover products that are not initially rendered.</p>
+            <h4 id="a-common-shopify-pagination-mistake">A Common Shopify Pagination Mistake</h4>
+            <p>A custom theme might cause page two to canonicalize to the first collection page.</p>
+            <p>However, page two may contain products that are not visible on page one.</p>
+            <p>Google recommends unique canonical URLs for distinct paginated pages.</p>
+            <p>Therefore, inspect the actual canonical output rather than assuming the platform's default behavior always satisfies your pagination requirements.</p>
+            <p>Avoid changing canonical logic without testing other collection and filtering scenarios.</p>
+            <h3 id="step-8-consolidate-duplicate-collection-categories">Step 8: Consolidate Duplicate Collection Categories</h3>
+            <p>Sometimes duplicate collection content results from the way products are organized.</p>
+            <p>For example, a fashion store may create:</p>
+            <ul>
+              <li>Women's Summer Dresses.</li>
+              <li>Summer Dresses for Women.</li>
+              <li>Ladies' Summer Dresses.</li>
+            </ul>
+            <p>If these pages contain nearly identical products and serve the same search intent, maintaining all three may be unnecessary.</p>
+            <h4 id="how-to-improve-collection-architecture">How to Improve Collection Architecture</h4>
+            <p>Begin by comparing their products, content, organic search performance and business purpose.</p>
+            <p>Determine whether each page offers a distinct shopping experience.</p>
+            <p>If two collections genuinely serve the same purpose, consider consolidating them.</p>
+            <p>However, do not delete a collection simply because it contains overlapping products.</p>
+            <p>Collections often share products legitimately.</p>
+            <p>For example, one dress may belong to both "New Arrivals" and "Evening Dresses."</p>
+            <p>That does not automatically make the collections duplicates.</p>
+            <p>The important question is whether the pages serve distinct customer needs.</p>
+            <p>If you permanently remove a collection, configure an appropriate redirect when a relevant replacement exists.</p>
+            <p>Also, update internal links to reference the preferred page.</p>
+            <h3 id="step-9-optimize-collection-page-titles-and-descriptions">Step 9: Optimize Collection Page Titles and Descriptions</h3>
+            <p>Technical SEO alone is not enough.</p>
+            <p>Once search engines can access the correct collection pages, those pages need to communicate what they offer.</p>
+            <p>A collection targeting a specific product category should use clear, relevant language.</p>
+            <p>For example, consider a skincare store.</p>
+            <p>Generic collection title:</p>
+            <blockquote class="ar-quote">
+              <p>"Glow Essentials"</p>
+            </blockquote>
+            <p>More descriptive alternative:</p>
+            <blockquote class="ar-quote">
+              <p>"Hydrating Face Serums"</p>
+            </blockquote>
+            <p>The second title explains the product category more directly.</p>
+            <p>A brand-specific name can still appear elsewhere on the page when relevant.</p>
+            <h4 id="writing-an-effective-shopify-collection-title">Writing an Effective Shopify Collection Title</h4>
+            <p>A collection title should identify the main product category naturally.</p>
+            <p>Avoid excessive repetition.</p>
+            <p>For example, a title such as "Best Cheap Affordable Face Serums Online" is unlikely to provide a better experience than a clear and accurate category description.</p>
+            <p>Use relevant terminology supported by your actual product assortment.</p>
+            <h4 id="writing-a-useful-collection-introduction">Writing a Useful Collection Introduction</h4>
+            <p>A good introduction briefly explains what customers can find in the collection.</p>
+            <p>For example:</p>
+            <blockquote class="ar-quote">
+              <p>"Explore our collection of lightweight facial serums, including hydrating formulas and products designed for different skincare preferences. Compare ingredients, textures and product sizes to find an option that suits your routine."</p>
+            </blockquote>
+            <p>This provides more useful information than generic promotional language.</p>
+            <p>However, the content must accurately reflect the products.</p>
+            <p>Avoid creating long paragraphs solely to repeat keywords.</p>
+            <h3 id="step-10-improve-internal-linking-between-collections-and-products">Step 10: Improve Internal Linking Between Collections and Products</h3>
+            <p>Internal links help customers navigate between related categories.</p>
+            <p>They also help search engines discover important pages.</p>
+            <p>For example, a collection for women's running shoes could link to related collections for walking shoes, training shoes and running accessories.</p>
+            <p>Similarly, a relevant buying guide could link to the running shoes collection.</p>
+            <h4 id="internal-linking-best-practices">Internal Linking Best Practices</h4>
+            <p>Use descriptive anchor text.</p>
+            <p>Link to genuinely relevant collections.</p>
+            <p>Avoid generating large numbers of unrelated links.</p>
+            <p>Ensure important categories are accessible through navigation or relevant content.</p>
+            <p>Additionally, review whether product pages link to logical parent collections.</p>
+            <p>For example, a product page could include breadcrumb navigation showing its relationship to the surrounding catalog.</p>
+            <p>However, breadcrumb structures should remain consistent and should not create unnecessary duplicate product URLs.</p>
+            <p>Basil Tech's guide on <a href="https://basiltechsolutions.com/blog/shopify-product-pages-views-no-add-to-carts">Shopify Product Pages That Get Views but No Add to Carts</a> explains additional ways to improve product-level shopping experiences.</p>
+            <h3 id="step-11-review-collection-page-performance-and-mobile-usability">Step 11: Review Collection Page Performance and Mobile Usability</h3>
+            <p>Collection SEO also depends on providing an accessible browsing experience.</p>
+            <p>A collection may contain useful products but perform poorly on mobile devices.</p>
+            <p>For example, filters may be difficult to open, product cards may shift unexpectedly or large images may delay loading.</p>
+            <p>Shopify merchants should evaluate important collections using <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener">Google PageSpeed Insights</a>.</p>
+            <p>Pay attention to the Core Web Vitals:</p>
+            <ul>
+              <li>Largest Contentful Paint.</li>
+              <li>Interaction to Next Paint.</li>
+              <li>Cumulative Layout Shift.</li>
+            </ul>
+            <p>Additionally, test collection filters on actual mobile devices.</p>
+            <p>A technically indexable page can still provide a frustrating shopping experience.</p>
+            <p>Therefore, performance and usability improvements should accompany technical SEO work.</p>
+            <h3 id="step-12-validate-your-shopify-collection-structured-data">Step 12: Validate Your Shopify Collection Structured Data</h3>
+            <p>Structured data can help search engines understand relevant page information.</p>
+            <p>For ecommerce stores, product structured data is particularly useful on individual product pages.</p>
+            <p>However, collection pages may also contain structured information describing the page and its relationships.</p>
+            <p>For example, relevant markup might include BreadcrumbList or other appropriate structured data.</p>
+            <p>Nevertheless, Shopify collection SEO does not depend on adding an unsupported schema type or inventing product review information.</p>
+            <h4 id="avoid-duplicate-structured-data">Avoid Duplicate Structured Data</h4>
+            <p>Some themes already generate structured data.</p>
+            <p>Adding another SEO application may create overlapping implementations.</p>
+            <p>Therefore, inspect the existing markup before adding custom code.</p>
+            <p>Use Google's <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a> to review eligible structured data.</p>
+            <p>Remember that valid markup does not guarantee enhanced search appearances or higher rankings.</p>
+            <h2 id="should-shopify-filter-pages-be-indexed">Should Shopify Filter Pages Be Indexed?</h2>
+            <p>This is one of the most important decisions in a Shopify collection SEO strategy.</p>
+            <p>The answer depends on whether the filtered page provides a genuinely useful and distinct search landing experience.</p>
+            <h3 id="when-filtered-urls-usually-should-not-be-indexed">When Filtered URLs Usually Should Not Be Indexed</h3>
+            <p>Most ordinary filter combinations do not need independent indexing.</p>
+            <p>For example:</p>
+            <blockquote class="ar-quote">
+              <p>"Women's Dresses → Size Medium → Price Low to High"</p>
+            </blockquote>
+            <p>This configuration primarily serves an individual shopper's browsing preferences.</p>
+            <p>It may change frequently as products and prices are updated.</p>
+            <p>Similarly, sorting by price does not create an entirely new product category.</p>
+            <p>For these situations, avoiding independent indexing is often appropriate.</p>
+            <h3 id="when-a-filtered-category-might-deserve-its-own-landing-page">When a Filtered Category Might Deserve Its Own Landing Page</h3>
+            <p>Some filtered product groups align with meaningful search demand.</p>
+            <p>For example:</p>
+            <ul>
+              <li>Black Evening Dresses.</li>
+              <li>Women's Waterproof Hiking Boots.</li>
+              <li>Organic Cotton Baby Clothes.</li>
+              <li>Fragrance-Free Face Moisturizers.</li>
+            </ul>
+            <p>These may represent distinct categories worth targeting.</p>
+            <p>However, rather than automatically allowing a temporary filtered URL to become an SEO landing page, merchants can often create a dedicated Shopify collection.</p>
+            <p>For example:</p>
+            <p><code>/collections/black-evening-dresses</code></p>
+            <p>This provides a stable URL with its own relevant title, description and internal links.</p>
+            <p>The collection should contain genuinely relevant products and provide value beyond another existing category.</p>
+            <h3 id="filter-url-vs-dedicated-collection">Filter URL vs. Dedicated Collection</h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Factor</th>
+                    <th scope="col">Temporary Filter URL</th>
+                    <th scope="col">Dedicated Shopify Collection</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Primary Purpose</td>
+                    <td>Refine an existing collection</td>
+                    <td>Serve a defined shopping category</td>
+                  </tr>
+                  <tr>
+                    <td>URL Stability</td>
+                    <td>Can depend on filter parameters</td>
+                    <td>Stable collection handle</td>
+                  </tr>
+                  <tr>
+                    <td>Unique Content</td>
+                    <td>Often limited</td>
+                    <td>Can include dedicated content</td>
+                  </tr>
+                  <tr>
+                    <td>Internal Linking</td>
+                    <td>Usually driven by filter controls</td>
+                    <td>Can be linked deliberately</td>
+                  </tr>
+                  <tr>
+                    <td>SEO Control</td>
+                    <td>Depends on implementation</td>
+                    <td>Generally easier to manage</td>
+                  </tr>
+                  <tr>
+                    <td>Best Use</td>
+                    <td>Customer-specific browsing</td>
+                    <td>Distinct commercial search intent</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Creating dedicated collections for valuable product categories can simplify long-term SEO management.</p>
+            <p>However, avoid creating dozens of thin collections containing only a few overlapping products without meaningful differentiation.</p>
+            <h2 id="practical-examples-of-shopify-collection-seo-problems">Practical Examples of Shopify Collection SEO Problems</h2>
+            <p>The following examples illustrate common technical SEO situations.</p>
+            <p>They are hypothetical scenarios rather than verified client results.</p>
+            <h3 id="example-1-a-fashion-store-with-thousands-of-filter-urls">Example 1: A Fashion Store With Thousands of Filter URLs</h3>
+            <p>Imagine a fashion retailer offering dresses in multiple sizes, colors, materials and styles.</p>
+            <p>Customers can combine these filters freely.</p>
+            <p>After running a technical SEO audit, the retailer discovers many filter-generated URLs.</p>
+            <p>Some contain nearly identical product listings.</p>
+            <h4 id="recommended-solution">Recommended Solution</h4>
+            <p>The retailer should first verify which URLs Google is actually crawling or indexing.</p>
+            <p>Next, it should review existing canonical and robots.txt behavior.</p>
+            <p>If excessive faceted crawling is confirmed, the team can evaluate appropriate controls without removing useful filters.</p>
+            <p>For important product categories, it could create dedicated collections with relevant descriptions and internal links.</p>
+            <p>The goal is to preserve customer convenience while reducing unnecessary search-engine crawling.</p>
+            <h3 id="example-2-a-beauty-store-with-duplicate-collection-names">Example 2: A Beauty Store With Duplicate Collection Names</h3>
+            <p>Consider a skincare retailer maintaining separate collections for "Hydrating Serums" and "Moisturizing Face Serums."</p>
+            <p>Both collections contain almost identical products.</p>
+            <p>Neither page provides much unique information.</p>
+            <h4 id="recommended-solution-2">Recommended Solution</h4>
+            <p>The business should review search intent and whether customers benefit from both collections.</p>
+            <p>If the pages serve essentially the same purpose, consolidation may be appropriate.</p>
+            <p>The preferred collection can be optimized with accurate product information and relevant internal links.</p>
+            <p>If an old URL is removed, the store should redirect it appropriately.</p>
+            <p>However, if the collections serve genuinely different needs, keeping them separate may be justified.</p>
+            <h3 id="example-3-a-large-electronics-store-with-broken-pagination">Example 3: A Large Electronics Store With Broken Pagination</h3>
+            <p>Imagine an electronics retailer offering hundreds of mobile accessories.</p>
+            <p>The first collection page loads correctly.</p>
+            <p>However, additional products appear only after users scroll and trigger JavaScript-based loading.</p>
+            <p>Some products are not connected through discoverable links.</p>
+            <h4 id="recommended-solution-3">Recommended Solution</h4>
+            <p>The development team should inspect how subsequent products are loaded.</p>
+            <p>If necessary, it can introduce crawlable paginated URLs or another search-friendly approach.</p>
+            <p>The team should also verify canonical tags and internal product links.</p>
+            <p>This can help search engines discover products that might otherwise be difficult to reach.</p>
+            <h2 id="how-to-audit-shopify-collection-pages-using-google-search-console">How to Audit Shopify Collection Pages Using Google Search Console</h2>
+            <img alt="Auditing Shopify collection pages in Google Search Console illustration with a page indexing report, URL inspection and a magnifying glass" class="blog-inner-img" src="../uploads/shopify-collection-pages-search-console-audit.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Google Search Console is an important tool for diagnosing Shopify indexing issues.</p>
+            <p>However, the goal is not to force every URL into Google's index.</p>
+            <p>Instead, merchants should verify that important collection pages are accessible, useful and eligible for indexing.</p>
+            <h3 id="step-1-open-the-page-indexing-report">Step 1: Open the Page Indexing Report</h3>
+            <p>Log in to <a href="https://search.google.com/search-console/" target="_blank" rel="noopener">Google Search Console</a>.</p>
+            <p>Select your Shopify website property.</p>
+            <p>Navigate to Indexing &gt; Pages.</p>
+            <p>Review the reasons Google provides for URLs that are not indexed.</p>
+            <h3 id="step-2-investigate-important-excluded-collections">Step 2: Investigate Important Excluded Collections</h3>
+            <p>Common status messages may include:</p>
+            <ul>
+              <li>Crawled – currently not indexed.</li>
+              <li>Discovered – currently not indexed.</li>
+              <li>Duplicate, Google chose different canonical than user.</li>
+              <li>Alternate page with proper canonical tag.</li>
+              <li>Excluded by noindex tag.</li>
+              <li>Blocked by robots.txt.</li>
+            </ul>
+            <p>These statuses represent different conditions.</p>
+            <p>For example, a filtered URL listed as an alternate with a proper canonical may be behaving as intended.</p>
+            <p>However, an important commercial collection incorrectly excluded by noindex requires investigation.</p>
+            <h3 id="step-3-use-url-inspection">Step 3: Use URL Inspection</h3>
+            <p>Inspect specific collection URLs.</p>
+            <p>Review the indexing status, crawl information and canonical details.</p>
+            <p>Pay particular attention to the difference between the user-declared canonical and Google's selected canonical.</p>
+            <p>If they differ, investigate the page content and other canonicalization signals.</p>
+            <h3 id="step-4-check-your-shopify-sitemap">Step 4: Check Your Shopify Sitemap</h3>
+            <p>Shopify automatically generates an XML sitemap.</p>
+            <p>For many stores, it is available at:</p>
+            <p><code>https://yourstore.com/sitemap.xml</code></p>
+            <p>Submit the sitemap to Google Search Console.</p>
+            <p>Then verify that important collections are represented appropriately.</p>
+            <p>A sitemap helps search engines discover preferred URLs, but it does not guarantee indexing.</p>
+            <h3 id="step-5-review-collection-search-performance">Step 5: Review Collection Search Performance</h3>
+            <p>Open Performance &gt; Search results.</p>
+            <p>Analyze relevant collection URLs.</p>
+            <p>Review clicks, impressions, click-through rate and the search queries associated with each page.</p>
+            <p>For example, a collection receiving impressions for "women's linen trousers" but very few clicks may need further analysis.</p>
+            <p>However, low click-through rates can result from ranking position, competition, search features and other factors.</p>
+            <p>Therefore, do not assume changing the meta title will automatically solve the problem.</p>
+            <h3 id="step-6-monitor-changes-over-time">Step 6: Monitor Changes Over Time</h3>
+            <p>After implementing technical fixes, monitor the affected URLs.</p>
+            <p>Compare indexation patterns and organic search performance over meaningful periods.</p>
+            <p>Google may take time to recrawl and reevaluate pages.</p>
+            <p>Avoid repeatedly changing canonical or crawling rules simply because results have not appeared immediately.</p>
+            <h2 id="shopify-collection-page-seo-checklist">Shopify Collection Page SEO Checklist</h2>
+            <p>Use this checklist when auditing an existing Shopify store or launching new product categories.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">SEO Audit Item</th>
+                    <th scope="col">What to Check</th>
+                    <th scope="col">Priority</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Collection Indexing</td>
+                    <td>Important collections are eligible for indexing</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Collection URLs</td>
+                    <td>Clear and stable URL handles</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Canonical Tags</td>
+                    <td>Correct preferred URLs</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Filter URLs</td>
+                    <td>Unnecessary combinations are managed appropriately</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Sorting URLs</td>
+                    <td>Alternative sort orders do not create unwanted indexable pages</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Pagination</td>
+                    <td>Subsequent product pages remain discoverable</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Robots.txt</td>
+                    <td>Important pages are not accidentally blocked</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Duplicate Collections</td>
+                    <td>Similar categories have distinct purposes</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Meta Titles</td>
+                    <td>Clear, relevant category titles</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Meta Descriptions</td>
+                    <td>Useful summaries aligned with page content</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Collection Content</td>
+                    <td>Accurate and informative introductions</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Product Filters</td>
+                    <td>Relevant attributes and consistent values</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Internal Linking</td>
+                    <td>Important collections receive appropriate links</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Mobile Usability</td>
+                    <td>Filtering and navigation work on mobile</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Website Performance</td>
+                    <td>Important collection pages are responsive</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Structured Data</td>
+                    <td>Relevant markup is valid and accurate</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Search Console</td>
+                    <td>Indexing and performance are monitored</td>
+                    <td>High</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Not every Shopify store requires extensive custom SEO development.</p>
+            <p>Many issues can be improved through better content organization, catalog management and theme configuration.</p>
+            <p>However, complex crawling, canonical and pagination problems may require technical investigation.</p>
+            <h2 id="how-to-measure-shopify-collection-page-seo-improvements">How to Measure Shopify Collection Page SEO Improvements</h2>
+            <p>A successful collection SEO project should connect technical improvements with meaningful business results.</p>
+            <p>For example, correcting duplicate URL signals may improve crawling clarity.</p>
+            <p>However, that improvement alone does not guarantee more revenue.</p>
+            <p>Therefore, measure multiple outcomes.</p>
+            <h3 id="important-collection-seo-metrics">Important Collection SEO Metrics</h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Metric</th>
+                    <th scope="col">What It Measures</th>
+                    <th scope="col">Why It Matters</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Indexed Priority Collections</td>
+                    <td>Important pages included in Google's index</td>
+                    <td>Evaluates indexation coverage</td>
+                  </tr>
+                  <tr>
+                    <td>Organic Impressions</td>
+                    <td>Visibility in search results</td>
+                    <td>Indicates search exposure</td>
+                  </tr>
+                  <tr>
+                    <td>Organic Clicks</td>
+                    <td>Visits from Google Search results</td>
+                    <td>Measures organic acquisition</td>
+                  </tr>
+                  <tr>
+                    <td>Query Relevance</td>
+                    <td>Search terms generating collection impressions</td>
+                    <td>Assesses search intent alignment</td>
+                  </tr>
+                  <tr>
+                    <td>Collection Engagement</td>
+                    <td>Customer interaction with product listings</td>
+                    <td>Evaluates browsing experience</td>
+                  </tr>
+                  <tr>
+                    <td>Product Views</td>
+                    <td>Visits progressing to individual products</td>
+                    <td>Supports discovery analysis</td>
+                  </tr>
+                  <tr>
+                    <td>Add-to-Cart Rate</td>
+                    <td>Shopping sessions containing cart additions</td>
+                    <td>Indicates purchase consideration</td>
+                  </tr>
+                  <tr>
+                    <td>Organic Revenue</td>
+                    <td>Revenue associated with organic visitors</td>
+                    <td>Connects SEO with business outcomes</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 id="example-of-an-seo-improvement-review">Example of an SEO Improvement Review</h3>
+            <p>Consider a hypothetical Shopify retailer evaluating the same collection over two comparable periods.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Metric</th>
+                    <th scope="col">Before Optimization</th>
+                    <th scope="col">After Optimization</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Monthly Organic Impressions</td>
+                    <td>12,000</td>
+                    <td>16,000</td>
+                  </tr>
+                  <tr>
+                    <td>Organic Clicks</td>
+                    <td>240</td>
+                    <td>360</td>
+                  </tr>
+                  <tr>
+                    <td>Average Click-Through Rate</td>
+                    <td>2.0%</td>
+                    <td>2.25%</td>
+                  </tr>
+                  <tr>
+                    <td>Organic Orders</td>
+                    <td>12</td>
+                    <td>20</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These figures are illustrative and do not represent actual client performance or promised results.</p>
+            <p>Importantly, an increase in traffic does not automatically prove that canonical or indexing improvements caused the growth.</p>
+            <p>Seasonality, rankings, competition, product availability and other marketing activities may influence outcomes.</p>
+            <p>Evaluate technical changes using appropriate diagnostics and business context.</p>
+            <h3 id="what-ecommerce-seo-experts-say-about-faceted-navigation">What Ecommerce SEO Experts Say About Faceted Navigation</h3>
+            <p>Google Search Central describes faceted navigation as:</p>
+            <blockquote class="ar-quote">
+              <p>"a great way to help users find what they need on your site"</p>
+            </blockquote>
+            <p>However, its <a href="https://developers.google.com/search/blog/2024/12/crawling-december-faceted-nav" target="_blank" rel="noopener">technical guidance</a> also warns that poorly managed filter URLs can create significant crawling problems.</p>
+            <p>The practical lesson is that ecommerce SEO should balance two objectives.</p>
+            <p>Customers need convenient product discovery.</p>
+            <p>Search engines need a manageable structure of useful URLs.</p>
+            <p>An effective Shopify collection strategy should support both.</p>
+            <h2 id="common-shopify-collection-seo-mistakes-to-avoid">Common Shopify Collection SEO Mistakes to Avoid</h2>
+            <h3 id="blocking-every-collection-parameter-without-testing">Blocking Every Collection Parameter Without Testing</h3>
+            <p>Some merchants attempt to prevent duplicate content by adding broad robots.txt rules.</p>
+            <p>However, overly aggressive rules may interfere with important crawling paths.</p>
+            <p>Always inspect the actual URL structure and evaluate the effect of proposed changes.</p>
+            <h3 id="using-noindex-and-robotstxt-disallow-together-without-a-plan">Using Noindex and Robots.txt Disallow Together Without a Plan</h3>
+            <p>If Google cannot crawl a page, it cannot reliably detect a noindex instruction on that page.</p>
+            <p>Choose the mechanism appropriate to your objective.</p>
+            <h3 id="canonicalizing-every-paginated-page-to-page-one">Canonicalizing Every Paginated Page to Page One</h3>
+            <p>Google recommends treating distinct paginated pages as separate URLs.</p>
+            <p>Therefore, avoid automatically pointing every subsequent page to the first collection page without understanding the consequences.</p>
+            <h3 id="creating-too-many-nearly-identical-collections">Creating Too Many Nearly Identical Collections</h3>
+            <p>Publishing numerous collections targeting minor keyword variations may create unnecessary overlap.</p>
+            <p>Focus on categories that serve meaningful customer needs.</p>
+            <h3 id="writing-long-collection-descriptions-only-for-seo">Writing Long Collection Descriptions Only for SEO</h3>
+            <p>A collection page should help customers browse and evaluate products.</p>
+            <p>Excessively long content can make product discovery less convenient.</p>
+            <p>Use concise, relevant introductions and provide additional information where it genuinely helps shoppers.</p>
+            <h3 id="ignoring-product-filtering-usability">Ignoring Product Filtering Usability</h3>
+            <p>An SEO-friendly collection should also function correctly for customers.</p>
+            <p>For example, removing useful filters merely to simplify crawling may damage the shopping experience.</p>
+            <p>Use technical controls rather than sacrificing essential navigation.</p>
+            <h3 id="expecting-instant-indexing-and-rankings">Expecting Instant Indexing and Rankings</h3>
+            <p>Google decides which pages to crawl, index and rank.</p>
+            <p>Even technically correct changes do not guarantee immediate organic visibility.</p>
+            <p>Monitor progress and continue improving page relevance and quality.</p>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>How do I optimize Shopify collection pages for SEO?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Start by identifying the main product categories customers search for. Use descriptive collection titles, relevant descriptions and clear URLs. Then review canonical tags, internal linking, filters, pagination and indexing settings. Monitor important collections in Google Search Console and fix technical issues before expanding into more advanced optimization.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Do Shopify collection pages rank on Google?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Shopify collection pages can appear in Google Search for relevant product-category queries. Their visibility depends on relevance, technical accessibility, content quality, competition and other ranking factors. Being included in an XML sitemap does not guarantee indexing or a particular ranking position.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Do Shopify filters create duplicate content?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Filters can generate multiple URLs displaying overlapping or similar product listings. However, duplicate URLs are not automatically a Google spam violation. Problems arise when excessive variations complicate crawling, indexing or canonicalization. A suitable strategy may use canonical tags, crawling controls or dedicated collections for valuable search categories.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Should Shopify filtered collection pages be indexed?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Most temporary filter combinations do not need independent indexing. However, certain product groups may represent meaningful search demand. For those cases, a dedicated Shopify collection with relevant content and a stable URL is often easier to optimize than a temporary parameterized filter page.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How do I fix duplicate collection URLs in Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Identify which URLs contain substantially similar content. Review canonical tags and any filter or sorting parameters. Determine which pages should remain indexable. If duplicate collections serve the same purpose, consider consolidation and appropriate redirects. Avoid using broad indexing rules before understanding the cause.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Why are my Shopify collection pages not indexed by Google?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Possible causes include crawling restrictions, noindex instructions, canonical conflicts, limited internal linking, duplicate content or Google's indexing decisions. Use Google Search Console's Page Indexing and URL Inspection tools to investigate individual URLs. Different exclusion reasons require different solutions.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Does Shopify automatically generate canonical tags?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify provides the Liquid canonical_url object, and properly implemented themes generally include canonical metadata. However, custom development and SEO applications can introduce errors or conflicting tags. Inspect important product, collection, filter and paginated URLs rather than assuming every implementation is correct.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How should I handle Shopify collection pagination for SEO?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Make sure subsequent pages have discoverable URLs and crawlable links. Google recommends unique URLs and self-referencing canonical tags for distinct pages in a paginated sequence. If your collection uses infinite scrolling, evaluate whether products beyond the initial page remain discoverable.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-google-ai-search">
+                <span class="post-title">How to optimize your Shopify store for Google and AI search</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/google-ai-search-outer-new.png" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-product-pages-views-no-add-to-carts">
+                <span class="post-title">Shopify Product Pages Get Views but No Add to Carts? Here&#39;s What to Fix</span>
+                <span aria-hidden="true" class="post-img"><img alt="Shopify product page getting views but no add to carts illustration with a product page and empty cart" loading="lazy"
+                    src="../uploads/shopify-product-pages-views-no-add-to-carts.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <?php include __DIR__ . '/../partials/contact-form.php'; ?>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <?php include __DIR__ . '/../partials/footer.php'; ?>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <?php include __DIR__ . '/../partials/contact-launcher.php'; ?>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <?php include __DIR__ . '/../partials/popup.php'; ?>
+</body>
+
+</html>

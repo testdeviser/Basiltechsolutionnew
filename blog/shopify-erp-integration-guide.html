@@ -1,0 +1,1235 @@
+<?php $current = ['nav:/blog/']; require __DIR__ . '/../partials/_init.php'; ?>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNJPP9F7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Shopify ERP Integration: Inventory, Orders &amp; Fulfillment</title>
+  <meta
+    content="Learn how wholesale businesses can sell online with B2B ecommerce, bulk pricing, payment terms and Shopify wholesale features."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/shopify-erp-integration-guide" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="Shopify ERP Integration: How to Sync Inventory, Orders and Fulfillment Without Errors" property="og:title" />
+  <meta
+    content="Learn how wholesale businesses can sell online with B2B ecommerce, bulk pricing, payment terms and Shopify wholesale features."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/shopify-erp-integration-guide" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/shopify-erp-integration-guide.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=14.0" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=32"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Shopify ERP Integration: How to Sync Inventory, Orders and Fulfillment Without Errors", "description": "Learn how to connect Shopify with your ERP, sync inventory and orders, prevent duplicate updates and automate fulfillment with reliable API workflows.", "image": "https://basiltechsolutions.com/uploads/shopify-erp-integration-guide.jpg", "datePublished": "2026-11-20", "dateModified": "2026-11-20", "mainEntityOfPage": "https://basiltechsolutions.com/blog/shopify-erp-integration-guide", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Shopify ERP Integration: How to Sync Inventory, Orders and Fulfillment Without Errors", "item": "https://basiltechsolutions.com/blog/shopify-erp-integration-guide"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Shopify ERP integration?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify ERP integration connects a Shopify store with an enterprise resource planning system so that relevant information can move between the platforms. Depending on the implementation, this may include products, inventory, orders, fulfillment details and financial data."}}, {"@type": "Question", "name": "Can Shopify integrate with ERP software?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Shopify provides APIs, webhooks and application integration capabilities. Businesses may connect Shopify with ERP systems through existing connectors, middleware or custom development. Compatibility and supported workflows depend on the ERP software and integration approach."}}, {"@type": "Question", "name": "Can Shopify inventory sync automatically with an ERP?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. An integration can synchronize inventory information using supported Shopify APIs and event-based workflows. However, accurate synchronization requires appropriate SKU mapping, location mapping, inventory ownership rules and protection against duplicate or conflicting updates."}}, {"@type": "Question", "name": "How often should Shopify inventory synchronize?", "acceptedAnswer": {"@type": "Answer", "text": "The appropriate frequency depends on order volume, stock volatility and business requirements. Some businesses benefit from near-real-time event processing, while others use scheduled updates. Even with event-driven integration, periodic reconciliation is important because webhook delivery and external systems can experience failures."}}, {"@type": "Question", "name": "Why is Shopify inventory different from my ERP?", "acceptedAnswer": {"@type": "Answer", "text": "Differences may result from delayed synchronization, incorrect location mapping, SKU mismatches, duplicate updates or different interpretations of inventory states. For example, physical stock may include units already committed to customer orders. Investigate the relevant quantities before replacing one system's values."}}, {"@type": "Question", "name": "How can I prevent duplicate Shopify orders in my ERP?", "acceptedAnswer": {"@type": "Answer", "text": "Use unique order mappings, idempotent processing and webhook duplicate detection. A repeated webhook should not create another ERP order. The integration should also distinguish new orders from changes to existing orders and maintain persistent processing records."}}, {"@type": "Question", "name": "Does Shopify support multiple warehouse locations?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Shopify supports inventory management across multiple locations. ERP and warehouse integrations can use location-based inventory information, but the appropriate mapping must be configured. Fulfillment routing and inventory availability should also be reviewed."}}, {"@type": "Question", "name": "What is the difference between Shopify ERP and WMS integration?", "acceptedAnswer": {"@type": "Answer", "text": "ERP integration connects commerce data with broader business operations such as purchasing, accounting and inventory planning. A warehouse management system primarily handles warehouse processes such as receiving, picking, packing and shipping. Some businesses use both systems."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <?php include __DIR__ . '/../partials/header.php'; ?>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">Shopify Integrations</span></nav>
+          <span class="ar-hero__cat">Shopify Integrations</span>
+          <h1 class="ar-hero__title" id="ar-title">Shopify ERP Integration: How to Sync Inventory, Orders and Fulfillment Without Errors</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time datetime="2026-11-20">20 Nov 2026</time><span aria-hidden="true">·</span><span data-read-time>24 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#what-is-shopify-erp-integration">What Is Shopify ERP Integration?</a></li>
+                <li><a data-toc-link="" href="#why-growing-shopify-businesses-need-erp-integration">Why Growing Shopify Businesses Need ERP Integration</a></li>
+                <li><a data-toc-link="" href="#what-data-should-sync-between-shopify-and-an-erp">What Data Should Sync Between Shopify and an ERP?</a></li>
+                <li><a data-toc-link="" href="#how-shopify-erp-integration-works">How Shopify ERP Integration Works</a></li>
+                <li><a data-toc-link="" href="#10-steps-to-integrate-shopify-with-an-erp-system">10 Steps to Integrate Shopify With an ERP System</a></li>
+                <li><a data-toc-link="" href="#how-to-prevent-shopify-inventory-synchronization-errors">How to Prevent Shopify Inventory Synchronization Errors</a></li>
+                <li><a data-toc-link="" href="#how-to-avoid-duplicate-orders-and-fulfillment-problems">How to Avoid Duplicate Orders and Fulfillment Problems</a></li>
+                <li><a data-toc-link="" href="#shopify-erp-integration-methods-compared">Shopify ERP Integration Methods Compared</a></li>
+                <li><a data-toc-link="" href="#common-shopify-erp-integration-problems-and-solutions">Common Shopify ERP Integration Problems and Solutions</a></li>
+                <li><a data-toc-link="" href="#practical-examples-of-shopify-erp-integration">Practical Examples of Shopify ERP Integration</a></li>
+                <li><a data-toc-link="" href="#how-much-does-shopify-erp-integration-cost">How Much Does Shopify ERP Integration Cost?</a></li>
+                <li><a data-toc-link="" href="#shopify-erp-integration-best-practices">Shopify ERP Integration Best Practices</a></li>
+                <li><a data-toc-link="" href="#complete-shopify-erp-integration-checklist">Complete Shopify ERP Integration Checklist</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+              <ol data-toc-mobile></ol>
+            </details>
+            <img alt="Shopify ERP integration illustration with a Shopify store and an ERP system syncing inventory, orders and fulfillment through connected data flows" class="blog-inner-img" src="../uploads/shopify-erp-integration-guide.webp" width="1983" height="793" fetchpriority="high" decoding="async" />
+            <p>Your Shopify store is growing. Orders are coming in, your product catalog is expanding and your business is managing inventory across multiple warehouses or sales channels.</p>
+            <p>However, your operations are becoming harder to manage.</p>
+            <p>Shopify shows 25 units available, while your warehouse system reports only 18. Some orders need to be entered manually into your accounting software and customers occasionally receive shipping updates later than expected.</p>
+            <p>These problems may indicate that your ecommerce systems aren't communicating effectively.</p>
+            <p><strong>Shopify ERP integration</strong> connects your online store with an enterprise resource planning system, helping businesses synchronize inventory, orders, fulfillment information and other operational data.</p>
+            <p>However, connecting two systems does not automatically create accurate information. Incorrect product mapping, duplicate updates, delayed synchronization and poorly configured integrations can introduce new problems.</p>
+            <p>A reliable Shopify ERP integration requires clear data ownership, appropriate API architecture, dependable event processing and continuous monitoring.</p>
+            <p>In this guide, we'll explain how Shopify ERP integrations work, why inventory and order synchronization errors happen and how businesses can build reliable connections between Shopify, their ERP software and warehouse operations.</p>
+            <h2 id="what-is-shopify-erp-integration">What Is Shopify ERP Integration?</h2>
+            <p>Shopify ERP integration is the process of connecting a Shopify ecommerce store with an enterprise resource planning system.</p>
+            <p>An ERP system helps businesses manage important operations such as inventory, purchasing, accounting, financial records, warehouse processes and order management.</p>
+            <p>Shopify primarily manages customer-facing commerce activities, including online products, carts, checkout and orders.</p>
+            <p>When these systems operate independently, employees may need to transfer information manually.</p>
+            <p>For example, a customer places an order on Shopify.</p>
+            <p>A team member downloads the order information, enters it into the ERP and sends the relevant details to the warehouse.</p>
+            <p>After the package ships, another employee updates the fulfillment information in Shopify.</p>
+            <p>Although this process can work for a small number of transactions, it becomes difficult to maintain as the business grows.</p>
+            <p>An ERP integration can automate appropriate parts of that workflow.</p>
+            <h3 id="how-a-connected-shopify-and-erp-system-works">How a Connected Shopify and ERP System Works</h3>
+            <p>Consider a typical ecommerce order.</p>
+            <ol>
+              <li>A customer places an order through Shopify.</li>
+              <li>Shopify records the transaction.</li>
+              <li>An integration sends the relevant order information to the ERP.</li>
+              <li>The ERP validates and processes the order.</li>
+              <li>The warehouse prepares the products for dispatch.</li>
+              <li>Shipping and tracking information is created.</li>
+              <li>The integration updates the appropriate Shopify fulfillment records.</li>
+              <li>The customer receives the relevant order updates.</li>
+            </ol>
+            <p>The actual sequence depends on which system manages payments, inventory reservations, fulfillment and shipping.</p>
+            <p>Some businesses use their ERP as the primary inventory system. Others rely on a separate warehouse management system (WMS).</p>
+            <p>Therefore, integration design should reflect the organization's existing responsibilities.</p>
+            <h2 id="why-growing-shopify-businesses-need-erp-integration">Why Growing Shopify Businesses Need ERP Integration</h2>
+            <p>Not every Shopify merchant needs an ERP connection.</p>
+            <p>A small business managing a limited catalog and a few daily orders may be able to operate efficiently using Shopify's built-in capabilities.</p>
+            <p>However, integration becomes more important as operational complexity increases.</p>
+            <h3 id="1-reduce-manual-data-entry">1. Reduce Manual Data Entry</h3>
+            <p>Manual order processing requires employees to repeat information across different systems.</p>
+            <p>This can create delays and increase the possibility of mistakes.</p>
+            <p>For example, an employee might enter an incorrect SKU, quantity or delivery address into the ERP.</p>
+            <p>A properly configured integration can transfer supported information directly, reducing repetitive administrative work.</p>
+            <p>However, input validation remains essential. Automation can transfer incorrect information just as efficiently as correct information.</p>
+            <h3 id="2-improve-inventory-accuracy">2. Improve Inventory Accuracy</h3>
+            <p>A business selling through Shopify, physical stores and wholesale channels needs reliable stock information.</p>
+            <p>If inventory changes in one channel are not reflected elsewhere, customers may see products listed as available when they are not.</p>
+            <p>Connecting inventory systems can help provide more consistent stock information across relevant channels.</p>
+            <p>The integration must still account for reservations, warehouse locations and pending orders.</p>
+            <h3 id="3-support-faster-order-processing">3. Support Faster Order Processing</h3>
+            <p>When Shopify orders reach the ERP through an automated workflow, warehouse teams may receive the information sooner.</p>
+            <p>However, automation should not release orders for fulfillment before required checks have been completed.</p>
+            <p>For example, a business may need to verify payment status, fraud review, customer approval or product availability.</p>
+            <p>The correct workflow balances processing efficiency with operational control.</p>
+            <h3 id="4-connect-multiple-warehouses">4. Connect Multiple Warehouses</h3>
+            <p>Some ecommerce businesses maintain inventory across several locations.</p>
+            <p>For example, a retailer may operate one warehouse in Delhi and another in Mumbai.</p>
+            <p>Orders may be assigned to different locations depending on stock availability, delivery location or fulfillment rules.</p>
+            <p>An ERP integration can help coordinate this information.</p>
+            <p>However, the connection needs to respect Shopify's location-based inventory and fulfillment model.</p>
+            <h3 id="5-support-wholesale-and-b2b-operations">5. Support Wholesale and B2B Operations</h3>
+            <p>Manufacturers and distributors may manage customer-specific prices, large orders, payment terms and multiple fulfillment locations.</p>
+            <p>An ERP connection can help coordinate those business processes.</p>
+            <p>For more information about digital wholesale operations, read <a href="https://basiltechsolutions.com/blog/how-wholesale-businesses-can-sell-online">How Wholesale Businesses Can Sell Online: A Complete B2B Ecommerce Guide</a>.</p>
+            <h2 id="what-data-should-sync-between-shopify-and-an-erp">What Data Should Sync Between Shopify and an ERP?</h2>
+            <img alt="Data that syncs between Shopify and an ERP illustration with products, inventory, orders, customers and fulfillment moving between the two systems" class="blog-inner-img" src="../uploads/shopify-erp-data-sync.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>One of the first decisions in an ERP integration project is determining which information should move between systems.</p>
+            <p>Not every data field needs to be synchronized in both directions.</p>
+            <p>For example, Shopify may own the customer-facing product description while the ERP controls purchasing costs and warehouse stock.</p>
+            <p>The right configuration depends on the business.</p>
+            <h3 id="shopify-erp-data-synchronization-matrix">Shopify ERP Data Synchronization Matrix</h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Data Type</th>
+                    <th scope="col">Typical Source System</th>
+                    <th scope="col">Synchronization Purpose</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Product SKU</td>
+                    <td>ERP or product information system</td>
+                    <td>Identify matching products</td>
+                  </tr>
+                  <tr>
+                    <td>Product Title</td>
+                    <td>Shopify, ERP or PIM</td>
+                    <td>Maintain relevant product information</td>
+                  </tr>
+                  <tr>
+                    <td>Inventory Availability</td>
+                    <td>ERP, WMS or Shopify</td>
+                    <td>Reflect sellable stock</td>
+                  </tr>
+                  <tr>
+                    <td>Warehouse Location</td>
+                    <td>ERP/WMS and Shopify location mapping</td>
+                    <td>Route inventory and fulfillment</td>
+                  </tr>
+                  <tr>
+                    <td>Customer Orders</td>
+                    <td>Shopify for online sales</td>
+                    <td>Transfer purchases for processing</td>
+                  </tr>
+                  <tr>
+                    <td>Payment Status</td>
+                    <td>Shopify/payment system</td>
+                    <td>Communicate payment information</td>
+                  </tr>
+                  <tr>
+                    <td>Fulfillment Status</td>
+                    <td>WMS, 3PL or fulfillment system</td>
+                    <td>Update order progress</td>
+                  </tr>
+                  <tr>
+                    <td>Tracking Information</td>
+                    <td>Shipping or warehouse system</td>
+                    <td>Provide delivery tracking</td>
+                  </tr>
+                  <tr>
+                    <td>Refund Information</td>
+                    <td>Designated finance/commerce workflow</td>
+                    <td>Reconcile adjustments</td>
+                  </tr>
+                  <tr>
+                    <td>Product Pricing</td>
+                    <td>ERP or Shopify pricing system</td>
+                    <td>Maintain approved prices</td>
+                  </tr>
+                  <tr>
+                    <td>Business Customer Information</td>
+                    <td>CRM, ERP or Shopify</td>
+                    <td>Support customer accounts</td>
+                  </tr>
+                  <tr>
+                    <td>Financial Records</td>
+                    <td>ERP/accounting system</td>
+                    <td>Reconcile financial activity</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>This is an illustrative architecture.</p>
+            <p>A reliable implementation should define ownership for each field before synchronization begins.</p>
+            <h3 id="why-two-way-sync-doesnt-mean-everything-should-be-editable-everywhere">Why Two-Way Sync Doesn't Mean Everything Should Be Editable Everywhere</h3>
+            <p>Many businesses request two-way integration.</p>
+            <p>However, allowing both systems to update the same data independently can create conflicts.</p>
+            <p>For example, suppose an employee adjusts a product quantity in the ERP while another employee changes the same quantity in Shopify.</p>
+            <p>Which value should be retained?</p>
+            <p>Without an ownership rule, the systems may repeatedly overwrite each other.</p>
+            <p>A better approach is to establish a <strong>source of truth</strong> for each important data category.</p>
+            <p>For example, the ERP could own physical inventory counts, while Shopify remains responsible for online checkout and commerce transactions.</p>
+            <p>Other information may legitimately flow in both directions, but conflict-resolution rules must be defined.</p>
+            <h2 id="how-shopify-erp-integration-works">How Shopify ERP Integration Works</h2>
+            <p>Shopify provides APIs and event-based capabilities that allow authorized applications to communicate with external systems.</p>
+            <p>For most modern integrations, the GraphQL Admin API is an important interface for reading and updating permitted Shopify data.</p>
+            <p>Webhooks allow Shopify to notify applications about selected events.</p>
+            <p>Middleware can coordinate these interactions and handle business-specific transformation logic.</p>
+            <h3 id="1-shopify-graphql-admin-api">1. Shopify GraphQL Admin API</h3>
+            <p>The <a href="https://shopify.dev/docs/api/admin-graphql/latest" target="_blank" rel="noopener">Shopify GraphQL Admin API</a> provides authenticated access to supported commerce resources.</p>
+            <p>Depending on permissions, an application may query products, orders, inventory records and fulfillment information.</p>
+            <p>It may also perform supported updates.</p>
+            <p>For example, an ERP connector could retrieve an order and map its line items to records in an external order management system.</p>
+            <p>However, applications must use supported API versions and appropriate access permissions.</p>
+            <h3 id="2-shopify-webhooks">2. Shopify Webhooks</h3>
+            <p>Webhooks help an integration respond when relevant events occur.</p>
+            <p>For example, Shopify can deliver notifications when orders are created or certain inventory records change.</p>
+            <p>Instead of continuously checking the store for every possible change, the integration can react to those notifications.</p>
+            <p>However, webhook delivery is not guaranteed to occur exactly once or in the order events originally happened.</p>
+            <p>Therefore, webhooks should trigger reliable processing rather than serve as the only source of truth.</p>
+            <h3 id="3-integration-middleware">3. Integration Middleware</h3>
+            <p>Middleware acts as an intermediary between Shopify and other systems.</p>
+            <p>It can perform tasks such as:</p>
+            <ul>
+              <li>Mapping product and customer identifiers.</li>
+              <li>Transforming data formats.</li>
+              <li>Validating required fields.</li>
+              <li>Managing API requests.</li>
+              <li>Processing webhooks.</li>
+              <li>Retrying temporary failures.</li>
+              <li>Recording synchronization status.</li>
+              <li>Generating error alerts.</li>
+            </ul>
+            <p>For example, the ERP may identify a product using an internal item code, while Shopify uses a variant ID and inventory item ID.</p>
+            <p>Middleware can maintain the relationship between those identifiers.</p>
+            <h3 id="4-fulfillment-apis">4. Fulfillment APIs</h3>
+            <p>Shopify uses fulfillment orders to organize how purchased items should be prepared and shipped.</p>
+            <p>A customer order can contain multiple fulfillment orders, particularly when products ship from different locations or use different delivery methods.</p>
+            <p>According to <a href="https://shopify.dev/docs/apps/build/orders-fulfillment/order-management-apps" target="_blank" rel="noopener">Shopify's order management documentation</a>, fulfillment orders represent the work required to fulfill purchased items.</p>
+            <p>An ERP integration must therefore understand the appropriate fulfillment order objects rather than assume every customer order corresponds to one shipment.</p>
+            <h2 id="10-steps-to-integrate-shopify-with-an-erp-system">10 Steps to Integrate Shopify With an ERP System</h2>
+            <h3 id="step-1-audit-your-existing-business-systems">Step 1: Audit Your Existing Business Systems</h3>
+            <p>Before connecting Shopify to an ERP, document the systems your business already uses.</p>
+            <p>For example, you may have:</p>
+            <ul>
+              <li>Shopify for online orders.</li>
+              <li>An ERP for purchasing and accounting.</li>
+              <li>A WMS for physical warehouse operations.</li>
+              <li>A third-party logistics provider for shipping.</li>
+              <li>A CRM for customer relationships.</li>
+              <li>A retail POS for physical store sales.</li>
+            </ul>
+            <p>Determine which system creates and updates each type of information.</p>
+            <h4 id="questions-to-answer">Questions to Answer</h4>
+            <p>Where is the master product catalog maintained?</p>
+            <p>Which system controls stock quantities?</p>
+            <p>Who decides whether an order is ready for fulfillment?</p>
+            <p>Where are refunds recorded?</p>
+            <p>How are returns and damaged products handled?</p>
+            <p>What happens if an integration is temporarily unavailable?</p>
+            <p>These questions should be answered before development begins.</p>
+            <h3 id="step-2-choose-the-right-integration-method">Step 2: Choose the Right Integration Method</h3>
+            <p>Businesses can connect Shopify to an ERP using prebuilt connectors, integration platforms or custom development.</p>
+            <p>A suitable existing connector may reduce initial implementation work.</p>
+            <p>However, customized business processes may require additional logic.</p>
+            <p>For example, a standard connector might transfer orders correctly but lack support for specialized warehouse routing.</p>
+            <p>Businesses should evaluate actual functionality rather than choose a solution based only on its advertised integrations.</p>
+            <p>A detailed comparison appears later in this guide.</p>
+            <h3 id="step-3-establish-product-and-sku-mapping">Step 3: Establish Product and SKU Mapping</h3>
+            <p>Product identifiers are essential for inventory accuracy.</p>
+            <p>Suppose Shopify identifies a product with the SKU TSHIRT-BLK-M.</p>
+            <p>However, the ERP uses APP-10025.</p>
+            <p>The integration needs a reliable mapping between the two.</p>
+            <p>Otherwise, inventory updates may affect the wrong product.</p>
+            <h4 id="example-product-mapping">Example Product Mapping</h4>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Product Attribute</th>
+                    <th scope="col">Shopify</th>
+                    <th scope="col">ERP</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Product Name</td>
+                    <td>Black Cotton T-Shirt</td>
+                    <td>Cotton Tee Black</td>
+                  </tr>
+                  <tr>
+                    <td>SKU</td>
+                    <td>TSHIRT-BLK-M</td>
+                    <td>APP-10025</td>
+                  </tr>
+                  <tr>
+                    <td>Variant</td>
+                    <td>Medium</td>
+                    <td>M</td>
+                  </tr>
+                  <tr>
+                    <td>Shopify Inventory Item ID</td>
+                    <td>Shopify-generated identifier</td>
+                    <td>Mapped reference</td>
+                  </tr>
+                  <tr>
+                    <td>Warehouse</td>
+                    <td>Delhi Warehouse</td>
+                    <td>WH-DEL-01</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These are illustrative values.</p>
+            <p>In a real integration, maintain stable mappings between Shopify identifiers and the ERP's item records.</p>
+            <p>Do not rely solely on product titles because names can change.</p>
+            <p>Also, investigate duplicate or missing SKUs before enabling automated updates.</p>
+            <h3 id="step-4-define-inventory-ownership-and-quantity-rules">Step 4: Define Inventory Ownership and Quantity Rules</h3>
+            <p>Accurate Shopify inventory synchronization requires understanding different stock states.</p>
+            <p>Shopify tracks inventory using states such as:</p>
+            <ul>
+              <li>Available.</li>
+              <li>Committed.</li>
+              <li>Reserved.</li>
+              <li>Incoming.</li>
+              <li>Damaged.</li>
+              <li>Safety stock.</li>
+              <li>Quality control.</li>
+            </ul>
+            <p>The available quantity represents inventory that can be sold.</p>
+            <p>The on_hand quantity represents physically stocked units, including several states that are not currently sellable.</p>
+            <p>According to <a href="https://shopify.dev/docs/apps/build/inventory-management-apps" target="_blank" rel="noopener">Shopify's inventory management documentation</a>, creating an order ordinarily decreases available inventory and increases committed inventory.</p>
+            <p>This distinction is important.</p>
+            <p>If your integration repeatedly writes the ERP's physical stock total into Shopify's available quantity, it may accidentally make reserved or committed products available for sale again.</p>
+            <h4 id="example-of-sellable-inventory">Example of Sellable Inventory</h4>
+            <p>Imagine a warehouse containing 120 physical units.</p>
+            <p>The business has 20 units committed to existing orders and 10 units reserved as safety stock.</p>
+            <p>If there are no other unavailable units, sellable inventory would be:</p>
+            <p>120 − 20 − 10 = 90 units.</p>
+            <p>The integration should not simply interpret all 120 physical units as available stock.</p>
+            <p>It must reflect the relevant business rules and Shopify inventory states.</p>
+            <h3 id="step-5-configure-order-synchronization">Step 5: Configure Order Synchronization</h3>
+            <p>Shopify should send relevant order information to the ERP when the defined business conditions are satisfied.</p>
+            <p>However, order creation and payment completion are not always the same event.</p>
+            <p>For example, a business may receive orders with pending payment status.</p>
+            <p>Another store may accept payment immediately.</p>
+            <p>Therefore, the integration should understand the order lifecycle.</p>
+            <h4 id="important-order-information">Important Order Information</h4>
+            <p>A typical order synchronization process may include:</p>
+            <ul>
+              <li>Shopify order ID.</li>
+              <li>External order reference.</li>
+              <li>Customer information.</li>
+              <li>Product SKUs and quantities.</li>
+              <li>Prices and discounts.</li>
+              <li>Shipping address.</li>
+              <li>Tax information.</li>
+              <li>Payment status.</li>
+              <li>Fulfillment status.</li>
+              <li>Currency.</li>
+              <li>Order notes or required attributes.</li>
+            </ul>
+            <p>The integration should also handle changes after the original order is created.</p>
+            <p>For example, a customer may cancel an order or an administrator may edit quantities.</p>
+            <p>A reliable system must distinguish new orders from modifications to existing orders.</p>
+            <h3 id="step-6-implement-shopify-webhooks-properly">Step 6: Implement Shopify Webhooks Properly</h3>
+            <p>Webhooks are useful for keeping external systems informed about Shopify activity.</p>
+            <p>However, they require careful handling.</p>
+            <p>For example, the integration might receive an order-related webhook and begin transferring information to the ERP.</p>
+            <p>If the receiving server times out, Shopify may retry the delivery.</p>
+            <p>Without duplicate protection, the ERP could accidentally create another order.</p>
+            <h4 id="use-idempotent-processing">Use Idempotent Processing</h4>
+            <p>Idempotency means processing the same operation repeatedly does not produce an additional unintended result.</p>
+            <p>For example, receiving the same order notification twice should not create two ERP sales orders.</p>
+            <p>Shopify provides a webhook delivery identifier that applications can use to detect duplicate deliveries.</p>
+            <p>The integration should maintain a persistent record of processed events and business operations.</p>
+            <p>Additionally, use stable order identifiers to ensure that the same Shopify order is not created twice in the ERP through separate event paths.</p>
+            <p>For implementation details, see <a href="https://shopify.dev/docs/apps/build/webhooks/verify-deliveries" target="_blank" rel="noopener">Shopify's webhook verification documentation</a>.</p>
+            <h4 id="dont-assume-events-arrive-in-order">Don't Assume Events Arrive in Order</h4>
+            <p>A webhook describing an updated record may arrive before another notification relating to an earlier change.</p>
+            <p>Therefore, the integration should compare relevant timestamps or retrieve the latest state before applying an update.</p>
+            <p>Otherwise, older events might overwrite newer information.</p>
+            <h3 id="step-7-use-the-right-inventory-update-methods">Step 7: Use the Right Inventory Update Methods</h3>
+            <p>Shopify supports different GraphQL operations for inventory management.</p>
+            <p>Two important methods are:</p>
+            <p><strong>inventorySetQuantities:</strong> Sets an absolute inventory quantity.</p>
+            <p><strong>inventoryAdjustQuantities:</strong> Applies an incremental change to an inventory quantity.</p>
+            <p>These operations serve different purposes.</p>
+            <h4 id="when-should-you-set-an-absolute-quantity">When Should You Set an Absolute Quantity?</h4>
+            <p>An absolute update may be appropriate when an authorized inventory system is responsible for the quantity being synchronized.</p>
+            <p>For example, the designated source of truth may report that the correct quantity is 75.</p>
+            <p>However, the integration must account for concurrent changes.</p>
+            <p>Shopify's inventorySetQuantities mutation supports compare-and-swap functionality.</p>
+            <p>This helps prevent an update from silently overwriting a quantity that has changed since it was last checked.</p>
+            <h4 id="when-should-you-apply-an-inventory-adjustment">When Should You Apply an Inventory Adjustment?</h4>
+            <p>Incremental adjustments may be suitable for operations such as receiving additional units or applying a verified correction.</p>
+            <p>For example, if a warehouse receives five additional units, the appropriate update may be an adjustment rather than replacing the entire quantity.</p>
+            <p>The exact mutation and inventory state should reflect the workflow.</p>
+            <h4 id="important-2026-api-requirement">Important 2026 API Requirement</h4>
+            <p>As of Shopify API version 2026-04, the inventory adjustment and set-quantity mutations require idempotency keys through the supported @idempotent directive.</p>
+            <p>The set-quantity operation also requires an explicit changeFromQuantity field, which can be used to protect against stale updates.</p>
+            <p>Therefore, developers should follow the requirements of the API version used by their integration.</p>
+            <p>Review Shopify's official <a href="https://shopify.dev/docs/apps/build/inventory-management-apps/manage-quantities-states" target="_blank" rel="noopener">inventory quantity management guide</a> before implementing custom synchronization.</p>
+            <h3 id="step-8-connect-fulfillment-and-shipping-information">Step 8: Connect Fulfillment and Shipping Information</h3>
+            <p>After an order reaches the warehouse, the integration may need to communicate picking, packing, shipping and tracking information.</p>
+            <p>For example, an order may contain three products.</p>
+            <p>Two products are available in one warehouse, while the third ships from another location.</p>
+            <p>The order may therefore require more than one fulfillment.</p>
+            <p>A reliable integration should support these workflows rather than assume every order ships in one package.</p>
+            <h4 id="what-should-fulfillment-synchronization-include">What Should Fulfillment Synchronization Include?</h4>
+            <p>Relevant information may include:</p>
+            <ul>
+              <li>Fulfillment order identifier.</li>
+              <li>Warehouse assignment.</li>
+              <li>Products and quantities being shipped.</li>
+              <li>Fulfillment status.</li>
+              <li>Carrier information.</li>
+              <li>Tracking number.</li>
+              <li>Tracking URL.</li>
+              <li>Shipment updates.</li>
+              <li>Cancellation or fulfillment exceptions.</li>
+            </ul>
+            <p>Shopify's <a href="https://shopify.dev/docs/api/admin-graphql/latest/mutations/fulfillmentCreate" target="_blank" rel="noopener">fulfillment creation API</a> supports creating fulfillments for relevant fulfillment orders and providing tracking information.</p>
+            <p>However, developers must confirm that the integration has the appropriate permissions and that the fulfillment is eligible for the requested action.</p>
+            <h3 id="step-9-add-error-handling-logging-and-reconciliation">Step 9: Add Error Handling, Logging and Reconciliation</h3>
+            <p>A reliable integration should continue operating safely when something goes wrong.</p>
+            <p>For example, the ERP may be temporarily unavailable.</p>
+            <p>A network request might fail.</p>
+            <p>Shopify may reject an API request because of insufficient permissions or rate limits.</p>
+            <p>The integration should not silently discard the affected data.</p>
+            <p>Instead, create a clear process for identifying, retrying and resolving failures.</p>
+            <h4 id="recommended-error-handling">Recommended Error Handling</h4>
+            <p>Maintain logs showing which records were processed.</p>
+            <p>Record failed operations and their causes.</p>
+            <p>Retry temporary errors using appropriate delays.</p>
+            <p>Avoid automatically retrying permanent validation errors without correcting the underlying problem.</p>
+            <p>Provide alerts for important failures.</p>
+            <p>Also, create a reconciliation process that periodically compares Shopify and ERP records.</p>
+            <p>This is particularly important because webhook delivery is not guaranteed to be perfectly reliable.</p>
+            <p>Shopify's developer guidance states:</p>
+            <blockquote class="ar-quote">
+              <p>"Your app shouldn't rely on receiving data from Shopify webhooks."</p>
+            </blockquote>
+            <p>Source: <a href="https://shopify.dev/docs/apps/build/webhooks" target="_blank" rel="noopener">Shopify's webhook documentation</a>.</p>
+            <p>The lesson is that webhooks should be combined with a recovery and reconciliation strategy.</p>
+            <h3 id="step-10-test-the-integration-before-launch">Step 10: Test the Integration Before Launch</h3>
+            <p>Before enabling automatic synchronization for a live business, test representative scenarios.</p>
+            <p>For example, place an order with several product variants.</p>
+            <p>Verify that it appears correctly in the ERP.</p>
+            <p>Then simulate a partial fulfillment and confirm that Shopify reflects the relevant shipping information.</p>
+            <p>Additional tests should cover order cancellation, refunds, inventory adjustments and temporary connection failures.</p>
+            <h4 id="important-integration-test-scenarios">Important Integration Test Scenarios</h4>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Test Scenario</th>
+                    <th scope="col">Expected Outcome</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>New Shopify order</td>
+                    <td>Correct ERP order created once</td>
+                  </tr>
+                  <tr>
+                    <td>Duplicate webhook</td>
+                    <td>No duplicate ERP order</td>
+                  </tr>
+                  <tr>
+                    <td>Inventory adjustment</td>
+                    <td>Correct quantity and location updated</td>
+                  </tr>
+                  <tr>
+                    <td>SKU mismatch</td>
+                    <td>Error recorded without updating the wrong product</td>
+                  </tr>
+                  <tr>
+                    <td>Partial fulfillment</td>
+                    <td>Only relevant order items marked fulfilled</td>
+                  </tr>
+                  <tr>
+                    <td>Order cancellation</td>
+                    <td>Correct downstream workflow triggered</td>
+                  </tr>
+                  <tr>
+                    <td>Customer refund</td>
+                    <td>Financial and inventory processes handled appropriately</td>
+                  </tr>
+                  <tr>
+                    <td>ERP unavailable</td>
+                    <td>Event retained for recovery</td>
+                  </tr>
+                  <tr>
+                    <td>Shopify API throttling</td>
+                    <td>Request retried safely</td>
+                  </tr>
+                  <tr>
+                    <td>Out-of-order events</td>
+                    <td>Older data doesn't overwrite newer state</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Testing should include both expected customer activity and exceptional situations.</p>
+            <p>The objective is not only to prove that the connection works.</p>
+            <p>It is to verify that failures do not create incorrect business records.</p>
+            <h2 id="how-to-prevent-shopify-inventory-synchronization-errors">How to Prevent Shopify Inventory Synchronization Errors</h2>
+            <p>Inventory synchronization is one of the most sensitive parts of an ERP integration.</p>
+            <p>Even small mistakes can lead to overselling, inaccurate product availability or unnecessary order cancellations.</p>
+            <h3 id="problem-1-double-inventory-deduction">Problem 1: Double Inventory Deduction</h3>
+            <p>Imagine a customer purchases two units through Shopify.</p>
+            <p>Shopify decreases the available quantity as part of its order processing.</p>
+            <p>The integration then sends the order to the ERP.</p>
+            <p>However, the ERP also deducts two units and later sends an inventory adjustment that deducts the same units again in Shopify.</p>
+            <p>The result may be an incorrect stock quantity.</p>
+            <h4 id="solution">Solution</h4>
+            <p>Define which system owns the inventory quantity and how order commitments are represented.</p>
+            <p>Avoid applying a second deduction for inventory changes already reflected in Shopify.</p>
+            <p>Use event identifiers and reconciliation records to determine whether a stock movement has already been processed.</p>
+            <h3 id="problem-2-different-warehouse-stock-values">Problem 2: Different Warehouse Stock Values</h3>
+            <p>A business may have 50 units in Warehouse A and 80 units in Warehouse B.</p>
+            <p>However, the ERP sends the combined quantity of 130 units to only one Shopify location.</p>
+            <p>This can cause inaccurate location-level stock information.</p>
+            <h4 id="solution-2">Solution</h4>
+            <p>Map each relevant ERP warehouse to the correct Shopify location.</p>
+            <p>Maintain location-level inventory data where necessary.</p>
+            <p>Also, check whether fulfillment services or third-party warehouses manage their own locations.</p>
+            <h3 id="problem-3-inventory-updates-arrive-late">Problem 3: Inventory Updates Arrive Late</h3>
+            <p>A product may sell quickly during a promotion.</p>
+            <p>If synchronization is delayed, the storefront may display outdated availability.</p>
+            <h4 id="solution-3">Solution</h4>
+            <p>Use an event-driven integration where appropriate.</p>
+            <p>Monitor synchronization latency.</p>
+            <p>Implement periodic reconciliation.</p>
+            <p>For high-demand products, evaluate whether safety-stock rules or other operational controls are necessary.</p>
+            <p>However, no synchronization method can eliminate every possible timing issue.</p>
+            <h3 id="problem-4-multiple-systems-update-the-same-quantity">Problem 4: Multiple Systems Update the Same Quantity</h3>
+            <p>A store manager adjusts Shopify inventory manually.</p>
+            <p>Meanwhile, an ERP administrator changes the same item in the warehouse system.</p>
+            <p>Without consistent ownership rules, the changes may conflict.</p>
+            <h4 id="solution-4">Solution</h4>
+            <p>Define which system controls each quantity.</p>
+            <p>Restrict manual updates where appropriate.</p>
+            <p>Use supported compare-and-swap protections and maintain audit logs.</p>
+            <p>This helps prevent accidental overwriting of valid changes.</p>
+            <h2 id="how-to-avoid-duplicate-orders-and-fulfillment-problems">How to Avoid Duplicate Orders and Fulfillment Problems</h2>
+            <img alt="Avoiding duplicate orders and fulfillment problems illustration with one Shopify order mapped to one ERP sales order and a blocked duplicate" class="blog-inner-img" src="../uploads/shopify-erp-duplicate-orders-fulfillment.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Order synchronization requires more than copying customer details from Shopify to another system.</p>
+            <p>An order can change after creation.</p>
+            <p>It may be edited, partially fulfilled, canceled or refunded.</p>
+            <h3 id="duplicate-order-creation">Duplicate Order Creation</h3>
+            <p>Duplicate orders can appear when a webhook is delivered more than once or an integration retries an operation without checking whether it previously succeeded.</p>
+            <p>A reliable connector should maintain a unique relationship between each Shopify order and its corresponding ERP order.</p>
+            <p>For example:</p>
+            <p>Shopify Order ID → ERP Sales Order ID.</p>
+            <p>If the Shopify order has already been processed, a repeated event should not create another ERP order.</p>
+            <h3 id="incorrect-order-status-mapping">Incorrect Order Status Mapping</h3>
+            <p>Shopify and ERP systems may use different terminology for order states.</p>
+            <p>For example, an ERP status such as "Approved" does not necessarily mean the order has been paid or shipped.</p>
+            <p>Therefore, developers should create a clear status mapping.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Shopify / Commerce State</th>
+                    <th scope="col">ERP Interpretation to Configure</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Order created</td>
+                    <td>New sales order</td>
+                  </tr>
+                  <tr>
+                    <td>Payment pending</td>
+                    <td>Awaiting payment or review</td>
+                  </tr>
+                  <tr>
+                    <td>Payment confirmed</td>
+                    <td>Eligible for appropriate processing</td>
+                  </tr>
+                  <tr>
+                    <td>Fulfillment in progress</td>
+                    <td>Warehouse processing</td>
+                  </tr>
+                  <tr>
+                    <td>Partially fulfilled</td>
+                    <td>Some items shipped</td>
+                  </tr>
+                  <tr>
+                    <td>Fulfilled</td>
+                    <td>Relevant items shipped</td>
+                  </tr>
+                  <tr>
+                    <td>Canceled</td>
+                    <td>Cancellation workflow</td>
+                  </tr>
+                  <tr>
+                    <td>Refunded</td>
+                    <td>Financial adjustment workflow</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>This table is illustrative.</p>
+            <p>Actual mappings should follow the systems' supported states and your business procedures.</p>
+            <h3 id="partial-fulfillment-errors">Partial Fulfillment Errors</h3>
+            <p>An order containing multiple items may be shipped in separate packages.</p>
+            <p>If the ERP integration incorrectly marks the entire order as fulfilled after the first shipment, customers may receive inaccurate tracking information.</p>
+            <p>Therefore, synchronization should operate at the relevant fulfillment-order and line-item level.</p>
+            <h3 id="returns-and-refunds">Returns and Refunds</h3>
+            <p>Returns create additional complexity.</p>
+            <p>For example, a returned item may require inspection before it becomes available for sale.</p>
+            <p>A refund may also occur without a physical product return.</p>
+            <p>Consequently, finance, returns and inventory workflows should not be treated as one identical event.</p>
+            <p>The integration should clearly define how each action affects the appropriate systems.</p>
+            <h2 id="shopify-erp-integration-methods-compared">Shopify ERP Integration Methods Compared</h2>
+            <img alt="Shopify ERP integration methods compared illustration with a prebuilt connector, a middleware platform and a custom API integration" class="blog-inner-img" src="../uploads/shopify-erp-integration-methods.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Businesses generally have three main implementation options.</p>
+            <h3 id="1-prebuilt-erp-connectors">1. Prebuilt ERP Connectors</h3>
+            <p>These are existing applications designed to connect Shopify with particular ERP systems.</p>
+            <p>They may provide standard inventory, product and order synchronization.</p>
+            <p>Advantages include faster initial setup for supported workflows.</p>
+            <p>However, compatibility and customization options vary.</p>
+            <h3 id="2-integration-platforms-and-middleware">2. Integration Platforms and Middleware</h3>
+            <p>Middleware platforms help connect multiple applications and transform information between systems.</p>
+            <p>This can be useful when a business manages several external platforms.</p>
+            <p>However, it introduces an additional service and ongoing operating costs.</p>
+            <h3 id="3-custom-shopify-erp-integration">3. Custom Shopify ERP Integration</h3>
+            <p>Custom development creates integration logic tailored to a business's requirements.</p>
+            <p>For example, a retailer may need specialized inventory reservations, multiple warehouses or complex B2B order processing.</p>
+            <p>However, custom solutions require testing, documentation and ongoing maintenance.</p>
+            <h3 id="comparison-table">Comparison Table</h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Factor</th>
+                    <th scope="col">Prebuilt Connector</th>
+                    <th scope="col">Middleware Platform</th>
+                    <th scope="col">Custom Integration</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Initial Setup</td>
+                    <td>Often simpler</td>
+                    <td>Depends on configuration</td>
+                    <td>Usually more involved</td>
+                  </tr>
+                  <tr>
+                    <td>Custom Workflows</td>
+                    <td>Limited by supported features</td>
+                    <td>Often configurable</td>
+                    <td>Designed around requirements</td>
+                  </tr>
+                  <tr>
+                    <td>Multiple Systems</td>
+                    <td>Depends on connector</td>
+                    <td>Generally suitable</td>
+                    <td>Possible</td>
+                  </tr>
+                  <tr>
+                    <td>Inventory Mapping</td>
+                    <td>Standard options</td>
+                    <td>Configurable transformations</td>
+                    <td>Fully planned mapping</td>
+                  </tr>
+                  <tr>
+                    <td>Monitoring</td>
+                    <td>Vendor-dependent</td>
+                    <td>Platform-dependent</td>
+                    <td>Must be implemented</td>
+                  </tr>
+                  <tr>
+                    <td>Maintenance</td>
+                    <td>Managed partly by provider</td>
+                    <td>Shared responsibility</td>
+                    <td>Development responsibility</td>
+                  </tr>
+                  <tr>
+                    <td>Ongoing Costs</td>
+                    <td>App subscription</td>
+                    <td>Platform and usage fees</td>
+                    <td>Hosting and maintenance</td>
+                  </tr>
+                  <tr>
+                    <td>Best Fit</td>
+                    <td>Standard supported workflows</td>
+                    <td>Multiple connected systems</td>
+                    <td>Complex or unique operations</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The right approach depends on your ERP, catalog complexity, order volume and operational requirements.</p>
+            <p>Before commissioning custom development, evaluate whether an existing integration already supports the necessary workflows.</p>
+            <h2 id="common-shopify-erp-integration-problems-and-solutions">Common Shopify ERP Integration Problems and Solutions</h2>
+            <h3 id="1-incorrect-product-mapping">1. Incorrect Product Mapping</h3>
+            <p><strong>Problem:</strong> Inventory updates affect the wrong product.</p>
+            <p><strong>Cause:</strong> Duplicate SKUs, inconsistent identifiers or incorrect data mapping.</p>
+            <p><strong>Solution:</strong> Use reliable product and variant identifiers, validate mappings and prevent updates when identifiers cannot be matched confidently.</p>
+            <h3 id="2-inventory-discrepancies">2. Inventory Discrepancies</h3>
+            <p><strong>Problem:</strong> Shopify and the ERP display different stock quantities.</p>
+            <p><strong>Cause:</strong> Different inventory states, delayed updates or conflicting ownership.</p>
+            <p><strong>Solution:</strong> Define source-of-truth rules, map locations and reconcile relevant quantity states.</p>
+            <h3 id="3-duplicate-orders">3. Duplicate Orders</h3>
+            <p><strong>Problem:</strong> One Shopify purchase creates multiple ERP sales orders.</p>
+            <p><strong>Cause:</strong> Repeated webhook processing or unsafe retries.</p>
+            <p><strong>Solution:</strong> Use idempotent operations and persistent order identifier mappings.</p>
+            <h3 id="4-missing-orders">4. Missing Orders</h3>
+            <p><strong>Problem:</strong> Some Shopify orders never reach the ERP.</p>
+            <p><strong>Cause:</strong> Failed integration requests, missed events or permission problems.</p>
+            <p><strong>Solution:</strong> Monitor failures and run reconciliation jobs against the Shopify order records.</p>
+            <h3 id="5-fulfillment-status-errors">5. Fulfillment Status Errors</h3>
+            <p><strong>Problem:</strong> Shopify displays an incorrect shipping status.</p>
+            <p><strong>Cause:</strong> Inaccurate fulfillment mapping or assumptions about split shipments.</p>
+            <p><strong>Solution:</strong> Use the appropriate fulfillment order APIs and validate line-level quantities.</p>
+            <h3 id="6-shopify-api-rate-limits">6. Shopify API Rate Limits</h3>
+            <p><strong>Problem:</strong> Large synchronization jobs become throttled.</p>
+            <p><strong>Cause:</strong> Excessive API request cost or insufficient request scheduling.</p>
+            <p><strong>Solution:</strong> Monitor GraphQL query cost, use supported retry behavior and consider bulk operations for suitable large datasets.</p>
+            <p>Shopify's <a href="https://shopify.dev/docs/apps/build/apis/graphql-admin/rate-limits" target="_blank" rel="noopener">GraphQL Admin API rate-limit documentation</a> explains that limits depend on calculated query costs and the store's plan.</p>
+            <h3 id="7-incomplete-historical-order-access">7. Incomplete Historical Order Access</h3>
+            <p><strong>Problem:</strong> The integration cannot retrieve certain older orders.</p>
+            <p><strong>Cause:</strong> Shopify order access permissions.</p>
+            <p><strong>Solution:</strong> Review the app's order scopes and whether approved extended access is required.</p>
+            <p>Shopify's standard order scopes cover the last 60 days. Older order access generally requires read_all_orders with the appropriate authorization.</p>
+            <p>See <a href="https://shopify.dev/docs/apps/build/authentication-authorization/manage-access-scopes" target="_blank" rel="noopener">Shopify's access scope documentation</a>.</p>
+            <h3 id="8-customer-data-security-issues">8. Customer Data Security Issues</h3>
+            <p><strong>Problem:</strong> The integration requests more sensitive information than necessary.</p>
+            <p><strong>Cause:</strong> Overly broad permissions or insufficient data governance.</p>
+            <p><strong>Solution:</strong> Follow least-privilege access, protect credentials, restrict unnecessary customer fields and review Shopify's protected customer data requirements.</p>
+            <h2 id="practical-examples-of-shopify-erp-integration">Practical Examples of Shopify ERP Integration</h2>
+            <p>The following examples are hypothetical business scenarios, not verified client case studies.</p>
+            <h3 id="example-1-a-fashion-brand-managing-multiple-warehouses">Example 1: A Fashion Brand Managing Multiple Warehouses</h3>
+            <p>Imagine a fashion retailer operating Shopify alongside two warehouses.</p>
+            <p>The company sells online and supplies selected wholesale customers.</p>
+            <p>However, inventory updates are maintained separately.</p>
+            <p>As a result, the sales team occasionally discovers that products marked available online have already been allocated to wholesale orders.</p>
+            <h4 id="recommended-integration">Recommended Integration</h4>
+            <p>The business could establish ERP-controlled inventory allocation rules.</p>
+            <p>Each warehouse would be mapped to the appropriate Shopify location.</p>
+            <p>The integration would synchronize sellable quantities while accounting for relevant stock commitments.</p>
+            <p>Additionally, reconciliation jobs would compare inventory records regularly.</p>
+            <p>The expected operational benefit is more consistent stock information, although the actual improvement would need to be measured.</p>
+            <h3 id="example-2-a-beauty-brand-with-recurring-orders">Example 2: A Beauty Brand With Recurring Orders</h3>
+            <p>Consider a beauty retailer selling skincare products through Shopify.</p>
+            <p>The business also uses an ERP for purchasing and financial reporting.</p>
+            <p>Customer subscriptions create recurring orders.</p>
+            <p>However, staff must manually check whether every recurring order has been transferred correctly.</p>
+            <h4 id="recommended-integration-2">Recommended Integration</h4>
+            <p>The business could implement an order synchronization workflow that handles ordinary and subscription-related orders appropriately.</p>
+            <p>Each order would use stable identifiers.</p>
+            <p>The ERP would record eligible orders once, while the integration maintains clear payment and fulfillment states.</p>
+            <p>The team would also test cancellations, refunds and repeated notifications.</p>
+            <p>This helps reduce uncertainty around recurring order processing.</p>
+            <h3 id="example-3-a-wholesale-distributor-connecting-shopify-with-erp">Example 3: A Wholesale Distributor Connecting Shopify With ERP</h3>
+            <p>Imagine a distributor supplying products to retailers through a Shopify B2B portal.</p>
+            <p>Business customers place bulk orders and use agreed payment terms.</p>
+            <p>The ERP manages inventory, purchasing and invoicing.</p>
+            <h4 id="recommended-integration-3">Recommended Integration</h4>
+            <p>The integration should transfer approved B2B orders while preserving customer and company references.</p>
+            <p>It should also map wholesale SKUs, quantities, prices, taxes and payment terms.</p>
+            <p>The ERP could coordinate warehouse operations, while the integration updates Shopify fulfillment records.</p>
+            <p>For businesses with complex company accounts and operational workflows, <a href="https://basiltechsolutions.com/shopify-plus">Basil Tech's Shopify Plus development services</a> provide an avenue for evaluating enterprise commerce requirements.</p>
+            <h2 id="how-much-does-shopify-erp-integration-cost">How Much Does Shopify ERP Integration Cost?</h2>
+            <p>Shopify ERP integration costs vary according to the systems involved and the complexity of the business processes.</p>
+            <p>A straightforward connection using an existing app may require less development than a custom integration supporting multiple warehouses and specialized order rules.</p>
+            <h3 id="main-cost-factors">Main Cost Factors</h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Cost Factor</th>
+                    <th scope="col">What It Involves</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>ERP Platform</td>
+                    <td>Supported integration methods and licensing</td>
+                  </tr>
+                  <tr>
+                    <td>Connector or Middleware</td>
+                    <td>Application subscriptions and usage fees</td>
+                  </tr>
+                  <tr>
+                    <td>Custom Development</td>
+                    <td>API architecture, data mapping and workflow logic</td>
+                  </tr>
+                  <tr>
+                    <td>Product Data</td>
+                    <td>SKU cleanup and identifier mapping</td>
+                  </tr>
+                  <tr>
+                    <td>Inventory Complexity</td>
+                    <td>Multiple locations and stock rules</td>
+                  </tr>
+                  <tr>
+                    <td>Order Complexity</td>
+                    <td>B2B pricing, partial fulfillment and cancellations</td>
+                  </tr>
+                  <tr>
+                    <td>Data Migration</td>
+                    <td>Historical records and initial synchronization</td>
+                  </tr>
+                  <tr>
+                    <td>Monitoring</td>
+                    <td>Logs, alerts and reconciliation</td>
+                  </tr>
+                  <tr>
+                    <td>Testing</td>
+                    <td>Functional and failure-scenario validation</td>
+                  </tr>
+                  <tr>
+                    <td>Maintenance</td>
+                    <td>API updates, troubleshooting and improvements</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 id="how-to-evaluate-the-total-cost">How to Evaluate the Total Cost</h3>
+            <p>Avoid comparing only initial implementation prices.</p>
+            <p>A lower-cost connector may be suitable for standard requirements.</p>
+            <p>However, if the business regularly needs manual workarounds, its operational cost may be higher than expected.</p>
+            <p>Similarly, a custom integration may provide greater control but require a maintenance commitment.</p>
+            <p>Request proposals that identify implementation, licensing, hosting, monitoring and support expenses separately.</p>
+            <p>The objective should be reliable long-term operations rather than simply the lowest development quotation.</p>
+            <h2 id="shopify-erp-integration-best-practices">Shopify ERP Integration Best Practices</h2>
+            <p>A dependable ERP integration should remain accurate even when data volumes increase or temporary technical problems occur.</p>
+            <h3 id="establish-clear-data-ownership">Establish Clear Data Ownership</h3>
+            <p>Choose the source of truth for inventory, pricing, product information, orders and financial records.</p>
+            <p>Document how conflicts will be resolved.</p>
+            <h3 id="use-stable-identifiers">Use Stable Identifiers</h3>
+            <p>Maintain mappings between Shopify IDs and external system identifiers.</p>
+            <p>Avoid relying exclusively on product names.</p>
+            <h3 id="prevent-duplicate-operations">Prevent Duplicate Operations</h3>
+            <p>Use webhook deduplication and appropriate API idempotency mechanisms.</p>
+            <p>Ensure repeated events don't create duplicate orders or stock movements.</p>
+            <h3 id="build-a-recovery-process">Build a Recovery Process</h3>
+            <p>Queue important work safely and monitor failures.</p>
+            <p>Use reconciliation jobs to identify records that were missed or incorrectly processed.</p>
+            <h3 id="protect-inventory-states">Protect Inventory States</h3>
+            <p>Differentiate available stock from physical on-hand stock.</p>
+            <p>Account for committed, reserved and unavailable inventory.</p>
+            <h3 id="handle-api-rate-limits">Handle API Rate Limits</h3>
+            <p>Shopify's GraphQL Admin API uses cost-based limits.</p>
+            <p>Integrations should monitor available capacity and handle throttling safely.</p>
+            <p>For large data imports or exports, evaluate Shopify's supported bulk operations.</p>
+            <h3 id="secure-customer-and-business-data">Secure Customer and Business Data</h3>
+            <p>Use appropriate API permissions and secure authentication.</p>
+            <p>Protect customer information and credentials.</p>
+            <p>Limit access to information required by the integration.</p>
+            <h3 id="monitor-synchronization-continuously">Monitor Synchronization Continuously</h3>
+            <p>Establish operational visibility into failed events, delayed jobs and inventory mismatches.</p>
+            <p>A working integration should not depend on employees discovering problems manually.</p>
+            <h2 id="complete-shopify-erp-integration-checklist">Complete Shopify ERP Integration Checklist</h2>
+            <p>Use this checklist when planning a new integration or auditing an existing one.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Integration Requirement</th>
+                    <th scope="col">What to Verify</th>
+                    <th scope="col">Priority</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>System Audit</td>
+                    <td>Existing applications and workflows documented</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Data Ownership</td>
+                    <td>Source of truth defined for important fields</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>SKU Mapping</td>
+                    <td>Unique and correct product identifiers</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Location Mapping</td>
+                    <td>ERP warehouses match Shopify locations</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Inventory States</td>
+                    <td>Available and committed quantities handled correctly</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Order Sync</td>
+                    <td>Orders transferred without duplication</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Payment Status</td>
+                    <td>Correct processing rules</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Fulfillment</td>
+                    <td>Partial and multi-location shipping supported</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Returns</td>
+                    <td>Refund and restocking workflows defined</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Webhooks</td>
+                    <td>Verification and duplicate protection enabled</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>API Security</td>
+                    <td>Appropriate access scopes and credential handling</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Error Handling</td>
+                    <td>Failed operations logged and recoverable</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Reconciliation</td>
+                    <td>Periodic record comparison implemented</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>API Limits</td>
+                    <td>Throttling and retry handling tested</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Monitoring</td>
+                    <td>Alerts for important failures</td>
+                    <td>High</td>
+                  </tr>
+                  <tr>
+                    <td>Documentation</td>
+                    <td>Mapping and recovery procedures documented</td>
+                    <td>Medium</td>
+                  </tr>
+                  <tr>
+                    <td>Maintenance</td>
+                    <td>Ongoing ownership and support defined</td>
+                    <td>Medium</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>This checklist should be adapted to your ERP and business requirements.</p>
+            <p>For example, a manufacturer may need additional purchasing and production workflows, while a retailer may prioritize warehouse inventory and ecommerce fulfillment.</p>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>What is Shopify ERP integration?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify ERP integration connects a Shopify store with an enterprise resource planning system so that relevant information can move between the platforms. Depending on the implementation, this may include products, inventory, orders, fulfillment details and financial data.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can Shopify integrate with ERP software?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Shopify provides APIs, webhooks and application integration capabilities. Businesses may connect Shopify with ERP systems through existing connectors, middleware or custom development. Compatibility and supported workflows depend on the ERP software and integration approach.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can Shopify inventory sync automatically with an ERP?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. An integration can synchronize inventory information using supported Shopify APIs and event-based workflows. However, accurate synchronization requires appropriate SKU mapping, location mapping, inventory ownership rules and protection against duplicate or conflicting updates.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How often should Shopify inventory synchronize?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>The appropriate frequency depends on order volume, stock volatility and business requirements. Some businesses benefit from near-real-time event processing, while others use scheduled updates. Even with event-driven integration, periodic reconciliation is important because webhook delivery and external systems can experience failures.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Why is Shopify inventory different from my ERP?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Differences may result from delayed synchronization, incorrect location mapping, SKU mismatches, duplicate updates or different interpretations of inventory states. For example, physical stock may include units already committed to customer orders. Investigate the relevant quantities before replacing one system's values.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How can I prevent duplicate Shopify orders in my ERP?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Use unique order mappings, idempotent processing and webhook duplicate detection. A repeated webhook should not create another ERP order. The integration should also distinguish new orders from changes to existing orders and maintain persistent processing records.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Does Shopify support multiple warehouse locations?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Shopify supports inventory management across multiple locations. ERP and warehouse integrations can use location-based inventory information, but the appropriate mapping must be configured. Fulfillment routing and inventory availability should also be reviewed.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>What is the difference between Shopify ERP and WMS integration?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>ERP integration connects commerce data with broader business operations such as purchasing, accounting and inventory planning. A warehouse management system primarily handles warehouse processes such as receiving, picking, packing and shipping. Some businesses use both systems.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/how-wholesale-businesses-can-sell-online">
+                <span class="post-title">How Wholesale Businesses Can Sell Online: A Complete B2B Ecommerce Guide</span>
+                <span aria-hidden="true" class="post-img"><img alt="How wholesale businesses can sell online illustration with a B2B wholesale store on a laptop, bulk order pricing, a Net 30 invoice, volume discounts and boxes on a pallet" loading="lazy"
+                    src="../uploads/how-wholesale-businesses-can-sell-online.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/what-happens-when-shopify-store-has-50-apps">
+                <span class="post-title">What Happens When Your Shopify Store Has 50 Apps Installed?</span>
+                <span aria-hidden="true" class="post-img"><img alt="What happens when your Shopify store has 50 apps installed illustration with a Shopify storefront surrounded by app icons" loading="lazy"
+                    src="../uploads/what-happens-when-shopify-store-has-50-apps.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <?php include __DIR__ . '/../partials/contact-form.php'; ?>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <?php include __DIR__ . '/../partials/footer.php'; ?>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <?php include __DIR__ . '/../partials/contact-launcher.php'; ?>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <?php include __DIR__ . '/../partials/popup.php'; ?>
+</body>
+
+</html>

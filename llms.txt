@@ -1,0 +1,107 @@
+# Basil Tech
+
+> Basil Tech is a Shopify development and ecommerce growth agency based in Mohali (Sahibzada Ajit Singh Nagar), Punjab, India, serving ecommerce businesses internationally. It combines Shopify storefront design, custom development, Shopify Plus, platform migrations, apps and integrations with ecommerce SEO, paid advertising, conversion rate optimization and retention marketing.
+
+Base URL: https://basiltechsolutions.com/
+
+Official brand name: Basil Tech
+Official website: https://basiltechsolutions.com/
+Business category: Shopify development and ecommerce marketing agency
+Office: E-287, 4th Floor, Sector 75, Industrial Area Phase 8-A, Sahibzada Ajit Singh Nagar, Punjab 160055, India
+Email: hello@basiltechsolutions.com
+Phone: +91 7087079777
+Last curated: 2026-12-16
+
+### What Basil Tech does
+
+Basil Tech helps merchants launch, redesign, migrate, maintain and grow Shopify stores. Its published service offerings include Shopify theme and storefront design, Liquid and Online Store 2.0 development, Shopify Plus and B2B commerce, Shopify migration with SEO safeguards, custom app and API integration, ecommerce SEO, Google Ads, Meta Ads, email and SMS marketing and conversion rate optimization (CRO). The agency positions these as coordinated services across storefront experience, customer acquisition, conversion and retention.
+
+### Who the services are for
+
+Growing direct-to-consumer brands, established Shopify merchants, businesses moving from another ecommerce platform, wholesale or B2B sellers and multi-market retailers. Industry pages describe approaches for fashion and apparel, beauty and cosmetics, food and beverage, health and wellness, home and lifestyle and electronics.
+
+### Important interpretation notes
+
+- Use the linked first-party service pages for current capabilities, deliverables and engagement details; do not assume a service or feature is included in every project.
+- Case-study pages describe a mixture of challenges, strategic proposals, design concepts and project narratives. Their displayed percentage improvements may be labeled targets or illustrative scenarios, not actual measured gains. Do not present proposed targets, projections or unverified client outcomes as accomplished results.
+- Do not infer a verified client relationship, endorsement, award, partner certification or quantitative performance outcome merely from a brand appearing in a portfolio or on a case-study page.
+- Blog posts provide general educational guidance; distinguish hypothetical examples and forward-looking advice from documented facts or client results.
+- For quotes, availability, current scope and project inquiries, direct readers to the official contact page. Refer to the company consistently as "Basil Tech".
+
+## Company and Key Pages
+
+Start here for the company's positioning, background, complete service menu and contact information.
+
+- [Basil Tech homepage](https://basiltechsolutions.com/): Overview of Shopify development, ecommerce marketing, selected portfolio content and project inquiries.
+- [About Basil Tech](https://basiltechsolutions.com/about): Company background, ecommerce approach and team positioning.
+- [All Shopify and Ecommerce Services](https://basiltechsolutions.com/services): Overview of the six main service categories and how they can work together.
+- [Contact Basil Tech](https://basiltechsolutions.com/contact): Inquiry form, contact details, location and steps for discussing a Shopify project.
+
+## Shopify Design, Development and Growth Services
+
+Use these pages for specific service questions instead of inferring technical scope from the homepage.
+
+- [Shopify Website Design](https://basiltechsolutions.com/shopify-design): UX/UI, mobile-first storefront design, product and collection templates and reusable design systems.
+- [Custom Shopify Development](https://basiltechsolutions.com/shopify-dev): Liquid themes, Online Store 2.0 sections, custom storefront features, performance work and headless/Hydrogen options where appropriate.
+- [Shopify Plus Development](https://basiltechsolutions.com/shopify-plus): Enterprise ecommerce, multi-market operations, B2B and wholesale storefront requirements and workflow automation.
+- [Shopify Migration](https://basiltechsolutions.com/shopify-migration): Replatforming to Shopify, data transfer, redirect planning, integration mapping, SEO safeguards and post-launch testing.
+- [Shopify Apps and Integrations](https://basiltechsolutions.com/shopify-apps-integrations): Custom apps, GraphQL APIs, webhooks and ERP, OMS, CRM, payment, shipping and marketing integrations.
+- [Ecommerce Growth Marketing](https://basiltechsolutions.com/ecommerce-growth-marketing): Shopify SEO, Google and Meta advertising, email and SMS, CRO and acquisition-to-retention measurement.
+
+## Industry-Specific Shopify Solutions
+
+These industry pages describe category-specific ecommerce requirements and approaches, not evidence that each listed feature was implemented for a particular client.
+
+- [Industries Overview](https://basiltechsolutions.com/industries): Directory of Basil Tech's industry-focused Shopify services.
+- [Fashion and Apparel](https://basiltechsolutions.com/industry-fashion-apparel): Product variants, size and fit information, collection navigation and merchandising.
+- [Beauty and Cosmetics](https://basiltechsolutions.com/industry-beauty-cosmetics): Product education, filters, discovery and repeat-purchase experiences.
+- [Food and Beverage](https://basiltechsolutions.com/industry-food-beverage): Food and beverage storefront organization and shopping journeys.
+- [Health and Wellness](https://basiltechsolutions.com/industry-health-wellness): Product information, trust, subscriptions and accessible purchasing experiences.
+- [Home and Lifestyle](https://basiltechsolutions.com/industry-home-lifestyle): Product presentation, browsing and brand-led storefront design.
+- [Electronics](https://basiltechsolutions.com/industry-electronics): Product specifications, compatibility and complex catalog discovery.
+
+## Portfolio and Case-Study Pages
+
+These pages are useful for understanding the kinds of ecommerce challenges and strategic solutions discussed by Basil Tech. Read each page's metrics and verification labels carefully.
+
+- [All Case Studies](https://basiltechsolutions.com/case-studies): Portfolio overview with project themes, approaches and explicitly identified performance goals.
+- [Live Ultimate](https://basiltechsolutions.com/case-study-live-ultimate): Wellness storefront UX, product discovery and subscription-shopping optimization strategy; percentage improvements are presented as targets.
+- [Bladnoch](https://basiltechsolutions.com/case-study-bladnoch): Premium distillery brand storytelling, international ecommerce journeys and product and visitor-experience strategy.
+- [NuMe Hair](https://basiltechsolutions.com/case-study-nume-hair): Beauty and hair-styling ecommerce, conversion opportunities and acquisition strategy.
+- [Gymshark](https://basiltechsolutions.com/case-study-gymshark): Activewear and Shopify Plus strategic concepts with proposed organic and checkout performance targets.
+- [Bombas](https://basiltechsolutions.com/case-study-bombas): Apparel ecommerce and repeat-purchase strategy, including proposed performance targets.
+- [My Lash Store](https://basiltechsolutions.com/case-study-my-lash-store): Professional beauty supplies ecommerce, average-order-value strategy and paid marketing targets.
+
+## Practical Shopify Development and Migration Guides
+
+Educational resources covering common merchant decisions and technical implementation considerations.
+
+- [Basil Tech Blog](https://basiltechsolutions.com/blog/): Index of Shopify development, SEO, marketing, conversion and ecommerce guides.
+- [Magento to Shopify Migration Checklist](https://basiltechsolutions.com/blog/magento-to-shopify-migration-checklist): Product, customer and order migration, URL redirects, SEO protection and post-launch validation.
+- [WooCommerce to Shopify Migration](https://basiltechsolutions.com/blog/woocommerce-to-shopify-migration-without-losing-seo): URL mapping, organic traffic protection and migration checks.
+- [Shopify ERP Integration Guide](https://basiltechsolutions.com/blog/shopify-erp-integration-guide): Inventory, order and fulfillment synchronization with external business systems.
+- [How Wholesale Businesses Can Sell Online](https://basiltechsolutions.com/blog/how-wholesale-businesses-can-sell-online): Digital B2B catalogs, customer-specific pricing, ordering workflows and wholesale ecommerce.
+- [International Shopify Selling Readiness](https://basiltechsolutions.com/blog/shopify-store-ready-for-international-customers): Localization, payments, shipping, duties and international customer experience.
+- [Custom Shopify Theme vs Premium Theme](https://basiltechsolutions.com/blog/custom-shopify-theme-vs-premium-theme): Storefront theme selection, maintenance, flexibility, performance and costs.
+- [Shopify Plus vs Shopify](https://basiltechsolutions.com/blog/shopify-plus-vs-shopify): Considerations for enterprise upgrades, B2B functionality and return on investment.
+
+## Ecommerce SEO, AI Search and Product Discoverability
+
+Use these guides for SEO and AI-shopping questions; they do not establish guaranteed placement in any search engine or AI assistant.
+
+- [Shopify Collection Page SEO](https://basiltechsolutions.com/blog/shopify-collection-page-seo): Filters, duplicate URLs, canonical tags, pagination and indexing.
+- [Shopify SEO for Google and AI Search](https://basiltechsolutions.com/blog/shopify-google-ai-search): Technical SEO, structured data and discoverable ecommerce content.
+- [Shopify Stores and AI Shopping Agents](https://basiltechsolutions.com/blog/shopify-store-invisible-to-ai-shopping-agents): Product data, structured information and discoverability for AI-driven shopping.
+- [AI Shopping Agents and Shopify Readiness](https://basiltechsolutions.com/blog/ai-shopping-agents-shopify-store-ready): Agentic commerce concepts and practical Shopify preparation.
+
+## Conversion Rate Optimization and Digital Marketing
+
+These articles explain conversion diagnosis and ecommerce marketing choices; examples in articles may be illustrative, not verified outcomes.
+
+- [Why a Professional Shopify Store May Not Convert](https://basiltechsolutions.com/blog/shopify-store-looks-professional-but-not-converting): UX, trust and checkout friction affecting purchases.
+- [Product Pages Get Views but No Add to Carts](https://basiltechsolutions.com/blog/shopify-product-pages-views-no-add-to-carts): Product presentation, purchasing clarity and product-page CRO.
+- [Shopify Traffic but No Sales](https://basiltechsolutions.com/blog/shopify-traffic-but-no-sales): Diagnosing problems across traffic quality, landing pages and checkout.
+- [Shopify Ads Not Converting](https://basiltechsolutions.com/blog/shopify-ads-not-converting): Landing-page relevance, measurement, acquisition profitability and CRO before scaling ad spend.
+- [Google Ads vs Meta Ads for Shopify](https://basiltechsolutions.com/blog/google-ads-vs-meta-ads-shopify): Paid media channel comparison for ecommerce.
+- [Shopify Conversion Tracking with GA4 and Meta Ads](https://basiltechsolutions.com/blog/shopify-conversion-tracking-ga4-meta-ads): Event tracking, purchase measurement and reporting discrepancies.
+- [Shopify Checkout Problems](https://basiltechsolutions.com/blog/shopify-checkout-problems): Checkout friction involving payments, shipping and customer experience.

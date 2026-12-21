@@ -7341,3 +7341,10 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 
 /* v15.7 Homepage Featured Work heading: centre the intro paragraph against the title (was aligned to the bottom) */
 .featured__head { align-items: center; }
+
+/* v15.8 ecommerce-growth-marketing only (mc-* classes exist on no other page): Services now sits above
+   Our clients, so swap their backgrounds to keep the white / light alternation:
+   hero (dark) → Services (light, white cards) → Our clients (white) → Credentials (light) */
+.mc-svc { background: var(--light); }
+.mc-svc .mc-card { background: var(--white); }
+.mc-trusted { background: var(--white); }

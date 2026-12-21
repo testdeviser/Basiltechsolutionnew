@@ -7189,3 +7189,15 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 
 /* v14.0 example URLs and paths inside articles */
 .ar-body code { font-family: var(--font-mono); font-size: .86em; padding: 2px 7px; border-radius: 6px; background: #F3F6FF; color: var(--ink); overflow-wrap: anywhere; }
+
+/* v14.1 marketing service cards: five cards with a CTA each. The CTA sits under the
+   "Where we focus" panel; an odd last card spans the full row so the 2-up grid stays even. */
+.mc-card__cta { align-self: flex-start; margin-top: 18px; position: relative; z-index: 1; }
+@media (min-width: 768px) {
+  .mc-svc__grid > .mc-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .mc-svc__grid > .mc-card:last-child:nth-child(odd) .mc-card__desc { max-width: 72ch; }
+  .mc-svc__grid > .mc-card:last-child:nth-child(odd) .mc-card__list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
+}
+@media (max-width: 575px) {
+  .mc-card__cta { align-self: stretch; justify-content: center; margin-top: 16px; }
+}

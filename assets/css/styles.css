@@ -7338,3 +7338,6 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
   .site-header__logo img:not(.site-header__badge) { height: 4.2vw; }
   .site-header__logo .site-header__badge { height: 5vw; }
 }
+
+/* v15.7 Homepage Featured Work heading: centre the intro paragraph against the title (was aligned to the bottom) */
+.featured__head { align-items: center; }

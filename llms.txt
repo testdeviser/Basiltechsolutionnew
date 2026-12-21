@@ -47,6 +47,11 @@ Use these pages for specific service questions instead of inferring technical sc
 - [Shopify Migration](https://basiltechsolutions.com/shopify-migration): Replatforming to Shopify, data transfer, redirect planning, integration mapping, SEO safeguards and post-launch testing.
 - [Shopify Apps and Integrations](https://basiltechsolutions.com/shopify-apps-integrations): Custom apps, GraphQL APIs, webhooks and ERP, OMS, CRM, payment, shipping and marketing integrations.
 - [Ecommerce Growth Marketing](https://basiltechsolutions.com/ecommerce-growth-marketing): Shopify SEO, Google and Meta advertising, email and SMS, CRO and acquisition-to-retention measurement.
+- [Shopify SEO Services](https://basiltechsolutions.com/shopify-seo-services): technical SEO and indexability, product and collection optimization, keyword mapping, site architecture and Search Console reporting for Shopify stores.
+- [Shopify Conversion Rate Optimization](https://basiltechsolutions.com/shopify-cro-services): conversion audits, product, cart and checkout UX, mobile usability and structured experimentation for Shopify stores.
+- [Google Ads Management](https://basiltechsolutions.com/google-ads-management): Search, Shopping and product feeds, Performance Max planning, conversion tracking and budget optimization for ecommerce stores.
+- [Amazon Ads Management](https://basiltechsolutions.com/amazon-ads-management): account and product assessment, Sponsored Products, Sponsored Brands and Display, bid and budget management, and ACoS/TACoS reporting.
+- [Social Media Advertising](https://basiltechsolutions.com/social-media-advertising): audience and campaign strategy, Meta (Facebook and Instagram) ads, creative testing, landing-page and tracking alignment, and reporting.
 
 ## Industry-Specific Shopify Solutions
 

@@ -7201,3 +7201,85 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 @media (max-width: 575px) {
   .mc-card__cta { align-self: stretch; justify-content: center; margin-top: 16px; }
 }
+
+/* v14.2–15.1 Ecommerce service sub-pages (shopify-seo-services, shopify-cro-services, google-ads-management,
+   amazon-ads-management, social-media-advertising): every rule below is scoped to .seo-hero / .seo-cov / .seo-faq,
+   which only these five pages use */
+/* hero: keep the storefront headline in view (the frame is narrower than the screenshot) */
+.seo-hero .sd-board__screen--main img { object-position: left top; }
+
+/* v14.4–14.5 "What our service covers": sticky heading on the left, icon list on the right */
+.seo-cov__grid { max-width: var(--container); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 72px; align-items: start; }
+.seo-cov__intro { position: sticky; top: 120px; }
+.seo-cov__intro .title { margin-top: 14px; }
+.seo-cov__intro .btn { margin-top: 30px; }
+.seo-cov__panel { margin-top: 36px; padding: 22px 24px; border-radius: 18px; background: linear-gradient(135deg, rgba(110,139,255,.14), rgba(47,73,184,.07)); border: 1px solid rgba(47,73,184,.16); }
+.seo-cov__panel span { display: block; font: 500 10.5px/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-accent); }
+.seo-cov__panel ul { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.seo-cov__panel li { padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--ink); background: var(--white); border: 1px solid var(--ink-line); }
+.seo-cov__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink-line); }
+.seo-cov__row { position: relative; display: grid; grid-template-columns: 60px minmax(0, 1fr); gap: 24px; align-items: start; padding: 32px 8px 32px 0; border-bottom: 1px solid var(--ink-line); }
+.seo-cov__row::before { content: ""; position: absolute; left: 0; top: -1px; height: 2px; width: 0; background: linear-gradient(90deg, var(--ink-accent), var(--accent)); transition: width .45s var(--ease); }
+.seo-cov__row:hover::before { width: 100%; }
+.seo-cov__title { margin: 0; font-size: 23px; line-height: 1.2; font-weight: 700; letter-spacing: -0.025em; color: var(--ink); }
+.seo-cov__icon { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 16px; color: var(--ink-accent); background: rgba(47,73,184,.08); border: 1px solid rgba(47,73,184,.12); transition: background .3s ease, color .3s ease, box-shadow .3s ease; }
+.seo-cov__row:hover .seo-cov__icon { background: var(--ink-accent); color: var(--white); box-shadow: 0 12px 24px -12px rgba(47,73,184,.8); }
+.seo-cov__desc { margin: 12px 0 0; font-size: 15.5px; line-height: 1.65; color: var(--ink-body); max-width: 60ch; }
+.seo-cov .sd-choose { margin-top: 72px; }
+@media (max-width: 1199px) {
+  .seo-cov__grid { gap: 48px; }
+}
+@media (max-width: 991px) { /* stack: heading above the list, no sticky */
+  .seo-cov__grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .seo-cov__intro { position: static; }
+  .seo-cov .sd-choose { margin-top: 56px; }
+}
+@media (max-width: 575px) {
+  .seo-cov__row { grid-template-columns: 46px minmax(0, 1fr); gap: 14px; padding: 24px 0; }
+  .seo-cov__title { font-size: 19px; }
+  .seo-cov__icon { width: 46px; height: 46px; border-radius: 13px; }
+  .seo-cov__icon svg { width: 22px; height: 22px; }
+  .seo-cov__desc { font-size: 14.5px; }
+}
+
+/* v14.7 FAQ questions are <h3> inside <summary>: match the existing summary text exactly */
+.seo-faq .seo-faq__q { margin: 0; padding: 0; font: inherit; font-size: inherit; font-weight: 600; line-height: 1.35; letter-spacing: inherit; color: inherit; text-transform: none; }
+
+/* v14.8 Shopify SEO page: phone polish (all scoped to this page) */
+@media (max-width: 767px) {
+  /* breadcrumb: wrap between crumbs, never inside one */
+  .seo-hero .sd-crumbs { flex-wrap: wrap; row-gap: 6px; }
+  .seo-hero .sd-crumbs > * { white-space: nowrap; }
+}
+@media (max-width: 575px) {
+  .seo-cov__intro .btn { width: 100%; justify-content: center; }
+  .seo-cov__panel { margin-top: 28px; padding: 18px; }
+  /* service rows: icon beside the heading, description full width underneath */
+  .seo-cov__row { grid-template-columns: 46px minmax(0, 1fr); grid-template-areas: "icon title" "desc desc"; column-gap: 14px; row-gap: 12px; align-items: center; }
+  .seo-cov__row > div { display: contents; }
+  .seo-cov__icon { grid-area: icon; }
+  .seo-cov__title { grid-area: title; }
+  .seo-cov__desc { grid-area: desc; margin: 0; max-width: none; }
+}
+@media (max-width: 399px) {
+  .seo-hero .hero__cta-main, .seo-cov__intro .btn { padding-left: 14px; padding-right: 14px; font-size: 14px; gap: 8px; white-space: nowrap; }
+  .seo-hero .sd-crumbs { font-size: 12.5px; gap: 8px; }
+}
+
+/* v14.9 Shopify SEO hero: its three floating labels are longer than the shared slots allow,
+   so spread them out (top right / middle right / bottom left) to stop them overlapping */
+.seo-hero .sd-chip--palette { top: 0; right: 0; left: auto; bottom: auto; }
+.seo-hero .sd-chip--button { top: 46%; right: -3%; left: auto; bottom: auto; }
+.seo-hero .sd-chip--type { top: auto; bottom: 6px; left: -4%; right: auto; }
+@media (max-width: 1199px) {
+  .seo-hero .sd-chip--button { right: 0; }
+  .seo-hero .sd-chip--type { left: -2%; }
+}
+@media (max-width: 767px) {
+  .seo-hero .sd-chip--button { top: 44%; }
+  .seo-hero .sd-chip--type { left: 0; bottom: 0; }
+}
+
+/* v15.0 Shopify SEO hero: the gradient H1 text ends just past its paint box (tight letter-spacing),
+   clipping the last letter; a little end padding gives the gradient room */
+.seo-hero .sd-hero__title em { padding-right: .08em; margin-right: -.08em; }

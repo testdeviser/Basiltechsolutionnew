@@ -7283,3 +7283,58 @@ h3.sd-deliver__label { margin: 0; font-weight: 500; line-height: 1.4; }
 /* v15.0 Shopify SEO hero: the gradient H1 text ends just past its paint box (tight letter-spacing),
    clipping the last letter; a little end padding gives the gradient room */
 .seo-hero .sd-hero__title em { padding-right: .08em; margin-right: -.08em; }
+
+/* v15.2 Homepage certifications strip: Upwork badge is now an SVG (wordmark + Top Rated Plus) and a Clutch
+   wordmark is added. Heights tuned so all six logos read at a similar visual weight. */
+.trust__badge--upwork img { height: 46px; max-width: none; }
+.trust__badge--clutch img { height: 28px; }
+@media (max-width: 575px) {
+  .trust__badge--upwork img { height: 34px; }
+  .trust__badge--clutch img { height: 20px; }
+}
+
+/* v15.3 Header: Shopify Platinum Partner badge (white) beside the logo, split by a hairline */
+.site-header__logo { gap: 14px; }
+.site-header__divider { width: 1px; height: 28px; background: rgba(255,255,255,.22); flex: none; }
+.site-header__logo .site-header__badge { height: 34px; width: auto; flex: none; }
+@media (max-width: 1199px) {
+  .site-header__logo { gap: 12px; }
+  .site-header__logo .site-header__badge { height: 30px; }
+  .site-header__divider { height: 24px; }
+}
+@media (max-width: 575px) {
+  .site-header__logo { gap: 9px; }
+  .site-header__logo .site-header__badge { height: clamp(22px, 7.2vw, 28px); }
+  .site-header__divider { height: 20px; }
+}
+
+/* v15.4 Header 992–1099px: logo + Platinum badge + full menu + actions only just fit, so the actions were
+   pushed past the right edge near 992px. Tighten gaps and the badge in this band only. */
+@media (min-width: 992px) and (max-width: 1099px) {
+  .site-header__inner { gap: 16px; }
+  .site-nav { gap: 18px; }
+  .site-header__logo { gap: 10px; }
+  .site-header__logo .site-header__badge { height: 26px; }
+  .site-header__divider { height: 20px; }
+}
+
+/* v15.5 Header on phones (<=575px): logo + Platinum badge were wider than the space left of the
+   WhatsApp/menu buttons, pushing them off-screen at 320-414px. Scale both with the viewport. */
+@media (max-width: 575px) {
+  .site-header__logo { gap: clamp(6px, 2vw, 9px); min-width: 0; }
+  .site-header__logo img:not(.site-header__badge) { height: clamp(16px, 5.2vw, 30px); }
+  .site-header__logo .site-header__badge { height: clamp(19px, 6vw, 28px); }
+  .site-header__divider { height: clamp(14px, 4.4vw, 20px); }
+}
+
+/* v15.6 Very narrow phones: from 369px down the divider goes and both marks scale with the screen */
+@media (max-width: 369px) {
+  .site-header__logo { gap: 8px; }
+  .site-header__divider { display: none; }
+  .site-header__logo img:not(.site-header__badge) { height: 4.8vw; }
+  .site-header__logo .site-header__badge { height: 5.6vw; }
+}
+@media (max-width: 329px) {
+  .site-header__logo img:not(.site-header__badge) { height: 4.2vw; }
+  .site-header__logo .site-header__badge { height: 5vw; }
+}

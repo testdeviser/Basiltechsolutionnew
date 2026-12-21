@@ -5,6 +5,8 @@
     <div class="site-header__inner">
       <a href="<?= $home ?>#top" class="site-header__logo">
         <img src="/uploads/basil-logo.svg?v=1" alt="Basil Tech">
+        <span class="site-header__divider" aria-hidden="true"></span>
+        <img class="site-header__badge" src="/uploads/shopify-platinum-partner-white.svg?v=1" alt="Shopify Platinum Partner" width="136" height="44">
       </a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/case-studies"<?= cur('nav:/case-studies') ?>>Case Studies</a>

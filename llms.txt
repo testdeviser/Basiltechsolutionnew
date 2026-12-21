@@ -89,6 +89,9 @@ Educational resources covering common merchant decisions and technical implement
 
 Use these guides for SEO and AI-shopping questions; they do not establish guaranteed placement in any search engine or AI assistant.
 
+- [Shopify Rankings Dropped After a Core Update](https://basiltechsolutions.com/blog/shopify-rankings-dropped-google-core-update): Twelve SEO checks for diagnosing organic traffic losses after Google's December 2026 core update.
+- [Track Shopify Visibility in Google AI Overviews and AI Mode](https://basiltechsolutions.com/blog/track-shopify-google-ai-overviews-ai-mode): Search Console AI impressions, clicks, CTR, impression share and query groups.
+- [Shopify Products Not Showing on Google Shopping](https://basiltechsolutions.com/blog/shopify-products-not-showing-google-shopping): Merchant Center errors, product feed data, approval and Google Shopping visibility.
 - [Shopify Collection Page SEO](https://basiltechsolutions.com/blog/shopify-collection-page-seo): Filters, duplicate URLs, canonical tags, pagination and indexing.
 - [Shopify SEO for Google and AI Search](https://basiltechsolutions.com/blog/shopify-google-ai-search): Technical SEO, structured data and discoverable ecommerce content.
 - [Shopify Stores and AI Shopping Agents](https://basiltechsolutions.com/blog/shopify-store-invisible-to-ai-shopping-agents): Product data, structured information and discoverability for AI-driven shopping.

@@ -1,0 +1,1116 @@
+<?php $current = ['nav:/blog/']; require __DIR__ . '/../partials/_init.php'; ?>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNJPP9F7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Shopify Products Not Showing on Google Shopping?</title>
+  <meta
+    content="Shopify products missing from Google Shopping? Learn how to fix 12 Merchant Center errors involving feeds, GTINs, pricing, images and product approval."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/shopify-products-not-showing-google-shopping" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="Shopify Products Not Showing on Google Shopping? 12 Merchant Center Errors to Fix" property="og:title" />
+  <meta
+    content="Shopify products missing from Google Shopping? Learn how to fix 12 Merchant Center errors involving feeds, GTINs, pricing, images and product approval."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/shopify-products-not-showing-google-shopping" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/shopify-products-not-showing-google-shopping.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=14.0" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=32"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Shopify Products Not Showing on Google Shopping? 12 Merchant Center Errors to Fix", "description": "Shopify products missing from Google Shopping? Learn how to fix 12 Merchant Center errors involving feeds, GTINs, pricing, images and product approval.", "image": "https://basiltechsolutions.com/uploads/shopify-products-not-showing-google-shopping.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "mainEntityOfPage": "https://basiltechsolutions.com/blog/shopify-products-not-showing-google-shopping", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Shopify Products Not Showing on Google Shopping? 12 Merchant Center Errors to Fix", "item": "https://basiltechsolutions.com/blog/shopify-products-not-showing-google-shopping"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why are my Shopify products not showing on Google Shopping?", "acceptedAnswer": {"@type": "Answer", "text": "Possible causes include unpublished products, Google & YouTube synchronization errors, missing identifiers, incorrect pricing, unavailable landing pages or Merchant Center policy problems. Start by checking the product's exact Merchant Center status and the Needs attention report."}}, {"@type": "Question", "name": "How do I connect Shopify products to Google Merchant Center?", "acceptedAnswer": {"@type": "Answer", "text": "Install and configure Shopify's Google & YouTube sales channel. Connect the appropriate Google account and Merchant Center account. Then ensure eligible products are published to the necessary channels and contain required product information."}}, {"@type": "Question", "name": "Why are my Google Merchant Center products disapproved?", "acceptedAnswer": {"@type": "Answer", "text": "Disapprovals can result from missing attributes, inconsistent product information, image problems, unsupported products or policy violations. The actual reason should appear in Merchant Center. Different issues require different corrective actions."}}, {"@type": "Question", "name": "How long does Google Merchant Center product approval take?", "acceptedAnswer": {"@type": "Answer", "text": "Google states that initial reviews typically take three to five business days. However, some reviews may require additional time. Product processing and changes to previously approved items can follow different timelines."}}, {"@type": "Question", "name": "Do Shopify products need GTINs for Google Shopping?", "acceptedAnswer": {"@type": "Answer", "text": "Many products benefit from valid GTINs, and some are required to provide them. However, not every product has a manufacturer-assigned GTIN. Merchants should follow Google's relevant category and identifier rules and must not invent identifiers."}}, {"@type": "Question", "name": "Why does Merchant Center show a price mismatch?", "acceptedAnswer": {"@type": "Answer", "text": "A price mismatch occurs when the submitted product price differs from the price Google detects on the product landing page or other relevant information. Common causes include outdated sale prices, currency inconsistencies, delayed feed updates and incorrect structured data."}}, {"@type": "Question", "name": "Why is my Shopify product approved but not visible on Google?", "acceptedAnswer": {"@type": "Answer", "text": "Approved status doesn't guarantee an appearance for every search. Review product visibility, country eligibility, destinations and applicable campaign settings. Also, consider product relevance and search demand."}}, {"@type": "Question", "name": "Can missing product images cause disapproval?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Missing, inaccessible or noncompliant product images can prevent listing eligibility. Google also announced a new minimum image size requirement of 500 × 500 pixels beginning January 31, 2027."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <?php include __DIR__ . '/../partials/header.php'; ?>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">Google Shopping</span></nav>
+          <span class="ar-hero__cat">Google Shopping</span>
+          <h1 class="ar-hero__title" id="ar-title">Shopify Products Not Showing on Google Shopping? 12 Merchant Center Errors to Fix</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time datetime="2026-11-27">27 Nov 2026</time><span aria-hidden="true">·</span><span data-read-time>27 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#why-are-my-shopify-products-not-showing-on-google-shopping">Why Are My Shopify Products Not Showing on Google Shopping?</a></li>
+                <li><a data-toc-link="" href="#how-google-merchant-center-product-approval-works">How Google Merchant Center Product Approval Works</a></li>
+                <li><a data-toc-link="" href="#where-to-find-google-merchant-center-errors">Where to Find Google Merchant Center Errors</a></li>
+                <li><a data-toc-link="" href="#12-google-merchant-center-errors-that-can-hide-your-shopify-products">12 Google Merchant Center Errors That Can Hide Your Shopify Products</a></li>
+                <li><a data-toc-link="" href="#quick-troubleshooting-table-12-errors-and-their-solutions">Quick Troubleshooting Table: 12 Errors and Their Solutions</a></li>
+                <li><a data-toc-link="" href="#how-to-fix-merchant-center-errors-without-creating-new-problems">How to Fix Merchant Center Errors Without Creating New Problems</a></li>
+                <li><a data-toc-link="" href="#what-if-shopify-products-are-approved-but-still-dont-appear-on-google-shopping">What If Shopify Products Are Approved but Still Don't Appear on Google Shopping?</a></li>
+                <li><a data-toc-link="" href="#practical-examples-of-google-merchant-center-troubleshooting">Practical Examples of Google Merchant Center Troubleshooting</a></li>
+                <li><a data-toc-link="" href="#does-google-merchant-center-affect-shopify-seo-and-ai-shopping">Does Google Merchant Center Affect Shopify SEO and AI Shopping?</a></li>
+                <li><a data-toc-link="" href="#how-to-measure-google-shopping-improvements">How to Measure Google Shopping Improvements</a></li>
+                <li><a data-toc-link="" href="#a-30-day-google-shopping-optimization-plan-for-shopify-stores">A 30-Day Google Shopping Optimization Plan for Shopify Stores</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+              <ol data-toc-mobile></ol>
+            </details>
+            <img alt="Shopify products not showing on Google Shopping illustration with a product grid flagged with Merchant Center errors for GTIN, price mismatch and shipping" class="blog-inner-img" src="../uploads/shopify-products-not-showing-google-shopping.webp" width="1983" height="793" />
+            <p>Your Shopify store is live, your products are available and customers can purchase directly from your website. However, when you search for your products on Google Shopping, they are nowhere to be found.</p>
+            <p>You check the Google &amp; YouTube sales channel in Shopify, but some products show errors, others remain under review and a few appear as approved without generating any visibility.</p>
+            <p>What's stopping your Shopify products from appearing on Google?</p>
+            <p>The problem may involve missing product identifiers, incorrect pricing, inventory mismatches, product images, shipping configurations or Google Merchant Center policies. In some cases, products never reach Merchant Center because of a synchronization problem.</p>
+            <p>According to <a href="https://support.google.com/merchants/answer/7052112" target="_blank" rel="noopener">Google's Merchant Center product data specification</a>, inaccurate or incomplete product information can result in disapprovals, limited eligibility and display problems across Google shopping experiences.</p>
+            <p>Fortunately, many of these issues can be diagnosed systematically.</p>
+            <p>In this guide, we'll explain the 12 most important Google Merchant Center problems Shopify merchants should investigate, how to identify the actual cause and what to fix before requesting another product review.</p>
+            <h2 id="why-are-my-shopify-products-not-showing-on-google-shopping"><strong>Why Are My Shopify Products Not Showing on Google Shopping?</strong></h2>
+            <p>Google Shopping uses product information from Google Merchant Center and other supported sources to connect relevant products with shoppers.</p>
+            <p>For Shopify businesses, the Google &amp; YouTube sales channel can synchronize eligible product information with Merchant Center.</p>
+            <p>However, successfully connecting the sales channel doesn't guarantee every product will appear in shopping results.</p>
+            <p>A product generally needs accurate data, an accessible landing page and compliance with Google's applicable requirements.</p>
+            <p>Even after approval, whether a product appears for a particular search depends on eligibility, relevance and the Google experience involved.</p>
+            <h3 id="three-different-reasons-products-may-be-missing"><strong>Three Different Reasons Products May Be Missing</strong></h3>
+            <p>There are three important situations to distinguish.</p>
+            <p><strong>1. The product hasn't reached Google Merchant Center.</strong></p>
+            <p>This can happen when a product is unpublished, excluded from the Google &amp; YouTube channel or affected by synchronization errors.</p>
+            <p><strong>2. The product reached Merchant Center but isn't approved.</strong></p>
+            <p>Google may identify missing data, inconsistent information or policy violations.</p>
+            <p><strong>3. The product is approved but doesn't appear for a particular search.</strong></p>
+            <p>The product may be eligible but not selected for that search. Visibility can also depend on country, destination, campaign configuration and other factors.</p>
+            <p>These situations require different solutions.</p>
+            <p>For example, rewriting a product title will not fix an inactive Shopify sales channel.</p>
+            <p>Likewise, reconnecting the Google &amp; YouTube channel will not resolve an account-level policy suspension.</p>
+            <h3 id="google-shopping-vs-google-organic-search"><strong>Google Shopping vs. Google Organic Search</strong></h3>
+            <p>Before troubleshooting, understand that Google Shopping listings and ordinary organic webpages are different search experiences.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Feature</th>
+                    <th scope="col">Google Shopping Listings</th>
+                    <th scope="col">Traditional Google Organic Results</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Main Data Source</td>
+                    <td>Merchant Center product data and supported sources</td>
+                    <td>Crawled and indexed webpages</td>
+                  </tr>
+                  <tr>
+                    <td>Main Purpose</td>
+                    <td>Help users discover and compare products</td>
+                    <td>Answer broader search intentions</td>
+                  </tr>
+                  <tr>
+                    <td>Important Requirements</td>
+                    <td>Product data, eligibility and Shopping policies</td>
+                    <td>Crawlability, indexability and search quality</td>
+                  </tr>
+                  <tr>
+                    <td>Common Reporting Tools</td>
+                    <td>Merchant Center and Google Ads</td>
+                    <td>Google Search Console</td>
+                  </tr>
+                  <tr>
+                    <td>Product Disapproval</td>
+                    <td>Can prevent Shopping listing eligibility</td>
+                    <td>Doesn't automatically establish an organic SEO penalty</td>
+                  </tr>
+                  <tr>
+                    <td>Paid Advertising</td>
+                    <td>Shopping ads and Performance Max</td>
+                    <td>Separate from unpaid organic rankings</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>A product can have a Merchant Center disapproval without the entire Shopify domain being penalized in Google organic Search.</p>
+            <p>However, serious website quality problems may affect multiple Google systems, so merchants should investigate the underlying issue rather than dismiss it.</p>
+            <h2 id="how-google-merchant-center-product-approval-works"><strong>How Google Merchant Center Product Approval Works</strong></h2>
+            <img alt="Google Merchant Center product approval flow illustration from a Shopify store and product feed through review to an approved product listing" class="blog-inner-img" src="../uploads/google-merchant-center-product-approval.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>After Shopify sends product information to Merchant Center, Google processes the data and evaluates it against applicable requirements.</p>
+            <p>Google provides different statuses to explain what is happening.</p>
+            <h3 id="understanding-the-five-main-product-statuses"><strong>Understanding the Five Main Product Statuses</strong></h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Status</th>
+                    <th scope="col">What It Means</th>
+                    <th scope="col">Recommended Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Under review</td>
+                    <td>Google is evaluating the product</td>
+                    <td>Check requirements and allow the review to complete</td>
+                  </tr>
+                  <tr>
+                    <td>Processing</td>
+                    <td>Google is processing product updates</td>
+                    <td>Monitor the product after processing</td>
+                  </tr>
+                  <tr>
+                    <td>Approved</td>
+                    <td>Google has approved the product</td>
+                    <td>Review visibility, destinations and performance</td>
+                  </tr>
+                  <tr>
+                    <td>Limited</td>
+                    <td>The product has restricted eligibility or visibility</td>
+                    <td>Investigate the affected country, destination or warning</td>
+                  </tr>
+                  <tr>
+                    <td>Not approved</td>
+                    <td>An issue prevents the product from showing</td>
+                    <td>Open the error and correct its actual cause</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>According to <a href="https://support.google.com/merchants/answer/12488713" target="_blank" rel="noopener">Google's product status documentation</a>, initial product reviews typically take three to five business days.</p>
+            <p>However, product status, visibility and actual search appearances are not identical.</p>
+            <p>An approved product isn't guaranteed to appear for every relevant search.</p>
+            <h3 id="can-shopify-products-appear-on-google-for-free"><strong>Can Shopify Products Appear on Google for Free?</strong></h3>
+            <p>Yes, eligible products can appear through Google's free product listing opportunities without requiring a paid Shopping campaign.</p>
+            <p>Shopify's Google &amp; YouTube channel supports eligible product synchronization for free listings.</p>
+            <p>However, paid Shopping ads and Performance Max campaigns involve separate advertising configurations.</p>
+            <p>A merchant shouldn't purchase advertising simply because a product hasn't yet been approved.</p>
+            <p>First, confirm that product information and account settings meet Google's requirements.</p>
+            <h2 id="where-to-find-google-merchant-center-errors"><strong>Where to Find Google Merchant Center Errors</strong></h2>
+            <p>Before making changes, identify the exact error reported by Google.</p>
+            <h3 id="step-1-open-shopifys-google-and-youtube-channel"><strong>Step 1: Open Shopify's Google &amp; YouTube Channel</strong></h3>
+            <p>From Shopify Admin, open Sales channels &gt; Google &amp; YouTube.</p>
+            <p>Review the connected Merchant Center account and product synchronization information.</p>
+            <p>If the channel isn't configured, follow <a href="https://help.shopify.com/en/manual/online-sales-channels/marketplaces/google/getting-setup/connect" target="_blank" rel="noopener">Shopify's Google &amp; YouTube setup documentation</a>.</p>
+            <h3 id="step-2-review-google-merchant-center"><strong>Step 2: Review Google Merchant Center</strong></h3>
+            <p>Sign in to <a href="https://merchants.google.com/" target="_blank" rel="noopener">Google Merchant Center</a>.</p>
+            <p>Navigate to Products &gt; Needs attention.</p>
+            <p>Google lists products experiencing data-quality, eligibility or policy problems.</p>
+            <p>Review the issue descriptions rather than attempting to fix every product simultaneously.</p>
+            <h3 id="step-3-prioritize-the-most-important-problems"><strong>Step 3: Prioritize the Most Important Problems</strong></h3>
+            <p>Merchant Center's Needs attention area can highlight issues affecting many products.</p>
+            <p>It may also provide click-potential information to help identify commercially important opportunities.</p>
+            <p>Start with account-wide problems and errors affecting your most important products.</p>
+            <p>For example, a pricing mismatch affecting 500 products deserves urgent attention.</p>
+            <p>A minor warning on one low-demand product may be less important.</p>
+            <h3 id="step-4-download-the-affected-product-list"><strong>Step 4: Download the Affected Product List</strong></h3>
+            <p>Where available, export the affected products to a spreadsheet.</p>
+            <p>Document each product ID, error type, affected country, current status and responsible team member.</p>
+            <p>This makes it easier to track corrections and prevent repeated work.</p>
+            <h2 id="12-google-merchant-center-errors-that-can-hide-your-shopify-products"><strong>12 Google Merchant Center Errors That Can Hide Your Shopify Products</strong></h2>
+            <img alt="Common Google Shopping errors illustration with flagged GTIN, price, stock, product photo, shipping and return policy cards around a product dashboard" class="blog-inner-img" src="../uploads/google-shopping-merchant-center-errors.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <h3 id="1-products-arent-published-to-the-google-and-youtube-sales-channel"><strong>1. Products Aren't Published to the Google &amp; YouTube Sales Channel</strong></h3>
+            <p>One of the simplest explanations is that the product isn't available to the channels required for Google synchronization.</p>
+            <p>A Shopify merchant may create a product and publish it on the website without confirming its availability to Google &amp; YouTube.</p>
+            <p>Alternatively, a bulk product update may unintentionally exclude certain items.</p>
+            <h4 id="how-to-identify-the-problem"><strong>How to Identify the Problem</strong></h4>
+            <p>Open Shopify Admin &gt; Products.</p>
+            <p>Select an affected product.</p>
+            <p>Review its publishing and sales channel availability.</p>
+            <p>Confirm that it is available to the Online Store and Google &amp; YouTube where required.</p>
+            <p>Also, verify that the product is active and contains the necessary description and media.</p>
+            <h4 id="how-to-fix-it"><strong>How to Fix It</strong></h4>
+            <p>Publish the product to the appropriate channels.</p>
+            <p>Add missing product information.</p>
+            <p>Save your changes and review the Google &amp; YouTube synchronization status.</p>
+            <p>According to <a href="https://help.shopify.com/en/manual/online-sales-channels/marketplaces/google/getting-setup/syncing-products" target="_blank" rel="noopener">Shopify's product synchronization guidance</a>, initial synchronization can take time, and product changes may require further processing.</p>
+            <p>Don't repeatedly disconnect and reconnect the entire channel without first checking the specific problem.</p>
+            <p><strong>Common mistake:</strong> Assuming a product must appear on Google merely because its Shopify product page is publicly accessible.</p>
+            <h3 id="2-merchant-center-account-or-website-verification-problems"><strong>2. Merchant Center Account or Website Verification Problems</strong></h3>
+            <p>A product catalog needs to be associated with an appropriately configured Merchant Center account.</p>
+            <p>If the wrong account is connected, the website domain isn't correctly associated or required setup details are incomplete, the product feed may not operate as expected.</p>
+            <p>For example, a business might previously have used an external agency's Merchant Center setup.</p>
+            <p>Later, the owner installs Shopify's Google &amp; YouTube channel but connects a different Google account.</p>
+            <p>This can create ownership or configuration conflicts.</p>
+            <h4 id="how-to-identify-the-problem-2"><strong>How to Identify the Problem</strong></h4>
+            <p>Review the Google account and Merchant Center account connected to Shopify.</p>
+            <p>Verify that the claimed website domain is correct.</p>
+            <p>Check the country and currency configuration.</p>
+            <p>Also, confirm that the business has a functioning checkout and valid payment provider.</p>
+            <h4 id="how-to-fix-it-2"><strong>How to Fix It</strong></h4>
+            <p>Complete the setup checklist shown in Shopify's Google &amp; YouTube channel.</p>
+            <p>Resolve domain ownership conflicts where necessary.</p>
+            <p>Confirm that the store's domain, Merchant Center details and actual selling configuration are consistent.</p>
+            <p>Use the correct Merchant Center account rather than creating unnecessary additional accounts.</p>
+            <p>Google and Shopify document these requirements in the <a href="https://help.shopify.com/en/manual/online-sales-channels/marketplaces/google/requirements" target="_blank" rel="noopener">Google &amp; YouTube channel requirements guide</a>.</p>
+            <p><strong>Important:</strong> Repeatedly creating new Merchant Center accounts to bypass an unresolved suspension or review problem can create further compliance issues.</p>
+            <h3 id="3-missing-or-incorrect-gtin-brand-or-mpn-information"><strong>3. Missing or Incorrect GTIN, Brand or MPN Information</strong></h3>
+            <p>Google uses product identifiers to understand and match items.</p>
+            <p>Three important identifiers are:</p>
+            <ul>
+              <li>GTIN: Global Trade Item Number, such as a UPC or EAN.</li>
+              <li>Brand: The product's actual manufacturer or brand.</li>
+              <li>MPN: Manufacturer Part Number assigned by the manufacturer.</li>
+            </ul>
+            <p>These identifiers help Google recognize products and compare relevant offers.</p>
+            <p>However, the requirements depend on the product category and the identifiers actually assigned to the item.</p>
+            <h4 id="example-wrong-product-identifier"><strong>Example: Wrong Product Identifier</strong></h4>
+            <p>Imagine a retailer selling a branded electronic accessory.</p>
+            <p>The manufacturer assigned a valid GTIN.</p>
+            <p>However, the Shopify product contains an unrelated number entered as its barcode.</p>
+            <p>Google may identify the identifier as invalid or inconsistent.</p>
+            <h4 id="how-to-fix-it-3"><strong>How to Fix It</strong></h4>
+            <p>Review the product's original manufacturer information.</p>
+            <p>Enter the correct GTIN in Shopify's barcode field where applicable.</p>
+            <p>Verify the actual brand and manufacturer part number.</p>
+            <p>If the item genuinely has no GTIN, follow Google's rules for products without assigned identifiers.</p>
+            <p>Google's <a href="https://support.google.com/merchants/answer/6324461" target="_blank" rel="noopener">GTIN documentation</a> explains when these identifiers should be supplied.</p>
+            <h4 id="what-if-you-sell-handmade-or-custom-products"><strong>What If You Sell Handmade or Custom Products?</strong></h4>
+            <p>Some handmade, private-label or custom products may not have a manufacturer-assigned GTIN.</p>
+            <p>In those cases, don't invent one.</p>
+            <p>Google supports the identifier_exists attribute for appropriate situations.</p>
+            <p>However, merchants must follow the category-specific requirements and provide any genuine identifiers that exist.</p>
+            <p><strong>Common mistake:</strong> Using a random numeric value or internal Shopify SKU as a GTIN.</p>
+            <h3 id="4-incorrect-google-product-categories-and-missing-attributes"><strong>4. Incorrect Google Product Categories and Missing Attributes</strong></h3>
+            <p>Google needs to understand what type of product you're selling.</p>
+            <p>Its product taxonomy helps classify products across relevant shopping experiences.</p>
+            <p>For example, a clothing retailer may sell dresses, jackets and footwear.</p>
+            <p>If the data categorizes a dress incorrectly or omits required category-specific information, product eligibility or visibility may be affected.</p>
+            <h4 id="important-attributes-for-fashion-products"><strong>Important Attributes for Fashion Products</strong></h4>
+            <p>Depending on the product and target market, relevant data can include:</p>
+            <ul>
+              <li>Gender.</li>
+              <li>Age group.</li>
+              <li>Color.</li>
+              <li>Size.</li>
+              <li>Material.</li>
+              <li>Pattern.</li>
+              <li>Product condition.</li>
+            </ul>
+            <p>Other categories, including books and media, can have their own identifier requirements.</p>
+            <h4 id="product-variants-need-correct-grouping"><strong>Product Variants Need Correct Grouping</strong></h4>
+            <p>Imagine a Shopify store selling one T-shirt in three sizes and two colors.</p>
+            <p>Google needs to understand which entries represent variants of the same product.</p>
+            <p>The item_group_id attribute helps connect related variants.</p>
+            <p>Each variation should also have appropriate individual product data.</p>
+            <p>For example:</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Attribute</th>
+                    <th scope="col">Red T-Shirt, Medium</th>
+                    <th scope="col">Blue T-Shirt, Large</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Product ID</td>
+                    <td>TSHIRT-RED-M</td>
+                    <td>TSHIRT-BLUE-L</td>
+                  </tr>
+                  <tr>
+                    <td>Item Group ID</td>
+                    <td>TSHIRT-001</td>
+                    <td>TSHIRT-001</td>
+                  </tr>
+                  <tr>
+                    <td>Color</td>
+                    <td>Red</td>
+                    <td>Blue</td>
+                  </tr>
+                  <tr>
+                    <td>Size</td>
+                    <td>M</td>
+                    <td>L</td>
+                  </tr>
+                  <tr>
+                    <td>Availability</td>
+                    <td>In stock</td>
+                    <td>Out of stock</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These are illustrative values, not real product data.</p>
+            <p>The important point is that related variants can share a group identifier while retaining their own specific attributes.</p>
+            <p>Google's <a href="https://support.google.com/merchants/answer/6324507" target="_blank" rel="noopener">item group ID documentation</a> explains the applicable requirements.</p>
+            <h4 id="how-to-fix-it-4"><strong>How to Fix It</strong></h4>
+            <p>Review the Google product category assigned to each important item.</p>
+            <p>Correct inaccurate classification.</p>
+            <p>Add the required category-specific attributes.</p>
+            <p>Verify that Shopify variants correspond to the product data submitted to Merchant Center.</p>
+            <p>Avoid assigning unrelated variants to the same group.</p>
+            <h3 id="5-product-prices-dont-match-between-shopify-and-merchant-center"><strong>5. Product Prices Don't Match Between Shopify and Merchant Center</strong></h3>
+            <p>Price mismatch is one of the most important Merchant Center problems.</p>
+            <p>Google expects shoppers to see the appropriate product price when they visit the landing page.</p>
+            <p>If Merchant Center reports one amount but the Shopify website displays another, the product may be disapproved.</p>
+            <h4 id="example-sale-price-mismatch"><strong>Example: Sale Price Mismatch</strong></h4>
+            <p>Imagine a product is listed in Merchant Center for ₹1,499.</p>
+            <p>However, a Shopify sale has ended, and the website now displays ₹1,799.</p>
+            <p>If the product data hasn't updated correctly, Google may detect inconsistent pricing.</p>
+            <p>Another problem occurs when a product displays one currency to shoppers but Merchant Center submits a different currency for the intended country.</p>
+            <h4 id="how-to-fix-it-5"><strong>How to Fix It</strong></h4>
+            <p>Compare the price in Merchant Center with the price on the product landing page.</p>
+            <p>Review the selected variant and target country.</p>
+            <p>Check whether sale prices and promotion dates are configured correctly.</p>
+            <p>Inspect the page's structured data to confirm the correct price and currency.</p>
+            <p>Use Google's <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a> to inspect relevant product markup.</p>
+            <p>Also, check whether a third-party pricing application or custom Shopify theme displays outdated information.</p>
+            <h4 id="avoid-automatically-overwriting-prices"><strong>Avoid Automatically Overwriting Prices</strong></h4>
+            <p>Merchant Center can use website information to help update certain product attributes automatically.</p>
+            <p>However, automatic updates aren't a replacement for maintaining an accurate primary product data source.</p>
+            <p>Correct the underlying pricing problem instead of relying permanently on automatic corrections.</p>
+            <p>Source: <a href="https://support.google.com/merchants/answer/12159029" target="_blank" rel="noopener">Google's price mismatch guidance</a>.</p>
+            <h3 id="6-inventory-availability-doesnt-match-your-shopify-product-page"><strong>6. Inventory Availability Doesn't Match Your Shopify Product Page</strong></h3>
+            <p>Availability mismatches can occur when Shopify and Merchant Center report different stock information.</p>
+            <p>For example, Shopify may show that a product is sold out.</p>
+            <p>But Merchant Center still reports it as available.</p>
+            <p>The opposite situation can also happen.</p>
+            <p>These inconsistencies may result from delayed synchronization, inventory applications or incorrect variant data.</p>
+            <h4 id="example-multiple-product-variants"><strong>Example: Multiple Product Variants</strong></h4>
+            <p>Consider a shoe available in sizes 7, 8 and 9.</p>
+            <p>Size 7 is sold out, but the other sizes remain available.</p>
+            <p>If Google receives an incorrect availability value for the size 7 variant, the listing may fail validation.</p>
+            <h4 id="how-to-fix-it-6"><strong>How to Fix It</strong></h4>
+            <p>Review the actual Shopify inventory quantity.</p>
+            <p>Confirm the stock state for each affected variant.</p>
+            <p>Check whether inventory is managed across multiple locations.</p>
+            <p>Verify that Merchant Center has the corresponding availability information.</p>
+            <p>If an external ERP or inventory application controls stock quantities, investigate its synchronization rules.</p>
+            <p>For stores managing inventory across several systems, see Basil Tech's guide to Shopify ERP integration and inventory synchronization.</p>
+            <h4 id="important-distinction"><strong>Important Distinction</strong></h4>
+            <p>Inventory synchronization should reflect the actual availability of the item.</p>
+            <p>Don't intentionally mark an out-of-stock product as available to improve visibility.</p>
+            <p>Google explains that repeated availability mismatches may lead to more serious account issues.</p>
+            <p>Source: <a href="https://support.google.com/merchants/answer/12470049" target="_blank" rel="noopener">Google's mismatched availability guidance</a>.</p>
+            <h3 id="7-your-product-images-dont-meet-google-shopping-requirements"><strong>7. Your Product Images Don't Meet Google Shopping Requirements</strong></h3>
+            <p>Product images are an important part of Google Shopping.</p>
+            <p>However, images that look attractive on a Shopify website aren't automatically suitable for every Google product listing.</p>
+            <p>For example, a merchant may use a promotional image containing discount labels, large text or decorative overlays.</p>
+            <p>That design might work for a social media advertisement.</p>
+            <p>But it can violate Google's main product-image requirements.</p>
+            <h4 id="common-product-image-problems"><strong>Common Product Image Problems</strong></h4>
+            <p>These include:</p>
+            <ul>
+              <li>Missing images.</li>
+              <li>Unavailable image URLs.</li>
+              <li>Unsupported image files.</li>
+              <li>Images that don't clearly show the product.</li>
+              <li>Promotional text overlays.</li>
+              <li>Watermarks.</li>
+              <li>Discount badges.</li>
+              <li>Inaccurate or misleading representations.</li>
+            </ul>
+            <h4 id="new-google-shopping-image-requirement-for-2027"><strong>New Google Shopping Image Requirement for 2027</strong></h4>
+            <p>Google has announced a new minimum image size requirement beginning January 31, 2027.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Image Requirement</th>
+                    <th scope="col">Google Guidance</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>New minimum beginning January 31, 2027</td>
+                    <td>500 × 500 pixels</td>
+                  </tr>
+                  <tr>
+                    <td>Recommended image dimensions</td>
+                    <td>1500 × 1500 pixels or larger</td>
+                  </tr>
+                  <tr>
+                    <td>Main image</td>
+                    <td>Clear representation of the product being sold</td>
+                  </tr>
+                  <tr>
+                    <td>Promotional overlays</td>
+                    <td>Not allowed on the main product image</td>
+                  </tr>
+                  <tr>
+                    <td>Additional images</td>
+                    <td>Can show relevant alternative views and details</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Source: <a href="https://support.google.com/merchants/answer/6324350" target="_blank" rel="noopener">Google Merchant Center image requirements</a>.</p>
+            <p>This is especially relevant for merchants planning their 2027 product catalog updates.</p>
+            <p>Before the new requirement takes effect, review older products that use small images.</p>
+            <h4 id="how-to-fix-product-image-errors"><strong>How to Fix Product Image Errors</strong></h4>
+            <p>Replace promotional or inaccurate main images with clean product photographs.</p>
+            <p>Use sufficient image resolution.</p>
+            <p>Check that the image URL loads successfully.</p>
+            <p>Verify that the image matches the correct product variant.</p>
+            <p>Also, use relevant additional images to provide shoppers with useful detail.</p>
+            <p><strong>Important:</strong> Don't add promotional badges to the primary Merchant Center product image simply to increase clicks.</p>
+            <h3 id="8-google-cannot-access-the-product-landing-page"><strong>8. Google Cannot Access the Product Landing Page</strong></h3>
+            <p>Google needs to access the product page associated with a listing.</p>
+            <p>If the URL is broken, inaccessible or redirects incorrectly, the product may not qualify.</p>
+            <p>For example, a merchant might submit a product URL that redirects to the homepage.</p>
+            <p>Another store might block Googlebot from accessing important pages.</p>
+            <p>Some stores also show content only after a visitor logs in.</p>
+            <p>These situations can interfere with product verification.</p>
+            <h4 id="common-landing-page-problems"><strong>Common Landing Page Problems</strong></h4>
+            <p>A product page may return a 404 error.</p>
+            <p>The URL may redirect to an unrelated product.</p>
+            <p>A firewall or security application may block Google crawlers.</p>
+            <p>The page may require authentication.</p>
+            <p>The product may not be available in the target country.</p>
+            <p>Or important pricing information may not be accessible in the page's initial content.</p>
+            <h4 id="how-to-fix-it-7"><strong>How to Fix It</strong></h4>
+            <p>Open the affected product URL directly.</p>
+            <p>Confirm that the page loads correctly without login requirements.</p>
+            <p>Check that it displays the advertised product.</p>
+            <p>Review robots.txt and relevant indexing settings.</p>
+            <p>Use Google Search Console's URL Inspection tool to investigate search accessibility.</p>
+            <p>Check the product's structured data and confirm that important price and availability information is accurate.</p>
+            <p>Google's <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="noopener">merchant listing structured data guide</a> explains the relevant technical requirements.</p>
+            <h4 id="important-shopify-consideration"><strong>Important Shopify Consideration</strong></h4>
+            <p>Custom themes and third-party applications sometimes alter product pages through JavaScript.</p>
+            <p>If important details appear only after client-side scripts run, Google may experience difficulties reading them consistently.</p>
+            <p>Where possible, provide important commerce information through accessible page markup.</p>
+            <h3 id="9-shipping-rates-and-delivery-information-are-missing-or-incorrect"><strong>9. Shipping Rates and Delivery Information Are Missing or Incorrect</strong></h3>
+            <p>Google Shopping requires reliable information about product delivery.</p>
+            <p>For example, a customer might find an item advertised with a particular shipping cost.</p>
+            <p>However, checkout could display a higher delivery charge.</p>
+            <p>This inconsistency can lead to problems.</p>
+            <h4 id="common-shipping-configuration-issues"><strong>Common Shipping Configuration Issues</strong></h4>
+            <ul>
+              <li>Missing shipping settings.</li>
+              <li>Incorrect destination coverage.</li>
+              <li>Different shipping costs in Merchant Center and Shopify.</li>
+              <li>Missing shipping weight information for weight-based services.</li>
+              <li>Incorrect shipping currency.</li>
+              <li>Unrealistic delivery estimates.</li>
+              <li>Additional fees not properly accounted for.</li>
+            </ul>
+            <h4 id="how-to-fix-it-8"><strong>How to Fix It</strong></h4>
+            <p>Open your Merchant Center shipping settings.</p>
+            <p>Compare them with Shopify Admin &gt; Settings &gt; Shipping and delivery.</p>
+            <p>Review the relevant countries, shipping profiles and delivery methods.</p>
+            <p>Verify product weight and other information used for calculated shipping.</p>
+            <p>Test realistic checkout scenarios for the destinations you advertise.</p>
+            <p>For stores selling internationally, review market-specific shipping rates and customs considerations.</p>
+            <h4 id="example-free-shipping-threshold"><strong>Example: Free Shipping Threshold</strong></h4>
+            <p>A Shopify store offers free shipping on orders over ₹2,000.</p>
+            <p>However, Merchant Center is configured to display free shipping for every order.</p>
+            <p>That information is inconsistent.</p>
+            <p>The merchant should configure the correct condition so shoppers receive accurate expectations.</p>
+            <p>Google's <a href="https://support.google.com/merchants/answer/15254380" target="_blank" rel="noopener">shipping and return configuration guide</a> explains the available settings and common problems.</p>
+            <h3 id="10-your-return-policy-contact-information-or-store-details-are-incomplete"><strong>10. Your Return Policy, Contact Information or Store Details Are Incomplete</strong></h3>
+            <p>Google evaluates more than individual product attributes.</p>
+            <p>An online store also needs to provide customers with reliable business and purchasing information.</p>
+            <p>For example, shoppers should be able to understand how returns work and how to contact the seller.</p>
+            <p>A store with missing policies, inconsistent business details or a nonfunctional checkout may encounter Merchant Center problems.</p>
+            <h4 id="important-website-information"><strong>Important Website Information</strong></h4>
+            <p>Review whether your store clearly communicates:</p>
+            <ul>
+              <li>Business identity and relevant contact information.</li>
+              <li>Return and refund conditions.</li>
+              <li>Shipping policies.</li>
+              <li>Terms of service.</li>
+              <li>Available payment methods.</li>
+              <li>Accurate product descriptions.</li>
+              <li>Relevant purchasing conditions.</li>
+            </ul>
+            <p>The exact requirements depend on Google's policies and the markets where you operate.</p>
+            <h4 id="how-to-fix-it-9"><strong>How to Fix It</strong></h4>
+            <p>Create clear policy pages that reflect your actual business operations.</p>
+            <p>Add accessible links in the website footer.</p>
+            <p>Ensure Merchant Center information matches your business details.</p>
+            <p>Explain your return window, conditions, fees and refund procedures.</p>
+            <p>Test your checkout to confirm that customers can purchase products successfully.</p>
+            <h4 id="why-this-matters"><strong>Why This Matters</strong></h4>
+            <p>Merchant Center can flag account-level issues involving misrepresentation or insufficient business information.</p>
+            <p>However, adding generic policy text isn't enough.</p>
+            <p>The policies must describe the way your business actually operates.</p>
+            <p>Source: <a href="https://support.google.com/merchants/answer/13693195" target="_blank" rel="noopener">Google's Merchant Center policy troubleshooting guide</a>.</p>
+            <h2 id="quick-troubleshooting-table-12-errors-and-their-solutions"><strong>Quick Troubleshooting Table: 12 Errors and Their Solutions</strong></h2>
+            <img alt="Shopify Google Shopping troubleshooting checklist illustration with a clipboard of checked items next to a laptop showing a product grid" class="blog-inner-img" src="../uploads/shopify-google-shopping-troubleshooting-checklist.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Use this table to identify the most appropriate starting point.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Error</th>
+                    <th scope="col">Where to Check</th>
+                    <th scope="col">Recommended Fix</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1. Product not synced</td>
+                    <td>Shopify Google &amp; YouTube</td>
+                    <td>Verify product publication and required data</td>
+                  </tr>
+                  <tr>
+                    <td>2. Account or website setup</td>
+                    <td>Shopify channel and Merchant Center</td>
+                    <td>Resolve domain, account and setup requirements</td>
+                  </tr>
+                  <tr>
+                    <td>3. Missing GTIN/brand/MPN</td>
+                    <td>Shopify product and Google data fields</td>
+                    <td>Add genuine identifiers</td>
+                  </tr>
+                  <tr>
+                    <td>4. Category or variant data</td>
+                    <td>Product data attributes</td>
+                    <td>Correct category and required attributes</td>
+                  </tr>
+                  <tr>
+                    <td>5. Price mismatch</td>
+                    <td>Merchant Center, Shopify and structured data</td>
+                    <td>Align price, currency and sale information</td>
+                  </tr>
+                  <tr>
+                    <td>6. Availability mismatch</td>
+                    <td>Shopify inventory and Merchant Center</td>
+                    <td>Correct stock and variant synchronization</td>
+                  </tr>
+                  <tr>
+                    <td>7. Image problem</td>
+                    <td>Product media and image URLs</td>
+                    <td>Use compliant, accessible product images</td>
+                  </tr>
+                  <tr>
+                    <td>8. Landing page issue</td>
+                    <td>Product URL and Search Console</td>
+                    <td>Fix access, redirects and page content</td>
+                  </tr>
+                  <tr>
+                    <td>9. Shipping error</td>
+                    <td>Merchant Center and Shopify Shipping</td>
+                    <td>Match delivery costs and conditions</td>
+                  </tr>
+                  <tr>
+                    <td>10. Missing policies</td>
+                    <td>Website and Merchant Center</td>
+                    <td>Publish accurate business and purchasing information</td>
+                  </tr>
+                  <tr>
+                    <td>11. Feed conflict</td>
+                    <td>Merchant Center data sources</td>
+                    <td>Resolve conflicting sources and overrides</td>
+                  </tr>
+                  <tr>
+                    <td>12. Policy suspension</td>
+                    <td>Merchant Center Needs attention</td>
+                    <td>Correct violations and follow review procedures</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h2 id="how-to-fix-merchant-center-errors-without-creating-new-problems"><strong>How to Fix Merchant Center Errors Without Creating New Problems</strong></h2>
+            <p>When products are missing from Google Shopping, merchants often try several changes simultaneously.</p>
+            <p>For example, they may remove products, reinstall the Google &amp; YouTube channel and rewrite all product titles.</p>
+            <p>This can make the original problem more difficult to identify.</p>
+            <p>A better approach follows a clear diagnostic sequence.</p>
+            <h3 id="step-1-identify-the-exact-product-status"><strong>Step 1: Identify the Exact Product Status</strong></h3>
+            <p>Determine whether the item is missing from Merchant Center, under review, limited or disapproved.</p>
+            <p>Don't assume every invisible product has the same problem.</p>
+            <h3 id="step-2-identify-the-authoritative-data-source"><strong>Step 2: Identify the Authoritative Data Source</strong></h3>
+            <p>Find out where the affected information originates.</p>
+            <p>For example:</p>
+            <ul>
+              <li>Product prices may originate in Shopify.</li>
+              <li>Inventory may originate in an ERP.</li>
+              <li>Product titles may have feed-specific overrides.</li>
+              <li>Shipping may depend on Merchant Center settings.</li>
+              <li>Business information may be managed through Merchant Center.</li>
+            </ul>
+            <p>Correcting the source helps prevent errors from returning.</p>
+            <h3 id="step-3-check-the-product-landing-page"><strong>Step 3: Check the Product Landing Page</strong></h3>
+            <p>Inspect the exact URL provided to Google.</p>
+            <p>Verify price, availability, currency, image and variant details.</p>
+            <h3 id="step-4-correct-the-underlying-error"><strong>Step 4: Correct the Underlying Error</strong></h3>
+            <p>Make the relevant change in the appropriate system.</p>
+            <p>Avoid unrelated modifications.</p>
+            <h3 id="step-5-recheck-the-final-merchant-center-data"><strong>Step 5: Recheck the Final Merchant Center Data</strong></h3>
+            <p>After synchronization, confirm that the product information now matches your intended values.</p>
+            <h3 id="step-6-allow-processing-or-request-review-where-appropriate"><strong>Step 6: Allow Processing or Request Review Where Appropriate</strong></h3>
+            <p>Some corrections are detected through automatic recrawling and reprocessing.</p>
+            <p>Other issues may require a review request.</p>
+            <p>Follow the instructions displayed for the specific issue.</p>
+            <h3 id="step-7-monitor-recurrence"><strong>Step 7: Monitor Recurrence</strong></h3>
+            <p>If the same error returns, investigate synchronization, caching or source-of-truth problems.</p>
+            <p>For example, repeated price mismatches may indicate an underlying integration issue rather than a one-time product editing mistake.</p>
+            <h2 id="what-if-shopify-products-are-approved-but-still-dont-appear-on-google-shopping"><strong>What If Shopify Products Are Approved but Still Don't Appear on Google Shopping?</strong></h2>
+            <p>This is an important question because approval and search visibility aren't identical.</p>
+            <p>A product can be eligible without appearing for every search.</p>
+            <p>For example, a merchant may search an exact product title and expect to see its listing immediately.</p>
+            <p>However, Google decides which eligible products to show based on the relevant experience and other factors.</p>
+            <h3 id="check-product-visibility-and-destination-eligibility"><strong>Check Product Visibility and Destination Eligibility</strong></h3>
+            <p>Open the product details in Merchant Center.</p>
+            <p>Review its visibility and approval status.</p>
+            <p>Check whether there are restrictions by country or marketing method.</p>
+            <p>An approved product may be eligible for some destinations but not others.</p>
+            <h3 id="review-product-titles-and-descriptions"><strong>Review Product Titles and Descriptions</strong></h3>
+            <p>A generic title such as "Premium Comfort Collection" may provide less useful product information than an accurate descriptive title.</p>
+            <p>For example:</p>
+            <p>"Women's Lightweight Cotton Running T-Shirt"</p>
+            <p>The second title gives Google and shoppers clearer product context.</p>
+            <p>However, only include actual product characteristics.</p>
+            <p>Avoid keyword stuffing and excessive promotional language.</p>
+            <h3 id="check-whether-the-product-matches-search-demand"><strong>Check Whether the Product Matches Search Demand</strong></h3>
+            <p>A product can be fully approved but have limited exposure because relevant shoppers aren't searching for it frequently.</p>
+            <p>Visibility also depends on competition and other factors.</p>
+            <p>Approval doesn't create guaranteed impressions or clicks.</p>
+            <h3 id="verify-paid-campaign-configuration-separately"><strong>Verify Paid Campaign Configuration Separately</strong></h3>
+            <p>If you're using Google Ads, review whether the intended products are included in the campaign.</p>
+            <p>Check campaign eligibility, product filters, budgets, bidding and associated diagnostics.</p>
+            <p>A product can be approved in Merchant Center but excluded from a particular paid campaign.</p>
+            <p>However, this doesn't necessarily prevent it from being eligible for free listings.</p>
+            <h3 id="wait-for-the-appropriate-review-and-processing-period"><strong>Wait for the Appropriate Review and Processing Period</strong></h3>
+            <p>Newly submitted or corrected products may require processing time.</p>
+            <p>Review the documented status before concluding that the product is missing because of a technical failure.</p>
+            <h2 id="practical-examples-of-google-merchant-center-troubleshooting"><strong>Practical Examples of Google Merchant Center Troubleshooting</strong></h2>
+            <p>The following scenarios are hypothetical examples that illustrate common ecommerce problems. They are not verified Basil Tech client results.</p>
+            <h3 id="example-1-a-fashion-brand-with-missing-product-variants"><strong>Example 1: A Fashion Brand With Missing Product Variants</strong></h3>
+            <p>A fashion retailer sells jeans in multiple sizes.</p>
+            <p>The product is correctly published in Shopify, but Google reports issues with several variants.</p>
+            <p>An audit reveals that some size values aren't properly represented in the submitted product data.</p>
+            <p>The team reviews the Shopify variants, verifies their required attributes and corrects the mapping.</p>
+            <p>The appropriate next step is to confirm that the affected items are successfully reprocessed.</p>
+            <p>This example shows why product-level accuracy matters when a store has many variations.</p>
+            <h3 id="example-2-a-beauty-store-with-promotional-product-images"><strong>Example 2: A Beauty Store With Promotional Product Images</strong></h3>
+            <p>A skincare brand submits product images containing promotional labels such as "30% OFF."</p>
+            <p>Google identifies an image issue.</p>
+            <p>The business replaces the primary Merchant Center images with clean product photography.</p>
+            <p>It continues using promotional graphics for appropriate advertising and website placements.</p>
+            <p>The goal is to separate Google Shopping product-image compliance from other creative marketing needs.</p>
+            <h3 id="example-3-an-electronics-retailer-with-inconsistent-inventory"><strong>Example 3: An Electronics Retailer With Inconsistent Inventory</strong></h3>
+            <p>An electronics business manages stock using Shopify and an external warehouse system.</p>
+            <p>Certain accessories appear in stock on Google, but the Shopify website shows them as unavailable.</p>
+            <p>The team investigates whether inventory updates are reaching Shopify correctly.</p>
+            <p>It then reviews how availability is transmitted to Merchant Center.</p>
+            <p>Instead of repeatedly editing individual listings, the business addresses the underlying synchronization process.</p>
+            <h3 id="example-4-an-international-shopify-store-with-incorrect-currency-data"><strong>Example 4: An International Shopify Store With Incorrect Currency Data</strong></h3>
+            <p>A merchant sells to customers in several countries.</p>
+            <p>Its Google listing shows one currency, but the landing page presents a different amount based on automatic location detection.</p>
+            <p>Google reports a price mismatch.</p>
+            <p>The business reviews market-specific product URLs, relevant pricing and localization settings.</p>
+            <p>It then verifies that shoppers and Google can access the correct price for the target market.</p>
+            <p>This example illustrates why international shopping visibility requires accurate regional configuration.</p>
+            <h2 id="does-google-merchant-center-affect-shopify-seo-and-ai-shopping"><strong>Does Google Merchant Center Affect Shopify SEO and AI Shopping?</strong></h2>
+            <p>Google Merchant Center, organic search and AI-powered shopping experiences are related, but they should not be treated as one identical system.</p>
+            <h3 id="google-merchant-center-and-organic-seo"><strong>Google Merchant Center and Organic SEO</strong></h3>
+            <p>Merchant Center helps Google access structured ecommerce product information.</p>
+            <p>Traditional organic SEO also depends on relevant content, crawlability, internal links and other search systems.</p>
+            <p>A Merchant Center disapproval doesn't automatically mean an ordinary product webpage has received an organic ranking penalty.</p>
+            <p>However, inaccurate product information can create problems across multiple shopping experiences.</p>
+            <p>For this reason, Shopify merchants should maintain consistent product data.</p>
+            <h3 id="product-structured-data"><strong>Product Structured Data</strong></h3>
+            <p>Google recommends using Product and Offer structured data to help describe relevant ecommerce information.</p>
+            <p>Product markup can support eligible merchant listing appearances and other search enhancements.</p>
+            <p>For example, important properties may include product name, price, currency, availability and genuine product identifiers.</p>
+            <p>However, structured data must match the information visible to customers.</p>
+            <p>Google also explains that merchant listing markup should focus on purchasable product pages rather than generic category listings.</p>
+            <p>See <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="noopener">Google's merchant listing structured data documentation</a>.</p>
+            <h3 id="does-fixing-merchant-center-improve-google-ai-shopping-visibility"><strong>Does Fixing Merchant Center Improve Google AI Shopping Visibility?</strong></h3>
+            <p>Google describes Merchant Center product data as an important input into its shopping and AI-powered commerce experiences.</p>
+            <p>Accurate product information can therefore support eligibility and product understanding.</p>
+            <p>However, fixing a disapproval doesn't guarantee that Google AI Mode, Gemini or another AI system will recommend a particular product.</p>
+            <p>Different experiences use different selection and presentation systems.</p>
+            <p>For a broader explanation of ecommerce search, read Basil Tech's <a href="https://basiltechsolutions.com/blog/shopify-google-ai-search">Shopify SEO for Google and AI Search guide</a>.</p>
+            <h2 id="how-to-measure-google-shopping-improvements"><strong>How to Measure Google Shopping Improvements</strong></h2>
+            <p>After resolving product errors, monitor whether the changes produce meaningful improvements.</p>
+            <p>Don't measure success only by counting the number of errors removed.</p>
+            <p>For example, a store might resolve 100 minor warnings while several important products remain disapproved.</p>
+            <p>A better reporting process considers both eligibility and business performance.</p>
+            <h3 id="recommended-google-shopping-kpis"><strong>Recommended Google Shopping KPIs</strong></h3>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">KPI</th>
+                    <th scope="col">Data Source</th>
+                    <th scope="col">Why It Matters</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Submitted Products</td>
+                    <td>Merchant Center</td>
+                    <td>Shows product catalog coverage</td>
+                  </tr>
+                  <tr>
+                    <td>Approved Products</td>
+                    <td>Merchant Center</td>
+                    <td>Measures listing eligibility</td>
+                  </tr>
+                  <tr>
+                    <td>Limited Products</td>
+                    <td>Merchant Center</td>
+                    <td>Highlights restricted eligibility</td>
+                  </tr>
+                  <tr>
+                    <td>Disapproved Products</td>
+                    <td>Merchant Center</td>
+                    <td>Identifies blocking problems</td>
+                  </tr>
+                  <tr>
+                    <td>Account-Level Warnings</td>
+                    <td>Merchant Center</td>
+                    <td>Tracks serious compliance issues</td>
+                  </tr>
+                  <tr>
+                    <td>Free Listing Impressions</td>
+                    <td>Merchant Center performance reporting</td>
+                    <td>Measures available unpaid exposure</td>
+                  </tr>
+                  <tr>
+                    <td>Free Listing Clicks</td>
+                    <td>Merchant Center performance reporting</td>
+                    <td>Measures recorded engagement</td>
+                  </tr>
+                  <tr>
+                    <td>Shopping Ad Performance</td>
+                    <td>Google Ads</td>
+                    <td>Tracks relevant paid campaign outcomes</td>
+                  </tr>
+                  <tr>
+                    <td>Product Landing Page Engagement</td>
+                    <td>GA4</td>
+                    <td>Helps evaluate customer behavior</td>
+                  </tr>
+                  <tr>
+                    <td>Ecommerce Orders and Revenue</td>
+                    <td>Shopify Analytics</td>
+                    <td>Measures actual commercial results</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These metrics should be interpreted according to each platform's reporting definitions.</p>
+            <h3 id="example-of-a-merchant-center-quality-report"><strong>Example of a Merchant Center Quality Report</strong></h3>
+            <p>A simple monthly report might include:</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Reporting Area</th>
+                    <th scope="col">Data to Record</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Product approval coverage</td>
+                    <td>Approved products ÷ relevant submitted products</td>
+                  </tr>
+                  <tr>
+                    <td>High-priority errors</td>
+                    <td>Exact issue name and number of affected products</td>
+                  </tr>
+                  <tr>
+                    <td>Most affected categories</td>
+                    <td>Fashion, beauty, electronics or other relevant groups</td>
+                  </tr>
+                  <tr>
+                    <td>Recently corrected products</td>
+                    <td>Product IDs and resolution dates</td>
+                  </tr>
+                  <tr>
+                    <td>Recurring errors</td>
+                    <td>Mismatch or synchronization patterns</td>
+                  </tr>
+                  <tr>
+                    <td>Business impact</td>
+                    <td>Recorded clicks, orders and revenue where attributable</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Use actual merchant data.</p>
+            <p>Avoid inventing traffic or revenue numbers to make the report appear more successful.</p>
+            <h3 id="why-approval-rate-alone-isnt-enough"><strong>Why Approval Rate Alone Isn't Enough</strong></h3>
+            <p>An approved product may receive few impressions.</p>
+            <p>Another product may attract many clicks but generate limited purchases.</p>
+            <p>Therefore, approval is an operational measure, not a complete ecommerce success metric.</p>
+            <p>Evaluate eligibility alongside search relevance, product demand, purchasing experience and profitability.</p>
+            <h2 id="a-30-day-google-shopping-optimization-plan-for-shopify-stores"><strong>A 30-Day Google Shopping Optimization Plan for Shopify Stores</strong></h2>
+            <p>A structured optimization process can help merchants identify and correct issues while establishing ongoing monitoring.</p>
+            <h3 id="week-1-complete-the-merchant-center-audit"><strong>Week 1: Complete the Merchant Center Audit</strong></h3>
+            <p>Review the Google &amp; YouTube connection.</p>
+            <p>Check product statuses, account warnings and high-impact errors.</p>
+            <p>Export relevant diagnostics.</p>
+            <p>Identify which products are commercially most important.</p>
+            <p>Prioritize account-level problems and product errors preventing listing eligibility.</p>
+            <h3 id="week-2-fix-product-data-and-synchronization"><strong>Week 2: Fix Product Data and Synchronization</strong></h3>
+            <p>Correct missing identifiers, categories, prices and availability.</p>
+            <p>Review product variations and media.</p>
+            <p>Check whether Shopify, apps or external inventory systems are sending conflicting information.</p>
+            <p>Validate affected landing pages and structured data.</p>
+            <h3 id="week-3-review-store-policies-and-regional-configuration"><strong>Week 3: Review Store Policies and Regional Configuration</strong></h3>
+            <p>Check shipping, returns, business contact information and payment functionality.</p>
+            <p>Test representative international markets where applicable.</p>
+            <p>Confirm that Merchant Center settings match real customer-facing conditions.</p>
+            <p>Address policy issues using Google's recommended process.</p>
+            <h3 id="week-4-validate-report-and-maintain"><strong>Week 4: Validate, Report and Maintain</strong></h3>
+            <p>Check product status after processing and review.</p>
+            <p>Confirm that important products are eligible for the intended destinations.</p>
+            <p>Build a simple reporting dashboard.</p>
+            <p>Document recurring problems and assign responsibility for maintaining product accuracy.</p>
+            <p>Continue checking for new warnings after major pricing, inventory, theme or app changes.</p>
+            <p>This 30-day framework is a suggested workflow, not a guaranteed recovery schedule.</p>
+            <p>Google's review time and account requirements vary by issue.</p>
+            <h2 id="frequently-asked-questions"><strong>Frequently Asked Questions</strong></h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>Why are my Shopify products not showing on Google Shopping?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Possible causes include unpublished products, Google &amp; YouTube synchronization errors, missing identifiers, incorrect pricing, unavailable landing pages or Merchant Center policy problems. Start by checking the product's exact Merchant Center status and the Needs attention report.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How do I connect Shopify products to Google Merchant Center?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Install and configure Shopify's Google &amp; YouTube sales channel. Connect the appropriate Google account and Merchant Center account. Then ensure eligible products are published to the necessary channels and contain required product information.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Why are my Google Merchant Center products disapproved?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Disapprovals can result from missing attributes, inconsistent product information, image problems, unsupported products or policy violations. The actual reason should appear in Merchant Center. Different issues require different corrective actions.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How long does Google Merchant Center product approval take?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Google states that initial reviews typically take three to five business days. However, some reviews may require additional time. Product processing and changes to previously approved items can follow different timelines.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Do Shopify products need GTINs for Google Shopping?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Many products benefit from valid GTINs, and some are required to provide them. However, not every product has a manufacturer-assigned GTIN. Merchants should follow Google's relevant category and identifier rules and must not invent identifiers.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Why does Merchant Center show a price mismatch?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>A price mismatch occurs when the submitted product price differs from the price Google detects on the product landing page or other relevant information. Common causes include outdated sale prices, currency inconsistencies, delayed feed updates and incorrect structured data.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Why is my Shopify product approved but not visible on Google?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Approved status doesn't guarantee an appearance for every search. Review product visibility, country eligibility, destinations and applicable campaign settings. Also, consider product relevance and search demand.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can missing product images cause disapproval?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Yes. Missing, inaccessible or noncompliant product images can prevent listing eligibility. Google also announced a new minimum image size requirement of 500 × 500 pixels beginning January 31, 2027.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/track-shopify-google-ai-overviews-ai-mode">
+                <span class="post-title">How to Track Shopify Visibility in Google AI Overviews and AI Mode</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/track-shopify-google-ai-overviews-ai-mode.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-store-invisible-to-ai-shopping-agents">
+                <span class="post-title">Is Your Shopify Store Built for Humans but Invisible to AI Shopping Agents?</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/shopify-store-invisible-to-ai-shopping-agents.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <?php include __DIR__ . '/../partials/contact-form.php'; ?>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <?php include __DIR__ . '/../partials/footer.php'; ?>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <?php include __DIR__ . '/../partials/contact-launcher.php'; ?>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <?php include __DIR__ . '/../partials/popup.php'; ?>
+</body>
+
+</html>

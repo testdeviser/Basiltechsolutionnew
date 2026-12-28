@@ -1,0 +1,749 @@
+<?php $current = ['nav:/blog/']; require __DIR__ . '/../partials/_init.php'; ?>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNJPP9F7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Shopify EDI Integration: B2B Purchase Order Guide</title>
+  <meta
+    content="Learn how Shopify EDI integration automates purchase orders, acknowledgments, shipping notices and invoices, with a practical implementation checklist."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/shopify-edi-integration-guide" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="Shopify EDI Integration: How Wholesale Businesses Can Automate Purchase Orders in 2027" property="og:title" />
+  <meta
+    content="Learn how Shopify EDI integration automates purchase orders, acknowledgments, shipping notices and invoices, with a practical implementation checklist."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/shopify-edi-integration-guide" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/shopify-edi-integration-guide.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=14.0" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=32"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Shopify EDI Integration: How Wholesale Businesses Can Automate Purchase Orders in 2027", "description": "Learn how Shopify EDI integration automates purchase orders, acknowledgments, shipping notices and invoices, with a practical implementation checklist.", "image": "https://basiltechsolutions.com/uploads/shopify-edi-integration-guide.jpg", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://basiltechsolutions.com/blog/shopify-edi-integration-guide", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Shopify EDI Integration: How Wholesale Businesses Can Automate Purchase Orders in 2027", "item": "https://basiltechsolutions.com/blog/shopify-edi-integration-guide"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Shopify EDI integration?", "acceptedAnswer": {"@type": "Answer", "text": "It connects structured wholesale business documents from trading partners to Shopify and associated systems. A typical use is converting retailer purchase orders into controlled Shopify draft orders and coordinating acknowledgments, shipment notices and invoices."}}, {"@type": "Question", "name": "Does Shopify support EDI purchase orders?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify announced prebuilt integrations involving SPS Commerce and Crstl in Winter '26 that can bring EDI purchase orders into Shopify as draft orders. The actual supported messages, onboarding steps and requirements depend on the provider and retailer."}}, {"@type": "Question", "name": "Is EDI the same as Shopify B2B?", "acceptedAnswer": {"@type": "Answer", "text": "No. Shopify B2B supports business accounts, catalogs and ordering. EDI exchanges standardized documents with trading partners' procurement systems. A business may use one, both or neither depending on its wholesale model."}}, {"@type": "Question", "name": "What does an EDI 850 mean?", "acceptedAnswer": {"@type": "Answer", "text": "An EDI 850 is a purchase order sent by a buyer to a supplier. It typically contains item identifiers, quantities, requested dates and other commercial information. Its details must be mapped to the supplier's systems."}}, {"@type": "Question", "name": "What is the difference between EDI 855 and 997?", "acceptedAnswer": {"@type": "Answer", "text": "An 855 communicates the supplier's response to the purchase order, such as confirmation or changes. A 997 is a functional acknowledgment that generally indicates whether an EDI document was received and passed certain format checks; it is not commercial acceptance of the order."}}, {"@type": "Question", "name": "Can Shopify automatically send advance ship notices?", "acceptedAnswer": {"@type": "Answer", "text": "An integration can be designed to generate required 856 documents from validated fulfillment and packaging data, but Shopify tracking information alone does not guarantee a compliant ASN for every trading partner. Confirm connector support and required fields."}}, {"@type": "Question", "name": "Do I need Shopify Plus for EDI integration?", "acceptedAnswer": {"@type": "Answer", "text": "Not every EDI workflow requires Plus. Shopify B2B core features are available on several plans, but advanced company-level catalog assignment, certain payment features and integration-specific requirements may justify Plus. Verify your exact architecture."}}, {"@type": "Question", "name": "How can I prevent duplicate wholesale orders?", "acceptedAnswer": {"@type": "Answer", "text": "Use a stable mapping of trading partner, external PO number and Shopify record; process repeated messages idempotently; and distinguish PO changes from new orders. Maintain recovery logs and reconciliation."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <?php include __DIR__ . '/../partials/header.php'; ?>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">B2B Ecommerce</span></nav>
+          <span class="ar-hero__cat">B2B Ecommerce</span>
+          <h1 class="ar-hero__title" id="ar-title">Shopify EDI Integration: How Wholesale Businesses Can Automate Purchase Orders in 2027</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time datetime="2026-12-16">16 Dec 2026</time><span aria-hidden="true">·</span><span data-read-time>12 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#what-is-shopify-edi-integration">What Is Shopify EDI Integration?</a></li>
+                <li><a data-toc-link="" href="#why-wholesale-companies-use-edi">Why Wholesale Companies Use EDI</a></li>
+                <li><a data-toc-link="" href="#edi-vs-a-shopify-b2b-store-vs-erp-integration">EDI vs. a Shopify B2B Store vs. ERP Integration</a></li>
+                <li><a data-toc-link="" href="#the-edi-documents-every-shopify-wholesaler-should-know">The EDI Documents Every Shopify Wholesaler Should Know</a></li>
+                <li><a data-toc-link="" href="#how-an-edi-purchase-order-moves-into-shopify">How an EDI Purchase Order Moves Into Shopify</a></li>
+                <li><a data-toc-link="" href="#10-steps-to-implement-shopify-edi-integration-correctly">10 Steps to Implement Shopify EDI Integration Correctly</a></li>
+                <li><a data-toc-link="" href="#edi-to-shopify-mapping-example">EDI-to-Shopify Mapping Example</a></li>
+                <li><a data-toc-link="" href="#common-shopify-edi-integration-problems-and-fixes">Common Shopify EDI Integration Problems and Fixes</a></li>
+                <li><a data-toc-link="" href="#shopify-edi-integration-options-compared">Shopify EDI Integration Options Compared</a></li>
+                <li><a data-toc-link="" href="#security-privacy-and-operational-control">Security, Privacy and Operational Control</a></li>
+                <li><a data-toc-link="" href="#how-to-measure-whether-edi-automation-is-working">How to Measure Whether EDI Automation Is Working</a></li>
+                <li><a data-toc-link="" href="#a-30-day-edi-implementation-planning-roadmap">A 30-Day EDI Implementation Planning Roadmap</a></li>
+                <li><a data-toc-link="" href="#shopify-edi-launch-checklist">Shopify EDI Launch Checklist</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+              <ol data-toc-mobile></ol>
+            </details>
+            <img alt="Shopify EDI integration illustration with an EDI 850 purchase order moving from a retail store into Shopify draft orders, with shipment and invoice documents" class="blog-inner-img" src="../uploads/shopify-edi-integration-guide.webp" width="1983" height="793" />
+            <p>Your wholesale business may receive orders from retailers through email, spreadsheets, a B2B portal and formal electronic data interchange (EDI) systems. A sales assistant enters each purchase order, another employee checks pricing and the warehouse receives a separate instruction. When demand grows, this fragmented process can lead to missing line items, duplicated orders, delayed acknowledgments and costly fulfillment mistakes.</p>
+            <p>A Shopify EDI integration connects electronic purchase orders and other trading-partner documents with the systems used to manage wholesale sales. It can help businesses bring eligible EDI orders into Shopify, coordinate order approvals and pass shipping or invoicing information to the right partner.</p>
+            <p>This topic is especially relevant after Shopify's Winter '26 B2B updates. Shopify announced prebuilt integrations involving SPS Commerce and Crstl that can bring electronic purchase orders into Shopify as draft orders. The announcement also described additional B2B and ERP connections. However, this does not mean every EDI document exchange is automatically handled by Shopify itself or that all Shopify plans provide identical advanced B2B functionality.</p>
+            <p>This guide explains what EDI means, how purchase-order automation works, the documents suppliers need to understand, how to connect Shopify with EDI providers and ERPs, and the practical controls that prevent duplicate orders and shipment errors.</p>
+            <h2 id="what-is-shopify-edi-integration"><strong>What Is Shopify EDI Integration?</strong></h2>
+            <p>EDI, or electronic data interchange, is the structured exchange of business documents between trading partners. Instead of sending a PDF purchase order that someone must interpret and type into a system, a retailer can send a standardized electronic purchase order to a supplier's EDI network or application.</p>
+            <p>A Shopify EDI integration translates those documents into appropriate Shopify records and then coordinates responses and downstream operations. The process may involve a retailer, an EDI provider, Shopify, an ERP and a warehouse management or fulfillment system.</p>
+            <p>For example, a national retail chain sends a purchase order for 500 units of a product. The supplier's EDI service receives it, validates the items and maps them to Shopify product identifiers. The order can arrive in Shopify as a draft for the sales team to review. After approval, relevant order processing and fulfillment workflows can continue.</p>
+            <p>The exact architecture depends on your trading partner's requirements and the capabilities of the connector. Native Shopify B2B ordering and EDI are related, but they are not the same thing.</p>
+            <h2 id="why-wholesale-companies-use-edi"><strong>Why Wholesale Companies Use EDI</strong></h2>
+            <p>Many large retailers have established procurement standards and expect suppliers to exchange documents in specific formats. An EDI connection can reduce repetitive manual entry and improve consistency between the retailer's requested order and the supplier's fulfillment process.</p>
+            <p>Potential operational benefits include faster order receipt, more consistent document records, earlier detection of quantity discrepancies and better coordination of shipping notices. These are possible benefits, not guaranteed percentage savings.</p>
+            <p>EDI may be unnecessary for a small wholesaler that receives a few simple orders through its self-service portal. It becomes more relevant when important trading partners require structured procurement messages or when manual documents create material operational costs.</p>
+            <h2 id="edi-vs-a-shopify-b2b-store-vs-erp-integration"><strong>EDI vs. a Shopify B2B Store vs. ERP Integration</strong></h2>
+            <img alt="EDI vs. Shopify B2B store vs. ERP integration illustration with a B2B storefront, two exchanging documents and an ERP server" class="blog-inner-img" src="../uploads/edi-vs-shopify-b2b-vs-erp-integration.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Capability</th>
+                    <th scope="col">Main role</th>
+                    <th scope="col">Typical user or system</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Shopify B2B storefront</td>
+                    <td>Lets authorized business buyers browse catalogs and place orders</td>
+                    <td>Wholesale buyers and merchant teams</td>
+                  </tr>
+                  <tr>
+                    <td>EDI integration</td>
+                    <td>Exchanges standardized procurement documents with trading partners</td>
+                    <td>Retailer procurement system and supplier EDI provider</td>
+                  </tr>
+                  <tr>
+                    <td>ERP integration</td>
+                    <td>Synchronizes operational records such as inventory, orders and finance</td>
+                    <td>Merchant ERP and operations team</td>
+                  </tr>
+                  <tr>
+                    <td>Warehouse or 3PL integration</td>
+                    <td>Coordinates picking, shipment and tracking</td>
+                    <td>Warehouse, logistics provider and fulfillment team</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Some wholesale businesses use all four. Others need only Shopify B2B and a straightforward inventory connection. Identify the actual trading-partner requirement before purchasing an EDI tool.</p>
+            <h2 id="the-edi-documents-every-shopify-wholesaler-should-know"><strong>The EDI Documents Every Shopify Wholesaler Should Know</strong></h2>
+            <img alt="EDI documents illustration with cards for 850 purchase order, 855 acknowledgment, 856 ship notice, 810 invoice, 846 inventory and 860 PO change" class="blog-inner-img" src="../uploads/edi-documents-850-855-856-810.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>EDI standards vary by region and partner. The examples below use common X12 transaction sets frequently found in North American retail. International partners may use EDIFACT or other formats.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">EDI transaction</th>
+                    <th scope="col">Common name</th>
+                    <th scope="col">Purpose</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>850</td>
+                    <td>Purchase Order</td>
+                    <td>Retailer requests products from supplier</td>
+                  </tr>
+                  <tr>
+                    <td>855</td>
+                    <td>Purchase Order Acknowledgment</td>
+                    <td>Supplier confirms, rejects or changes the order</td>
+                  </tr>
+                  <tr>
+                    <td>856</td>
+                    <td>Advance Ship Notice (ASN)</td>
+                    <td>Supplier communicates shipment and package details</td>
+                  </tr>
+                  <tr>
+                    <td>810</td>
+                    <td>Invoice</td>
+                    <td>Supplier requests payment for delivered or shipped goods</td>
+                  </tr>
+                  <tr>
+                    <td>846</td>
+                    <td>Inventory Inquiry / Advice</td>
+                    <td>Shares available inventory information</td>
+                  </tr>
+                  <tr>
+                    <td>860</td>
+                    <td>Purchase Order Change</td>
+                    <td>Buyer changes an earlier purchase order</td>
+                  </tr>
+                  <tr>
+                    <td>997</td>
+                    <td>Functional Acknowledgment</td>
+                    <td>Confirms EDI document receipt/format processing, not commercial acceptance</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These meanings are documented in <a href="https://www.spscommerce.com/community/articles/edi-documents-transactions" target="_blank" rel="noopener">SPS Commerce's EDI transaction guide</a>. An 850 and an 855 are not interchangeable; the former is the buyer's request, while the latter communicates the supplier's response. Likewise, a 997 acknowledgment does not establish that products will be supplied.</p>
+            <h3 id="why-the-856-advance-ship-notice-matters"><strong>Why the 856 Advance Ship Notice Matters</strong></h3>
+            <p>An 856 can include shipment, carton, carrier and item-level information that a retailer uses for receiving. Some partners have strict formatting and timing rules. An inaccurate or late ASN may create receiving exceptions or chargebacks under the trading agreement.</p>
+            <p>Do not assume that adding a tracking number to Shopify automatically creates a compliant 856 for every retailer. The connector must build the actual document required by that trading partner, including packaging hierarchy and the relevant identifiers.</p>
+            <h2 id="how-an-edi-purchase-order-moves-into-shopify"><strong>How an EDI Purchase Order Moves Into Shopify</strong></h2>
+            <img alt="EDI purchase order workflow illustration from retailer to validation, Shopify draft order, approval and fulfillment" class="blog-inner-img" src="../uploads/edi-purchase-order-to-shopify-workflow.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>A reliable workflow looks like this:</p>
+            <p>Retailer procurement system → EDI provider → Validation and mapping → Shopify draft order → Merchant approval → ERP/WMS fulfillment → Required EDI acknowledgment, ASN and invoice.</p>
+            <p>Each transition needs a clearly defined owner. For example, the EDI provider might handle standard translation and trading-partner communications, while the ERP is responsible for confirming available inventory.</p>
+            <h3 id="step-1-receive-the-purchase-order"><strong>Step 1: Receive the Purchase Order</strong></h3>
+            <p>The trading partner transmits an EDI 850. The provider authenticates or identifies the sender and validates the document against an agreed specification. The integration should preserve the external purchase order number and partner identifier.</p>
+            <h3 id="step-2-match-product-identifiers-and-pricing"><strong>Step 2: Match Product Identifiers and Pricing</strong></h3>
+            <p>Retailer item identifiers may differ from Shopify SKUs. A mapping table may relate the partner's vendor item number or GTIN to a Shopify variant and the ERP's item code. The integration also checks quantity units, pack size, currency, agreed price and ship-to location.</p>
+            <h3 id="step-3-create-a-controlled-shopify-draft-order"><strong>Step 3: Create a Controlled Shopify Draft Order</strong></h3>
+            <p>Where the selected connector supports the workflow, validated order details can arrive in Shopify as a draft order. This creates an opportunity to review pricing, address accuracy, stock and special conditions before committing the transaction.</p>
+            <p>Shopify's <a href="https://www.shopify.com/enterprise/blog/shopify-winter-26-edition-b2b-roundup" target="_blank" rel="noopener">Winter '26 B2B announcement</a> specifically names SPS Commerce and Crstl integrations that bring EDI purchase orders into the admin as draft orders. Confirm the connector's actual transaction coverage and your store's eligibility before implementation.</p>
+            <h3 id="step-4-approve-reject-or-amend-as-appropriate"><strong>Step 4: Approve, Reject or Amend as Appropriate</strong></h3>
+            <p>The supplier's workflow may require human approval, automatic validation or escalation for discrepancies. Where the retailer expects an EDI 855, the system must generate an acknowledgment using the correct quantities, dates and status codes. A Shopify draft order alone is not proof that the retailer has received a compliant acknowledgment.</p>
+            <h3 id="step-5-fulfill-the-order-and-send-required-documents"><strong>Step 5: Fulfill the Order and Send Required Documents</strong></h3>
+            <p>After approval, inventory allocation and warehouse picking can begin. When goods ship, the integration may need to send an EDI 856 ASN. Financial processes may generate an EDI 810 invoice. The exact messages and sequence depend on the retailer agreement, not merely Shopify's default order status.</p>
+            <h2 id="10-steps-to-implement-shopify-edi-integration-correctly"><strong>10 Steps to Implement Shopify EDI Integration Correctly</strong></h2>
+            <h3 id="1-collect-each-trading-partners-edi-requirements"><strong>1. Collect Each Trading Partner's EDI Requirements</strong></h3>
+            <p>Before choosing software, request the retailer's implementation guide. Identify required document types, transmission methods, field rules, test procedures, packaging requirements, deadlines and any certification process. One retail partner may require 850, 855 and 856; another might also need 810 and 846.</p>
+            <h3 id="2-select-the-right-shopify-and-b2b-architecture"><strong>2. Select the Right Shopify and B2B Architecture</strong></h3>
+            <p>Decide whether the business will use a blended B2B/D2C store, a dedicated wholesale store or a combination of sales channels. Shopify B2B is available on Basic, Grow, Advanced and Plus, but feature availability differs by plan. Company-specific catalog assignment and certain advanced payment capabilities require Plus.</p>
+            <p>Review <a href="https://help.shopify.com/en/manual/b2b/getting-started/plan-features" target="_blank" rel="noopener">Shopify's B2B plan comparison</a> before promising a particular customer-specific pricing configuration. EDI provider functionality must be evaluated separately from the Shopify B2B plan table.</p>
+            <h3 id="3-audit-product-and-customer-data"><strong>3. Audit Product and Customer Data</strong></h3>
+            <p>Inspect SKUs, GTINs, carton quantities, units of measure, price lists, company locations and shipping addresses. A retailer may order by case while Shopify inventory is tracked by individual unit. Without a documented conversion rule, a request for 20 cases could become an incorrect order for 20 units.</p>
+            <h3 id="4-define-a-source-of-truth-for-every-important-field"><strong>4. Define a Source of Truth for Every Important Field</strong></h3>
+            <p>Decide whether Shopify, the ERP or another system controls available inventory, agreed wholesale prices and customer credit terms. Don't allow several systems to overwrite the same field without an explicit conflict rule. Document who can correct exceptions and how changes propagate.</p>
+            <h3 id="5-choose-an-integration-provider-or-custom-approach"><strong>5. Choose an Integration Provider or Custom Approach</strong></h3>
+            <p>Evaluate the named SPS Commerce and Crstl options and other services that support your trading partners. Ask about supported documents, onboarding, mapping flexibility, message monitoring, error handling, partner testing and ongoing costs. A custom integration may be appropriate for unusual workflows, but it also creates a maintenance obligation.</p>
+            <h3 id="6-design-po-to-order-mapping-and-deduplication"><strong>6. Design PO-to-Order Mapping and Deduplication</strong></h3>
+            <p>Maintain a unique link between the retailer purchase order number, trading partner identifier and Shopify draft/order IDs. Repeated EDI transmissions and retries should not create duplicate orders. If a purchase order is amended through an 860, the integration must distinguish an update from a new order.</p>
+            <h3 id="7-establish-order-approval-and-exception-handling"><strong>7. Establish Order Approval and Exception Handling</strong></h3>
+            <p>Define rules for missing products, insufficient stock, mismatched prices, unsupported destinations and credit limits. Orders with unresolved exceptions should be held for review rather than silently imported with inaccurate quantities. Track the user or system that approves each order.</p>
+            <h3 id="8-map-acknowledgments-shipment-data-and-invoices"><strong>8. Map Acknowledgments, Shipment Data and Invoices</strong></h3>
+            <p>Do not stop at importing the 850. Determine which events trigger the 855, 856 and 810. Confirm that the warehouse or 3PL can supply the carton and tracking data the trading partner requires. Test partial shipments and substituted or backordered items explicitly.</p>
+            <h3 id="9-test-with-realistic-partner-scenarios"><strong>9. Test With Realistic Partner Scenarios</strong></h3>
+            <p>Use the trading partner's test environment and approved sample documents. Validate normal purchase orders, duplicate transmissions, changed POs, unit conversions, rejected items, partial fulfillments and corrections. Compare Shopify, the EDI system and ERP records after each case.</p>
+            <h3 id="10-monitor-errors-reconcile-records-and-maintain-mappings"><strong>10. Monitor Errors, Reconcile Records and Maintain Mappings</strong></h3>
+            <p>EDI is an ongoing operational connection. Partners may change specifications, retailer identifiers or warehouse requirements. Maintain alerts, processing logs, reconciliation jobs and support ownership. A connection that succeeds once during setup still needs ongoing supervision.</p>
+            <h2 id="edi-to-shopify-mapping-example"><strong>EDI-to-Shopify Mapping Example</strong></h2>
+            <p>Consider a hypothetical wholesaler supplying packaged candles. A retailer orders ten cartons, each containing twelve units, under purchase order PO-20841. The company's Shopify inventory tracks individual candles while the retailer orders cartons.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Trading-partner value</th>
+                    <th scope="col">Shopify / ERP mapping</th>
+                    <th scope="col">Required control</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Retailer PO PO-20841</td>
+                    <td>External order reference</td>
+                    <td>Prevent duplicate creation</td>
+                  </tr>
+                  <tr>
+                    <td>Retailer item code CND-12PK</td>
+                    <td>Shopify variant and ERP item code</td>
+                    <td>Confirm correct product</td>
+                  </tr>
+                  <tr>
+                    <td>Quantity 10 cartons</td>
+                    <td>120 individual units if agreement specifies 12/carton</td>
+                    <td>Validate unit conversion</td>
+                  </tr>
+                  <tr>
+                    <td>Agreed case price</td>
+                    <td>Correct wholesale catalog or ERP price</td>
+                    <td>Flag mismatch before approval</td>
+                  </tr>
+                  <tr>
+                    <td>Ship-to distribution center</td>
+                    <td>Approved company location / delivery address</td>
+                    <td>Verify location and tax handling</td>
+                  </tr>
+                  <tr>
+                    <td>Requested delivery date</td>
+                    <td>Fulfillment requirement</td>
+                    <td>Check feasibility</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These values are illustrative. In actual EDI projects, the trading partner's implementation guide determines the required identifiers and exact interpretation of the quantity and price fields.</p>
+            <h2 id="common-shopify-edi-integration-problems-and-fixes"><strong>Common Shopify EDI Integration Problems and Fixes</strong></h2>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Problem</th>
+                    <th scope="col">Likely cause</th>
+                    <th scope="col">Better control</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Duplicate Shopify orders</td>
+                    <td>Retry treated as new PO</td>
+                    <td>Unique external PO mapping and idempotent processing</td>
+                  </tr>
+                  <tr>
+                    <td>Incorrect quantities</td>
+                    <td>Case/unit conversion missing</td>
+                    <td>Explicit units-of-measure rules</td>
+                  </tr>
+                  <tr>
+                    <td>Incorrect customer price</td>
+                    <td>Partner price differs from Shopify catalog</td>
+                    <td>Price validation and approval rules</td>
+                  </tr>
+                  <tr>
+                    <td>Missing products</td>
+                    <td>Retailer code cannot match SKU</td>
+                    <td>Maintained item cross-reference table</td>
+                  </tr>
+                  <tr>
+                    <td>Order created without acknowledgment</td>
+                    <td>850 import not connected to 855 workflow</td>
+                    <td>EDI document lifecycle testing</td>
+                  </tr>
+                  <tr>
+                    <td>Wrong shipment notice</td>
+                    <td>ASN lacks carton or item details</td>
+                    <td>Use verified WMS/3PL shipment data</td>
+                  </tr>
+                  <tr>
+                    <td>Invoice mismatch</td>
+                    <td>Finance values differ from approved order</td>
+                    <td>Reconciliation with PO and shipment</td>
+                  </tr>
+                  <tr>
+                    <td>Status not updated</td>
+                    <td>Connector or API failure</td>
+                    <td>Retries, logs and scheduled reconciliation</td>
+                  </tr>
+                  <tr>
+                    <td>Account restriction</td>
+                    <td>Unsupported Shopify plan feature</td>
+                    <td>Check plan and connector compatibility</td>
+                  </tr>
+                  <tr>
+                    <td>Retailer compliance issue</td>
+                    <td>Message mapping changed</td>
+                    <td>Trading partner version control and testing</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h2 id="shopify-edi-integration-options-compared"><strong>Shopify EDI Integration Options Compared</strong></h2>
+            <h3 id="prebuilt-edi-connector"><strong>Prebuilt EDI Connector</strong></h3>
+            <p>A specialized provider can manage document translation, trading partner onboarding and standard message delivery. This may be a good fit when the provider already supports the retailer. Confirm its Shopify integration behavior, fees and responsibility for exceptions.</p>
+            <h3 id="integration-platform-or-middleware"><strong>Integration Platform or Middleware</strong></h3>
+            <p>An integration platform can coordinate Shopify, EDI, ERP and WMS information. This may be useful when several systems require data transformations. However, the business still needs a clear architecture, error handling and ongoing administration.</p>
+            <h3 id="custom-development"><strong>Custom Development</strong></h3>
+            <p>Custom integration offers flexibility for unusual pricing, packaging or approval processes. It also requires engineering resources, version maintenance, security and support. Use it when existing providers genuinely cannot meet the required workflow, not just because custom code appears more impressive.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Evaluation factor</th>
+                    <th scope="col">Prebuilt connector</th>
+                    <th scope="col">Middleware</th>
+                    <th scope="col">Custom build</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Standard trading partner messages</td>
+                    <td>Provider-dependent, often strong</td>
+                    <td>Depends on adapters</td>
+                    <td>Must be engineered or outsourced</td>
+                  </tr>
+                  <tr>
+                    <td>Custom approval logic</td>
+                    <td>Varies</td>
+                    <td>Often configurable</td>
+                    <td>Flexible</td>
+                  </tr>
+                  <tr>
+                    <td>ERP and WMS coordination</td>
+                    <td>Depends on connector</td>
+                    <td>Can connect several systems</td>
+                    <td>Requires design and development</td>
+                  </tr>
+                  <tr>
+                    <td>Monitoring and support</td>
+                    <td>Vendor service</td>
+                    <td>Shared responsibilities</td>
+                    <td>Merchant/developer responsibility</td>
+                  </tr>
+                  <tr>
+                    <td>Ongoing operating costs</td>
+                    <td>Subscription and transaction fees may apply</td>
+                    <td>Platform and usage fees</td>
+                    <td>Hosting and maintenance</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h2 id="security-privacy-and-operational-control"><strong>Security, Privacy and Operational Control</strong></h2>
+            <p>EDI integration often includes commercial pricing, purchase orders and business contact information. Applications should use appropriate authorization and restrict access to the minimum data needed. Credential management, audit logs and protected customer information should follow applicable Shopify and partner requirements.</p>
+            <p>Map which organization owns each connection. Retailers may require specific transport protocols, acknowledgments and message retention periods. Document these controls before go-live and avoid storing raw EDI documents in insecure shared folders.</p>
+            <p>Also define what happens during outages. If the provider receives an 850 while Shopify or the ERP is unavailable, the order should remain recoverable. The recovery process must not produce duplicated drafts or contradictory acknowledgments when service resumes.</p>
+            <h2 id="how-to-measure-whether-edi-automation-is-working"><strong>How to Measure Whether EDI Automation Is Working</strong></h2>
+            <p>A successful EDI project is not measured only by the number of documents transferred. It should improve the reliability of wholesale operations.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">KPI</th>
+                    <th scope="col">What to monitor</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Valid PO import rate</td>
+                    <td>Eligible documents translated and created correctly</td>
+                  </tr>
+                  <tr>
+                    <td>Duplicate order incidents</td>
+                    <td>Orders produced more than once</td>
+                  </tr>
+                  <tr>
+                    <td>Processing latency</td>
+                    <td>Time between PO receipt and actionable order</td>
+                  </tr>
+                  <tr>
+                    <td>Exception rate</td>
+                    <td>Documents requiring manual correction</td>
+                  </tr>
+                  <tr>
+                    <td>855 acknowledgment timeliness</td>
+                    <td>Responses delivered within partner requirements</td>
+                  </tr>
+                  <tr>
+                    <td>ASN accuracy</td>
+                    <td>Shipment detail matches actual packages</td>
+                  </tr>
+                  <tr>
+                    <td>Invoice discrepancy rate</td>
+                    <td>Differences between invoice, PO and fulfilled items</td>
+                  </tr>
+                  <tr>
+                    <td>Order reconciliation</td>
+                    <td>Shopify, EDI and ERP records agree</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Start with real baseline data. Do not claim a fixed percentage reduction in errors or labor time without measuring your own operations.</p>
+            <h2 id="a-30-day-edi-implementation-planning-roadmap"><strong>A 30-Day EDI Implementation Planning Roadmap</strong></h2>
+            <h3 id="week-1-requirements-and-data-audit"><strong>Week 1: Requirements and Data Audit</strong></h3>
+            <p>Obtain each retailer's EDI specifications. List required transaction sets, identifiers, trading partner connections, SKU mappings and Shopify B2B requirements. Decide where orders and inventory are controlled.</p>
+            <h3 id="week-2-connector-evaluation-and-mapping"><strong>Week 2: Connector Evaluation and Mapping</strong></h3>
+            <p>Compare supported providers. Build sample field mappings and define price, quantity and company-location rules. Identify what happens when the retailer sends an unknown SKU or duplicate PO.</p>
+            <h3 id="week-3-testing-and-exception-handling"><strong>Week 3: Testing and Exception Handling</strong></h3>
+            <p>Use a nonproduction environment and approved partner samples. Test imports, acknowledgments, changes, partial shipments and invoices. Review retries and reconciliation. Fix discrepancies before automating approvals.</p>
+            <h3 id="week-4-launch-preparation-and-ownership"><strong>Week 4: Launch Preparation and Ownership</strong></h3>
+            <p>Create a monitoring dashboard, train the sales and fulfillment teams and document support responsibilities. Establish a controlled cutover plan, message retention and procedures for manual intervention. Go live only after the required trading partner tests pass.</p>
+            <p>This is a suggested planning structure, not a guaranteed delivery schedule. Large retail onboarding processes can require a different timeline.</p>
+            <h2 id="shopify-edi-launch-checklist"><strong>Shopify EDI Launch Checklist</strong></h2>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Area</th>
+                    <th scope="col">Must verify</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Partner requirements</td>
+                    <td>Document formats, transmission and validation rules</td>
+                  </tr>
+                  <tr>
+                    <td>Shopify plan</td>
+                    <td>Required native B2B features actually supported</td>
+                  </tr>
+                  <tr>
+                    <td>Connector</td>
+                    <td>Relevant EDI messages and partner integration available</td>
+                  </tr>
+                  <tr>
+                    <td>Identifiers</td>
+                    <td>SKU, GTIN, case sizes, partner and company mapping</td>
+                  </tr>
+                  <tr>
+                    <td>Pricing</td>
+                    <td>Contract and customer-level amounts correctly applied</td>
+                  </tr>
+                  <tr>
+                    <td>Approval</td>
+                    <td>Rejections, partials and discrepancies reviewed</td>
+                  </tr>
+                  <tr>
+                    <td>Deduplication</td>
+                    <td>Repeated documents don't create duplicate orders</td>
+                  </tr>
+                  <tr>
+                    <td>Acknowledgments</td>
+                    <td>Required 855 or other responses generated correctly</td>
+                  </tr>
+                  <tr>
+                    <td>Fulfillment</td>
+                    <td>Warehouse, tracking and carton details synchronized</td>
+                  </tr>
+                  <tr>
+                    <td>ASN and invoicing</td>
+                    <td>Required 856 and 810 documents validated</td>
+                  </tr>
+                  <tr>
+                    <td>Monitoring</td>
+                    <td>Alerts, reconciliation and recovery procedures</td>
+                  </tr>
+                  <tr>
+                    <td>Security</td>
+                    <td>Credentials, access, retention and audit controls</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h2 id="frequently-asked-questions"><strong>Frequently Asked Questions</strong></h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>What is Shopify EDI integration?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>It connects structured wholesale business documents from trading partners to Shopify and associated systems. A typical use is converting retailer purchase orders into controlled Shopify draft orders and coordinating acknowledgments, shipment notices and invoices.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Does Shopify support EDI purchase orders?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify announced prebuilt integrations involving SPS Commerce and Crstl in Winter '26 that can bring EDI purchase orders into Shopify as draft orders. The actual supported messages, onboarding steps and requirements depend on the provider and retailer.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Is EDI the same as Shopify B2B?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>No. Shopify B2B supports business accounts, catalogs and ordering. EDI exchanges standardized documents with trading partners' procurement systems. A business may use one, both or neither depending on its wholesale model.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>What does an EDI 850 mean?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>An EDI 850 is a purchase order sent by a buyer to a supplier. It typically contains item identifiers, quantities, requested dates and other commercial information. Its details must be mapped to the supplier's systems.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>What is the difference between EDI 855 and 997?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>An 855 communicates the supplier's response to the purchase order, such as confirmation or changes. A 997 is a functional acknowledgment that generally indicates whether an EDI document was received and passed certain format checks; it is not commercial acceptance of the order.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can Shopify automatically send advance ship notices?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>An integration can be designed to generate required 856 documents from validated fulfillment and packaging data, but Shopify tracking information alone does not guarantee a compliant ASN for every trading partner. Confirm connector support and required fields.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Do I need Shopify Plus for EDI integration?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Not every EDI workflow requires Plus. Shopify B2B core features are available on several plans, but advanced company-level catalog assignment, certain payment features and integration-specific requirements may justify Plus. Verify your exact architecture.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How can I prevent duplicate wholesale orders?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Use a stable mapping of trading partner, external PO number and Shopify record; process repeated messages idempotently; and distinguish PO changes from new orders. Maintain recovery logs and reconciliation.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-erp-integration-guide">
+                <span class="post-title">Shopify ERP Integration: How to Sync Inventory, Orders and Fulfillment Without Errors</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/shopify-erp-integration-guide.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/how-wholesale-businesses-can-sell-online">
+                <span class="post-title">How Wholesale Businesses Can Sell Online: A Complete B2B Ecommerce Guide</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/how-wholesale-businesses-can-sell-online.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <?php include __DIR__ . '/../partials/contact-form.php'; ?>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <?php include __DIR__ . '/../partials/footer.php'; ?>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <?php include __DIR__ . '/../partials/contact-launcher.php'; ?>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <?php include __DIR__ . '/../partials/popup.php'; ?>
+</body>
+
+</html>

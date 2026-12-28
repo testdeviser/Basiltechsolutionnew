@@ -1,0 +1,528 @@
+<?php $current = ['nav:/blog/']; require __DIR__ . '/../partials/_init.php'; ?>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNJPP9F7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Shopify Shipping Changes 2027: Split Orders &amp; Pickup</title>
+  <meta
+    content="Prepare for Shopify&#x27;s 2027 checkout changes. Learn who gets ship-and-pickup, how split shipping works and how to test rates and fulfillment."
+    name="description" />
+  <link href="https://basiltechsolutions.com/blog/shopify-fulfillment-changes-2027" rel="canonical" />
+  <meta content="article" property="og:type" />
+  <meta content="Shopify&#x27;s 2027 Shipping Changes: Is Your Store Ready for Split Shipping and Pickup?" property="og:title" />
+  <meta
+    content="Prepare for Shopify&#x27;s 2027 checkout changes. Learn who gets ship-and-pickup, how split shipping works and how to test rates and fulfillment."
+    property="og:description" />
+  <meta content="https://basiltechsolutions.com/blog/shopify-fulfillment-changes-2027" property="og:url" />
+  <meta content="https://basiltechsolutions.com/uploads/shopify-fulfillment-changes-2027.jpg" property="og:image" />
+  <meta content="summary_large_image" name="twitter:card" />
+  <meta content="#08090B" name="theme-color" />
+  <link href="../uploads/favicon.ico?v=2" rel="icon" sizes="any" />
+  <link href="../uploads/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png" />
+  <link href="../uploads/favicon-192.png?v=2" rel="icon" sizes="192x192" type="image/png" />
+  <link href="../uploads/apple-touch-icon.png?v=2" rel="apple-touch-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600;700&amp;family=Figtree:ital,wght@0,300..900;1,300..900&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link href="../assets/css/styles.css?v=14.0" rel="stylesheet">
+  <!-- Intro loader: switched on before first paint (skipped for reduced motion).
+       main.js runs the timeline; the timeout is a safety net if it never loads. -->
+  <script>
+    (function (root) {
+      var LOADER_ON = false; /* set to true to bring the intro loader back */
+      if (!LOADER_ON) return;
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('is-loading');
+      setTimeout(function () { if (!window.__basilLoader) root.classList.remove('is-loading'); }, 4000);
+    })(document.documentElement);
+  </script>
+  <script defer="" src="../assets/js/main.js?v=32"></script>
+  <script defer="" src="../assets/js/custom.js?v=11"></script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Shopify's 2027 Shipping Changes: Is Your Store Ready for Split Shipping and Pickup?", "description": "Prepare for Shopify's 2027 checkout changes. Learn who gets ship-and-pickup, how split shipping works and how to test rates and fulfillment.", "image": "https://basiltechsolutions.com/uploads/shopify-fulfillment-changes-2027.jpg", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://basiltechsolutions.com/blog/shopify-fulfillment-changes-2027", "author": {"@type": "Organization", "name": "Basil Tech", "url": "https://basiltechsolutions.com"}, "publisher": {"@type": "Organization", "name": "Basil Tech", "logo": {"@type": "ImageObject", "url": "https://basiltechsolutions.com/uploads/favicon-192.png"}}}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://basiltechsolutions.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://basiltechsolutions.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Shopify's 2027 Shipping Changes: Is Your Store Ready for Split Shipping and Pickup?", "item": "https://basiltechsolutions.com/blog/shopify-fulfillment-changes-2027"}]}</script>
+  <script
+    type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What changes are coming to Shopify shipping in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify has documented an eligible Shopify Plus rollout of mixed shipping and pickup within one checkout on July 1, 2027. Separately, it is rolling out shipping options by market to selected stores and already supports split shipping in some configurations. These features do not share one universal availability date."}}, {"@type": "Question", "name": "Will every Shopify merchant get ship and pickup in one order on July 1, 2027?", "acceptedAnswer": {"@type": "Answer", "text": "No. Shopify specifies that the July 1 date applies to eligible Shopify Plus organizations. As of December 2026, the test drive is limited to eligible Plus and Enterprise organizations. Merchants on other plans should not assume access."}}, {"@type": "Question", "name": "What is split shipping on Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Split shipping occurs when a cart requires more than one shipment, such as products from different locations, pre-orders or particular shipping profiles. Customers may be able to choose shipment-specific methods depending on checkout and store settings."}}, {"@type": "Question", "name": "Can customers pick up at two stores in one mixed order?", "acceptedAnswer": {"@type": "Answer", "text": "Not through the documented mixed ship-and-pickup checkout. Shopify currently allows one pickup location for such an order. Customers cannot divide pickup items among multiple pickup locations within that flow."}}, {"@type": "Question", "name": "Can mixed ship-and-pickup checkout include local delivery?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify's documentation excludes local delivery and pickup points from the mixed delivery-method checkout feature. Review official requirements if Shopify changes eligibility later."}}, {"@type": "Question", "name": "Does shipping by market replace shipping profiles immediately?", "acceptedAnswer": {"@type": "Answer", "text": "No. Shipping options by market remains in early access for selected stores. Until your store is upgraded, Shopify instructs you to manage shipping through your existing profile configuration."}}, {"@type": "Question", "name": "How are combined shipping rates calculated?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the configuration and rate type. Under shipping options by market, applicable flat or order-amount rates inside the same option can use the highest matching rate, while charges across separate options or certain shipment-based methods are added. Test each real scenario."}}, {"@type": "Question", "name": "Can split orders break ERP or fulfillment apps?", "acceptedAnswer": {"@type": "Answer", "text": "They can expose incompatibilities in apps that assume one shipment or one delivery method per order. Check fulfillment-order details, mappings and third-party app support before enabling new checkout behavior."}}]}</script>
+</head>
+
+<body>
+  <!-- ============================== Intro loader ============================== -->
+  <div aria-hidden="true" class="loader" data-loader="">
+    <div class="loader__bg"></div>
+    <svg class="loader__mark" data-loader-mark="" fill="none" viewbox="0 0 287 267" xmlns="http://www.w3.org/2000/svg">
+      <path class="loader__piece"
+        d="M209.1 111.861C204.78 114.841 199.99 117.411 195.02 118.721L185.7 121.171L183.36 121.251C181.54 122.671 175.18 123.461 174.25 121.141C168.57 101.051 155.96 84.4406 138 73.1906C121.84 63.0706 105.06 55.9506 87.14 49.3306C60.56 39.5006 38.39 24.6206 23.98 1.05058C29.33 -0.0794153 39.16 -0.0294153 49.09 0.0205847L181.49 0.710585C207.74 0.840585 227.67 23.1206 233.06 47.6306C238.57 72.7006 229.48 97.8106 209.1 111.861Z"
+        fill="url(#bm-g0)" style="--p:0"></path>
+      <path class="loader__piece"
+        d="M106.51 239.921C105.74 250.521 99.92 260.531 89.85 266.601L0.07 266.491L0.48 240.941L0 163.611L0.58 141.341C8.5 154.511 18.39 163.741 29.58 172.141C54.69 191.001 109.24 202.171 106.51 239.921Z"
+        fill="url(#bm-g1)" style="--p:3"></path>
+      <path class="loader__piece"
+        d="M227.88 250.681C220.79 256.741 212.73 260.701 203.69 263.421C196.68 265.541 189.51 266.591 181.8 266.561L143.98 266.391C136.55 266.451 129.12 266.451 123.79 266.311H123.67L101.59 266.211C129.37 247.391 154.77 224.131 168.54 195.331L172.86 184.991C173.25 184.061 173.47 183.121 173.7 182.311C178.65 164.551 180.46 147.141 176.21 128.461C200.69 127.431 226.45 137.661 238.74 157.481C240.65 158.561 240.98 161.071 241.75 162.301L244.2 166.191C245.83 168.771 246.78 171.161 247.8 174.131C257.06 201.161 249.96 231.821 227.88 250.681Z"
+        fill="url(#bm-g2)" style="--p:2"></path>
+      <path class="loader__piece"
+        d="M124.91 230.241C123.3 230.651 122.55 229.431 122.67 226.591C119.9 212.001 109.65 200.201 96.65 191.921C72.5 176.531 43.04 169.711 22.98 148.191C8.67996 132.871 0.329961 112.671 0.309961 91.3406L0.209961 0.50058C20.07 26.5206 40.14 43.9406 69.23 55.5806C86.23 62.3806 102.58 68.5406 118.81 76.9206C162.62 99.5606 176.8 147.321 155.44 191.171C147.84 206.771 137.83 219.691 124.91 230.241Z"
+        fill="#6D89F3" style="--p:1"></path>
+      <path class="loader__piece"
+        d="M126.49 227.371C124.36 223.451 128.56 220.271 129.17 216.551C134.02 187.111 119.37 157.061 89.4198 148.911L63.6798 144.981C55.8898 143.791 48.6598 142.651 42.5098 137.911C57.6198 141.401 72.1398 142.061 87.4598 143.341L101.83 147.941C99.5698 143.421 95.8798 140.501 91.9598 137.341L57.6798 109.721C46.0398 100.351 35.3898 89.9206 29.5098 75.6506C47.6298 99.7406 69.9798 114.891 94.5198 132.781C91.4198 121.091 86.2698 110.971 88.3898 98.7106C91.7498 118.551 99.3498 136.111 112.84 151.341C122.09 161.771 129.78 172.771 133.45 185.831C138.66 170.771 139.86 156.961 139.38 141.421C144.82 156.641 139.86 179.951 135.95 197.621C134.05 207.721 132.24 217.471 126.51 227.381L126.49 227.371Z"
+        fill="#9DAEF5" style="--p:4"></path>
+      <path class="loader__dot" d="M286.127 266.601H263.863V244.579H286.127V266.601Z" fill="#FFFFFF"></path>
+      <defs>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g0" x1="99.9" x2="180.04" y1="76.6306" y2="-14.1894">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g1" x1="0" x2="106.61" y1="203.971" y2="203.971">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+        <lineargradient gradientunits="userSpaceOnUse" id="bm-g2" x1="101.59" x2="251.76" y1="197.481" y2="197.481">
+          <stop stop-color="#3C59E4"></stop>
+          <stop offset="0.46" stop-color="#4A77FD"></stop>
+        </lineargradient>
+      </defs>
+    </svg>
+    <div class="loader__title">
+      <span class="loader__line">
+        <span class="loader__word" data-split="">We</span>
+        <span class="loader__media"><img alt=""
+            src="../uploads/photo-1574201635302-388dd92a4c3f-cd6a0c2a.avif" /></span>
+        <span class="loader__word" data-split="">Are</span>
+      </span>
+      <span class="loader__line">
+        <span class="loader__word" data-split="">Shopify</span>
+        <span class="loader__word" data-split="">Agency</span>
+      </span>
+    </div>
+    <div class="loader__progress"></div>
+  </div>
+  <div class="page">
+    <!-- ============================== Header ============================== -->
+    <?php include __DIR__ . '/../partials/header.php'; ?>
+    <main class="service-page article-page">
+      <!-- ============================== Article hero ============================== -->
+      <section aria-labelledby="ar-title" class="sd-hero ar-hero">
+        <div aria-hidden="true" class="sd-hero__bg"></div>
+        <div class="ar-hero__inner">
+          <nav aria-label="Breadcrumb" class="sd-crumbs"><a href="../">Home</a><span>/</span><a
+              href="../blog/">Blog</a><span>/</span><span aria-current="page">Shopify Development</span></nav>
+          <span class="ar-hero__cat">Shopify Development</span>
+          <h1 class="ar-hero__title" id="ar-title">Shopify's 2027 Shipping Changes: Is Your Store Ready for Split Shipping and Pickup?</h1>
+          <p class="ar-hero__meta"><span>By the Basil Tech team</span><span aria-hidden="true">·</span><time datetime="2026-12-28">28 Dec 2026</time><span aria-hidden="true">·</span><span data-read-time>11 min read</span>
+          </p>
+        </div>
+      </section>
+      <!-- ============================== Article ============================== -->
+      <section class="light-section ar-wrap">
+        <div class="ar-layout">
+          <aside aria-label="Table of contents" class="ar-aside">
+            <nav class="ar-toc" data-toc="">
+              <p class="ar-toc__title">Table of Contents</p>
+              <ol class="ar-toc__list">
+                <li><a data-toc-link="" href="#the-three-shopify-shipping-changes-you-should-not-confuse">The Three Shopify Shipping Changes You Should Not Confuse</a></li>
+                <li><a data-toc-link="" href="#what-is-ship-and-pickup-in-one-shopify-order">What Is Ship and Pickup in One Shopify Order?</a></li>
+                <li><a data-toc-link="" href="#how-split-shipping-in-shopify-checkout-works">How Split Shipping in Shopify Checkout Works</a></li>
+                <li><a data-toc-link="" href="#shipping-options-by-market-what-is-changing">Shipping Options by Market: What Is Changing?</a></li>
+                <li><a data-toc-link="" href="#a-practical-before-and-after-scenario">A Practical Before-and-After Scenario</a></li>
+                <li><a data-toc-link="" href="#10-essential-shopify-shipping-checks-before-2027">10 Essential Shopify Shipping Checks Before 2027</a></li>
+                <li><a data-toc-link="" href="#shopify-shipping-compatibility-test-matrix">Shopify Shipping Compatibility Test Matrix</a></li>
+                <li><a data-toc-link="" href="#common-mistakes-merchants-should-avoid">Common Mistakes Merchants Should Avoid</a></li>
+                <li><a data-toc-link="" href="#a-readiness-plan-for-the-first-half-of-2027">A Readiness Plan for the First Half of 2027</a></li>
+                <li><a data-toc-link="" href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+              </ol>
+            </nav>
+          </aside>
+          <article class="ar-body">
+            <details class="ar-toc-mobile">
+              <summary>Table of Contents <span aria-hidden="true"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+              <ol data-toc-mobile></ol>
+            </details>
+            <img alt="Shopify&#x27;s 2027 shipping changes illustration with a checkout offering ship and pickup, a delivery truck, a retail store and a 2027 calendar" class="blog-inner-img" src="../uploads/shopify-fulfillment-changes-2027.webp" width="1983" height="793" />
+            <p>A customer wants to collect one item at your retail shop and have another delivered to their home. A different customer orders two products stored in separate warehouses. Another places a pre-order alongside an in-stock item. These situations are common for growing retailers, but shipping and checkout logic can become complicated when a single order has several delivery requirements.</p>
+            <p>Shopify is introducing and expanding checkout and shipping capabilities that make these scenarios worth reviewing before 2027. They include ship-and-pickup in one order for eligible Shopify Plus organizations, split-shipment choices and a separate early-access approach for configuring shipping options through Markets.</p>
+            <p>There is an important qualification: these are not one universal feature released to every merchant on the same date. According to <a href="https://help.shopify.com/en/manual/checkout-settings/ship-and-pickup" target="_blank" rel="noopener">Shopify's official ship-and-pickup documentation</a>, the mixed shipping-and-pickup test drive is limited to eligible Plus and Enterprise organizations, with a July 1, 2027 rollout to all eligible Shopify Plus organizations. Shipping options by market is separately in early access for selected stores, and existing split shipping already operates on some stores.</p>
+            <p>This guide explains what is confirmed, which merchants are affected, how delivery rates and fulfillments behave and what to test before changing a live Shopify checkout. It is designed for merchants, operations teams and developers who need accurate implementation guidance rather than speculation about future features.</p>
+            <h2 id="the-three-shopify-shipping-changes-you-should-not-confuse"><strong>The Three Shopify Shipping Changes You Should Not Confuse</strong></h2>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Capability</th>
+                    <th scope="col">Current status as of December 2026</th>
+                    <th scope="col">Merchant implication</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Ship and pickup in one order</td>
+                    <td>Feature test drive for eligible Plus/Enterprise organizations; scheduled Plus rollout July 1, 2027</td>
+                    <td>Customer can choose shipping for some items and store pickup for others in one checkout</td>
+                  </tr>
+                  <tr>
+                    <td>Split shipping at checkout</td>
+                    <td>Existing functionality on eligible configurations; behavior differs after shipping-options upgrade</td>
+                    <td>Multiple shipments may be shown for pre-orders, locations or profiles</td>
+                  </tr>
+                  <tr>
+                    <td>Shipping options by market</td>
+                    <td>Early access for selected stores, gradual migration</td>
+                    <td>Configure delivery options and rates through Markets rather than current shipping profiles</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>These features interact, but the eligibility, settings and rate calculations are not identical. Check your store's actual admin before implementing advice found in older tutorials.</p>
+            <h2 id="what-is-ship-and-pickup-in-one-shopify-order"><strong>What Is Ship and Pickup in One Shopify Order?</strong></h2>
+            <img alt="Ship and pickup in one Shopify order illustration with a coffee maker being shipped and coffee beans collected from a store" class="blog-inner-img" src="../uploads/shopify-ship-and-pickup-one-order.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Ship and pickup in one order allows a customer to decide that some cart items will be shipped while others will be collected from a retail location. Shopify records the selections in checkout, the order confirmation and relevant order details.</p>
+            <p>For example, a home goods customer purchases a coffee maker and a bag of coffee beans. The coffee maker is shipped from a warehouse, while the beans are picked up at a local retail store. The items remain part of a single customer order but require separate fulfillment handling.</p>
+            <h3 id="confirmed-availability-and-july-1-2027-date"><strong>Confirmed Availability and July 1, 2027 Date</strong></h3>
+            <p>As of December 28, 2026, Shopify documents this feature as a test drive for organizations on Shopify Plus and Enterprise plans. The company says it will become active for all eligible Shopify Plus organizations on July 1, 2027, and the feature-test-drive control will no longer allow deactivation after the testing period. This is not a confirmed general-release date for Basic, Grow or Advanced stores.</p>
+            <p>Eligible merchants can evaluate the test drive through Shopify Admin &gt; Settings &gt; Feature test drives. They should verify actual eligibility, store selection and prerequisite fulfillment settings before activation.</p>
+            <h3 id="core-requirements"><strong>Core Requirements</strong></h3>
+            <p>Shopify specifies that a store needs at least one eligible pickup location and one shipping location. Shipping profiles and relevant inventory must support the selected products and destinations. The feature applies at Shopify Checkout, not by setting a different delivery method for each item on the product page or cart.</p>
+            <h3 id="limits-you-need-to-know"><strong>Limits You Need to Know</strong></h3>
+            <p>Only one pickup location can be selected for a mixed order. Customers cannot divide pickup items among multiple stores or request separate pickup days through this flow. Pickup points and local delivery are not supported as alternative delivery types within the mixed ship-and-pickup checkout. These limitations may change as Shopify evolves, so verify the official instructions before deployment.</p>
+            <h2 id="how-split-shipping-in-shopify-checkout-works"><strong>How Split Shipping in Shopify Checkout Works</strong></h2>
+            <img alt="Shopify split shipping illustration with a checkout showing two shipments sent from warehouse A and warehouse B" class="blog-inner-img" src="../uploads/shopify-split-shipping-checkout.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Split shipping is a separate capability. When all cart items cannot ship together, Shopify may present more than one shipment. That can happen with different fulfillment locations, separate shipping profiles, subscriptions, pre-orders or compatible third-party fulfillment arrangements.</p>
+            <p>For instance, a customer orders two jackets: one ships from Warehouse A and another from Warehouse B. Depending on the store configuration, the buyer may see shipment-specific options and total shipping charges. Shopify's standard split-shipping interface can offer a lowest-price combination, a fastest combination and additional shipping options when supported.</p>
+            <h3 id="where-split-shipping-has-limitations"><strong>Where Split Shipping Has Limitations</strong></h3>
+            <p>Shopify documents conditions where split shipping does not work as merchants may expect. Existing split-shipping behavior can be limited for some draft-order checkouts, B2B orders that must be created as draft orders and situations where the same line item's quantity is spread across multiple locations. Local-delivery configurations and third-party shipping services also require additional attention.</p>
+            <p>Do not assume that splitting inventory across warehouses always produces one package per warehouse, or that customers control how Shopify divides shipments. Check your actual routing, profiles and order structure.</p>
+            <p>The authoritative guide is <a href="https://help.shopify.com/en/manual/checkout-settings/split-shipping" target="_blank" rel="noopener">Shopify's split-shipping documentation</a>.</p>
+            <h2 id="shipping-options-by-market-what-is-changing"><strong>Shipping Options by Market: What Is Changing?</strong></h2>
+            <img alt="Shopify shipping options by market illustration with a globe, delivery routes, a Markets panel and standard and express options" class="blog-inner-img" src="../uploads/shopify-shipping-options-by-market.webp" width="1983" height="793" loading="lazy" decoding="async" />
+            <p>Shopify is gradually introducing a configuration model that lets eligible merchants create shipping options within Markets. A shipping option is a customer-facing delivery choice such as Standard or Express. One option can contain rates that depend on the product, location, order amount or shipment characteristics.</p>
+            <p>This changes the administration model. Until your store is upgraded, you continue to use existing shipping profiles and rates. Shopify states that the market-based configuration is in early access and only available to certain stores. Do not manually follow new-market instructions on a store that has not been migrated.</p>
+            <h3 id="how-rate-combination-differs"><strong>How Rate Combination Differs</strong></h3>
+            <p>For eligible upgraded stores, Shopify describes a rule for flat or order-amount rates: when several matching rates exist inside the same shipping option, the highest matching rate is used rather than summing them. But separate shipping options can have their charges added together. Weight-based and carrier-calculated rates are calculated separately for relevant shipments.</p>
+            <p>An illustrative example explains why this matters. Suppose a Standard shipping option includes a $5 flat rate for one collection and a $9 flat rate for another. If one cart contains products from both collections and both rates belong to the same Standard option, the checkout may use the $9 highest matching rate. That does not mean every multi-shipment cart always costs $9; a different rate type or separate shipping options changes the calculation.</p>
+            <p>Shopify's <a href="https://help.shopify.com/en/manual/fulfillment/setup/shipping-options/understanding-shipping-options-by-market" target="_blank" rel="noopener">shipping options by market guide</a> explains the individual rate rules and examples.</p>
+            <h2 id="a-practical-before-and-after-scenario"><strong>A Practical Before-and-After Scenario</strong></h2>
+            <p>Consider a retailer operating an online store and two physical locations. Its customers often buy small accessories for pickup while requesting home delivery of larger items.</p>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Shopping requirement</th>
+                    <th scope="col">Traditional operational concern</th>
+                    <th scope="col">New capability or required check</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>One customer wants pickup and shipping</td>
+                    <td>Separate transactions or complicated support</td>
+                    <td>Eligible mixed-method checkout; test one pickup location limitation</td>
+                  </tr>
+                  <tr>
+                    <td>Cart includes warehouse-specific items</td>
+                    <td>More than one fulfillment may be required</td>
+                    <td>Split shipping and routing review</td>
+                  </tr>
+                  <tr>
+                    <td>Products use different shipping profiles</td>
+                    <td>Rates may combine unexpectedly</td>
+                    <td>Compare current profile rules with new market-option rules if eligible</td>
+                  </tr>
+                  <tr>
+                    <td>Pickup and shipped items taxed differently</td>
+                    <td>Potential incorrect tax calculation</td>
+                    <td>Check origin and destination tax settings</td>
+                  </tr>
+                  <tr>
+                    <td>Confirmation email assumes one shipment</td>
+                    <td>Customer receives incomplete instructions</td>
+                    <td>Test app templates and order notifications</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>This is a planning scenario, not evidence of guaranteed lower abandonment or higher sales. Benefits depend on correct configuration and the customer's needs.</p>
+            <h2 id="10-essential-shopify-shipping-checks-before-2027"><strong>10 Essential Shopify Shipping Checks Before 2027</strong></h2>
+            <h3 id="1-confirm-which-features-your-store-can-actually-use"><strong>1. Confirm Which Features Your Store Can Actually Use</strong></h3>
+            <p>Open your Shopify admin and review the current shipping settings and available feature test drives. Check the subscription plan, store eligibility and whether the market-based shipping upgrade has reached your store. Document the exact behavior rather than assuming it matches a promotional announcement.</p>
+            <h3 id="2-audit-all-fulfillment-locations"><strong>2. Audit All Fulfillment Locations</strong></h3>
+            <p>List warehouses, retail locations and third-party fulfillment services. Confirm which locations allow shipping, which offer pickup and which hold the relevant SKUs. For mixed-method checkout, Shopify requires supported shipping and pickup locations. Incorrect location mapping can cause options to disappear or orders to route incorrectly.</p>
+            <h3 id="3-check-shipping-profiles-and-market-coverage"><strong>3. Check Shipping Profiles and Market Coverage</strong></h3>
+            <p>Review shipping profiles or market-based options, depending on your store's current configuration. Confirm destination countries, rates, product assignments and exclusions. For international operations, ensure that active markets and shipping settings agree. A customer should not reach checkout only to discover that the destination is unsupported.</p>
+            <h3 id="4-model-split-order-rate-calculations"><strong>4. Model Split-Order Rate Calculations</strong></h3>
+            <p>Use actual cart examples to test different locations and product combinations. Check flat rates, price-based thresholds, weight-based rates and carrier-calculated charges. Under market-based options, determine whether the highest matching rate or the sum of relevant rates should apply. Do not assume a universal combined-rate rule.</p>
+            <h3 id="5-validate-pickup-inventory-and-customer-selection"><strong>5. Validate Pickup Inventory and Customer Selection</strong></h3>
+            <p>Confirm that pickup locations hold the products intended for collection. Test a location that has all items and a location that has only some items. If the feature supports partial pickup availability, see whether the remaining items can be shipped or need removal. Verify the one-location pickup limitation.</p>
+            <h3 id="6-inspect-order-routing-and-fulfillment-orders"><strong>6. Inspect Order Routing and Fulfillment Orders</strong></h3>
+            <p>After a mixed checkout, the order should preserve which items are shipped and which are picked up. Review the Shopify order record and fulfillment assignments. Warehouse staff must not ship items reserved for in-store pickup, and store staff must not mark shipped items as collected.</p>
+            <h3 id="7-test-third-party-shipping-oms-and-erp-apps"><strong>7. Test Third-Party Shipping, OMS and ERP Apps</strong></h3>
+            <p>Shopify warns that fulfillment, order management, shipping insurance, order editing, discount, checkout and email apps may assume every order uses one delivery method. Ask the app provider about compatibility, inspect integrations and test the actual data received by external systems.</p>
+            <p>A store using external inventory or fulfillment systems can also review Basil Tech's <a href="https://basiltechsolutions.com/blog/shopify-erp-integration-guide">Shopify ERP integration guide</a> for mapping and reconciliation concepts.</p>
+            <h3 id="8-review-taxes-duties-and-regional-rules"><strong>8. Review Taxes, Duties and Regional Rules</strong></h3>
+            <p>Shipped and pickup items may have different tax origins or destination rules. Shopify describes differences in how tax solutions calculate charges for mixed orders. Test representative addresses and consult qualified tax professionals regarding applicable obligations. For international shipping, also verify customs and duties workflows independently.</p>
+            <h3 id="9-check-checkout-messages-emails-and-customer-support"><strong>9. Check Checkout Messages, Emails and Customer Support</strong></h3>
+            <p>The customer needs understandable instructions for each part of an order. Review checkout delivery labels, pickup location instructions, order confirmations, shipping notifications and order status pages. Confirm that an email app does not mention only the shipped package while omitting pickup items.</p>
+            <h3 id="10-run-a-controlled-launch-and-maintain-a-rollback-plan"><strong>10. Run a Controlled Launch and Maintain a Rollback Plan</strong></h3>
+            <p>Where the feature test drive is available, use staging or controlled test orders first. Record the current configuration, create a regression checklist and determine who owns each issue. The July 2027 Plus rollout date is especially relevant because eligible stores may no longer be able to deactivate the feature after its rollout.</p>
+            <h2 id="shopify-shipping-compatibility-test-matrix"><strong>Shopify Shipping Compatibility Test Matrix</strong></h2>
+            <div aria-label="Table" class="ar-table" role="region" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Test cart</th>
+                    <th scope="col">Expected operational check</th>
+                    <th scope="col">System to inspect</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>One item shipped</td>
+                    <td>Standard shipping choice and correct rate</td>
+                    <td>Checkout, shipping profile</td>
+                  </tr>
+                  <tr>
+                    <td>One item for pickup</td>
+                    <td>Valid pickup location and instructions</td>
+                    <td>Checkout, store location</td>
+                  </tr>
+                  <tr>
+                    <td>One shipped + one pickup</td>
+                    <td>Separate delivery methods retained</td>
+                    <td>Checkout, order, email</td>
+                  </tr>
+                  <tr>
+                    <td>Pickup location lacks one item</td>
+                    <td>Appropriate ship/remove options where eligible</td>
+                    <td>Checkout, inventory</td>
+                  </tr>
+                  <tr>
+                    <td>Two warehouses</td>
+                    <td>Correct split-shipment and charge behavior</td>
+                    <td>Checkout, fulfillment routing</td>
+                  </tr>
+                  <tr>
+                    <td>Pre-order + in-stock item</td>
+                    <td>Distinct shipment timing and rate logic</td>
+                    <td>Checkout, order management</td>
+                  </tr>
+                  <tr>
+                    <td>Shipping discount</td>
+                    <td>Discount applied as intended</td>
+                    <td>Discounts, checkout</td>
+                  </tr>
+                  <tr>
+                    <td>Mixed order with tax difference</td>
+                    <td>Correct tax handling</td>
+                    <td>Checkout, tax provider</td>
+                  </tr>
+                  <tr>
+                    <td>Partial cancellation</td>
+                    <td>Remaining fulfillment statuses stay correct</td>
+                    <td>Order edits, OMS</td>
+                  </tr>
+                  <tr>
+                    <td>Third-party 3PL shipment</td>
+                    <td>Pickup item is not sent to 3PL</td>
+                    <td>ERP/WMS integration</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h2 id="common-mistakes-merchants-should-avoid"><strong>Common Mistakes Merchants Should Avoid</strong></h2>
+            <h3 id="treating-all-shopify-stores-as-eligible-for-the-july-2027-rollout"><strong>Treating All Shopify Stores as Eligible for the July 2027 Rollout</strong></h3>
+            <p>The published July 1 date applies to eligible Plus stores for the mixed ship-and-pickup feature. Other plans and separately released shipping features have different eligibility. Always state the scope when communicating the change to clients.</p>
+            <h3 id="assuming-one-price-rule-works-everywhere"><strong>Assuming One Price Rule Works Everywhere</strong></h3>
+            <p>Flat rates, order-amount rates, weight rates and carrier-calculated rates can be combined differently. The new market-based configuration has rules that differ from the existing profile model. Test the actual cart instead of promising a universal rate formula.</p>
+            <h3 id="forgetting-fulfillment-exceptions"><strong>Forgetting Fulfillment Exceptions</strong></h3>
+            <p>An order can have several fulfillments, but that does not mean every fulfillment should trigger a shipping label. Pickup items require collection instructions and correct location ownership. Return, cancellation and order-edit workflows deserve the same care as initial checkout.</p>
+            <h3 id="ignoring-third-party-app-compatibility"><strong>Ignoring Third-Party App Compatibility</strong></h3>
+            <p>A third-party app may only look at the first fulfillment or assume all items have a shipping destination. Check affected apps before launching. A functioning storefront checkout alone does not prove the back office is ready.</p>
+            <h3 id="making-tax-claims-without-validation"><strong>Making Tax Claims Without Validation</strong></h3>
+            <p>Different fulfillment origins and delivery types can change tax calculations. Validate with appropriate tax software and professional guidance. Do not copy sample tax rates from a blog into a live store.</p>
+            <h2 id="a-readiness-plan-for-the-first-half-of-2027"><strong>A Readiness Plan for the First Half of 2027</strong></h2>
+            <h3 id="phase-1-inventory-the-current-configuration"><strong>Phase 1: Inventory the Current Configuration</strong></h3>
+            <p>Identify the store's plan, eligible features, shipping profiles or market-based shipping settings, location inventory, discount rules and apps. Record typical shopping scenarios that include pickup, pre-orders or multi-location fulfillment.</p>
+            <h3 id="phase-2-design-the-customer-experience"><strong>Phase 2: Design the Customer Experience</strong></h3>
+            <p>Decide which products can be picked up, which must ship and how customer instructions will be written. Confirm that pickup availability, estimated shipping and return information reflect actual operations. Provide a simple support process for customers with mixed orders.</p>
+            <h3 id="phase-3-validate-technical-integrations"><strong>Phase 3: Validate Technical Integrations</strong></h3>
+            <p>Test shipping rates, routing, tax, third-party fulfillment, email templates and order edits. Confirm that your ERP or WMS receives the correct delivery method for each fulfillment order. Reconcile the results with Shopify admin records.</p>
+            <h3 id="phase-4-pilot-monitor-and-review"><strong>Phase 4: Pilot, Monitor and Review</strong></h3>
+            <p>Use the available test drive where eligible, carry out representative orders and document any failures. Monitor canceled orders, rate complaints, fulfillment exceptions and customer support inquiries. Changes should be based on verified operational evidence, not an assumed conversion uplift.</p>
+            <h2 id="frequently-asked-questions"><strong>Frequently Asked Questions</strong></h2>
+            <div class="ar-faq">
+              <details class="ar-faq__item">
+                <summary><span>What changes are coming to Shopify shipping in 2027?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify has documented an eligible Shopify Plus rollout of mixed shipping and pickup within one checkout on July 1, 2027. Separately, it is rolling out shipping options by market to selected stores and already supports split shipping in some configurations. These features do not share one universal availability date.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Will every Shopify merchant get ship and pickup in one order on July 1, 2027?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>No. Shopify specifies that the July 1 date applies to eligible Shopify Plus organizations. As of December 2026, the test drive is limited to eligible Plus and Enterprise organizations. Merchants on other plans should not assume access.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>What is split shipping on Shopify?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Split shipping occurs when a cart requires more than one shipment, such as products from different locations, pre-orders or particular shipping profiles. Customers may be able to choose shipment-specific methods depending on checkout and store settings.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can customers pick up at two stores in one mixed order?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Not through the documented mixed ship-and-pickup checkout. Shopify currently allows one pickup location for such an order. Customers cannot divide pickup items among multiple pickup locations within that flow.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can mixed ship-and-pickup checkout include local delivery?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>Shopify's documentation excludes local delivery and pickup points from the mixed delivery-method checkout feature. Review official requirements if Shopify changes eligibility later.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Does shipping by market replace shipping profiles immediately?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>No. Shipping options by market remains in early access for selected stores. Until your store is upgraded, Shopify instructs you to manage shipping through your existing profile configuration.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>How are combined shipping rates calculated?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>It depends on the configuration and rate type. Under shipping options by market, applicable flat or order-amount rates inside the same option can use the highest matching rate, while charges across separate options or certain shipment-based methods are added. Test each real scenario.</p>
+                </div>
+              </details>
+              <details class="ar-faq__item">
+                <summary><span>Can split orders break ERP or fulfillment apps?</span><span aria-hidden="true" class="ar-faq__icon"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+                      <path d="m6 9 6 6 6-6"></path>
+                    </svg></span></summary>
+                <div class="ar-faq__answer">
+                  <p>They can expose incompatibilities in apps that assume one shipment or one delivery method per order. Check fulfillment-order details, mappings and third-party app support before enabling new checkout behavior.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============================== More articles ============================== -->
+      <section aria-labelledby="ar-more-title" class="white-section bl-list ar-more">
+        <div class="inner">
+          <div class="insights__head" data-reveal="">
+            <div>
+              <div class="eyebrow eyebrow--ink">Keep reading</div>
+              <h2 class="title title--ink" id="ar-more-title">More Shopify <em>insights.</em></h2>
+            </div>
+            <a class="btn btn--light" href="../blog/">All articles <span aria-hidden="true"
+                class="btn__arrow">→</span></a>
+          </div>
+          <ul class="bl-grid bl-grid--2" data-reveal="">
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-store-ready-for-international-customers">
+                <span class="post-title">Is Your Shopify Store Ready for International Customers?</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/shopify-store-ready-for-international-customers.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+            <li>
+              <a class="post-card bl-card blog-post-card" href="../blog/shopify-checkout-problems">
+                <span class="post-title">10 Shopify Checkout Problems That Could Be Costing You Sales</span>
+                <span aria-hidden="true" class="post-img"><img alt="" loading="lazy"
+                    src="../uploads/shopify-checkout-problems.webp" /><span class="post-img__shade"></span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============================== Ready CTA ============================== -->
+      <section aria-labelledby="ready-title" class="dark-section ready">
+        <div aria-hidden="true" class="deco deco-grid"></div>
+        <div aria-hidden="true" class="deco deco-stripes"></div>
+        <span aria-hidden="true" class="deco ready__glow"></span>
+        <div class="ready__grid" data-reveal="">
+          <div>
+            <div class="eyebrow eyebrow--wide ready__eyebrow"><span class="dot"></span>Let's build together</div>
+            <h2 class="title ready__title" id="ready-title">Ready to turn your Shopify store into a <em>growth
+                engine?</em></h2>
+          </div>
+          <div class="ready__ctas">
+            <a aria-controls="project-modal" aria-haspopup="dialog"
+              class="btn btn--accent btn--bold btn--accent-lg btn--glow" data-popup-open="" href="#contact">Start Your
+              Shopify Project <span aria-hidden="true" class="btn__arrow">→</span></a>
+            <a class="btn btn--outline" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="contact-title" class="light-section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact__intro sticky-col" data-reveal="">
+            <div class="eyebrow eyebrow--ink eyebrow--tight">Contact</div>
+            <h2 class="title title--ink" id="contact-title">Let’s Talk About <em>Your Shopify Project.</em></h2>
+            <p>Share your goals, current store URL and what you want to build or improve. We’ll review the details and
+              discuss the next steps.</p>
+          </div>
+          <?php include __DIR__ . '/../partials/contact-form.php'; ?>
+          <div class="contact__details" data-reveal="">
+            <div>
+              <h3>Chat to sales</h3>
+              <p>Speak to our senior Shopify team.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Contact</h3>
+              <p>Remote-first, working with brands worldwide.</p>
+              <a class="contact__link" href="mailto:hello@basiltechsolutions.com">hello@basiltechsolutions.com</a>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p>Mon–Fri from 9am to 6pm.</p>
+              <a class="contact__phone" href="tel:+917087079777"><svg aria-hidden="true" fill="none" height="16"
+                  stroke="#2F49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"
+                  width="16">
+                  <path
+                    d="M21.5 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4.5 6a1.7 1.7 0 0 1 1.7-1.9h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8l-1 1a13.6 13.6 0 0 0 5.1 5.1l1-1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.7Z">
+                  </path>
+                </svg>+91 7087079777</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================== Footer ============================== -->
+    <?php include __DIR__ . '/../partials/footer.php'; ?>
+    <!-- ============================== Floating actions ============================== -->
+    <!-- Contact launcher (all devices): one button that opens WhatsApp / Call / Email.
+       The cursive title text below can be edited freely. See initFabDial in main.js. -->
+    <?php include __DIR__ . '/../partials/contact-launcher.php'; ?>
+  </div>
+  <!-- ============================== Start-your-project pop-up ============================== -->
+  <!-- Opened by any element with [data-popup-open] (the banner "Start Your Project" button).
+     The form posts to the same handler and uses the same field names as the contact form. -->
+  <?php include __DIR__ . '/../partials/popup.php'; ?>
+</body>
+
+</html>
